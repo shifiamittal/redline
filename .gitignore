@@ -69,3 +69,6 @@ coverage/
 
 # claude code local settings
 .claude/settings.local.json
+
+# issue tracker (local markdown)
+.scratch/

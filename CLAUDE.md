@@ -47,3 +47,14 @@ makes it less trustworthy.
 - Do not mark something done until you have run it. Report failing tests or
   skipped steps as they are.
 - Commit in small steps, never to rewrite or force-push history.
+
+## Agent skills
+
+### Issue tracker
+Local markdown under `.scratch/<feature>/`, gitignored. See `docs/agents/issue-tracker.md`.
+
+### Triage labels
+Default five-role vocabulary, kept as `Status:` lines in issue files. See `docs/agents/triage-labels.md`.
+
+### Domain docs
+Single-context: one `GLOSSARY.md` and `docs/adr/` at the repo root. See `docs/agents/domain.md`.
