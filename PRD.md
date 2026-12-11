@@ -221,7 +221,10 @@ Anything not in the numbered list above is not built without asking first.
 ## Check before building
 
 Which OpenRouter settings stop the provider keeping or training on the text.
-The privacy policy and landing page cannot say what happens to the text at the
-AI provider until this is answered.
+
+Decided: those settings are turned on before launch. Once someone has checked
+they are on, the privacy policy and landing page may say "The AI provider
+doesn't keep or train on your contract." Until then, they say only what is
+already true: the file stays in the browser, the text is sent to an AI provider for analysis, and nothing is stored unless the user clicks save.
 
 Decision records: `docs/adr/`. Terms: `CONTEXT.md`.

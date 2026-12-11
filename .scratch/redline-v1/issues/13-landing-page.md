@@ -19,6 +19,8 @@
 - [ ] Leases and other document types are not mentioned
 - [ ] Checked by hand on a laptop and a phone screen, against WCAG 2.2 AA
 
-## Open questions
+## What the page says about the AI provider
 
-- What the page may say about the AI provider keeping or training on the text. Depends on the OpenRouter check in PRD.md "Check before building". Until then, the page says only what is true now: the file stays in the browser, the text is sent to an AI provider, and nothing is stored unless the user saves it.
+Decided (PRD.md "Check before building"). Until someone has checked that the OpenRouter settings are on, the page says only: the file stays in the browser, the text is sent to an AI provider for analysis, and nothing is stored unless the user clicks save. Once checked, it may also say "The AI provider doesn't keep or train on your contract."
+
+- [ ] The provider sentence appears only after the OpenRouter settings are confirmed on

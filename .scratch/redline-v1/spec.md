@@ -199,6 +199,7 @@ Prior art: none. The repo has no code yet.
 
 - Supabase project, Vercel project and OpenRouter key.
 - Choice of model, and which OpenRouter settings stop retention and training.
+  These are turned on before launch (PRD.md "Check before building").
 - Approval for each dependency, including file readers and a test runner.
 - A person who knows contracts to check the evaluation answer keys.
 

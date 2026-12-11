@@ -7,7 +7,7 @@
 **Status:** needs-info
 
 **Needs from the user before it can finish:**
-- The OpenRouter answer on retention and training (PRD.md "Check before building"). The policy cannot describe what the AI provider does with the text until then.
+- Confirmation that the OpenRouter settings stopping retention and training are on (decided in PRD.md "Check before building"). Until then, the policy says only: the file stays in the browser, the text is sent to an AI provider for analysis, and nothing is stored unless the user clicks save. Once confirmed, it may say "The AI provider doesn't keep or train on your contract."
 - Who operates Redline and a contact address, to name in both pages.
 - Someone qualified to check both pages before launch. Drafted text is not legal advice.
 
