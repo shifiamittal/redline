@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "design/landing/index.html"
+        ],
+        "createdAt": "2026-12-11T17:30:27.775Z",
+        "reason": "Detector reads clamp() font shorthands as 18px; rendered h1 is 31-60px and h2 30-44px against 18px body (checked in screenshots)."
+      }
+    ]
+  }
+}

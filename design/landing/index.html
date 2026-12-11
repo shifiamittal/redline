@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Redline: see what in a contract could cost you</title>
+<meta name="description" content="Upload a freelance contract. Redline flags the clauses that could cost you money, work or future income, worst first, and shows the exact sentence behind each flag. Free.">
+<link rel="preload" href="fonts/literata-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/atkinson-hyperlegible-next-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <a class="wordmark" href="/" aria-label="Redline home">
+    <svg class="wordmark-tab" viewBox="0 0 14 22" aria-hidden="true"><path d="M0 0h10a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4H0z"/></svg>
+    <span>Redline</span>
+  </a>
+  <nav aria-label="Site">
+    <a href="#how">How it works</a>
+    <a href="/sign-in">Sign in</a>
+  </nav>
+</header>
+
+<main id="main">
+<section class="desk" aria-labelledby="hero-title">
+  <div class="offer">
+    <h1 id="hero-title">See what in your contract could cost you, and the sentence that says&nbsp;so.</h1>
+    <p class="lede">Upload a freelance contract as a PDF or Word file. Redline flags what could cost you money, work or future income, worst first, with the exact sentence behind each flag.</p>
+    <div class="act">
+      <a class="button button-primary" href="/sign-up">Check a contract</a>
+      <span class="free">Free</span>
+    </div>
+    <p class="privacy">Your file stays in your browser. The text goes to an AI provider for analysis. Nothing is saved unless you click save.</p>
+  </div>
+
+  <figure class="sheet-wrap" aria-labelledby="sample-caption">
+    <figcaption id="sample-caption" class="sample-label">Sample: an invented contract with example flags.</figcaption>
+    <article class="sheet" id="sheet">
+      <h2 class="doc-title">Freelance Design Agreement</h2>
+      <p class="doc-parties">Between the Client and the Designer</p>
+
+      <div class="clause" id="c1" data-clause><span class="num">1.1</span><p class="text">The Designer will design a logo and a set of brand guidelines for the Client.</p></div>
+      <div class="clause" id="c2" data-clause data-sev="medium"><span class="num">2.1</span><p class="text">The Client shall pay each invoice within 60 days of receiving it.</p>
+        <button class="tab tab-medium" type="button" data-flag="f3" aria-controls="slip" aria-expanded="false"><span class="tab-sev">Medium</span><span class="tab-gist">Paid up to 60 days later</span></button>
+      </div>
+      <div class="clause is-open" id="c3" data-clause data-sev="high"><span class="num">3.1</span><p class="text">All intellectual property created by the Designer, including any materials created before the Effective Date, vests in the Client.</p>
+        <button class="tab tab-high" type="button" data-flag="f1" aria-controls="slip" aria-expanded="true"><span class="tab-sev">High</span><span class="tab-gist">Client owns earlier work</span></button>
+      </div>
+      <div class="clause" id="c4" data-clause><span class="num">3.2</span><p class="text">The Designer may show the work in a portfolio once the Client has made it public.</p></div>
+      <div class="clause" id="c5" data-clause data-sev="high"><span class="num">4.1</span><p class="text">The Designer shall indemnify the Client against all losses arising from the Services, without limit.</p>
+        <button class="tab tab-high" type="button" data-flag="f2" aria-controls="slip" aria-expanded="false"><span class="tab-sev">High</span><span class="tab-gist">No cap on what you owe</span></button>
+      </div>
+      <div class="clause" id="c6" data-clause><span class="num">5.1</span><p class="text">The Designer will deliver the final files by 30 June.</p></div>
+      <div class="clause" id="c7" data-clause data-sev="low"><span class="num">6.1</span><p class="text">The Client may end this Agreement at any time by giving 14 days' written notice.</p>
+        <button class="tab tab-low" type="button" data-flag="f4" aria-controls="slip" aria-expanded="false"><span class="tab-sev">Low</span><span class="tab-gist">14 days' notice to end</span></button>
+      </div>
+      <div class="clause" id="c8" data-clause><span class="num">7.1</span><p class="text">Each party will keep the other party's confidential information private.</p></div>
+    </article>
+    <div class="slip slip-high" id="slip" role="region" aria-live="polite" aria-label="Open flag">
+      <p class="slip-head"><span class="slip-sev">High</span><span class="slip-rank">1 of 4, worst first</span></p>
+      <p class="slip-claim">The client would own everything you make for this job, and anything you made before it. This sentence doesn't exclude your own tools, templates or earlier designs.</p>
+      <p class="slip-from">From clause 3.1, tinted on the sheet.</p>
+    </div>
+  </figure>
+</section>
+
+<section class="paper" id="how" aria-labelledby="ranked-title">
+  <div class="paper-inner">
+    <h2 id="ranked-title">The same contract, worst first</h2>
+    <p class="section-lede">This is the list Redline gives you. Each flag says what its sentence does, what the sentence leaves out, and when that matters more. Under it is the sentence itself, word for word, so you can find it in your contract and check.</p>
+    <div class="list-sheet">
+      <ol class="flags">
+        <li class="flag flag-high" id="f1" data-clause-ref="c3">
+          <p class="flag-sev">High</p>
+          <p class="flag-claim">The client would own everything you make for this job, and anything you made before it. This sentence doesn't exclude your own tools, templates or earlier designs.</p>
+          <blockquote class="quote">All intellectual property created by the Designer, including any materials created before the Effective Date, vests in the Client.</blockquote>
+        </li>
+        <li class="flag flag-high" id="f2" data-clause-ref="c5">
+          <p class="flag-sev">High</p>
+          <p class="flag-claim">You would cover all of the client's losses from the work, with no upper limit. This sentence sets no cap on what you could owe.</p>
+          <blockquote class="quote">The Designer shall indemnify the Client against all losses arising from the Services, without limit.</blockquote>
+        </li>
+        <li class="flag flag-medium" id="f3" data-clause-ref="c2">
+          <p class="flag-sev">Medium</p>
+          <p class="flag-claim">The client has up to 60 days to pay each invoice. This sentence doesn't mention a fee for paying late.</p>
+          <blockquote class="quote">The Client shall pay each invoice within 60 days of receiving it.</blockquote>
+        </li>
+        <li class="flag flag-low" id="f4" data-clause-ref="c7">
+          <p class="flag-sev">Low</p>
+          <p class="flag-claim">The client can end the job with 14 days' notice. This sentence doesn't mention payment for unfinished work. This matters more if the project is long.</p>
+          <blockquote class="quote">The Client may end this Agreement at any time by giving 14 days' written notice.</blockquote>
+        </li>
+      </ol>
+      <div class="clear-checks">
+        <h3>Also checked in this sample, nothing flagged</h3>
+        <ul>
+          <li data-check="non-compete">Limits on who else you can work for</li>
+          <li data-check="change-terms">The client changing the terms on their own</li>
+          <li data-check="arbitration">Private arbitration, or no group claims</li>
+          <li data-check="renewal">Automatic renewal, or a fee for leaving</li>
+        </ul>
+      </div>
+    </div>
+    <p class="note-after">Every flag also comes with suggested wording you can send the client instead. If Redline can't point to the sentence behind a flag, it doesn't show the flag.</p>
+  </div>
+</section>
+
+<section class="paper" aria-labelledby="checks-title">
+  <div class="paper-inner">
+    <h2 id="checks-title">What Redline checks</h2>
+    <div class="list-sheet checks-sheet">
+      <div class="check-row">
+        <p class="check-mark">High</p>
+        <div>
+          <h3>Unlimited liability</h3>
+          <p>No cap on what you might have to pay. Checked in every contract. In the sample, it caught clause 4.1.</p>
+        </div>
+      </div>
+      <div class="check-row">
+        <p class="check-mark">High</p>
+        <div>
+          <h3>Losing earlier work</h3>
+          <p>The client taking ownership of things you made before the job. Checked in every contract. In the sample, it caught clause 3.1.</p>
+        </div>
+      </div>
+      <p class="check-fixed">You can't switch these two off.</p>
+      <div class="check-row check-row-plain">
+        <div>
+          <h3>Your red lines</h3>
+          <p>You start with a ready-made list, covering slow payment, non-competes, being dropped without pay and more. Add, change or remove any of it in your own words. A red line can only catch what is written: a contract with no payment date can't be flagged for a late one.</p>
+        </div>
+      </div>
+      <div class="check-row check-row-plain">
+        <div>
+          <h3>When nothing serious turns up</h3>
+          <p class="verdict">&ldquo;We found no serious risks in what we checked.&rdquo;</p>
+          <p>That's what you'll see, with the list of checks. Redline never tells you a contract is safe.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="paper" aria-labelledby="limits-title">
+  <div class="paper-inner">
+    <h2 id="limits-title">What Redline doesn't do</h2>
+    <ul class="limits">
+      <li>It doesn't tell you whether to sign.</li>
+      <li>It isn't legal advice, and it doesn't replace a lawyer.</li>
+      <li>It can't read scanned or photographed pages. Use a PDF with real text, or a Word file, in English.</li>
+      <li>It's built for freelance agreements.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="desk desk-close" aria-labelledby="close-title">
+  <h2 id="close-title">Got a contract waiting for your signature?</h2>
+  <div class="act">
+    <a class="button button-primary" href="/sign-up">Check a contract</a>
+    <span class="free">Free</span>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <p>Redline doesn't give legal advice.</p>
+  <nav aria-label="Legal">
+    <a href="/privacy">Privacy policy</a>
+    <a href="/terms">Terms</a>
+  </nav>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,536 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-11T17:54:06+00:00",
+  "title": "Design System: Redline",
+  "extensions": {
+    "colorMeta": {
+      "plum": {
+        "role": "primary",
+        "displayName": "Desk Plum",
+        "canonical": "#5B2A6E",
+        "tonalRamp": [
+          "#14031C",
+          "#33173E",
+          "#553064",
+          "#794B8C",
+          "#9C6DB0",
+          "#BC93CE",
+          "#DDBAEC",
+          "#FEE3FF"
+        ]
+      },
+      "on-plum": {
+        "role": "primary",
+        "displayName": "On Plum",
+        "canonical": "#FFFFFF",
+        "tonalRamp": [
+          "#0B0B0B",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#A5A5A5",
+          "#C9C9C9",
+          "#EEEEEE"
+        ]
+      },
+      "page": {
+        "role": "neutral",
+        "displayName": "Page",
+        "canonical": "#F7F5FA",
+        "tonalRamp": [
+          "#0B0B0C",
+          "#252427",
+          "#424144",
+          "#626064",
+          "#838185",
+          "#A6A4A8",
+          "#CAC8CB",
+          "#EFEEF0"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "canonical": "#FFFFFF",
+        "tonalRamp": [
+          "#0B0B0B",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#A5A5A5",
+          "#C9C9C9",
+          "#EEEEEE"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#221B2A",
+        "tonalRamp": [
+          "#0D0A10",
+          "#27232D",
+          "#453F4C",
+          "#655D6E",
+          "#867E90",
+          "#A8A2B1",
+          "#CCC6D3",
+          "#F1ECF7"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted Ink",
+        "canonical": "#5E5468",
+        "tonalRamp": [
+          "#0D0911",
+          "#28222D",
+          "#463E4D",
+          "#665D70",
+          "#877E91",
+          "#A9A1B2",
+          "#CDC6D4",
+          "#F1ECF7"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Rule",
+        "canonical": "#DCD4E2",
+        "tonalRamp": [
+          "#0D0A0E",
+          "#27232A",
+          "#454049",
+          "#655E6A",
+          "#867F8B",
+          "#A8A2AD",
+          "#CCC7D0",
+          "#F1EDF4"
+        ]
+      },
+      "high": {
+        "role": "severity",
+        "displayName": "High Red",
+        "canonical": "#B3261E",
+        "tonalRamp": [
+          "#260000",
+          "#4F0000",
+          "#7C130E",
+          "#AB2C23",
+          "#D35245",
+          "#F08072",
+          "#FFAD9F",
+          "#FFD9CD"
+        ]
+      },
+      "high-tint": {
+        "role": "severity",
+        "displayName": "High Tint",
+        "canonical": "#FBE9E7",
+        "tonalRamp": [
+          "#0F0A09",
+          "#2B2322",
+          "#4A3F3E",
+          "#6B5D5C",
+          "#8D7E7D",
+          "#AFA2A0",
+          "#D1C6C5",
+          "#F5ECEB"
+        ]
+      },
+      "medium": {
+        "role": "severity",
+        "displayName": "Medium Umber",
+        "canonical": "#8A5300",
+        "tonalRamp": [
+          "#190500",
+          "#3B1C00",
+          "#603700",
+          "#875412",
+          "#AB763A",
+          "#C99B6A",
+          "#E8C199",
+          "#FFE8C9"
+        ]
+      },
+      "medium-tint": {
+        "role": "severity",
+        "displayName": "Medium Tint",
+        "canonical": "#FBF0DC",
+        "tonalRamp": [
+          "#0E0B05",
+          "#29241B",
+          "#484134",
+          "#696050",
+          "#8A8171",
+          "#ACA495",
+          "#CFC8BC",
+          "#F3EEE4"
+        ]
+      },
+      "low": {
+        "role": "severity",
+        "displayName": "Low Slate",
+        "canonical": "#4A5568",
+        "tonalRamp": [
+          "#070B12",
+          "#1F2530",
+          "#3A4251",
+          "#576274",
+          "#788396",
+          "#9CA6B6",
+          "#C1CAD8",
+          "#E8EFFA"
+        ]
+      },
+      "low-tint": {
+        "role": "severity",
+        "displayName": "Low Tint",
+        "canonical": "#E9EDF3",
+        "tonalRamp": [
+          "#0A0B0D",
+          "#232528",
+          "#404246",
+          "#5E6166",
+          "#7F8387",
+          "#A2A5AA",
+          "#C7C9CD",
+          "#EDEFF1"
+        ]
+      },
+      "on-severity": {
+        "role": "severity",
+        "displayName": "On Severity",
+        "canonical": "#FFFFFF",
+        "tonalRamp": [
+          "#0B0B0B",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#A5A5A5",
+          "#C9C9C9",
+          "#EEEEEE"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The one page headline."
+      },
+      "display-phone": {
+        "displayName": "Display Phone",
+        "purpose": "The page headline below 40rem."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section headings."
+      },
+      "headline-close": {
+        "displayName": "Headline Close",
+        "purpose": "The closing band's heading only."
+      },
+      "wordmark": {
+        "displayName": "Wordmark",
+        "purpose": "\"Redline\" in the header, in Desk Plum."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Check-row headings."
+      },
+      "doc-title": {
+        "displayName": "Doc Title",
+        "purpose": "The contract's title on the sheet."
+      },
+      "doc-title-phone": {
+        "displayName": "Doc Title Phone",
+        "purpose": "The contract's title on the sheet below 40rem."
+      },
+      "verdict": {
+        "displayName": "Verdict",
+        "purpose": "The 'We found no serious risks in what we checked.' line."
+      },
+      "document": {
+        "displayName": "Document",
+        "purpose": "Contract clause text on the sheet."
+      },
+      "quote": {
+        "displayName": "Quote",
+        "purpose": "The exact source sentence on its severity tint."
+      },
+      "lede": {
+        "displayName": "Lede",
+        "purpose": "The line under the headline, in Muted Ink."
+      },
+      "button": {
+        "displayName": "Button",
+        "purpose": "Primary action label; the limits list shares the size at body weight."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Redline's own voice: the page default."
+      },
+      "claim": {
+        "displayName": "Claim",
+        "purpose": "A claim in a flag row; 'Free' beside the button at 700."
+      },
+      "small": {
+        "displayName": "Small",
+        "purpose": "Note-card claims, header links, privacy line, check heading."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "Sample label, clause numbers, tab gist, footer."
+      },
+      "note-compact": {
+        "displayName": "Note Compact",
+        "purpose": "The claim in a note pinned beside its tab."
+      },
+      "note-source": {
+        "displayName": "Note Source",
+        "purpose": "The note's 'From clause' line."
+      },
+      "meta": {
+        "displayName": "Meta",
+        "purpose": "The note's rank line; the sample label on phone."
+      },
+      "severity-label": {
+        "displayName": "Severity Label",
+        "purpose": "The severity word on a tab or note head, and nothing else."
+      },
+      "severity-label-row": {
+        "displayName": "Severity Label Row",
+        "purpose": "The severity word in the flag-row and check-row column."
+      },
+      "severity-label-phone": {
+        "displayName": "Severity Label Phone",
+        "purpose": "The severity word on phone tabs."
+      }
+    },
+    "shadows": [
+      {
+        "name": "sheet",
+        "value": "0 2px 3px rgba(20, 6, 28, .18), 0 30px 60px -20px rgba(20, 6, 28, .55)",
+        "purpose": "The contract sheet in the opening band; the deepest lift."
+      },
+      {
+        "name": "list-sheet",
+        "value": "0 2px 3px rgba(20, 6, 28, .1), 0 24px 48px -28px rgba(20, 6, 28, .35)",
+        "purpose": "Supporting paper in the sections below."
+      },
+      {
+        "name": "note-card",
+        "value": "0 2px 3px rgba(20, 6, 28, .18), 0 18px 34px -16px rgba(20, 6, 28, .5)",
+        "purpose": "The open flag's note card."
+      },
+      {
+        "name": "tab",
+        "value": "0 2px 2px rgba(20, 6, 28, .22), 0 10px 18px -10px rgba(20, 6, 28, .5)",
+        "purpose": "A flag tab at rest."
+      },
+      {
+        "name": "tab-open",
+        "value": "0 2px 2px rgba(20, 6, 28, .25), 0 14px 26px -10px rgba(20, 6, 28, .6)",
+        "purpose": "The open flag tab."
+      },
+      {
+        "name": "button-primary",
+        "value": "0 2px 4px rgba(20, 6, 28, .18), 0 10px 22px -12px rgba(91, 42, 110, .55)",
+        "purpose": "Primary button at rest; the long drop is plum-tinted."
+      },
+      {
+        "name": "button-primary-hover",
+        "value": "0 3px 6px rgba(20, 6, 28, .18), 0 16px 28px -14px rgba(91, 42, 110, .6)",
+        "purpose": "Primary button hover."
+      },
+      {
+        "name": "button-primary-active",
+        "value": "0 1px 3px rgba(20, 6, 28, .25)",
+        "purpose": "Primary button pressed."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(.16, 1, .3, 1)",
+        "purpose": "The only easing curve, for every transition and animation."
+      },
+      {
+        "name": "tab-out",
+        "value": "700ms ease-out, delay calc(rank * 110ms + 250ms); translateX(-100%) to none with clip-path inset(0 0 0 100%) to inset(0)",
+        "purpose": "The one authored moment: tabs slide out from under the sheet, worst first. Reduced motion: none."
+      },
+      {
+        "name": "slip-in",
+        "value": "350ms ease-out; opacity 0 and clip-path inset(0 0 100% 0) to rest",
+        "purpose": "The note card revealing as it moves to a newly opened tab. Reduced motion: none."
+      },
+      {
+        "name": "tab-hover",
+        "value": "transform 250ms ease-out; translateX(4px) hover, 8px open",
+        "purpose": "Tab response."
+      },
+      {
+        "name": "button-lift",
+        "value": "transform and box-shadow 200ms ease-out; -1px hover, +1px active",
+        "purpose": "Primary button response."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "phone-max",
+        "value": "40rem"
+      },
+      {
+        "name": "two-column",
+        "value": "60rem"
+      },
+      {
+        "name": "pinned-note",
+        "value": "75rem"
+      }
+    ],
+    "openDecisions": [
+      "Logo: wordmark with a tab-shaped mark only.",
+      "Dark mode: undecided."
+    ],
+    "notYetBuilt": {
+      "app-shell": "Guidance only, from .impeccable/surfaces/app-shell.md; see DESIGN.md Layout > Extending to the app shell (not yet built)."
+    },
+    "resolvedDecisions": [
+      "Plum as ground: resolved as 'Soft lavender'. Header, opening band and closing band sit on Page (#F7F5FA) with Ink text; plum marks only the primary button, links, the wordmark and focus outlines (docs/brand.md)."
+    ],
+    "notePlacement": "From 75rem the open note pins in the tab column below its tab; if it would reach the next tab, above its tab; if neither fits, under the sheet. Tabs never move off their clause lines."
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The one action: plum fill, white text, plum-tinted soft shadow, on the Page desk.",
+      "html": "<div class=\"ds-desk\"><a class=\"ds-btn\" href=\"#\">Check a contract</a> <span class=\"ds-free\">Free</span></div>",
+      "css": ":host{--plum:#5B2A6E;--on-plum:#FFFFFF;--page:#F7F5FA;--paper:#FFFFFF;--ink:#221B2A;--muted:#5E5468;--rule:#DCD4E2;--high:#B3261E;--high-tint:#FBE9E7;--medium:#8A5300;--medium-tint:#FBF0DC;--low:#4A5568;--low-tint:#E9EDF3;--serif:'Literata',Charter,'Iowan Old Style',Georgia,serif;--sans:'Atkinson Hyperlegible Next',system-ui,-apple-system,'Segoe UI',sans-serif;--ease-out:cubic-bezier(.16,1,.3,1);} .ds-desk{background:var(--page);color:var(--ink);padding:1.5rem;display:flex;align-items:center;gap:1.1rem;font-family:var(--sans);} .ds-free{font-weight:700;font-size:1.1rem;} .ds-btn{display:inline-flex;align-items:center;min-height:3.5rem;padding:0 1.75rem;font:700 1.15rem/1 var(--sans);text-decoration:none;border-radius:3px;background:var(--plum);color:var(--on-plum);box-shadow:0 2px 4px rgba(20, 6, 28, .18),0 10px 22px -12px rgba(91, 42, 110, .55);transition:transform .2s var(--ease-out),box-shadow .2s var(--ease-out);} .ds-btn:hover{transform:translateY(-1px);box-shadow:0 3px 6px rgba(20, 6, 28, .18),0 16px 28px -14px rgba(91, 42, 110, .6);} .ds-btn:active{transform:translateY(1px);box-shadow:0 1px 3px rgba(20, 6, 28, .25);} .ds-btn:focus-visible{outline:3px solid var(--plum);outline-offset:3px;}"
+    },
+    {
+      "name": "Link",
+      "kind": "custom",
+      "refersTo": "link",
+      "description": "Plum text link with a hairline underline that thickens on hover.",
+      "html": "<p class=\"ds-p\">Read the <a class=\"ds-link\" href=\"#\">privacy policy</a>.</p>",
+      "css": ":host{--plum:#5B2A6E;--on-plum:#FFFFFF;--page:#F7F5FA;--paper:#FFFFFF;--ink:#221B2A;--muted:#5E5468;--rule:#DCD4E2;--high:#B3261E;--high-tint:#FBE9E7;--medium:#8A5300;--medium-tint:#FBF0DC;--low:#4A5568;--low-tint:#E9EDF3;--serif:'Literata',Charter,'Iowan Old Style',Georgia,serif;--sans:'Atkinson Hyperlegible Next',system-ui,-apple-system,'Segoe UI',sans-serif;--ease-out:cubic-bezier(.16,1,.3,1);} .ds-p{font:400 1.125rem/1.6 var(--sans);color:var(--ink);background:var(--page);padding:1rem;margin:0;} .ds-link{color:var(--plum);text-underline-offset:.2em;text-decoration-thickness:1px;} .ds-link:hover{text-decoration-thickness:2px;} .ds-link:focus-visible{outline:3px solid var(--plum);outline-offset:3px;border-radius:2px;}"
+    },
+    {
+      "name": "Header Bar",
+      "kind": "nav",
+      "refersTo": "header-bar",
+      "description": "Page bar closed by a Rule hairline: plum wordmark with its tab mark, plum text links right.",
+      "html": "<header class=\"ds-top\"><a class=\"ds-wordmark\" href=\"#\"><svg class=\"ds-tabmark\" viewBox=\"0 0 14 22\" aria-hidden=\"true\"><path d=\"M0 0h10a4 4 0 0 1 4 4v14a4 4 0 0 1-4 4H0z\"/></svg><span>Redline</span></a><nav class=\"ds-nav\"><a href=\"#\">How it works</a><a href=\"#\">Sign in</a></nav></header>",
+      "css": ":host{--plum:#5B2A6E;--on-plum:#FFFFFF;--page:#F7F5FA;--paper:#FFFFFF;--ink:#221B2A;--muted:#5E5468;--rule:#DCD4E2;--high:#B3261E;--high-tint:#FBE9E7;--medium:#8A5300;--medium-tint:#FBF0DC;--low:#4A5568;--low-tint:#E9EDF3;--serif:'Literata',Charter,'Iowan Old Style',Georgia,serif;--sans:'Atkinson Hyperlegible Next',system-ui,-apple-system,'Segoe UI',sans-serif;--ease-out:cubic-bezier(.16,1,.3,1);} .ds-top{display:flex;align-items:center;justify-content:space-between;padding:1.25rem 2rem;background:var(--page);color:var(--ink);border-bottom:1px solid var(--rule);} .ds-wordmark{display:inline-flex;align-items:center;gap:.55rem;color:var(--plum);text-decoration:none;font:600 1.65rem/1 var(--serif);letter-spacing:-.01em;} .ds-tabmark{width:.6em;height:.95em;fill:var(--plum);} .ds-nav{display:flex;gap:2rem;} .ds-nav a{color:var(--plum);text-decoration:none;font:400 1rem/1.6 var(--sans);padding:.35rem 0;} .ds-nav a:hover{text-decoration:underline;} .ds-top a:focus-visible{outline:3px solid var(--plum);outline-offset:3px;border-radius:2px;}"
+    },
+    {
+      "name": "Sheet with Flag Tabs",
+      "kind": "custom",
+      "refersTo": "sheet",
+      "description": "Signature: the contract sheet on the Page desk, a tab at each flagged line, the open line tinted.",
+      "html": "<div class=\"ds-desk\"><div class=\"ds-wrap\"><article class=\"ds-sheet\"><h2 class=\"ds-title\">Freelance Design Agreement</h2><p class=\"ds-parties\">Between the Client and the Designer</p><div class=\"ds-clause\"><span class=\"ds-num\">2.1</span><p class=\"ds-text\">The Client shall pay each invoice within 60 days of receiving it.</p><button class=\"ds-tab ds-medium\" type=\"button\" aria-expanded=\"false\"><span class=\"ds-sev\">Medium</span><span class=\"ds-gist\">Paid up to 60 days later</span></button></div><div class=\"ds-clause ds-open ds-c-high\"><span class=\"ds-num\">3.1</span><p class=\"ds-text\">All intellectual property created by the Designer, including any materials created before the Effective Date, vests in the Client.</p><button class=\"ds-tab ds-high\" type=\"button\" aria-expanded=\"true\"><span class=\"ds-sev\">High</span><span class=\"ds-gist\">Client owns your earlier work</span></button></div><div class=\"ds-clause\"><span class=\"ds-num\">6.1</span><p class=\"ds-text\">The Client may end this Agreement at any time by giving 14 days' written notice.</p><button class=\"ds-tab ds-low\" type=\"button\" aria-expanded=\"false\"><span class=\"ds-sev\">Low</span><span class=\"ds-gist\">14 days' notice to end</span></button></div></article></div></div>",
+      "css": ":host{--plum:#5B2A6E;--on-plum:#FFFFFF;--page:#F7F5FA;--paper:#FFFFFF;--ink:#221B2A;--muted:#5E5468;--rule:#DCD4E2;--high:#B3261E;--high-tint:#FBE9E7;--medium:#8A5300;--medium-tint:#FBF0DC;--low:#4A5568;--low-tint:#E9EDF3;--serif:'Literata',Charter,'Iowan Old Style',Georgia,serif;--sans:'Atkinson Hyperlegible Next',system-ui,-apple-system,'Segoe UI',sans-serif;--ease-out:cubic-bezier(.16,1,.3,1);} .ds-desk{background:var(--page);padding:2rem 1.5rem;} .ds-wrap{position:relative;padding-right:11rem;max-width:46rem;} .ds-sheet{position:relative;background:var(--paper);color:var(--ink);padding:2rem 1.75rem;box-shadow:0 2px 3px rgba(20, 6, 28, .18),0 30px 60px -20px rgba(20, 6, 28, .55);font-family:var(--serif);} .ds-title{margin:0;font:600 1.3rem/1.25 var(--serif);} .ds-parties{margin:.25rem 0 1.25rem;font-style:italic;color:var(--muted);font-size:1rem;} .ds-clause{position:relative;display:grid;grid-template-columns:2.6rem minmax(0,1fr);align-items:start;padding:.45rem 0;} .ds-num{font:400 .95rem/1.9 var(--sans);color:var(--muted);} .ds-text{margin:0;font-size:1.05rem;line-height:1.75;} .ds-open.ds-c-high .ds-text{background:var(--high-tint);box-shadow:inset 0 -2px var(--high);margin:0 -.35rem;padding:0 .35rem;} .ds-tab{position:absolute;top:.4rem;left:100%;margin-left:1.75rem;width:9rem;min-height:2.75rem;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:.1rem;padding:.45rem .7rem .45rem .8rem;border:0;border-radius:0 4px 4px 0;background:var(--sev);color:#fff;text-align:left;cursor:pointer;font-family:var(--sans);box-shadow:0 2px 2px rgba(20, 6, 28, .22),0 10px 18px -10px rgba(20, 6, 28, .5);transition:transform .25s var(--ease-out);} .ds-high{--sev:var(--high);} .ds-medium{--sev:var(--medium);} .ds-low{--sev:var(--low);} .ds-sev{font-weight:800;font-size:.8rem;letter-spacing:.09em;text-transform:uppercase;} .ds-gist{font-size:.95rem;line-height:1.2;} .ds-tab:hover{transform:translateX(4px);} .ds-tab[aria-expanded=\"true\"]{transform:translateX(8px);box-shadow:0 2px 2px rgba(20, 6, 28, .25),0 14px 26px -10px rgba(20, 6, 28, .6);} .ds-tab:focus-visible{outline:3px solid var(--plum);outline-offset:2px;} .ds-tab:active{transform:translateX(2px);}"
+    },
+    {
+      "name": "Note Card",
+      "kind": "card",
+      "refersTo": "note-card",
+      "description": "The open flag's note: severity head strip with rank, the claim, and a pointer to the tinted line.",
+      "html": "<div class=\"ds-bg\"><div class=\"ds-slip\" role=\"region\" aria-label=\"Open flag\"><p class=\"ds-head\"><span class=\"ds-sev\">High</span><span class=\"ds-rank\">1 of 4, worst first</span></p><p class=\"ds-claim\">The client would own everything you make for this job, and anything you made before it. This sentence doesn't exclude your own tools, templates or earlier designs.</p><p class=\"ds-from\">From clause 3.1, tinted on the sheet.</p></div></div>",
+      "css": ":host{--plum:#5B2A6E;--on-plum:#FFFFFF;--page:#F7F5FA;--paper:#FFFFFF;--ink:#221B2A;--muted:#5E5468;--rule:#DCD4E2;--high:#B3261E;--high-tint:#FBE9E7;--medium:#8A5300;--medium-tint:#FBF0DC;--low:#4A5568;--low-tint:#E9EDF3;--serif:'Literata',Charter,'Iowan Old Style',Georgia,serif;--sans:'Atkinson Hyperlegible Next',system-ui,-apple-system,'Segoe UI',sans-serif;--ease-out:cubic-bezier(.16,1,.3,1);} .ds-bg{background:var(--page);padding:1.5rem;} .ds-slip{background:var(--paper);color:var(--ink);font-family:var(--sans);max-width:30rem;box-shadow:0 2px 3px rgba(20, 6, 28, .18),0 18px 34px -16px rgba(20, 6, 28, .5);} .ds-head{margin:0;display:flex;justify-content:space-between;align-items:center;gap:.75rem;background:var(--high);color:#fff;padding:.45rem .8rem;} .ds-sev{font-weight:800;font-size:.8rem;letter-spacing:.09em;text-transform:uppercase;} .ds-rank{font-size:.85rem;} .ds-claim{margin:0;padding:.7rem .8rem 0;font-size:1rem;line-height:1.45;} .ds-from{margin:0;padding:.5rem .8rem .8rem;font-size:.88rem;color:var(--muted);}"
+    },
+    {
+      "name": "Flag Row with Source Quote",
+      "kind": "card",
+      "refersTo": "flag-row-severity",
+      "description": "A ranked flag in the list sheet: severity column, plain claim, then the exact sentence on its tint.",
+      "html": "<div class=\"ds-page\"><ol class=\"ds-list\"><li class=\"ds-flag ds-high\"><p class=\"ds-sevcol\">High</p><p class=\"ds-claim\">You would cover all of the client's losses from the work, with no upper limit. This sentence sets no cap on what you could owe.</p><blockquote class=\"ds-quote\">The Designer shall indemnify the Client against all losses arising from the Services, without limit.</blockquote></li><li class=\"ds-flag ds-medium\"><p class=\"ds-sevcol\">Medium</p><p class=\"ds-claim\">The client has up to 60 days to pay each invoice. This sentence doesn't mention a fee for paying late.</p><blockquote class=\"ds-quote\">The Client shall pay each invoice within 60 days of receiving it.</blockquote></li><li class=\"ds-flag ds-low\"><p class=\"ds-sevcol\">Low</p><p class=\"ds-claim\">The client can end the job with 14 days' notice. This sentence doesn't mention payment for unfinished work.</p><blockquote class=\"ds-quote\">The Client may end this Agreement at any time by giving 14 days' written notice.</blockquote></li></ol></div>",
+      "css": ":host{--plum:#5B2A6E;--on-plum:#FFFFFF;--page:#F7F5FA;--paper:#FFFFFF;--ink:#221B2A;--muted:#5E5468;--rule:#DCD4E2;--high:#B3261E;--high-tint:#FBE9E7;--medium:#8A5300;--medium-tint:#FBF0DC;--low:#4A5568;--low-tint:#E9EDF3;--serif:'Literata',Charter,'Iowan Old Style',Georgia,serif;--sans:'Atkinson Hyperlegible Next',system-ui,-apple-system,'Segoe UI',sans-serif;--ease-out:cubic-bezier(.16,1,.3,1);} .ds-page{background:var(--page);padding:1.5rem;} .ds-list{list-style:none;margin:0;padding:0;background:var(--paper);box-shadow:0 2px 3px rgba(20, 6, 28, .1),0 24px 48px -28px rgba(20, 6, 28, .35);} .ds-flag{display:grid;grid-template-columns:6.25rem minmax(0,1fr);column-gap:1.4rem;row-gap:.55rem;padding:0 1.4rem 1.4rem 0;border-bottom:1px solid var(--rule);color:var(--ink);font-family:var(--sans);} .ds-flag:last-child{border-bottom:0;} .ds-high{--sev:var(--high);--tint:var(--high-tint);} .ds-medium{--sev:var(--medium);--tint:var(--medium-tint);} .ds-low{--sev:var(--low);--tint:var(--low-tint);} .ds-sevcol{grid-row:1/span 2;align-self:stretch;margin:0;padding:1.3rem .9rem;background:var(--sev);color:#fff;font-weight:800;font-size:.85rem;letter-spacing:.09em;text-transform:uppercase;} .ds-claim{margin:0;padding-top:1.25rem;font-size:1.1rem;line-height:1.5;} .ds-quote{margin:0;font:400 1rem/1.65 var(--serif);background:var(--tint);padding:.55rem .8rem;}"
+    },
+    {
+      "name": "Checked, Nothing Flagged",
+      "kind": "custom",
+      "refersTo": "check-list",
+      "description": "Checks that found nothing, listed as checked in ordinary text. No green, no tick.",
+      "html": "<div class=\"ds-page\"><div class=\"ds-checks\"><h3 class=\"ds-h\">Also checked, nothing flagged</h3><ul class=\"ds-ul\"><li>Limits on who else you can work for</li><li>The client changing the terms on their own</li><li>Private arbitration, or no group claims</li></ul><p class=\"ds-verdict\">&ldquo;We found no serious risks in what we checked.&rdquo;</p></div></div>",
+      "css": ":host{--plum:#5B2A6E;--on-plum:#FFFFFF;--page:#F7F5FA;--paper:#FFFFFF;--ink:#221B2A;--muted:#5E5468;--rule:#DCD4E2;--high:#B3261E;--high-tint:#FBE9E7;--medium:#8A5300;--medium-tint:#FBF0DC;--low:#4A5568;--low-tint:#E9EDF3;--serif:'Literata',Charter,'Iowan Old Style',Georgia,serif;--sans:'Atkinson Hyperlegible Next',system-ui,-apple-system,'Segoe UI',sans-serif;--ease-out:cubic-bezier(.16,1,.3,1);} .ds-page{background:var(--page);padding:1.5rem;} .ds-checks{background:var(--paper);color:var(--ink);padding:1.4rem 1.4rem 1.6rem;font:400 1.125rem/1.6 var(--sans);} .ds-h{margin:0 0 .6rem;font:700 1rem/1.3 var(--sans);color:var(--muted);} .ds-ul{list-style:none;margin:0;padding:0;display:grid;gap:.35rem;} .ds-verdict{margin:1rem 0 0;font:400 1.2rem/1.45 var(--serif);}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Flagged Sheet",
+    "overview": "Every surface is a white sheet of paper lying on a pale lavender desk, and every risk is a solid coloured tab stuck to the sheet's right edge at the exact line it is about. The reader sees where the risk is before reading any explanation. The tab, the tinted sentence and the note card are one mark keyed in three places: the tab sits at the line, the line takes the tab's tint, and the note repeats the tab's colour in its head. That linkage is what makes a claim checkable, and checkability is the product.\n\nThe world is physical and quiet. Paper is square-cornered and lifted off the desk by soft, plum-black shadows; tabs protrude past the paper and slide out from under it. Plum is kept for what the reader can act on: the button, links, the wordmark and focus. There are no gradients, no rounded floating cards, no decorative illustration and no green. Contract text is set in Literata so it reads as a document; everything Redline itself says is set in Atkinson Hyperlegible Next so it reads as plain help. Worst first is the order of everything: the tab animation, the flag list, the note's rank line.\n\nThis system was recorded from the landing page reference build (design/landing/). The app shell behind sign-in is briefed but not built; guidance for it below is marked as such.",
+    "keyCharacteristics": [
+      "White sheets on a lavender Page desk; the sheet is the working surface.",
+      "Plum only on things the reader can act on; never as a ground.",
+      "Solid severity tabs on the sheet's right edge, with the severity word always written.",
+      "The flagged sentence takes its flag's tint; the claim and its evidence visibly connect.",
+      "Literata for the document, Atkinson Hyperlegible Next for Redline's voice.",
+      "Square paper, soft tinted shadows, one authored motion (tabs sliding out, worst first)."
+    ],
+    "rules": [
+      {
+        "name": "The Plum Is for Acting Rule",
+        "body": "Plum marks only what the reader can press or follow: the primary button, links, the wordmark and focus. It is never the ground of a band, bar or card.",
+        "section": "colors"
+      },
+      {
+        "name": "The Plum Is Never a Severity Rule",
+        "body": "Plum never marks risk, and no severity colour is used for anything but its own severity. Red means High only: no red buttons, red decoration or red emphasis.",
+        "section": "colors"
+      },
+      {
+        "name": "The No Green Rule",
+        "body": "There is no green and no tick anywhere. A contract with nothing flagged gets \"We found no serious risks in what we checked.\" in ordinary text, with the list of checks.",
+        "section": "colors"
+      },
+      {
+        "name": "The Tinted Evidence Rule",
+        "body": "A flagged sentence, on the sheet or quoted, always sits on its own severity's tint, so the claim and its source read as one thing.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two Voices Rule",
+        "body": "Literata is the document's voice and Atkinson Hyperlegible Next is Redline's. Never set a claim in Literata or a quoted sentence in Atkinson.",
+        "section": "typography"
+      },
+      {
+        "name": "The Severity Word Rule",
+        "body": "Uppercase tracked type exists only to write a severity word (High, Medium, Low) on its own colour. It is never used as a section label, eyebrow or kicker.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tab Under the Paper Rule",
+        "body": "A tab is stuck under the sheet's edge: it slides out from beneath it and is clipped while under the paper, so it never crosses the contract text.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** write the severity word (High, Medium, Low) on every flag, tab, note head and flag row; colour alone is never enough.",
+      "**Do** put every flagged sentence on its severity tint (#FBE9E7, #FBF0DC, #E9EDF3), on the sheet and in quotes.",
+      "**Do** order everything worst first: tab animation, flag list, note rank.",
+      "**Do** set contract text and quotes in Literata, and everything Redline says in Atkinson Hyperlegible Next.",
+      "**Do** keep every band on Page (#F7F5FA) with Ink text, divided only by 1px Rule (#DCD4E2) hairlines.",
+      "**Do** keep paper square and lift it with the plum-black paired shadows listed above.",
+      "**Do** list the checks that found nothing, in ordinary text.",
+      "**Do** keep tab targets at least 2.75rem tall and focus outlines 3px Desk Plum.",
+      "**Do** keep tabs fixed on their clause lines; move the note, never a tab.",
+      "**Do** respect reduced motion: the tab slide-out and note reveal run only under `prefers-reduced-motion: no-preference`."
+    ],
+    "donts": [
+      "**Don't** use Desk Plum (#5B2A6E) as the ground of a header, band, bar or card; it marks actions only.",
+      "**Don't** use High Red (#B3261E) for anything but a High flag.",
+      "**Don't** use plum to mark a risk, or any severity colour as decoration.",
+      "**Don't** use green, ticks or the word \"safe\" for a clean result.",
+      "**Don't** use uppercase tracked labels for anything except the severity word: no eyebrows or kickers above headings.",
+      "**Don't** round the paper, float rounded cards, or use gradients.",
+      "**Don't** show a claim without its source sentence beside it.",
+      "**Don't** add a second authored motion; the tabs sliding out from under the sheet is the one."
+    ]
+  }
+}
