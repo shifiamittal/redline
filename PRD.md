@@ -212,4 +212,4 @@ Anything not in the numbered list above is not built without asking first.
 
 Which OpenRouter settings stop the provider keeping or training on the text.
 
-Decision records: `docs/adr/`. Terms: `GLOSSARY.md`.
+Decision records: `docs/adr/`. Terms: `CONTEXT.md`.
