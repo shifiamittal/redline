@@ -58,3 +58,9 @@ Default five-role vocabulary, kept as `Status:` lines in issue files. See `docs/
 
 ### Domain docs
 Single-context: one `CONTEXT.md` and `docs/adr/` at the repo root. See `docs/agents/domain.md`.
+
+## Copy
+All copy a user reads in this product, meaning the landing page, UI labels,
+error messages and empty states, has to be run through the humanizer skill
+before it is committed. Copy that reads as though a model wrote it is a defect,
+not a matter of taste.
