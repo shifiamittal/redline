@@ -64,3 +64,7 @@ All copy a user reads in this product, meaning the landing page, UI labels,
 error messages and empty states, has to be run through the humanizer skill
 before it is committed. Copy that reads as though a model wrote it is a defect,
 not a matter of taste.
+
+## Design
+Use the impeccable skill when designing, building or reviewing any frontend
+or UI.
