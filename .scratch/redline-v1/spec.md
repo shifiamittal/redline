@@ -90,6 +90,13 @@ Library
 43. As a freelancer, I want to ask questions about a reopened document, so that I can keep checking it.
 44. As a freelancer, I want to delete a saved document, so that confidential text does not stay stored.
 
+Landing page
+
+45. As a visitor, I want to see what Redline does and does not do before I create an account, so that I can decide whether to use it.
+46. As a visitor, I want to create an account or sign in from the landing page, so that I can start.
+47. As a visitor, I want to see a sample analysis of an invented contract, so that I know what I will get before signing up.
+48. As a visitor, I want to read the privacy policy and terms before I create an account, so that I know what happens to my contract's text.
+
 ## Implementation Decisions
 
 Stack: Next.js, Supabase for sign-in and database, Vercel, model reached through
@@ -106,6 +113,15 @@ OpenRouter. The OpenRouter key stays on the server.
 - **Library and red lines** (database). Per-user rows, with ownership enforced
   by row-level security, not only by the app.
 - **Screens.** Show what the analysis returns. They add no claims of their own.
+- **Landing page.** Public, at the site root. With sign-in, the privacy
+  policy and terms, the only pages a visitor can reach. It describes Redline
+  and makes no claim about the visitor's document, so it needs no source
+  sentence. A signed-in user who opens the site root goes straight to the app;
+  the landing page stays reachable from a link.
+- **Sample analysis.** An invented freelance agreement, run once through the
+  real analysis and source check, with the stored result shown on the landing
+  page. Every claim in it shows its source sentence like any other result.
+  Visitors cannot upload or ask questions, and no model call is made for them.
 
 **The source check**
 
@@ -168,7 +184,7 @@ Prior art: none. The repo has no code yet.
 
 ## Out of Scope
 
-- Payments and billing.
+- Payments and billing. Redline is free in this version.
 - OCR for scanned documents.
 - Sharing documents between users.
 - Tuning, starter red lines or samples for tenants or other segments.
@@ -191,3 +207,8 @@ Prior art: none. The repo has no code yet.
 - Sign-in is required before analysing anything. Sign-in method is email.
 - A saved document keeps its analysis as it was, even if red lines change later.
 - The rules under "When claims are dropped" go beyond the brief.
+- The landing page sits at the site root.
+- The sample is shown read-only, from a stored result, rather than run live.
+- The privacy policy and terms describe only what Redline does, and need
+  checking by someone qualified before launch.
+- What the landing page says is not decided. See issue 13.

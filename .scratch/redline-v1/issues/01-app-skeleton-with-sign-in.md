@@ -9,7 +9,7 @@
 **Needs from the user before it can finish:** a Supabase project, a Vercel project, and approval for each dependency (CLAUDE.md: ask before adding one). Credentials go in `.env.local` only, never committed.
 
 - [ ] A new user can create an account by email and sign in (spec stories 1, 2)
-- [ ] A signed-in user can sign out, and signed-out visitors cannot reach any page past sign-in
+- [ ] A signed-in user can sign out, and signed-out visitors can reach only sign-in and the public pages (landing page, privacy policy, terms; tickets 13 and 14)
 - [ ] The app is live on Vercel and sign-in works there, not only locally
 - [ ] No secret is committed; `.env.example` lists variable names without values
 - [ ] A test runner is set up (with approval) and one passing test runs in a single command

@@ -77,6 +77,16 @@ be trusted.
     checked", with the list of checks. Never "this contract is safe".
 11. **Save to a library only when the user clicks save.** Saved documents can be
     reopened and deleted. Otherwise the text is not stored.
+12. **Explain Redline on a public landing page** that anyone can open before
+    signing in, with a way to create an account or sign in. It shows a sample
+    analysis of an invented contract, so a visitor can see the result before
+    signing up. Like everything else on screen, it states only what Redline
+    does. It is needed because Redline is deployed on the web for real users
+    to find and try, not only for the evaluation.
+13. **Publish a privacy policy and terms of use**, linked from the landing page
+    and sign-up. They describe only what Redline actually does with the text:
+    it is read in the browser, sent to an AI provider for analysis, and stored
+    only when the user saves it. Someone qualified checks both before launch.
 
 Only two messages appear without a source sentence: "the document does not
 answer this" and "no serious risks in what we checked".
@@ -176,8 +186,8 @@ with no payment date. The question box can say the document does not say.
 
 ## What we are not building, and why
 
-- **Payments and billing.** Excluded from this version. The research found no
-  willingness-to-pay data to price against.
+- **Payments and billing.** Excluded from this version. Redline is free. The
+  research found no willingness-to-pay data to price against.
 - **OCR for scanned documents.** A quote is worthless if the text was misread.
 - **Sharing a document between users.** Excluded from this version.
 - **Tuning for other segments or document types.** Freelancers come first.
@@ -211,5 +221,7 @@ Anything not in the numbered list above is not built without asking first.
 ## Check before building
 
 Which OpenRouter settings stop the provider keeping or training on the text.
+The privacy policy and landing page cannot say what happens to the text at the
+AI provider until this is answered.
 
 Decision records: `docs/adr/`. Terms: `CONTEXT.md`.

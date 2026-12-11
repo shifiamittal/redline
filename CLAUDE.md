@@ -5,6 +5,9 @@ service. It returns a plain-English summary, risky clauses ranked by severity
 with the exact source sentence, a drafted counter-offer per flagged clause, a
 question box answering only from the document, an editable list of the user's
 own red lines that drives the analysis, and a saved library of past documents.
+A public landing page explains the product, shows a sample analysis of an
+invented contract, and leads to sign-in. Privacy policy and terms pages sit
+alongside it. Redline is free in this version.
 
 This version exists to prove the analysis can be trusted. Nothing ships that
 makes it less trustworthy.

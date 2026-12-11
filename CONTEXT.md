@@ -3,6 +3,9 @@
 **Freelancer**: the primary user. Someone signing a client's contract on their
 own behalf.
 
+**Visitor**: someone on the landing page who has not signed in. A visitor
+has no red lines or library.
+
 **Freelance agreement**: the document type Redline is tuned for.
 
 **Untuned document**: any other document type. It is analysed and labelled as
