@@ -51,7 +51,7 @@ makes it less trustworthy.
 ## Agent skills
 
 ### Issue tracker
-Local markdown under `.scratch/<feature>/`, gitignored. See `docs/agents/issue-tracker.md`.
+Local markdown under `.scratch/<feature>/`, committed to git. See `docs/agents/issue-tracker.md`.
 
 ### Triage labels
 Default five-role vocabulary, kept as `Status:` lines in issue files. See `docs/agents/triage-labels.md`.
