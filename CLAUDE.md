@@ -11,7 +11,7 @@ makes it less trustworthy.
 
 ## Read before working
 - research/summary.md: user research. Read it before deciding what the product should do.
-- PRD.md: the brief. It does not exist yet. Once it does, read it before building.
+- PRD.md: the brief. Read it before building.
 
 ## Settled decisions (do not reinterpret)
 - Next.js, Supabase for auth and database, deployed on Vercel.
