@@ -1,8 +1,76 @@
 # Build report
 
-In progress. If a run died, read each ticket's Status line and resume from the
-first that is not done. Agents are briefed from
-`.scratch/redline-v1/build-brief.md`.
+Every ticket is built and none is blocked. Five of the 14 are done. The other nine
+need something only you can provide, such as a Supabase project. The analysis missed
+two of your brief's pass marks, so read the evaluation section before you launch.
+
+Everything is on the branch `build/v1`. `main` and the live site are unchanged.
+
+## Run these first
+
+```
+cd "$HOME/Desktop/Redline build"
+export PATH="$HOME/.local/node/bin:$PATH"
+git checkout build/v1 && git pull
+npm ci
+npm test
+npm run build
+npm run smoke
+npm run dev
+```
+
+Then open http://localhost:3000. Until Supabase is set up, you can check a contract
+on your own computer, but the library and saved red lines say they need an account.
+`npm run smoke` costs less than one cent.
+
+To make Node available in every terminal, add the `export` line to `~/.zshrc`.
+
+## Tickets
+
+| Ticket | State | What is left |
+|---|---|---|
+| 01 Sign-in | Needs you | Try sign-up, sign-in and sign-out on a real Supabase project and on Vercel |
+| 02 Upload and checked flags | Done | |
+| 03 Real model | Needs you | Analyse an invented PDF on the deployed site |
+| 04 Ranking and red lines | Done | |
+| 05 Edit my red lines | Needs you | Check on real Supabase that edits survive signing out and in |
+| 06 Summary | Needs you | 4 of 182 points went slightly beyond their sentences. Decide if that is acceptable |
+| 07 Counter-offers | Done | |
+| 08 Question box | Done | |
+| 09 Word files and rejections | Done | |
+| 10 Library | Needs you | Try it on real Supabase |
+| 11 Test agreements | Needs you | A contracts expert has to check the answer keys |
+| 12 Evaluation | Needs you | Two rows failed. Three rows and the harmless count need a person, using `evaluation/REVIEW.md` |
+| 13 Landing page | Needs you | Confirm the OpenRouter settings before adding the line about the provider not keeping text |
+| 14 Privacy and terms | Needs you | Your name and contact, and a check by someone qualified |
+
+## Final checks
+
+- Typecheck and `npm run build` pass. `npm test` passes, 643 of 643.
+- `npm run smoke` ran the two fixture contracts through the real model on 12
+  December 2026.
+  - Contract with planted risks: the model returned 8 flags and all 8 passed the
+    source check (4 High, 2 Medium, 2 Low). They match the 8 planted clauses and
+    their severities.
+  - Clean contract: 1 flag, Low, passed the source check. Redline said it found no
+    serious risks in what it checked.
+  - All 6 questions came out right.
+  - I ran it twice because I cut off the output of the first run. In that run the
+    planted contract gave the same 8 flags, and one true summary point was dropped
+    by the number check.
+- These two contracts were used to tune the prompts, so a good result on them proves
+  little. The evaluation is the fairer test.
+
+## Not verified
+
+- Anything on a real Supabase project: sign-up, emails, password reset, red lines,
+  the library, and the rule that nobody can reach another person's rows. The rules
+  were tested by running the real migration files in a local Postgres.
+- The deployed site. Nothing from this branch was tried on Vercel.
+- Safari, Firefox, a real phone and screen readers. Screens were viewed in Chrome at
+  phone and laptop widths.
+- The OpenRouter account's privacy settings.
+- Two tabs changing the same list or library at the same instant.
 
 ## Answers the owner gave before leaving
 
@@ -84,7 +152,7 @@ first that is not done. Agents are briefed from
 | The page says what Redline gets wrong in testing | The evaluation showed it |
 | The summary is left off the sample, and the page says it is only part of the result | The existing design has no place for it |
 
-## Notes to carry into the setup steps
+## Setup steps and things to settle
 
 - Supabase: turn on email confirmation, set the minimum password length to 8,
   allow `/sign-in` and `/reset-password` on the live address as redirect URLs.
@@ -99,8 +167,8 @@ first that is not done. Agents are briefed from
   https://openrouter.ai/workspaces/default/settings.
 - Vercel: Stop in the app may not cancel the provider call there unless
   `vercel.json` sets `supportsCancellation` for the route. Untested.
-- Free up disk space on the Mac: it reached zero during the build, with under
-  2 GB free after I removed the build's own temporary files.
+- Free up disk space on the Mac. It reached zero during the build and has about
+  7 GB free now.
 - Run the two files in `supabase/migrations/` in date order: red lines first.
 - Supabase backups can hold a deleted document until the backup expires. Check
   your plan's backup period.
@@ -172,6 +240,8 @@ Faults it found, none of them fixed:
   Word files need Safari 16.4 or later; older browsers wrongly say "damaged".
 
 ## Model spend (limit $2)
+
+About $0.49 in total.
 
 - Ticket 03: $0.08
 - Ticket 04: $0.02
