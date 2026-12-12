@@ -70,6 +70,7 @@ function SignUpForm({ account: { supabase } }: { account: AccountWithSupabase })
       </form>
       <div className={styles.links}>
         <p>Already have an account? <Link href="/sign-in">Sign in</Link></p>
+        <p>The <Link href="/privacy">privacy policy</Link> says what happens to your contracts, and the <Link href="/terms">terms</Link> say what Redline can get wrong.</p>
       </div>
     </>
   );

@@ -20,7 +20,8 @@ export const MODEL_TIMEOUT_MS = 240_000;
  * Who may serve a request. `data_collection` and `zdr` keep the text away from
  * services that OpenRouter lists as storing it or training on it. With no
  * fallback allowed, a request no such service can take fails instead of going
- * somewhere else.
+ * somewhere else. The privacy policy (app/(legal)/privacy) names Fireworks, so
+ * change them together.
  */
 const PROVIDER = {
   order: ["fireworks"],

@@ -43,6 +43,10 @@ export function AccountScreen() {
           </>
         )}
       </div>
+      <p className={styles.legal}>
+        <Link href="/privacy">Privacy policy</Link>
+        <Link href="/terms">Terms</Link>
+      </p>
     </div>
   );
 }

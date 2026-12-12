@@ -75,6 +75,10 @@ first that is not done. Agents are briefed from
 | Keys also list flags a fair reader could raise, and clauses that must not be High | A real find should not count as a mistake, and a false High has to be caught |
 | Nothing in the analysis was changed after the evaluation failed two rows | Tuning on these 20 and scoring the same 20 again would prove nothing. Fixes need a fresh set of agreements to be measured on |
 | Rows that need human judgement say so, with an AI's reading beside them marked provisional | An AI passing its own kind of work is not evidence |
+| The privacy policy names OpenRouter, Fireworks AI, Supabase and Vercel | The code sends text to the first two and the others run the site, so people should know who they are |
+| The policy says Redline has no button for deleting an account | None was listed to build, and leaving it out would let people assume there is one |
+| The terms say what went wrong in testing, including missed risks and mild clauses ranked High | The evaluation showed it, and people decide whether to sign using this |
+| The two pages set no governing law, liability limit, age limit or privacy rights | A qualified person has to decide those |
 
 ## Notes to carry into the setup steps
 
@@ -102,6 +106,13 @@ first that is not done. Agents are briefed from
   wrote the agreements and the keys, so it may have missed the same thing in both.
 - The evaluation agreements are up to 16,700 characters, so they don't test long
   contracts.
+- Privacy and terms: add your name and contact under `LastUpdated` in
+  `app/(legal)/privacy/page.tsx` and `app/(legal)/terms/page.tsx`. Have someone
+  qualified check both, and decide governing law, liability, age limit, privacy
+  rights and legal basis, how long data is kept, transfers abroad, and whether
+  sign-up needs people to agree to the terms.
+- The privacy policy says there are no analytics, so keep Vercel Analytics off.
+- Decide whether people need a way to delete their account. There is none.
 
 ## Evaluation: two pass marks missed
 

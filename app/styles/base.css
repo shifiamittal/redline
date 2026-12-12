@@ -2,7 +2,7 @@
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
 body {
-  margin: 0; background: var(--page); color: var(--ink);
+  min-height: 100dvh; margin: 0; background: var(--page); color: var(--ink);
   font: 400 1.125rem/1.6 var(--sans);
   font-variant-numeric: tabular-nums;
   caret-color: var(--plum);
