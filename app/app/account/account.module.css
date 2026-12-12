@@ -1,0 +1,4 @@
+.screen { display: grid; gap: 1.5rem; max-width: 40rem; }
+.details { display: grid; gap: 1.25rem; }
+.email { font-weight: 700; overflow-wrap: anywhere; }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.5rem; font-size: 1rem; }

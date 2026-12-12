@@ -1,0 +1,57 @@
+/* Page defaults and the controls every app screen shares. */
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--page); color: var(--ink);
+  font: 400 1.125rem/1.6 var(--sans);
+  font-variant-numeric: tabular-nums;
+  caret-color: var(--plum);
+}
+::selection { background: var(--plum); color: var(--on-plum); }
+h1, h2, h3, p, ul, ol, dl, dd, blockquote, figure { margin: 0; }
+a { color: var(--plum); text-underline-offset: .2em; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid var(--plum); outline-offset: 3px; border-radius: 2px; }
+
+.skip { position: absolute; left: var(--gutter); top: -4rem; background: var(--paper); color: var(--plum); padding: .6rem 1rem; z-index: 10; font-weight: 700; }
+.skip:focus { top: .75rem; }
+
+.wordmark { display: inline-flex; align-items: center; gap: .55rem; color: var(--plum); text-decoration: none; font: 600 1.65rem/1 var(--serif); letter-spacing: -.01em; }
+.wordmark svg { width: .6em; height: .95em; fill: var(--plum); }
+
+.screen-title { font: 400 2.1rem/1.1 var(--serif); letter-spacing: -.02em; text-wrap: balance; }
+.sheet { background: var(--paper); box-shadow: var(--shadow-list); padding: clamp(1.5rem, 4vw, 2.5rem) clamp(1.25rem, 4vw, 2.5rem); }
+.quiet-text { font-size: 1rem; line-height: 1.5; color: var(--muted); }
+
+.button {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 3.5rem; padding: 0 1.75rem; border: 0; border-radius: 3px;
+  font: 700 1.15rem/1 var(--sans); text-decoration: none; cursor: pointer;
+  background: var(--plum); color: var(--on-plum); box-shadow: var(--shadow-button);
+  transition: transform .2s var(--ease-out), box-shadow .2s var(--ease-out);
+}
+.button:hover { transform: translateY(-1px); box-shadow: var(--shadow-button-hover); }
+.button:active { transform: translateY(1px); box-shadow: var(--shadow-button-pressed); }
+.button-secondary { min-height: 2.75rem; padding: 0 1.1rem; font-size: 1rem; background: var(--paper); color: var(--plum); border: 1px solid var(--plum); box-shadow: none; }
+.button-secondary:hover { background: var(--page); box-shadow: none; }
+.button[aria-disabled="true"] { cursor: progress; transform: none; opacity: .75; }
+/* An action that reads as a link. */
+.link-button { padding: .15rem 0; border: 0; background: none; color: var(--plum); font: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .2em; cursor: pointer; }
+.link-button:hover { text-decoration-thickness: 2px; }
+
+.field { display: grid; gap: .4rem; }
+.field label { font-weight: 700; }
+.field input {
+  width: 100%; min-height: 3rem; padding: .5rem .8rem;
+  font: 400 1.125rem/1.4 var(--sans); color: var(--ink); background: var(--paper);
+  border: 1px solid var(--muted); border-radius: 3px;
+}
+.field input[aria-invalid="true"] { border: 2px solid var(--ink); }
+.field-error { font-size: 1rem; line-height: 1.45; font-weight: 700; }
+
+/* Something the person has to know before going on. Ink, because red means High. */
+.notice { display: grid; gap: .75rem; justify-items: start; padding: .9rem 1rem; border: 1px solid var(--ink); font-size: 1rem; line-height: 1.5; }
+
+@media (prefers-reduced-motion: reduce) {
+  .button { transition: none; }
+}

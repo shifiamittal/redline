@@ -24,3 +24,19 @@ first that is not done. Agents are briefed from
 | Sign-in uses the Supabase client in the browser and sends its token to the server | `@supabase/ssr` was not approved |
 | Tests use a stub model that returns scripted replies | That line of your instructions was cut off ("a stub that re"). This is what the spec asks for |
 | Node 26 LTS installed in `~/.local/node`; shell settings not changed | You approved the install. Add it to your PATH as shown below |
+| A ticket that only lacks Supabase, a deployment or a person is marked `ready-for-human`, and tickets after it go ahead | The code is there to build on, but it is not proven, so it is not called done |
+| TypeScript 6.0.3, not 7 | Next 16.5.1's build needs an interface that 7 removed |
+| Email links work on a different device from the one that asked for them | People sign up on a laptop and open email on a phone |
+| New passwords need 8 characters, checked in the browser | Supabase has to enforce it too. See the setup steps |
+| Signing out affects only the current browser | Least surprising |
+| Form errors are in ordinary ink, not red | `DESIGN.md` keeps red for High flags |
+| The secondary button, form fields and notice box are new | `DESIGN.md` had none. They use its colours and spacing |
+
+## Notes to carry into the setup steps
+
+- Supabase: turn on email confirmation, set the minimum password length to 8,
+  allow `/sign-in` and `/reset-password` on the live address as redirect URLs.
+- Vercel: keep "Automatically expose System Environment Variables" on. If
+  `VERCEL` is missing while Supabase is absent, the server takes the site for a
+  local copy and lets anyone analyse.
+- Redeploy after changing the Supabase variables: pages read them at build time.
