@@ -4,6 +4,7 @@ import { useState } from "react";
 import type { Analysis } from "../../lib/analysis/types.ts";
 import { ContractSheet, firstTab } from "./contract-sheet.tsx";
 import type { OpenTab } from "./contract-sheet.tsx";
+import { ContractSummary } from "./contract-summary.tsx";
 import styles from "./analysis-result.module.css";
 
 /**
@@ -11,7 +12,7 @@ import styles from "./analysis-result.module.css";
  * server sent and adds no claims of its own. `analysis.flags` are worst first.
  */
 export function AnalysisResult({ text, analysis }: { text: string; analysis: Analysis }) {
-  const { flags, droppedClaims, noSeriousRisks, untuned } = analysis;
+  const { summary, flags, droppedClaims, noSeriousRisks, untuned } = analysis;
   // The worst flag starts open, so that nothing depends on finding the tabs.
   const [open, setOpen] = useState<OpenTab | null>(() => (flags.length > 0 ? firstTab(text, flags, 0) : null));
   const jumpTo = (flag: number) => setOpen({ ...firstTab(text, flags, flag), arrived: "jump" });
@@ -33,6 +34,8 @@ export function AnalysisResult({ text, analysis }: { text: string; analysis: Ana
           Redline is tuned for freelance agreements, and you didn&rsquo;t say this was one. It ran the same checks, but rely on this result less.
         </p>
       )}
+
+      <ContractSummary summary={summary} />
 
       <section className={styles.overview} aria-label="Result">
         <div className={styles.found}>

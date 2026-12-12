@@ -11,16 +11,17 @@
 import { existsSync, readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { analyse } from "../lib/analysis/analyse.ts";
+import { unsupportedFigures } from "../lib/analysis/figure-check.ts";
 import { connectModel } from "../lib/analysis/model.ts";
 import type { Model, ModelReply } from "../lib/analysis/model.ts";
 import { SEVERITIES, STARTER_RED_LINES } from "../lib/analysis/red-lines.ts";
 import type { Severity } from "../lib/analysis/red-lines.ts";
-import { createSourceCheck } from "../lib/analysis/source-check.ts";
+import { createSourceCheck, findEvery } from "../lib/analysis/source-check.ts";
 import { MAX_DOCUMENT_LENGTH, TOO_LONG } from "../lib/analysis/types.ts";
 import type { Flag, SourceSentence } from "../lib/analysis/types.ts";
 
 type Planted = { id: string; severity: Severity; sentences: string[] };
-type SentFlag = { checkId: string; claim: string; quotes: string[] };
+type Sent = { checkId?: string; claim: string; quotes: string[]; definitions?: string[] };
 
 const fixture = (name: string) => fileURLToPath(new URL(`../tests/fixtures/${name}.txt`, import.meta.url));
 const named = process.argv.slice(2);
@@ -63,28 +64,40 @@ async function check(path: string): Promise<void> {
   }
   if (!outcome.ok) stop(`No result: ${outcome.reason}. ${modelError}`);
 
-  const { flags, droppedClaims, noSeriousRisks } = outcome.analysis;
+  const { summary, flags, droppedClaims, noSeriousRisks } = outcome.analysis;
   const findSentence = createSourceCheck(text);
+  const sent = replies.map((reply): { points?: Sent[]; flags?: Sent[] } => JSON.parse(reply.text));
+  const sentPoints = sent.flatMap(({ points = [] }) => points).map((point) => ({ ...point, quotes: [...point.quotes, ...point.definitions ?? []] }));
+  const sentFlags = sent.flatMap(({ flags = [] }) => flags);
+
+  console.log("\nSUMMARY");
+  for (const [i, point] of summary.points.entries()) {
+    console.log(`\n${i + 1}. ${point.claim}`);
+    printSources(point.sources);
+  }
+  printDropped(sentPoints, findSentence);
+  for (const { claim, quotes } of sentPoints) {
+    const sources = findEvery(findSentence, quotes)?.map((source) => source.text);
+    const missing = sources ? unsupportedFigures(claim, sources) : [];
+    if (missing.length === 0) continue;
+    console.log(`\nDROPPED: ${claim}\n   not in its own sentences: ${missing.join(", ")}`);
+    for (const source of sources!) console.log(`   | ${source.replace(/\s+/g, " ")}`);
+  }
+  console.log(`\nSummary points: ${sentPoints.length} from the model, ${summary.points.length} passed both checks, ${sentPoints.length - summary.points.length} dropped.`);
+
+  console.log("\nFLAGS");
 
   for (const [i, flag] of flags.entries()) {
     console.log(`\n${i + 1}. ${flag.severity.toUpperCase()}, ${flag.checkId} [${flag.gist}]\n   ${flag.claim}`);
     if (flag.notCovered) console.log(`   Not covered: ${flag.notCovered}`);
     if (flag.dependsOn) console.log(`   Depends on: ${flag.dependsOn}`);
-    for (const source of flag.sources) console.log(`   > ${source.text.replace(/\s+/g, " ")}`);
+    printSources(flag.sources);
   }
-
-  const sent = replies.flatMap((reply): SentFlag[] => JSON.parse(reply.text).flags);
-  for (const { checkId, claim, quotes } of sent) {
-    const bad = quotes.filter((quote) => !findSentence(quote));
-    if (quotes.length > 0 && bad.length === 0) continue;
-    console.log(`\nDROPPED (${checkId}): ${claim}`);
-    if (quotes.length === 0) console.log("   no sentence was quoted");
-    for (const quote of bad) console.log(`   not a whole sentence in the document: ${JSON.stringify(quote)}`);
-  }
+  printDropped(sentFlags, findSentence);
 
   const bySeverity = SEVERITIES.map((severity) => `${flags.filter((flag) => flag.severity === severity).length} ${severity}`);
-  console.log(`\nFlags: ${sent.length} from the model, ${flags.length} passed the source check (${bySeverity.join(", ")}).`);
-  console.log(`Dropped claims: ${droppedClaims}. Says "no serious risks": ${noSeriousRisks ? "yes" : "no"}.`);
+  console.log(`\nFlags: ${sentFlags.length} from the model, ${flags.length} passed the source check (${bySeverity.join(", ")}).`);
+  console.log(`Dropped flags: ${droppedClaims}. Says "no serious risks": ${noSeriousRisks ? "yes" : "no"}.`);
 
   const answersPath = path.replace(/\.txt$/, ".json");
   if (answersPath === path || !existsSync(answersPath)) return;
@@ -105,6 +118,20 @@ async function check(path: string): Promise<void> {
     console.log(`   ${verdict}: ${id}, expected ${severity}, got ${under}. ${quoted} of ${sentences.length} sentences quoted`);
   }
   console.log(`Planted clauses: ${found} of ${planted.length} found, ${right} with the expected severity.`);
+}
+
+function printSources(sources: SourceSentence[]): void {
+  for (const source of sources) console.log(`   > ${source.text.replace(/\s+/g, " ")}`);
+}
+
+function printDropped(sent: Sent[], findSentence: (quote: string) => SourceSentence | null): void {
+  for (const { checkId, claim, quotes } of sent) {
+    const bad = quotes.filter((quote) => !findSentence(quote));
+    if (quotes.length > 0 && bad.length === 0) continue;
+    console.log(`\nDROPPED${checkId ? ` (${checkId})` : ""}: ${claim}`);
+    if (quotes.length === 0) console.log("   no sentence was quoted");
+    for (const quote of bad) console.log(`   not a whole sentence in the document: ${JSON.stringify(quote)}`);
+  }
 }
 
 function quotes(flag: Flag, place: SourceSentence): boolean {

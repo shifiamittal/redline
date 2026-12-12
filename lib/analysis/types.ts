@@ -19,13 +19,24 @@ export type Flag = {
   sources: SourceSentence[];
 };
 
+/** Something the document says, in everyday words, with every sentence it rests on. Not a risk, so it has no severity. */
+export type SummaryPoint = { claim: string; sources: SourceSentence[] };
+
+export type Summary = {
+  /** In the order they should be read. Empty when there is no summary to show. */
+  points: SummaryPoint[];
+  /** Whether a point was left out because it couldn't be backed by a sentence. Says nothing about risk. */
+  someDropped: boolean;
+};
+
 export type Analysis = {
+  summary: Summary;
   /** Worst first. Within a severity, fixed checks and then the order of the document. */
   flags: Flag[];
   /**
-   * Whether a claim was left out because it couldn't be backed by a sentence, and
+   * Whether a flag was left out because it couldn't be backed by a sentence, and
    * whether any that were would have been High or Medium. Nothing else about a
-   * dropped claim is told to anyone.
+   * dropped flag is told to anyone. Dropped summary points aren't counted here.
    */
   droppedClaims: "none" | "minor" | "serious";
   /** No High or Medium flag was returned, dropped ones included. */

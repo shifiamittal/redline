@@ -1,10 +1,11 @@
-import { askModel, delimited, DOCUMENT_IS_DATA, documentMessage, isObjectWith } from "./ask-model.ts";
-import type { AnalysisFailure } from "./ask-model.ts";
+import { askModel, delimited, DOCUMENT_IS_DATA, documentMessage, isListOfText, isObjectWith, isWords, objectSchema } from "./ask-model.ts";
+import type { AnalysisFailure, ModelAnswer } from "./ask-model.ts";
 import type { Model } from "./model.ts";
 import { checksInForce, FIXED_CHECKS, isFixedCheck, OTHER, SEVERITIES, severityUnder } from "./red-lines.ts";
 import type { RedLine, Severity } from "./red-lines.ts";
-import { createSourceCheck } from "./source-check.ts";
+import { createSourceCheck, findEvery } from "./source-check.ts";
 import type { SourceSentence } from "./source-check.ts";
+import { askForSummary, checkSummary } from "./summary.ts";
 import type { Analysis, DocumentInput, Flag } from "./types.ts";
 
 /** What the model is asked for. A claim's quotes are unproven until checked. */
@@ -87,29 +88,47 @@ export async function analyse(
 ): Promise<AnalysisOutcome> {
   const checks = checksInForce(redLines);
   const checkIds = [...checks.keys(), OTHER];
-  const reply = await askModel(
-    model,
-    {
-      messages: [
-        { role: "system", content: INSTRUCTIONS },
-        documentMessage(text, `${describeRedLines(redLines)}\n\nList the risks in the contract above.`),
-      ],
-      schema: { name: "contract_risks", schema: replySchema(checkIds) },
-      signal,
-    },
-    (value) => parseReply(value, checkIds),
-  );
-  if (!reply.ok) return reply;
+
+  // Asked for apart and at the same time, so the summary takes no room or
+  // attention from the flags. Either one failing is a failed analysis, so it
+  // also stops the other.
+  let failure: { ok: false; reason: AnalysisFailure } | undefined;
+  const stop = new AbortController();
+  const stopped = signal ? AbortSignal.any([signal, stop.signal]) : stop.signal;
+  const needed = async <T>(asked: Promise<ModelAnswer<T>>): Promise<ModelAnswer<T>> => {
+    const answer = await asked;
+    if (!answer.ok && !failure) {
+      failure = answer;
+      stop.abort();
+    }
+    return answer;
+  };
+  const [risks, summary] = await Promise.all([
+    needed(askModel(
+      model,
+      {
+        messages: [
+          { role: "system", content: INSTRUCTIONS },
+          documentMessage(text, `${describeRedLines(redLines)}\n\nList the risks in the contract above.`),
+        ],
+        schema: { name: "contract_risks", schema: replySchema(checkIds) },
+        signal: stopped,
+      },
+      (value) => parseReply(value, checkIds),
+    )),
+    needed(askForSummary(text, model, stopped)),
+  ]);
+  if (!risks.ok || !summary.ok) return failure!;
 
   const findSentence = createSourceCheck(text);
   const flags: Flag[] = [];
   const dropped: Severity[] = [];
-  for (const { quotes, costsPerson, checkId, paidOnlyAfterClientIsPaid, severity: suggested, ...said } of reply.value) {
+  for (const { quotes, costsPerson, checkId, paidOnlyAfterClientIsPaid, severity: suggested, ...said } of risks.value) {
     const check = checks.get(checkId);
     const severity = check ? severityUnder(check, paidOnlyAfterClientIsPaid) : suggested;
     if (!costsPerson && !isSerious(severity)) continue;
-    const sources = quotes.map(findSentence).filter((source) => source !== null);
-    if (!costsPerson || sources.length === 0 || sources.length < quotes.length) {
+    const sources = findEvery(findSentence, quotes);
+    if (!costsPerson || !sources) {
       dropped.push(severity);
       continue;
     }
@@ -128,6 +147,7 @@ export async function analyse(
   return {
     ok: true,
     analysis: {
+      summary: checkSummary(summary.value, findSentence),
       flags: flags.sort(worstFirst),
       droppedClaims: droppedSerious ? "serious" : dropped.length > 0 ? "minor" : "none",
       noSeriousRisks: !droppedSerious && !flags.some((flag) => isSerious(flag.severity)),
@@ -190,9 +210,7 @@ function replySchema(checkIds: string[]): Record<string, unknown> {
     dependsOn: textOrNull,
     gist: text,
   } satisfies Record<keyof ModelFlag, unknown>;
-  const object = (fields: Record<string, unknown>) =>
-    ({ type: "object", additionalProperties: false, required: Object.keys(fields), properties: fields });
-  return object({ flags: { type: "array", items: object(properties) } });
+  return objectSchema({ flags: { type: "array", items: objectSchema(properties) } });
 }
 
 function parseReply(reply: unknown, checkIds: string[]): ModelFlag[] | null {
@@ -205,7 +223,7 @@ function isModelFlag(value: unknown, checkIds: string[]): value is ModelFlag {
     isObjectWith(
       value, "quotes", "reading", "costsPerson", "checkId", "paidOnlyAfterClientIsPaid", "severity", "claim", "notCovered", "dependsOn", "gist",
     ) &&
-    Array.isArray(value.quotes) && value.quotes.every((quote) => typeof quote === "string") &&
+    isListOfText(value.quotes) &&
     typeof value.reading === "string" &&
     typeof value.costsPerson === "boolean" &&
     checkIds.includes(value.checkId as string) &&
@@ -214,10 +232,6 @@ function isModelFlag(value: unknown, checkIds: string[]): value is ModelFlag {
     isWords(value.claim) && isWords(value.gist) &&
     isTextOrNull(value.notCovered) && isTextOrNull(value.dependsOn)
   );
-}
-
-function isWords(value: unknown): value is string {
-  return typeof value === "string" && value.trim() !== "";
 }
 
 function isTextOrNull(value: unknown): value is string | null {

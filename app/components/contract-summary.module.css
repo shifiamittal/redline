@@ -1,0 +1,22 @@
+/* Quiet on purpose: a point isn't a flag, so its sentence sits on the desk's colour and never on a severity tint. */
+.summary { padding: 1.25rem; background: var(--paper); box-shadow: var(--shadow-list); font-size: 1rem; line-height: 1.5; }
+.summary h2 { margin-bottom: .4rem; font: 600 1.4rem/1.25 var(--serif); }
+.points { list-style: none; padding: 0; }
+.point { padding: .8rem 0; border-top: 1px solid var(--rule); overflow-wrap: anywhere; }
+.point:first-child { border-top: 0; }
+.point:focus { outline: none; }
+.toggle, .more { min-height: 2rem; }
+.sources { display: grid; gap: .5rem; padding: .55rem .8rem; background: var(--page); font: 400 1rem/1.65 var(--serif); }
+.points + p, .more + p { margin-top: .8rem; }
+
+@media (max-width: 59.99rem) {
+  .sources { margin-top: .35rem; }
+  .sources:not([data-open]) { display: none; }
+}
+/* Room for each point to have its sentences beside it. */
+@media (min-width: 60rem) {
+  .summary { padding-block: 1.5rem; }
+  .point:not([hidden]) { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 1.75rem; align-items: start; }
+  .claim { padding-top: .5rem; font-size: 1.1rem; }
+  .toggle { display: none; }
+}

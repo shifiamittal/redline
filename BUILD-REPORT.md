@@ -43,6 +43,10 @@ first that is not done. Agents are briefed from
 | If the model itself marks an entry as costing the freelancer nothing, a Low one is discarded without a message. A High or Medium one counts as a dropped serious claim | PRD.md flags only what could cost money, work or income. A serious one must never disappear quietly |
 | The result says Redline can miss things and can misread a sentence | Both were seen in testing |
 | A note that doesn't fit beside its tab opens under its paragraph, not under the whole sheet as `DESIGN.md` says | A real contract is many screens long, so the note would be far from its sentence |
+| The summary is a second model call beside the flags. If either fails, the whole analysis is an error | It was faster, and one reply could run out of room on a long contract |
+| New server check: a summary point with a date, amount or other number missing from its own sentences is dropped | The model gave start dates its quoted sentence did not contain. In testing this dropped nothing wrongly |
+| That number check does not apply to flags | Dropping a true High flag because a number was worded differently does more harm |
+| The summary shows three points, with a button for the rest | Showing all ten pushed the flags far down the page |
 
 ## Notes to carry into the setup steps
 
@@ -72,3 +76,4 @@ first that is not done. Agents are briefed from
 
 - Ticket 03: $0.08
 - Ticket 04: $0.02
+- Ticket 06: $0.10

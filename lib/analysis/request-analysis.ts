@@ -1,5 +1,5 @@
 import { SEVERITIES } from "./red-lines.ts";
-import type { Analysis, DocumentInput, Flag } from "./types.ts";
+import type { Analysis, DocumentInput, Flag, SourceSentence, SummaryPoint } from "./types.ts";
 
 export type AnalysisReply =
   | { ok: true; analysis: Analysis }
@@ -42,13 +42,15 @@ function failure(message: string): Extract<AnalysisReply, { ok: false }> {
 /** A last look: every sentence about to be shown is the one at that place in this document. */
 function isAnalysisOf(text: string, body: unknown): body is Analysis {
   const analysis = body as Analysis | null;
-  if (!Array.isArray(analysis?.flags) || !Array.isArray(analysis.checks)) return false;
+  if (!Array.isArray(analysis?.flags) || !Array.isArray(analysis.checks) || !Array.isArray(analysis.summary?.points)) return false;
   return (
     ["none", "minor", "serious"].includes(analysis.droppedClaims) &&
     typeof analysis.untuned === "boolean" &&
     typeof analysis.noSeriousRisks === "boolean" &&
     !(analysis.noSeriousRisks && analysis.flags.some((flag) => flag?.severity !== "Low")) &&
-    analysis.flags.every((flag) => isFlagOf(text, flag))
+    analysis.flags.every((flag) => isFlagOf(text, flag)) &&
+    typeof analysis.summary.someDropped === "boolean" &&
+    analysis.summary.points.every((point: SummaryPoint | null) => typeof point?.claim === "string" && areSentencesOf(text, point.sources))
   );
 }
 
@@ -57,10 +59,13 @@ function isFlagOf(text: string, flag: Flag | null): boolean {
     typeof flag?.claim === "string" &&
     typeof flag.gist === "string" &&
     SEVERITIES.includes(flag.severity) &&
-    Array.isArray(flag.sources) &&
-    flag.sources.length > 0 &&
-    flag.sources.every((source) => source?.text && source.text === text.slice(source.start, source.end))
+    areSentencesOf(text, flag.sources)
   );
+}
+
+function areSentencesOf(text: string, sources: SourceSentence[] | undefined): boolean {
+  return Array.isArray(sources) && sources.length > 0 &&
+    sources.every((source) => source?.text && source.text === text.slice(source.start, source.end));
 }
 
 function messageIn(body: unknown): string {

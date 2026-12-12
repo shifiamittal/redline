@@ -151,7 +151,7 @@ function NewCheckFor({ userId }: { userId: string }) {
       <form className={`sheet ${styles.form}`} onSubmit={check} noValidate>
         <section className={styles.warning} aria-labelledby={`${id}-warning`}>
           <h2 id={`${id}-warning`}>Before you send a contract</h2>
-          <p>When you press &ldquo;Check this contract&rdquo;, Redline sends its text to an AI provider, which looks for clauses that could cost you. A PDF itself stays on your device.</p>
+          <p>When you press &ldquo;Check this contract&rdquo;, Redline sends its text to an AI provider, which summarises it and looks for clauses that could cost you. A PDF itself stays on your device.</p>
           <p>Some contracts say you must keep their terms private. If yours does, sending the text may break that promise, so check first.</p>
           <label className={styles.tick}>
             <input type="checkbox" checked={understood} onChange={(event) => setUnderstood(event.target.checked)} />
@@ -256,7 +256,7 @@ function Checking({ onStop }: { onStop: () => void }) {
     <div className={styles.screen}>
       <ScreenTitle focused>Checking your contract</ScreenTitle>
       <div className={`sheet ${styles.stack}`}>
-        <p>Redline sends your contract&rsquo;s text to an AI provider, which looks for clauses that could cost you. When the answer comes back, Redline checks that each sentence it quotes is in your contract, word for word.</p>
+        <p>Redline sends your contract&rsquo;s text to an AI provider, which summarises it and looks for clauses that could cost you. When the answer comes back, Redline checks that each sentence it quotes is in your contract, word for word.</p>
         <div>
           {/* Starts empty, because screen readers announce a change and not what was there already. */}
           <p role="status">{seconds > 0 && waitingMessage(seconds)}</p>

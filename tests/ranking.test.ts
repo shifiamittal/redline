@@ -6,8 +6,8 @@ import { FIXED_CHECKS, STARTER_RED_LINES } from "../lib/analysis/red-lines.ts";
 import type { RedLine } from "../lib/analysis/red-lines.ts";
 import type { DocumentInput } from "../lib/analysis/types.ts";
 import { readFixture } from "./support/fixtures.ts";
-import { modelFlag } from "./support/model-flag.ts";
 import type { ModelFlag } from "./support/model-flag.ts";
+import { asksForSummary, scriptedModel } from "./support/scripted-model.ts";
 
 const contract = readFixture("adhesion-contract");
 const sentence = (id: string) => contract.planted.find((risk) => risk.id === id)!.sentences[0]!;
@@ -28,10 +28,10 @@ async function result(flags: Partial<ModelFlag>[], { redLines = STARTER_RED_LINE
   const requests: ModelRequest[] = [];
   const outcome = await analyse({ text: contract.text, freelanceAgreement, redLines }, async (request) => {
     requests.push(request);
-    return { text: JSON.stringify({ flags: flags.map(modelFlag) }), finishReason: "stop" };
+    return scriptedModel({ flags })(request);
   });
   assert.ok(outcome.ok);
-  return { ...outcome.analysis, request: requests[0]! };
+  return { ...outcome.analysis, request: requests.find((request) => !asksForSummary(request))! };
 }
 
 const severityOf = async (flag: Partial<ModelFlag>, options?: Options) =>
@@ -125,7 +125,7 @@ describe("the fixed checks", () => {
   test("leave the starter red lines out of force when the list is empty", async () => {
     const outcome = await analyse(
       { text: contract.text, freelanceAgreement: "yes", redLines: [] },
-      async () => ({ text: JSON.stringify({ flags: [modelFlag({ quotes: [PAYMENT], checkId: "late-payment" })] }), finishReason: "stop" }),
+      scriptedModel({ flags: [{ quotes: [PAYMENT], checkId: "late-payment" }] }),
     );
     assert.deepEqual(outcome, { ok: false, reason: "malformed" });
   });
@@ -188,6 +188,7 @@ describe("no serious risks", () => {
       droppedClaims: "serious",
       noSeriousRisks: false,
       untuned: false,
+      summary: { points: [], someDropped: false },
       checks: [...FIXED_CHECKS, ...STARTER_RED_LINES].map(({ id, text }) => ({ id, text })),
     });
   });

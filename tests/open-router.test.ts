@@ -8,7 +8,7 @@ import { analyse } from "../lib/analysis/analyse.ts";
 import { connectModel } from "../lib/analysis/model.ts";
 import type { ModelRequest } from "../lib/analysis/model.ts";
 import { readFixture } from "./support/fixtures.ts";
-import { modelFlag } from "./support/model-flag.ts";
+import { flagsText, pointsText } from "./support/scripted-model.ts";
 
 const KEY = "sk-or-invented-key-for-tests";
 const ENV = { OPENROUTER_API_KEY: KEY, OPENROUTER_MODEL: "invented/model-from-env" };
@@ -119,11 +119,20 @@ describe("what comes back", () => {
     });
   });
 
-  test("becomes flags when it goes through the analysis", async () => {
-    answering(200, completion({ message: { content: JSON.stringify({ flags: [modelFlag({ quotes: [SENTENCE] })] }) } }));
+  test("becomes flags and a summary when it goes through the analysis", async () => {
+    const replies: Record<string, string> = {
+      contract_risks: flagsText({ quotes: [SENTENCE] }),
+      contract_summary: pointsText({ quotes: [SENTENCE] }),
+    };
+    answer = (response) => {
+      const asked = received.at(-1)!.body.response_format.json_schema.name;
+      response.writeHead(200, { "content-type": "application/json" });
+      response.end(JSON.stringify(completion({ message: { content: replies[asked] } })));
+    };
     const outcome = await analyse({ text, freelanceAgreement: "yes", redLines: [] }, connect());
     assert.ok(outcome.ok);
     assert.equal(outcome.analysis.flags[0]?.sources[0]?.text, SENTENCE);
+    assert.equal(outcome.analysis.summary.points[0]?.sources[0]?.text, SENTENCE);
   });
 
   test("is an error to the analysis when it ran out of room", async () => {

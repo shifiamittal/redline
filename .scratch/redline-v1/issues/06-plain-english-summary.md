@@ -4,9 +4,13 @@
 
 **Blocked by:** 02
 
-**Status:** ready-for-agent
+**Status:** ready-for-human
 
-- [ ] Summary points appear, each with its source sentence (stories 15, 16)
-- [ ] A summary point with a missing or altered quote never reaches the browser (scripted-model test)
-- [ ] Legal terms are avoided or explained (story 17)
+- [x] Summary points appear, each with its source sentence (stories 15, 16)
+- [x] A summary point with a missing or altered quote never reaches the browser (scripted-model test)
+- [x] Legal terms are avoided or explained (story 17)
 - [ ] The summary states only what the document says
+
+## Comments
+
+Built. Every quoted sentence is real and checked. The last criterion stays open: in 9 real runs on both fixtures, 4 of 182 points shown went slightly beyond their sentences, such as leaving out "on top of fees owed". The agent that built it did the counting, so a person should judge whether that is good enough.

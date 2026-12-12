@@ -5,9 +5,10 @@ import { FIXED_CHECKS, STARTER_RED_LINES } from "../lib/analysis/red-lines.ts";
 import type { RedLine } from "../lib/analysis/red-lines.ts";
 import type { FreelanceAnswer } from "../lib/analysis/types.ts";
 import { readFixture } from "./support/fixtures.ts";
-import { modelFlag } from "./support/model-flag.ts";
 import type { ModelFlag } from "./support/model-flag.ts";
 import { renderResult, wordsIn } from "./support/render.ts";
+import { scriptedModel } from "./support/scripted-model.ts";
+import type { ModelPoint } from "./support/scripted-model.ts";
 
 const contract = readFixture("adhesion-contract");
 const sentences = (id: string) => contract.planted.find((risk) => risk.id === id)!.sentences;
@@ -19,10 +20,10 @@ const VERDICT = "We found no serious risks in what we checked.";
 const ALL_CHECKS: readonly RedLine[] = [...FIXED_CHECKS, ...STARTER_RED_LINES];
 
 /** What a person is shown for this reply, from the real analysis and the real screen. */
-async function screen(flags: Partial<ModelFlag>[], { freelanceAgreement = "yes", text = contract.text }: { freelanceAgreement?: FreelanceAnswer; text?: string } = {}) {
+async function screen(flags: Partial<ModelFlag>[], { freelanceAgreement = "yes", text = contract.text, points = [] }: { freelanceAgreement?: FreelanceAnswer; text?: string; points?: Partial<ModelPoint>[] } = {}) {
   const outcome = await analyse(
     { text, freelanceAgreement, redLines: STARTER_RED_LINES },
-    async () => ({ text: JSON.stringify({ flags: flags.map(modelFlag) }), finishReason: "stop" }),
+    scriptedModel({ flags, points }),
   );
   assert.ok(outcome.ok);
   const html = renderResult({ text, analysis: outcome.analysis });
@@ -83,6 +84,48 @@ test("only a document that wasn't called a freelance agreement gets the untuned 
   for (const [answer, noted] of [["yes", false], ["no", true], ["not-sure", true]] as const) {
     assert.equal((await screen([], { freelanceAgreement: answer })).words.includes("tuned for freelance agreements"), noted);
   }
+});
+
+describe("the summary", () => {
+  const PAY = "The monthly fee is 2,400 pounds.";
+  const POINT = { quotes: [PAY], claim: "You are paid 2,400 pounds a month." };
+  const LONG_POINT = { quotes: ARBITRATION, claim: "Disputes are settled in private." };
+  const DROPPED_POINT = { quotes: [INVENTED], claim: "A dropped point." };
+  const NONE = "Redline has no summary to show you";
+  const PART = "left part of this summary out";
+
+  test("comes before the flags, each point followed by every sentence it rests on", async () => {
+    const { words } = await screen([HIGH], { points: [POINT, LONG_POINT] });
+    const order = ["What you'd be agreeing to", POINT.claim, PAY, LONG_POINT.claim, ...ARBITRATION, "No cap"].map((part) => words.indexOf(part));
+    assert.ok(order.every((at, i) => at >= 0 && (i === 0 || at > order[i - 1]!)), String(order));
+  });
+
+  test("has no severity and adds no tab or mark to the sheet", async () => {
+    const { html } = await screen([], { points: [POINT] });
+    assert.ok(html.includes(POINT.claim));
+    assert.doesNotMatch(html, /data-severity|<mark/);
+  });
+
+  test("owns up to a point left out, without a word of what it said", async () => {
+    const { html, words } = await screen([], { points: [POINT, DROPPED_POINT] });
+    assert.ok(words.includes(PART) && !words.includes(NONE));
+    assert.ok(!/dropped/i.test(html));
+    assert.ok(!(await screen([], { points: [POINT] })).words.includes(PART));
+  });
+
+  test("says there is none to show when no point is left", async () => {
+    for (const points of [[], [DROPPED_POINT]]) {
+      const { html, words } = await screen([HIGH], { points });
+      assert.ok(words.includes(NONE) && !words.includes(PART));
+      assert.ok(!/dropped/i.test(html));
+    }
+  });
+
+  test("changes nothing said about risk when a point is left out", async () => {
+    const { words } = await screen([], { points: [DROPPED_POINT] });
+    assert.ok(words.includes(VERDICT) && words.includes("What we checked"));
+    assert.ok(!words.includes("your contract may still contain one of these"));
+  });
 });
 
 describe("the sheet", () => {

@@ -43,6 +43,12 @@ export function createSourceCheck(document: string): (quote: string) => SourceSe
   };
 }
 
+/** Every sentence a claim rests on, or null if it quotes none or any one of them isn't found. */
+export function findEvery(findSentence: (quote: string) => SourceSentence | null, quotes: string[]): SourceSentence[] | null {
+  const sources = quotes.map(findSentence).filter((source) => source !== null);
+  return sources.length > 0 && sources.length === quotes.length ? sources : null;
+}
+
 const OPENERS = "([\"'“‘«";
 const CLOSERS = ")]\"'”’»";
 

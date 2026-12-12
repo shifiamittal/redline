@@ -5,13 +5,12 @@ import type { Model } from "../lib/analysis/model.ts";
 import { MAX_DOCUMENT_LENGTH } from "../lib/analysis/types.ts";
 import { FIXED_CHECKS, STARTER_RED_LINES } from "../lib/analysis/red-lines.ts";
 import { readFixture } from "./support/fixtures.ts";
-import { modelFlag } from "./support/model-flag.ts";
+import { scriptedModel } from "./support/scripted-model.ts";
 
 const { text, planted } = readFixture("adhesion-contract");
 const freelanceAgreement = "yes";
 const sentence = planted[0]!.sentences[0]!;
-const reply = (quote: string) => JSON.stringify({ flags: [modelFlag({ checkId: "unlimited-liability", quotes: [quote] })] });
-const answering = (quote: string): Model => async () => ({ text: reply(quote), finishReason: "stop" });
+const answering = (quote: string) => scriptedModel({ flags: [{ checkId: "unlimited-liability", quotes: [quote] }] });
 const mustNotBeAsked: Model = async () => assert.fail("the model should not have been asked");
 
 async function post(body: unknown, model: Model | null, env = {}) {
@@ -89,12 +88,13 @@ test("a failure never repeats or logs the document", async () => {
   try {
     replies.push(await post(`{"text": ${sentence}`, mustNotBeAsked));
     replies.push(await post({ text, freelanceAgreement }, async () => { throw new Error(sentence); }));
-    replies.push(await post({ text, freelanceAgreement }, async () => ({ text: sentence, finishReason: "stop" })));
-    replies.push(await post({ text, freelanceAgreement }, async () => ({ text: reply(sentence), finishReason: "length" })));
+    replies.push(await post({ text, freelanceAgreement }, scriptedModel({ flagsReply: { text: sentence } })));
+    replies.push(await post({ text, freelanceAgreement }, scriptedModel({ summaryReply: { text: sentence } })));
+    replies.push(await post({ text, freelanceAgreement }, scriptedModel({ flags: [{ quotes: [sentence] }], flagsReply: { finishReason: "length" } })));
   } finally {
     for (const spy of spies) spy.mock.restore();
   }
-  assert.deepEqual(replies.map(({ status }) => status), [400, 502, 502, 502]);
+  assert.deepEqual(replies.map(({ status }) => status), [400, 502, 502, 502, 502]);
   for (const { body } of replies) assert.ok(!body.includes(sentence.slice(0, 20)));
   assert.ok(!written.some((entry) => String(entry).includes(sentence.slice(0, 20))));
 });
