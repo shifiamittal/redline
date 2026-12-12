@@ -20,9 +20,9 @@ const VERDICT = "We found no serious risks in what we checked.";
 const ALL_CHECKS: readonly RedLine[] = [...FIXED_CHECKS, ...STARTER_RED_LINES];
 
 /** What a person is shown for this reply, from the real analysis and the real screen. */
-async function screen(flags: Partial<ModelFlag>[], { freelanceAgreement = "yes", text = contract.text, points = [], offers }: { freelanceAgreement?: FreelanceAnswer; text?: string; points?: Partial<ModelPoint>[]; offers?: ModelOffer[] } = {}) {
+async function screen(flags: Partial<ModelFlag>[], { freelanceAgreement = "yes", text = contract.text, points = [], offers, redLines = STARTER_RED_LINES }: { redLines?: readonly RedLine[]; freelanceAgreement?: FreelanceAnswer; text?: string; points?: Partial<ModelPoint>[]; offers?: ModelOffer[] } = {}) {
   const outcome = await analyse(
-    { text, freelanceAgreement, redLines: STARTER_RED_LINES },
+    { text, freelanceAgreement, redLines },
     scriptedModel({ flags, points, ...(offers && { offers: [offers] }) }),
   );
   assert.ok(outcome.ok);
@@ -59,6 +59,28 @@ describe("a contract with something serious in it", () => {
     const { words } = await screen([HIGH]);
     const listed = words.slice(words.indexOf("Also checked, nothing flagged"), words.indexOf("Your contract"));
     assert.deepEqual(ALL_CHECKS.filter(({ text }) => !listed.includes(text)).map(({ id }) => id), ["unlimited-liability"]);
+  });
+});
+
+describe("the red lines in force for a result", () => {
+  const redLines: RedLine[] = [
+    { id: "mine-1", text: "Less than 30 days of notice", severity: "Medium" },
+    { id: "mine-2", text: "Weekend work", severity: "Medium" },
+  ];
+
+  test("are all shown, each beside what it found", async () => {
+    const { words } = await screen([{ ...HIGH, ownRedLines: ["mine-1"] }], { redLines });
+    const flagged = words.slice(words.indexOf("Checked and flagged"), words.indexOf("Also checked, nothing flagged"));
+    const rest = words.slice(words.indexOf("Also checked, nothing flagged"), words.indexOf("Ask about your contract"));
+    assert.ok(flagged.includes("Unlimited liability") && flagged.includes("Less than 30 days of notice"));
+    assert.ok(rest.includes("Losing earlier work") && rest.includes("Weekend work"));
+    assert.ok(!rest.includes("Less than 30 days of notice") && !flagged.includes("Weekend work"));
+  });
+
+  test("are that run's and not the starter list", async () => {
+    const { words } = await screen([], { redLines });
+    for (const { text } of [...FIXED_CHECKS, ...redLines]) assert.ok(words.includes(text), text);
+    for (const { text } of STARTER_RED_LINES) assert.ok(!words.includes(text), text);
   });
 });
 

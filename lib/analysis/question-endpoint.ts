@@ -16,7 +16,7 @@ const MESSAGES = {
 /** Answers a request to answer one question about a document. */
 export function handleQuestionRequest(request: Request, options?: EndpointOptions): Promise<Response> {
   return handleModelRequest<QuestionInput>(request, {
-    parse: (text, { question }) => {
+    prepare: (text, { question }) => {
       if (typeof question !== "string" || !question.trim()) return problem(400, "bad-request", MESSAGES["bad-request"]);
       if (question.length > MAX_QUESTION_LENGTH) return problem(413, "question-too-long", QUESTION_TOO_LONG);
       return { text, question };

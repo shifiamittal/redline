@@ -1,4 +1,5 @@
-import { decideAccess } from "../access.ts";
+import { connectAs, decideAccess } from "../access.ts";
+import type { Person } from "../access.ts";
 import type { Environment } from "../account-mode.ts";
 import type { AnalysisFailure, ModelAnswer } from "./ask-model.ts";
 import { connectModel } from "./model.ts";
@@ -19,8 +20,11 @@ export type EndpointOptions = { env?: Environment; model?: () => Model | null; t
 
 /** What is different about each route that sends a document to the model. */
 type Job<Input> = {
-  /** The input, or the refusal to send when it can't be used. `text` is a document of an accepted length. */
-  parse: (text: string, body: Record<string, unknown>) => Input | Response;
+  /**
+   * The input, or the refusal to send when there can't be one. `text` is a
+   * document of an accepted length. `person` is null on a local copy with no accounts.
+   */
+  prepare: (text: string, body: Record<string, unknown>, person: Person | null) => Input | Response | Promise<Input | Response>;
   run: (input: Input, model: Model, signal: AbortSignal) => Promise<ModelAnswer<unknown>>;
   /** For a person, as they are. */
   messages: Record<AnalysisFailure | "bad-request" | "not-connected" | "unexpected", string>;
@@ -33,7 +37,7 @@ type Job<Input> = {
  */
 export async function handleModelRequest<Input>(
   request: Request,
-  { parse, run, messages }: Job<Input>,
+  { prepare, run, messages }: Job<Input>,
   { env = process.env, model = connectModel, timeoutMs = TIMEOUT_MS }: EndpointOptions = {},
 ): Promise<Response> {
   try {
@@ -45,11 +49,13 @@ export async function handleModelRequest<Input>(
     const fields = parseObject(body);
     if (!fields || typeof fields.text !== "string" || !fields.text.trim()) return problem(400, "bad-request", messages["bad-request"]);
     if (fields.text.length > MAX_DOCUMENT_LENGTH) return problem(413, "too-long", TOO_LONG);
-    const input = parse(fields.text, fields);
-    if (input instanceof Response) return input;
 
     const connected = model();
     if (!connected) return problem(503, "not-connected", messages["not-connected"]);
+
+    const supabase = access.user && connectAs(request, env);
+    const input = await prepare(fields.text, fields, access.user && supabase && { id: access.user.id, supabase });
+    if (input instanceof Response) return input;
 
     const signal = AbortSignal.any([request.signal, AbortSignal.timeout(timeoutMs)]);
     const outcome = await run(input, connected, signal);

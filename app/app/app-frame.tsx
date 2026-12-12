@@ -14,6 +14,7 @@ import styles from "./app-frame.module.css";
  */
 const SCREENS: readonly { href: string; label: string; icon: string }[] = [
   { href: "/app", label: "New check", icon: "M14 3.5H6.5v17h11V7L14 3.5ZM14 3.5V7h3.5M12 10.5v6M9 13.5h6" },
+  { href: "/app/red-lines", label: "My red lines", icon: "M4.5 6.5h15M4.5 12h15M4.5 17.5h8" },
   { href: "/app/account", label: "Account", icon: "M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8ZM4.5 20a7.5 7.5 0 0 1 15 0" },
 ];
 

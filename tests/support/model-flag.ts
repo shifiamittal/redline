@@ -4,6 +4,8 @@ export type ModelFlag = {
   reading: string;
   costsPerson: boolean;
   checkId: string;
+  /** Sent only when the person has written red lines. */
+  ownRedLines?: string[];
   paidOnlyAfterClientIsPaid: boolean;
   severity: string;
   claim: string;

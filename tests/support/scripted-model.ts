@@ -49,7 +49,9 @@ export function scriptedModel({ flags = [], points = [], offers = [], answer = {
   return async (request) => {
     if (asksForSummary(request)) return { text: pointsText(...points), finishReason: "stop", ...summaryReply };
     if (asksForAnswer(request)) return { text: answerText(answer), finishReason: "stop", ...answerReply };
-    if (!asksForOffers(request)) return { text: flagsText(...flags), finishReason: "stop", ...flagsReply };
+    // The model is made to send this field whenever it's asked for, as the real one is.
+    const own = JSON.stringify(request.schema).includes('"ownRedLines"') && { ownRedLines: [] };
+    if (!asksForOffers(request)) return { text: flagsText(...flags.map((flag) => ({ ...own, ...flag }))), finishReason: "stop", ...flagsReply };
     const reply = offers[asked++] ?? flagsAskedAbout(request).map(({ flag }) => ({ flag, wording: plainWording(flag) }));
     return { text: offersText(...reply), finishReason: "stop", ...offersReply };
   };

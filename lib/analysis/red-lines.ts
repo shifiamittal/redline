@@ -4,7 +4,7 @@ export type Severity = (typeof SEVERITIES)[number];
 
 /**
  * Something to look for in a document. `id` is how a flag says what it came
- * under, so it must stay the same when the text is edited.
+ * under, so no two in one analysis can share it.
  */
 export type RedLine = { id: string; text: string; severity: Severity };
 
@@ -47,6 +47,11 @@ export function checksInForce(redLines: readonly RedLine[]): Map<string, RedLine
 
 export function isFixedCheck(id: string): boolean {
   return FIXED_CHECKS.some((check) => check.id === id);
+}
+
+/** Whether the person wrote it, as opposed to a starter red line or a fixed check. */
+export function isOwn({ id }: { id: string }): boolean {
+  return !isFixedCheck(id) && !STARTER_RED_LINES.some((redLine) => redLine.id === id);
 }
 
 /** The severity of a flag that came under a check. The model has no say in it. */

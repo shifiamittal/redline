@@ -34,6 +34,7 @@ function isFlagOf(text: string, flag: Flag | null): boolean {
     typeof flag.gist === "string" &&
     typeof flag.counterOffer === "string" && flag.counterOffer.trim() !== "" &&
     SEVERITIES.includes(flag.severity) &&
+    (flag.alsoUnder === undefined || Array.isArray(flag.alsoUnder)) &&
     areSentencesOf(text, flag.sources)
   );
 }

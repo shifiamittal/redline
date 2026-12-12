@@ -77,24 +77,35 @@ export function AnalysisResult({ text, analysis }: { text: string; analysis: Ana
 }
 
 /**
- * Every check when there was nothing serious, because that result only means
- * something beside them. Otherwise the ones with no flag.
+ * Every check that ran, from the analysis and not from the person's list, which
+ * may have changed since. When there was nothing serious they are in one list,
+ * because that result only means something beside all of them.
  */
 function Checks({ analysis: { checks, flags, noSeriousRisks, droppedClaims } }: { analysis: Analysis }) {
-  const flagged = new Set(flags.map((flag) => flag.checkId));
-  const listed = noSeriousRisks ? checks : checks.filter((check) => !flagged.has(check.id));
-  if (listed.length === 0) return null;
+  const flagged = new Set(flags.flatMap((flag) => [flag.checkId, ...flag.alsoUnder ?? []]));
+  const withFlag = noSeriousRisks ? [] : checks.filter((check) => flagged.has(check.id));
+  const rest = noSeriousRisks ? checks : checks.filter((check) => !flagged.has(check.id));
   const complete = droppedClaims === "none";
 
   return (
     <div className={styles.checks}>
-      <h2>{noSeriousRisks ? "What we checked" : complete ? "Also checked, nothing flagged" : "Also checked, with no flag to show"}</h2>
-      <ul>
-        {listed.map(({ id, text }) => (
-          <li key={id}>{text}{flagged.has(id) && " (flagged as Low)"}</li>
-        ))}
-      </ul>
-      {!complete && <p>Redline left a result out, so your contract may still contain one of these.</p>}
+      {withFlag.length > 0 && (
+        <>
+          <h2>Checked and flagged</h2>
+          <ul>{withFlag.map(({ id, text }) => <li key={id}>{text}</li>)}</ul>
+        </>
+      )}
+      {rest.length > 0 && (
+        <>
+          <h2>{noSeriousRisks ? "What we checked" : complete ? "Also checked, nothing flagged" : "Also checked, with no flag to show"}</h2>
+          <ul>
+            {rest.map(({ id, text }) => (
+              <li key={id}>{text}{flagged.has(id) && " (flagged as Low)"}</li>
+            ))}
+          </ul>
+          {!complete && <p>Redline left a result out, so your contract may still contain one of these.</p>}
+        </>
+      )}
     </div>
   );
 }

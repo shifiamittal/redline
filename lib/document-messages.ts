@@ -5,7 +5,7 @@ import type { ReadNote, ReadRejection } from "./document-reader.ts";
 const WHY_NO_PICTURES = "Redline doesn't read pictures of text, because one misread word would make its quotes wrong.";
 const ASK_FOR_ORIGINAL = "Ask your client for the Word file, or a PDF saved straight from it.";
 
-export const NOT_ENGLISH = "That contract doesn't look like it's in English, and English is the only language Redline can check. It hasn't been checked. If there's an English version, use that one.";
+export const NOT_ENGLISH = "That contract doesn't look like it's in English, the only language Redline can check, so it hasn't been checked. If there's an English version, use that one.";
 
 /** Why a file was turned away, and what to do about it. */
 export function explainRejection(rejection: ReadRejection): string {
@@ -24,7 +24,7 @@ export function explainRejection(rejection: ReadRejection): string {
     case "picture-file":
       return `That file is a picture. ${WHY_NO_PICTURES} ${ASK_FOR_ORIGINAL}`;
     case "empty":
-      return "That file is empty: there's nothing in it at all. It may not have finished downloading. Download it again, or ask your client to send it again.";
+      return "That file has nothing in it. It may not have finished downloading. Download it again, or ask your client to send it again.";
     case "no-words":
       return "Redline opened that file but found no words in it. It may be blank, or its letters may be saved as shapes. Open it yourself to check, then paste the text if you can see some.";
     case "locked":
@@ -32,11 +32,11 @@ export function explainRejection(rejection: ReadRejection): string {
     case "unreadable":
       return "That file is damaged, or it isn't the kind of file its name says. Download it again or ask your client for a new copy. If it opens on your device, you can paste the text.";
     case "old-word":
-      return "That's an old type of Word file (.doc), which Redline can't read. Open it in Word, Pages or Google Docs, save it as .docx or PDF, and choose the new file.";
+      return "Redline can't read .doc files, an old type of Word file. Open it in Word, Pages or Google Docs, save it as .docx or PDF, and choose the new file.";
     case "unsupported":
       return "Redline can only read PDF and Word (.docx) files, and that's something else. Open it in the app it was made with, save it as a PDF, and choose that. You can also paste the text.";
     case "missing-parts":
-      return "That Word file has something in it that Redline can't read, such as a formula, a drop-down list or another document placed inside it. Words would be missing, so it hasn't been opened. Save it as a PDF and choose that.";
+      return "That Word file has something in it that Redline can't read, such as a formula, a drop-down list or another document placed inside it. Some words would be missing, so Redline hasn't used the file. Save it as a PDF and choose that.";
     case "not-english":
       return NOT_ENGLISH;
     case "too-long":
@@ -50,7 +50,7 @@ const NOTES: Record<ReadNote, string> = {
   "automatic-numbers": "Word numbers some of this contract's clauses by itself, and Redline can't read those numbers. You'll see a bullet (•) where each number was. If you ask a question, use the clause's words and not its number.",
   "tracked-changes": "This file has tracked changes that nobody has accepted or rejected yet. Redline read it as if they were all accepted: added words are in, and deleted words are out.",
   footnotes: "Redline moved this contract's footnotes to the end and left out the small numbers that point to them. A footnote can change what a sentence means, so check them in your own copy.",
-  "hidden-text": "This file has hidden words that you won't see when you open it. Redline read them along with the rest, so it may quote a sentence you can't find.",
+  "hidden-text": "This file has words that stay hidden when you open it. Redline read them along with the rest, so it may quote a sentence you can't find.",
   pictures: "This file has pictures, charts or other objects in it. Redline hasn't read any words inside them.",
   headers: "Redline hasn't read the words at the very top and bottom of the pages (the header and footer). Check them yourself.",
   comments: "This file has comments in the margin. Redline hasn't read them.",

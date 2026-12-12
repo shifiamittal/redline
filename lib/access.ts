@@ -1,4 +1,5 @@
 import { createClient, isAuthApiError, isAuthSessionMissingError } from "@supabase/supabase-js";
+import type { SupabaseClient } from "@supabase/supabase-js";
 import { readAccountMode } from "./account-mode.ts";
 import type { Environment, SupabaseSettings } from "./account-mode.ts";
 
@@ -9,6 +10,9 @@ import type { Environment, SupabaseSettings } from "./account-mode.ts";
 export type AccessDecision =
   | { allowed: true; user: { id: string } | null }
   | { allowed: false; status: 401 | 503; code: RefusalCode; message: string };
+
+/** Someone signed in, with a database connection that can reach only what is theirs. */
+export type Person = { id: string; supabase: SupabaseClient };
 
 export type RefusalCode =
   | "sign-in-required"
@@ -56,7 +60,7 @@ export async function decideAccess(
     return refuse(mode.reason === "misconfigured" ? "accounts-misconfigured" : "accounts-not-configured");
   }
 
-  const token = /^Bearer +(\S+)$/i.exec(request.headers.get("authorization") ?? "")?.[1];
+  const token = bearerToken(request);
   if (!token) return refuse("sign-in-required");
 
   const verify = verifyToken ?? createSupabaseVerifier(mode);
@@ -72,6 +76,27 @@ export async function decideAccess(
   }
 }
 
+/** The token a request came with, whether or not it is any good. */
+function bearerToken(request: Request): string | undefined {
+  return /^Bearer +(\S+)$/i.exec(request.headers.get("authorization") ?? "")?.[1];
+}
+
+/**
+ * A database connection that acts as the person whose token the request carries,
+ * so row-level security applies to it. Null on a local copy with no Supabase.
+ * Call `decideAccess` first: this doesn't check the token.
+ */
+export function connectAs(request: Request, env: Environment = process.env, timeoutMs = 5000): SupabaseClient | null {
+  const mode = readAccountMode(env);
+  if (mode.kind !== "accounts") return null;
+  const token = bearerToken(request) ?? null;
+  return createClient(mode.url, mode.anonKey, { accessToken: async () => token, global: { fetch: fetchWithin(timeoutMs) } });
+}
+
+function fetchWithin(timeoutMs: number): typeof fetch {
+  return (input, init) => fetch(input, { ...init, signal: AbortSignal.timeout(timeoutMs) });
+}
+
 /**
  * Asks Supabase itself about the token, so a session that was signed out is
  * rejected even though its token has not expired yet.
@@ -83,9 +108,7 @@ export function createSupabaseVerifier(
   return async (token) => {
     const supabase = createClient(url, anonKey, {
       auth: { persistSession: false, autoRefreshToken: false, detectSessionInUrl: false },
-      global: {
-        fetch: (input, init) => fetch(input, { ...init, signal: AbortSignal.timeout(timeoutMs) }),
-      },
+      global: { fetch: fetchWithin(timeoutMs) },
     });
     const { data, error } = await supabase.auth.getUser(token);
 

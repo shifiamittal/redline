@@ -7,6 +7,8 @@ export type { Severity, SourceSentence };
 export type Flag = {
   /** The fixed check or red line it came under, or "other". */
   checkId: string;
+  /** The person's own red lines that it matched besides that one. Left out when there are none. */
+  alsoUnder?: string[];
   severity: Severity;
   /** A few words, for where there's no room for the claim. */
   gist: string;
@@ -56,7 +58,7 @@ export type Analysis = {
   droppedClaims: "none" | "minor" | "serious";
   /** No High or Medium flag was returned, dropped ones included. */
   noSeriousRisks: boolean;
-  /** The fixed checks and red lines that were run, in order. */
+  /** The fixed checks and red lines that were run, in order. A later change to the person's list doesn't change it. */
   checks: { id: string; text: string }[];
   /** The person didn't say this is a freelance agreement, which is all Redline is tuned for. */
   untuned: boolean;

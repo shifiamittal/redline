@@ -60,6 +60,12 @@ first that is not done. Agents are briefed from
 | Text that is clearly not English is refused | PRD.md says English only |
 | File limits are 25 MB, 500 PDF pages and 10 MB of unpacked Word text | A huge or hostile file could freeze the browser tab |
 | The npm download cache was cleared | It was created by this build, and the disk is nearly full |
+| A person can have 30 red lines of up to 200 characters, with no duplicates | Enough for any real list, and it keeps the request to the model a sensible size. The database enforces it |
+| Editing a starter red line makes it the person's own, at Medium. The screen says so first | In new words it may no longer mean what its severity was chosen for |
+| Starter red lines are added the first time a list is read, not at sign-up | A fault there can't stop someone creating an account |
+| If the saved red lines can't be loaded, the analysis stops before any model call | Using the starter list instead would quietly check for the wrong things |
+| A flag that matches several red lines lists them all and takes the worst severity | In testing, a person's own red line pulled a High non-compete down to Medium |
+| A result lists every check that was run, whether or not it found anything | The list may have changed since, and the reader should see what was checked |
 
 ## Notes to carry into the setup steps
 
@@ -107,3 +113,4 @@ first that is not done. Agents are briefed from
 - Ticket 07: $0.05
 - Ticket 08: $0.08
 - Ticket 09: one run, about $0.01 (estimated)
+- Ticket 05: about $0.04 (estimated, possibly slightly over)

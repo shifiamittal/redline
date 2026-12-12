@@ -87,6 +87,45 @@ describe("severity", () => {
   });
 });
 
+describe("a clause that fits a red line in the person's own words and another check", () => {
+  const redLines: RedLine[] = [
+    ...STARTER_RED_LINES,
+    { id: "mine-1", text: "Less than 30 days of notice", severity: "Medium" },
+    { id: "mine-2", text: "Weekend work", severity: "Medium" },
+  ];
+  const flagOf = async (flag: Partial<ModelFlag>) => (await result([{ quotes: [LIABILITY], ...flag }], { redLines })).flags[0]!;
+
+  test("takes the worse severity of the two, whichever way round they come", async () => {
+    for (const [checkId, severity] of [["unlimited-liability", "High"], ["non-compete", "High"], ["short-notice-ending", "Medium"], ["other", "Medium"]] as const) {
+      const flag = await flagOf({ checkId, severity: "Low", ownRedLines: ["mine-1"] });
+      assert.deepEqual([flag.checkId, flag.alsoUnder, flag.severity], [checkId, ["mine-1"], severity]);
+    }
+  });
+
+  test("is serious, so it's never reported as no serious risks, even when its sentence isn't found", async () => {
+    for (const quotes of [[SHORT_NOTICE], [INVENTED]]) {
+      const { noSeriousRisks } = await result([{ quotes, checkId: "short-notice-ending", ownRedLines: ["mine-1"] }], { redLines });
+      assert.equal(noSeriousRisks, false);
+    }
+  });
+
+  test("names each red line once, and never the one it is already under", async () => {
+    const flag = await flagOf({ checkId: "mine-1", ownRedLines: ["mine-1", "mine-2", "mine-2"] });
+    assert.deepEqual(flag.alsoUnder, ["mine-2"]);
+    assert.equal((await flagOf({ checkId: "mine-1", ownRedLines: ["mine-1"] })).alsoUnder, undefined);
+  });
+
+  test("can't name a red line that isn't theirs", async () => {
+    for (const id of ["non-compete", "unlimited-liability", "mine-3"]) {
+      const outcome = await analyse(
+        { text: contract.text, freelanceAgreement: "yes", redLines },
+        scriptedModel({ flags: [{ quotes: [LIABILITY], ownRedLines: [id] }] }),
+      );
+      assert.deepEqual(outcome, { ok: false, reason: "malformed" });
+    }
+  });
+});
+
 describe("order", () => {
   const order = async (flags: Partial<ModelFlag>[]) => (await result(flags)).flags.map((flag) => flag.sources[0]!.text);
 

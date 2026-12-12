@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useEffect, useId, useRef, useState } from "react";
 import type { FormEvent, ReactNode } from "react";
 import { requestAnalysis } from "../../lib/analysis/request-analysis.ts";
@@ -143,6 +144,7 @@ function NewCheckFor({ userId }: { userId: string }) {
           </button>
         </div>
         <ReadingNotes notes={stage.notes} />
+        {account.status === "local" && <p className={`quiet-text ${styles.fileName}`}>Checked against the starter red lines, because this copy of Redline has no accounts.</p>}
         <AnalysisResult text={stage.text} analysis={stage.analysis} />
       </div>
     );
@@ -225,6 +227,12 @@ function NewCheckFor({ userId }: { userId: string }) {
             ))}
           </div>
         </fieldset>
+
+        <p className="quiet-text">
+          {account.status === "local"
+            ? <>This copy of Redline has no accounts, so it checks your contract against its <Link href="/app/red-lines">starter red lines</Link>.</>
+            : <>Redline will check your contract against <Link href="/app/red-lines">your red lines</Link>.</>}
+        </p>
 
         {problem && !problem.aboutFile && (
           <div role="alert" className="notice">
