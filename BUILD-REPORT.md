@@ -53,6 +53,13 @@ first that is not done. Agents are briefed from
 | If one part of an answer fails its check, the whole answer is withheld and reported as unbacked | What was left could read as the complete answer |
 | An answer claiming the contract says nothing about something is withheld | No sentence can prove that something is missing. It is caught by word patterns, so unusual phrasing could slip through |
 | Questions are limited to 500 characters, and each is answered without knowledge of earlier ones | Smallest version that meets the ticket. Follow-up questions have to be asked in full |
+| PDFs from a scanner with hidden recognised text are refused | The text may be misread, and CLAUDE.md rules that out |
+| Automatic clause numbers in Word files show as a bullet | Word doesn't store the numbers as text. A wrong number would be worse than none. A list piece also needs a mark so it can't pass as a full sentence |
+| If the Word reader loses any text, the file is refused with advice to save it as a PDF | A clause that goes missing quietly would make the result look complete |
+| The reader is told about tracked changes, footnotes, hidden text, pictures and comments in a file | What Redline read may differ from what they see |
+| Text that is clearly not English is refused | PRD.md says English only |
+| File limits are 25 MB, 500 PDF pages and 10 MB of unpacked Word text | A huge or hostile file could freeze the browser tab |
+| The npm download cache was cleared | It was created by this build, and the disk is nearly full |
 
 ## Notes to carry into the setup steps
 
@@ -88,6 +95,9 @@ first that is not done. Agents are briefed from
 - **Answers can stretch their sentence.** "Can I work for other design clients?"
   can open with "You may work for other clients, but", though the sentence only
   bans rivals. The sentence is always shown.
+- **Files it can misjudge.** A scan whose recognised text is visible gets a warning,
+  not a refusal. A PDF page whose words are drawn as shapes counts as blank.
+  Word files need Safari 16.4 or later; older browsers wrongly say "damaged".
 
 ## Model spend (limit $2)
 
@@ -96,3 +106,4 @@ first that is not done. Agents are briefed from
 - Ticket 06: $0.10
 - Ticket 07: $0.05
 - Ticket 08: $0.08
+- Ticket 09: one run, about $0.01 (estimated)

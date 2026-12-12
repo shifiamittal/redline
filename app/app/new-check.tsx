@@ -5,20 +5,23 @@ import type { FormEvent, ReactNode } from "react";
 import { requestAnalysis } from "../../lib/analysis/request-analysis.ts";
 import { MAX_DOCUMENT_LENGTH, TOO_LONG } from "../../lib/analysis/types.ts";
 import type { Analysis, FreelanceAnswer } from "../../lib/analysis/types.ts";
-import { readPdf } from "../../lib/document-reader.ts";
-import type { ReadRejection } from "../../lib/document-reader.ts";
+import { FILE_HELP, NOT_ENGLISH, explainNote, explainRejection } from "../../lib/document-messages.ts";
+import { readDocument } from "../../lib/document-reader.ts";
+import type { ReadNote } from "../../lib/document-reader.ts";
+import { isClearlyNotEnglish } from "../../lib/language.ts";
 import { AnalysisResult } from "../components/analysis-result.tsx";
 import { getAccessToken, useAccount } from "../components/account-provider.tsx";
 import styles from "./new-check.module.css";
 
-type ChosenFile = { name: string; text: string };
+type ChosenFile = { name: string; text: string; notes: ReadNote[] };
 type Draft = { pasted: string; file: ChosenFile | null; freelanceAgreement: FreelanceAnswer | null };
-type Problem = { message: string; signedOut?: boolean };
+/** `aboutFile` is shown beside the file button, since on a phone the end of the form is out of sight. */
+type Problem = { message: string; signedOut?: boolean; aboutFile?: boolean };
 
 type Stage =
   | { name: "choosing" }
   | { name: "checking" }
-  | { name: "done"; text: string; title: string; analysis: Analysis };
+  | { name: "done"; text: string; title: string; notes: ReadNote[]; analysis: Analysis };
 
 const EMPTY: Draft = { pasted: "", file: null, freelanceAgreement: null };
 
@@ -61,25 +64,28 @@ function NewCheckFor({ userId }: { userId: string }) {
     const thisRead = ++latestRead.current;
     setProblem(null);
     setReadingFile(true);
-    const result = await readPdf(file).catch(() => null);
+    // The earlier file goes, or a rejected one would leave it here to be checked by mistake.
+    setDraft((current) => ({ ...current, file: null }));
+    const result = await readDocument(file, file.name).catch(() => null);
     if (thisRead !== latestRead.current) return;
     setReadingFile(false);
     if (result?.ok && result.text.length > MAX_DOCUMENT_LENGTH) {
-      setProblem({ message: TOO_LONG });
+      setProblem({ message: TOO_LONG, aboutFile: true });
     } else if (result?.ok) {
-      setDraft((current) => ({ ...current, file: { name: file.name, text: result.text } }));
+      setDraft((current) => ({ ...current, file: { name: file.name, text: result.text, notes: result.notes } }));
     } else {
-      setProblem({ message: result ? explainRejection(result) : "Redline couldn't load what it needs to open a PDF. Check your internet connection, then try again." });
+      setProblem({ aboutFile: true, message: result ? explainRejection(result) : "Redline couldn't load what it needs to open that file. Check your internet connection and try again. If it still fails, update your browser or paste the text." });
     }
   }
 
   async function check(event: FormEvent) {
     event.preventDefault();
-    if (readingFile) return setProblem({ message: "Redline is still opening your PDF. Wait a moment, then try again." });
+    if (readingFile) return setProblem({ message: "Redline is still opening your file. Wait a moment, then try again." });
     const text = draft.file?.text ?? draft.pasted;
     const { freelanceAgreement } = draft;
-    if (!text.trim()) return setProblem({ message: "Choose a PDF or paste the text of your contract first." });
+    if (!text.trim()) return setProblem({ message: "Choose a file or paste the text of your contract first." });
     if (text.length > MAX_DOCUMENT_LENGTH) return setProblem({ message: TOO_LONG });
+    if (!draft.file && isClearlyNotEnglish(text)) return setProblem({ message: NOT_ENGLISH });
     if (!freelanceAgreement) return setProblem({ message: "Say whether this is a freelance agreement. Choose “I’m not sure” if you can’t tell." });
     if (!understood) return setProblem({ message: "Tick the box to say your contract's text can be sent to an AI provider. Nothing has been sent." });
 
@@ -92,7 +98,7 @@ function NewCheckFor({ userId }: { userId: string }) {
       controller.signal.throwIfAborted();
       const reply = await requestAnalysis({ text, freelanceAgreement }, { token, signal: controller.signal });
       if (reply.ok) {
-        setStage({ name: "done", text, title: draft.file?.name ?? "Pasted text", analysis: reply.analysis });
+        setStage({ name: "done", text, title: draft.file?.name ?? "Pasted text", notes: draft.file?.notes ?? [], analysis: reply.analysis });
       } else {
         setProblem({ message: reply.message, signedOut: reply.signedOut });
         setStage({ name: "choosing" });
@@ -136,6 +142,7 @@ function NewCheckFor({ userId }: { userId: string }) {
             Check another contract
           </button>
         </div>
+        <ReadingNotes notes={stage.notes} />
         <AnalysisResult text={stage.text} analysis={stage.analysis} />
       </div>
     );
@@ -147,7 +154,7 @@ function NewCheckFor({ userId }: { userId: string }) {
       <form className={`sheet ${styles.form}`} onSubmit={check} noValidate>
         <section className={styles.warning} aria-labelledby={`${id}-warning`}>
           <h2 id={`${id}-warning`}>Before you send a contract</h2>
-          <p>When you press &ldquo;Check this contract&rdquo;, Redline sends its text to an AI provider, which summarises it and looks for clauses that could cost you. A PDF itself stays on your device.</p>
+          <p>When you press &ldquo;Check this contract&rdquo;, Redline sends its text to an AI provider, which summarises it and looks for clauses that could cost you. If you choose a file, the file itself stays on your device.</p>
           <p>Some contracts say you must keep their terms private. If yours does, sending the text may break that promise, so check first.</p>
           <label className={styles.tick}>
             <input type="checkbox" checked={understood} onChange={(event) => setUnderstood(event.target.checked)} />
@@ -162,8 +169,8 @@ function NewCheckFor({ userId }: { userId: string }) {
               id={`${id}-file`}
               className={styles.fileInput}
               type="file"
-              accept="application/pdf,.pdf"
-              aria-describedby={`${id}-file-state`}
+              // No "accept": it would grey out a contract whose name has the wrong ending, with no reason given.
+              aria-describedby={`${id}-file-help ${id}-file-state`}
               onChange={(event) => {
                 const file = event.target.files?.[0];
                 // Cleared so that choosing the same file again still counts.
@@ -172,10 +179,10 @@ function NewCheckFor({ userId }: { userId: string }) {
               }}
             />
             <label htmlFor={`${id}-file`} className="button button-secondary">
-              {draft.file ? "Choose a different PDF" : "Choose a PDF"}
+              {draft.file ? "Choose a different file" : "Choose a file"}
             </label>
             <p id={`${id}-file-state`} role="status" className={styles.fileName}>
-              {readingFile ? "Opening your PDF…" : draft.file?.name}
+              {readingFile ? "Opening your file…" : draft.file?.name}
             </p>
             {draft.file && !readingFile && (
               <button type="button" className="link-button" onClick={() => setDraft({ ...draft, file: null })}>
@@ -183,6 +190,9 @@ function NewCheckFor({ userId }: { userId: string }) {
               </button>
             )}
           </div>
+          {problem?.aboutFile && <div role="alert" className="notice"><p>{problem.message}</p></div>}
+          <p id={`${id}-file-help`} className="quiet-text">{FILE_HELP}</p>
+          <div role="status" className={styles.notes}>{draft.file && !readingFile && <ReadingNotes notes={draft.file.notes} />}</div>
           {!draft.file && (
             <div className="field">
               <label htmlFor={`${id}-text`}>Or paste the text</label>
@@ -216,7 +226,7 @@ function NewCheckFor({ userId }: { userId: string }) {
           </div>
         </fieldset>
 
-        {problem && (
+        {problem && !problem.aboutFile && (
           <div role="alert" className="notice">
             <p>{problem.message}</p>
             {problem.signedOut && account.status === "signed-in" && (
@@ -232,6 +242,17 @@ function NewCheckFor({ userId }: { userId: string }) {
         )}
         <button type="submit" className="button">Check this contract</button>
       </form>
+    </div>
+  );
+}
+
+/** Where the text Redline read isn't what the person sees in their own file. */
+function ReadingNotes({ notes }: { notes: ReadNote[] }) {
+  if (!notes.length) return null;
+  return (
+    <div className="notice">
+      <p><strong>Before you rely on this, compare it with your own copy.</strong></p>
+      {notes.map((note) => <p key={note}>{explainNote(note)}</p>)}
     </div>
   );
 }
@@ -289,16 +310,4 @@ function resultTitle({ flags, noSeriousRisks }: Analysis): string {
   if (flags.length === 0) return noSeriousRisks ? "Nothing flagged" : "No flags to show";
   const kind = noSeriousRisks ? "minor flag" : "flag";
   return `${flags.length} ${kind}${flags.length === 1 ? "" : "s"} to read`;
-}
-
-function explainRejection(rejection: ReadRejection): string {
-  if (rejection.reason === "unreadable") {
-    return "Redline couldn't open that file. It may be damaged, locked with a password, or not a PDF. Try another copy, or paste the text.";
-  }
-  const { pages } = rejection;
-  const list = new Intl.ListFormat("en-GB").format(pages.map(String));
-  const which = pages.length === 1
-    ? `Page ${list} of that PDF is a picture with no text in it, probably a scan.`
-    : `Pages ${list} of that PDF are pictures with no text in them, probably scans.`;
-  return `${which} Redline doesn't read pictures, because one misread word would make its quotes wrong. Ask your client for a PDF saved straight from their word processor, or paste the text.`;
 }
