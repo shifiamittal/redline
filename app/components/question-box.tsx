@@ -6,6 +6,7 @@ import { requestAnswer } from "../../lib/analysis/request-answer.ts";
 import { MAX_QUESTION_LENGTH, QUESTION_TOO_LONG } from "../../lib/analysis/types.ts";
 import type { Answer } from "../../lib/analysis/types.ts";
 import { getAccessToken, useAccount } from "./account-provider.tsx";
+import { SignInAgain } from "./sign-in-again.tsx";
 import styles from "./question-box.module.css";
 
 type Asked = { id: number; question: string; answer: Answer };
@@ -104,10 +105,8 @@ export function QuestionBox({ text }: { text: string }) {
             <p>{problem.message}</p>
             {problem.signedOut && account.status === "signed-in" && (
               <>
-                <p>Signing in again closes this result, with your questions and answers. Copy anything you want to keep first.</p>
-                <button type="button" className="button button-secondary" onClick={() => void account.supabase.auth.signOut({ scope: "local" })}>
-                  Sign in again
-                </button>
+                <p>Signing in again clears the questions and answers on this page. Copy any you want to keep first.</p>
+                <SignInAgain supabase={account.supabase} />
               </>
             )}
           </div>

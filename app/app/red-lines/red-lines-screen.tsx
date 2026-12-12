@@ -11,6 +11,7 @@ import {
 } from "../../../lib/red-line-list.ts";
 import type { SavedRedLine } from "../../../lib/red-line-list.ts";
 import { useAccount } from "../../components/account-provider.tsx";
+import { SignInAgain } from "../../components/sign-in-again.tsx";
 import styles from "./red-lines.module.css";
 
 /** Why each fixed check can't be removed. */
@@ -382,13 +383,5 @@ function Problem({ trouble, supabase }: { trouble: Trouble; supabase: SupabaseCl
       <p>{trouble.message}</p>
       {trouble.signedOut && <SignInAgain supabase={supabase} />}
     </div>
-  );
-}
-
-function SignInAgain({ supabase }: { supabase: SupabaseClient }) {
-  return (
-    <button type="button" className="button button-secondary" onClick={() => void supabase.auth.signOut({ scope: "local" })}>
-      Sign in again
-    </button>
   );
 }

@@ -66,6 +66,11 @@ first that is not done. Agents are briefed from
 | If the saved red lines can't be loaded, the analysis stops before any model call | Using the starter list instead would quietly check for the wrong things |
 | A flag that matches several red lines lists them all and takes the worst severity | In testing, a person's own red line pulled a High non-compete down to Medium |
 | A result lists every check that was run, whether or not it found anything | The list may have changed since, and the reader should see what was checked |
+| A saved result can't be changed, only deleted | It is a record of what was found in that text. The database refuses any change |
+| A saved document is checked again each time it is opened. If any claim no longer matches the text, none of the result is shown | Part of a result could pass for a complete one |
+| A library holds up to 200 documents | It stops a runaway script filling the database, and is far more than a freelancer needs |
+| Questions and their answers are not saved with a document | The ticket lists what is saved and they are not on it. The screen says so |
+| If a session expires, the unsaved result comes back when the same person signs in again in that tab | It is held in memory only. Nothing is written to browser storage |
 
 ## Notes to carry into the setup steps
 
@@ -84,6 +89,10 @@ first that is not done. Agents are briefed from
   `vercel.json` sets `supportsCancellation` for the route. Untested.
 - Free up disk space on the Mac: it reached zero during the build, with under
   2 GB free after I removed the build's own temporary files.
+- Run the two files in `supabase/migrations/` in date order: red lines first.
+- Supabase backups can hold a deleted document until the backup expires. Check
+  your plan's backup period.
+- Signing out in one tab closes an unsaved result in another without a warning.
 
 ## Known weaknesses in the analysis
 
@@ -114,3 +123,4 @@ first that is not done. Agents are briefed from
 - Ticket 08: $0.08
 - Ticket 09: one run, about $0.01 (estimated)
 - Ticket 05: about $0.04 (estimated, possibly slightly over)
+- Ticket 10: under $0.01 (estimated)

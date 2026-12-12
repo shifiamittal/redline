@@ -2,16 +2,20 @@
 
 import Link from "next/link";
 import { useEffect, useId, useRef, useState } from "react";
-import type { FormEvent, ReactNode } from "react";
+import type { FormEvent } from "react";
 import { requestAnalysis } from "../../lib/analysis/request-analysis.ts";
 import { MAX_DOCUMENT_LENGTH, TOO_LONG } from "../../lib/analysis/types.ts";
 import type { Analysis, FreelanceAnswer } from "../../lib/analysis/types.ts";
-import { FILE_HELP, NOT_ENGLISH, explainNote, explainRejection } from "../../lib/document-messages.ts";
+import { FILE_HELP, NOT_ENGLISH, explainRejection } from "../../lib/document-messages.ts";
 import { readDocument } from "../../lib/document-reader.ts";
 import type { ReadNote } from "../../lib/document-reader.ts";
 import { isClearlyNotEnglish } from "../../lib/language.ts";
 import { AnalysisResult } from "../components/analysis-result.tsx";
 import { getAccessToken, useAccount } from "../components/account-provider.tsx";
+import { ReadingNotes, ResultHead, ScreenTitle } from "../components/result-parts.tsx";
+import { SignInAgain } from "../components/sign-in-again.tsx";
+import { useLeaveGuard } from "./leave-guard.tsx";
+import { SaveToLibrary } from "./save-to-library.tsx";
 import styles from "./new-check.module.css";
 
 type ChosenFile = { name: string; text: string; notes: ReadNote[] };
@@ -19,10 +23,19 @@ type Draft = { pasted: string; file: ChosenFile | null; freelanceAgreement: Free
 /** `aboutFile` is shown beside the file button, since on a phone the end of the form is out of sight. */
 type Problem = { message: string; signedOut?: boolean; aboutFile?: boolean };
 
+type Result = {
+  text: string;
+  /** Null when the text was pasted. */
+  fileName: string | null;
+  notes: ReadNote[];
+  freelanceAgreement: FreelanceAnswer;
+  analysis: Analysis;
+};
 type Stage =
   | { name: "choosing" }
   | { name: "checking" }
-  | { name: "done"; text: string; title: string; notes: ReadNote[]; analysis: Analysis };
+  /** `savedAs` is its name in the library, or null until it's there. */
+  | { name: "done"; result: Result; savedAs: string | null };
 
 const EMPTY: Draft = { pasted: "", file: null, freelanceAgreement: null };
 
@@ -33,10 +46,11 @@ const ANSWERS: readonly { answer: FreelanceAnswer; label: string }[] = [
 ];
 
 /**
- * The document being worked on, kept in this tab's memory so that having to sign
- * in again doesn't lose it. Only the person who chose it gets it back.
+ * The document being worked on and its unsaved result, kept in this tab's memory
+ * so that having to sign in again doesn't lose them. Only the same person gets
+ * them back, and a result they agreed to lose is dropped from here too.
  */
-let kept: { userId: string; draft: Draft } | null = null;
+let kept: { userId: string; draft: Draft; result: Result | null } | null = null;
 
 export function NewCheck() {
   const account = useAccount();
@@ -51,15 +65,32 @@ function NewCheckFor({ userId }: { userId: string }) {
   const [understood, setUnderstood] = useState(false);
   const [readingFile, setReadingFile] = useState(false);
   const [problem, setProblem] = useState<Problem | null>(null);
-  const [stage, setStage] = useState<Stage>({ name: "choosing" });
+  const [stage, setStage] = useState<Stage>(() =>
+    kept?.userId === userId && kept.result ? { name: "done", result: kept.result, savedAs: null } : { name: "choosing" });
   const latestRead = useRef(0);
   const inFlight = useRef<AbortController>(null);
   const id = useId();
 
   useEffect(() => {
-    kept = { userId, draft };
-  }, [userId, draft]);
+    kept = { userId, draft, result: stage.name === "done" && stage.savedAs === null ? stage.result : null };
+  }, [userId, draft, stage]);
   useEffect(() => () => inFlight.current?.abort(), []);
+
+  function startOver() {
+    setDraft(EMPTY);
+    setUnderstood(false);
+    setProblem(null);
+    setStage({ name: "choosing" });
+  }
+  const askBeforeLeaving = useLeaveGuard(stage.name !== "done" ? null : {
+    unsaved: stage.savedAs === null,
+    canSave: account.status === "signed-in",
+    onDiscard: () => {
+      if (kept) kept.result = null;
+      setStage({ name: "choosing" });
+    },
+    onStartOver: startOver,
+  });
 
   async function chooseFile(file: File) {
     const thisRead = ++latestRead.current;
@@ -99,7 +130,11 @@ function NewCheckFor({ userId }: { userId: string }) {
       controller.signal.throwIfAborted();
       const reply = await requestAnalysis({ text, freelanceAgreement }, { token, signal: controller.signal });
       if (reply.ok) {
-        setStage({ name: "done", text, title: draft.file?.name ?? "Pasted text", notes: draft.file?.notes ?? [], analysis: reply.analysis });
+        setStage({
+          name: "done",
+          savedAs: null,
+          result: { text, fileName: draft.file?.name ?? null, notes: draft.file?.notes ?? [], freelanceAgreement, analysis: reply.analysis },
+        });
       } else {
         setProblem({ message: reply.message, signedOut: reply.signedOut });
         setStage({ name: "choosing" });
@@ -124,28 +159,29 @@ function NewCheckFor({ userId }: { userId: string }) {
   }
 
   if (stage.name === "done") {
+    const { result, savedAs } = stage;
     return (
       <div className={styles.result}>
-        <div className={styles.resultHead}>
-          <div>
-            <ScreenTitle focused>{resultTitle(stage.analysis)}</ScreenTitle>
-            <p className={`quiet-text ${styles.fileName}`}>{stage.title}</p>
-          </div>
-          <button
-            type="button"
-            className="button button-secondary"
-            onClick={() => {
-              setDraft(EMPTY);
-              setUnderstood(false);
-              setStage({ name: "choosing" });
-            }}
-          >
+        <ResultHead analysis={result.analysis} name={result.fileName ?? "Pasted text"}>
+          <button type="button" className="button button-secondary" onClick={() => askBeforeLeaving(startOver)}>
             Check another contract
           </button>
-        </div>
-        <ReadingNotes notes={stage.notes} />
-        {account.status === "local" && <p className={`quiet-text ${styles.fileName}`}>Checked against the starter red lines, because this copy of Redline has no accounts.</p>}
-        <AnalysisResult text={stage.text} analysis={stage.analysis} />
+        </ResultHead>
+        {account.status === "signed-in" ? (
+          <SaveToLibrary
+            supabase={account.supabase}
+            userId={account.userId}
+            document={result}
+            savedAs={savedAs}
+            onSaved={(name) => setStage({ name: "done", result, savedAs: name })}
+          />
+        ) : (
+          <p className={`notice ${styles.unsaved}`}>This copy of Redline has no accounts, so it can&rsquo;t save results. You lose this one when you leave it, or close or reload this tab. Copy anything you want to keep.</p>
+        )}
+        <ReadingNotes notes={result.notes} />
+        {account.status === "local" && <p className="quiet-text">Checked against the starter red lines, because this copy of Redline has no accounts.</p>}
+        {/* The form always comes between two results, so each has a question box of its own. The key makes sure of it. */}
+        <AnalysisResult key={result.text} text={result.text} analysis={result.analysis} />
       </div>
     );
   }
@@ -240,27 +276,13 @@ function NewCheckFor({ userId }: { userId: string }) {
             {problem.signedOut && account.status === "signed-in" && (
               <>
                 <p>Your contract will still be here when you come back, as long as you don&rsquo;t close or reload this tab.</p>
-                {/* The frame goes to sign-in once this browser's dead session is cleared. */}
-                <button type="button" className="button button-secondary" onClick={() => void account.supabase.auth.signOut({ scope: "local" })}>
-                  Sign in again
-                </button>
+                <SignInAgain supabase={account.supabase} />
               </>
             )}
           </div>
         )}
         <button type="submit" className="button">Check this contract</button>
       </form>
-    </div>
-  );
-}
-
-/** Where the text Redline read isn't what the person sees in their own file. */
-function ReadingNotes({ notes }: { notes: ReadNote[] }) {
-  if (!notes.length) return null;
-  return (
-    <div className="notice">
-      <p><strong>Before you rely on this, compare it with your own copy.</strong></p>
-      {notes.map((note) => <p key={note}>{explainNote(note)}</p>)}
     </div>
   );
 }
@@ -303,19 +325,4 @@ function formatWait(seconds: number): string {
   const rest = seconds % 60;
   const unit = (count: number, name: string) => `${count} ${name}${count === 1 ? "" : "s"}`;
   return `${minutes > 0 ? `${unit(minutes, "minute")} ` : ""}${unit(rest, "second")} so far`;
-}
-
-/** Focused when it replaces a form, so a screen reader announces the change. */
-function ScreenTitle({ focused = false, children }: { focused?: boolean; children: ReactNode }) {
-  const heading = useRef<HTMLHeadingElement>(null);
-  useEffect(() => {
-    if (focused) heading.current?.focus();
-  }, [focused]);
-  return <h1 ref={heading} tabIndex={-1} className={`screen-title ${styles.title}`}>{children}</h1>;
-}
-
-function resultTitle({ flags, noSeriousRisks }: Analysis): string {
-  if (flags.length === 0) return noSeriousRisks ? "Nothing flagged" : "No flags to show";
-  const kind = noSeriousRisks ? "minor flag" : "flag";
-  return `${flags.length} ${kind}${flags.length === 1 ? "" : "s"} to read`;
 }

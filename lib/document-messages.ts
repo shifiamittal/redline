@@ -63,6 +63,10 @@ export function explainNote(note: ReadNote): string {
   return NOTES[note];
 }
 
+export function isReadNote(value: unknown): value is ReadNote {
+  return typeof value === "string" && Object.hasOwn(NOTES, value);
+}
+
 export const FILE_HELP = `PDF or Word (.docx), in English. It can be up to ${MOST_FILE_BYTES / 1_000_000} MB, with up to ${MAX_DOCUMENT_LENGTH.toLocaleString("en-GB")} characters of text, which is about 20 pages.`;
 
 function listPages(pages: number[]): string {

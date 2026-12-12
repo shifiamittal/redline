@@ -88,7 +88,7 @@ function statement(method: string, url: URL, body: Record<string, unknown>): { s
   const names = Object.keys(body).map(named);
   switch (method) {
     case "GET": {
-      const order = url.searchParams.get("order")?.split(",").map((term) => named(term.replace(/\.asc$/, ""))).join(", ");
+      const order = url.searchParams.get("order")?.split(",").map((term) => named(term.replace(/\.(?:asc|desc)$/, "")) + (term.endsWith(".desc") ? " desc" : "")).join(", ");
       return { sql: `select ${columns} from ${table}${where()}${order ? ` order by ${order}` : ""}`, values };
     }
     case "POST":

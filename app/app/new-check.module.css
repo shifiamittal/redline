@@ -1,5 +1,4 @@
 .screen { display: grid; gap: 1.5rem; max-width: 44rem; }
-.title:focus { outline: none; }
 .stack { display: grid; gap: 1.25rem; justify-items: start; }
 .form { display: grid; gap: 2rem; justify-items: start; }
 .form h2 { font: 600 1.4rem/1.25 var(--serif); }
@@ -31,5 +30,4 @@
 }
 
 .result { display: grid; gap: 1.75rem; }
-.resultHead { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 1rem 2rem; }
-.resultHead .fileName { margin-top: .4rem; }
+.unsaved { max-width: 44rem; }
