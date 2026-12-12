@@ -13,7 +13,9 @@ not decided, choose the smallest option that fits the docs and report it.
 - Other people's processes are not yours. Stop only servers you started, by PID.
 - Never print, log or copy the value of `OPENROUTER_API_KEY`. `.env.local` holds
   it and `OPENROUTER_MODEL`. Do not call the real model unless your task says so.
-- Temporary files go outside the repo.
+- Temporary files go outside the repo. The disk is nearly full: check `df -h`
+  first, and delete your own browser profiles and large files before you finish.
+  Never delete anything you did not create.
 
 ## Owner's decisions (these win over older docs)
 - **Model:** whatever `OPENROUTER_MODEL` says, through OpenRouter's

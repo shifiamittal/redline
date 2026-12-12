@@ -11,6 +11,7 @@
 import { existsSync, readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { analyse } from "../lib/analysis/analyse.ts";
+import { faultIn } from "../lib/analysis/counter-offer.ts";
 import { unsupportedFigures } from "../lib/analysis/figure-check.ts";
 import { connectModel } from "../lib/analysis/model.ts";
 import type { Model, ModelReply } from "../lib/analysis/model.ts";
@@ -62,11 +63,15 @@ async function check(path: string): Promise<void> {
     console.log(`Served by ${usage?.provider ?? "unknown"}, finished with "${finishReason}"`);
     console.log(`${usage?.inputTokens ?? "?"} tokens in, ${usage?.outputTokens ?? "?"} out (${usage?.reasoningTokens ?? "?"} of them reasoning), cost ${cost}`);
   }
+  const sent = replies.map(read);
+  for (const { wording } of sent.flatMap(({ offers = [] }) => offers)) {
+    const fault = faultIn(wording, text);
+    if (fault) console.log(`\nREFUSED COUNTER-OFFER: ${wording}\n   ${fault}`);
+  }
   if (!outcome.ok) stop(`No result: ${outcome.reason}. ${modelError}`);
 
   const { summary, flags, droppedClaims, noSeriousRisks } = outcome.analysis;
   const findSentence = createSourceCheck(text);
-  const sent = replies.map((reply): { points?: Sent[]; flags?: Sent[] } => JSON.parse(reply.text));
   const sentPoints = sent.flatMap(({ points = [] }) => points).map((point) => ({ ...point, quotes: [...point.quotes, ...point.definitions ?? []] }));
   const sentFlags = sent.flatMap(({ flags = [] }) => flags);
 
@@ -86,12 +91,12 @@ async function check(path: string): Promise<void> {
   console.log(`\nSummary points: ${sentPoints.length} from the model, ${summary.points.length} passed both checks, ${sentPoints.length - summary.points.length} dropped.`);
 
   console.log("\nFLAGS");
-
   for (const [i, flag] of flags.entries()) {
     console.log(`\n${i + 1}. ${flag.severity.toUpperCase()}, ${flag.checkId} [${flag.gist}]\n   ${flag.claim}`);
     if (flag.notCovered) console.log(`   Not covered: ${flag.notCovered}`);
     if (flag.dependsOn) console.log(`   Depends on: ${flag.dependsOn}`);
     printSources(flag.sources);
+    console.log(`   COUNTER-OFFER: ${flag.counterOffer}`);
   }
   printDropped(sentFlags, findSentence);
 
@@ -118,6 +123,15 @@ async function check(path: string): Promise<void> {
     console.log(`   ${verdict}: ${id}, expected ${severity}, got ${under}. ${quoted} of ${sentences.length} sentences quoted`);
   }
   console.log(`Planted clauses: ${found} of ${planted.length} found, ${right} with the expected severity.`);
+}
+
+/** A reply that isn't JSON has nothing to print. */
+function read(reply: ModelReply): { points?: Sent[]; flags?: Sent[]; offers?: { wording: string }[] } {
+  try {
+    return JSON.parse(reply.text) ?? {};
+  } catch {
+    return {};
+  }
 }
 
 function printSources(sources: SourceSentence[]): void {

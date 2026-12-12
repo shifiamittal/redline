@@ -11,6 +11,12 @@ import type { DocumentInput, FreelanceAnswer } from "./types.ts";
 /** Room for the longest document with every character escaped or three bytes long. */
 const MAX_BODY_BYTES = MAX_DOCUMENT_LENGTH * 6 + 1_000;
 
+/**
+ * For the whole analysis, which asks the model several times, some after others.
+ * Shorter than the route's `maxDuration`, and the waiting screen says 4 minutes.
+ */
+const ANALYSIS_TIMEOUT_MS = 240_000;
+
 const FAILURES: Record<AnalysisFailure, string> = {
   failed: "The AI provider didn't answer, so your contract hasn't been checked. Wait a minute, then try again.",
   "cut-off": "The AI provider stopped partway through, so Redline threw the result away. Try again.",
@@ -24,7 +30,7 @@ const FAILURES: Record<AnalysisFailure, string> = {
  */
 export async function handleAnalysisRequest(
   request: Request,
-  { env = process.env, model = connectModel }: { env?: Environment; model?: () => Model | null } = {},
+  { env = process.env, model = connectModel, timeoutMs = ANALYSIS_TIMEOUT_MS }: { env?: Environment; model?: () => Model | null; timeoutMs?: number } = {},
 ): Promise<Response> {
   try {
     const access = await decideAccess(request, { env });
@@ -40,7 +46,8 @@ export async function handleAnalysisRequest(
       return problem(503, "not-connected", "Redline isn't connected to an AI provider yet, so it can't check contracts. Your contract wasn't sent to one.");
     }
 
-    const outcome = await analyse({ ...input, redLines: STARTER_RED_LINES }, connected, { signal: request.signal });
+    const signal = AbortSignal.any([request.signal, AbortSignal.timeout(timeoutMs)]);
+    const outcome = await analyse({ ...input, redLines: STARTER_RED_LINES }, connected, { signal });
     return outcome.ok ? reply(200, outcome.analysis) : problem(502, outcome.reason, FAILURES[outcome.reason]);
   } catch {
     return problem(500, "unexpected", "Something went wrong, so your contract hasn't been checked. Try again.");

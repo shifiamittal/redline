@@ -226,7 +226,7 @@ describe("a flag's wording", () => {
   const wordsOf = async (flag: Partial<ModelFlag>) => (await result([flag])).flags[0]!;
 
   test("comes out in its parts, without the model's notes to itself", async () => {
-    const { sources: _, ...words } = await wordsOf({
+    const { sources: _, counterOffer: __, ...words } = await wordsOf({
       quotes: [LIABILITY], claim: " You pay. ", notCovered: "a limit", dependsOn: "the job is risky.", gist: "No cap",
     });
     assert.deepEqual(words, {

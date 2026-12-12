@@ -8,7 +8,7 @@ import { readFixture } from "./support/fixtures.ts";
 import type { ModelFlag } from "./support/model-flag.ts";
 import { renderResult, wordsIn } from "./support/render.ts";
 import { scriptedModel } from "./support/scripted-model.ts";
-import type { ModelPoint } from "./support/scripted-model.ts";
+import type { ModelOffer, ModelPoint } from "./support/scripted-model.ts";
 
 const contract = readFixture("adhesion-contract");
 const sentences = (id: string) => contract.planted.find((risk) => risk.id === id)!.sentences;
@@ -20,10 +20,10 @@ const VERDICT = "We found no serious risks in what we checked.";
 const ALL_CHECKS: readonly RedLine[] = [...FIXED_CHECKS, ...STARTER_RED_LINES];
 
 /** What a person is shown for this reply, from the real analysis and the real screen. */
-async function screen(flags: Partial<ModelFlag>[], { freelanceAgreement = "yes", text = contract.text, points = [] }: { freelanceAgreement?: FreelanceAnswer; text?: string; points?: Partial<ModelPoint>[] } = {}) {
+async function screen(flags: Partial<ModelFlag>[], { freelanceAgreement = "yes", text = contract.text, points = [], offers }: { freelanceAgreement?: FreelanceAnswer; text?: string; points?: Partial<ModelPoint>[]; offers?: ModelOffer[] } = {}) {
   const outcome = await analyse(
     { text, freelanceAgreement, redLines: STARTER_RED_LINES },
-    scriptedModel({ flags, points }),
+    scriptedModel({ flags, points, ...(offers && { offers: [offers] }) }),
   );
   assert.ok(outcome.ok);
   const html = renderResult({ text, analysis: outcome.analysis });
@@ -158,6 +158,31 @@ describe("the sheet", () => {
     for (const severity of ["High", "Medium", "Low"]) {
       assert.match(html, new RegExp(`class="tab" data-severity="${severity}"[^>]*><span class="severity">${severity}</span>`));
     }
+  });
+});
+
+describe("a counter-offer", () => {
+  const WORDING = "The Freelancer will pay no more than [amount] in total.";
+  const LABEL = "Suggested wording";
+  const NOT_YOURS = "It isn't in your contract.";
+  const offers = [{ flag: 1, wording: WORDING }];
+
+  test("comes after the claim, under words that say Redline wrote it and it isn't in the contract", async () => {
+    const { words } = await screen([HIGH], { offers });
+    const order = ["A claim.", LABEL, "Redline wrote this", NOT_YOURS, WORDING, "Copy this wording"].map((part) => words.lastIndexOf(part));
+    assert.ok(order.every((at, i) => at >= 0 && (i === 0 || at > order[i - 1]!)), String(order));
+  });
+
+  test("is never set as a quote or marked on the sheet", async () => {
+    const { html } = await screen([{ ...HIGH, quotes: [LIABILITY, SHORT_NOTICE] }], { offers });
+    const quoted = [...html.matchAll(/<(mark|blockquote)\b.*?<\/\1>/gs)].map(([found]) => found).join();
+    assert.ok(html.includes(WORDING) && quoted.includes(LIABILITY) && !quoted.includes(WORDING));
+  });
+
+  test("says to fill in its blanks, only if it has any", async () => {
+    const BLANKS = "Fill in anything in [square brackets]";
+    assert.ok((await screen([HIGH], { offers })).words.includes(BLANKS));
+    assert.ok(!(await screen([HIGH], { offers: [{ flag: 1, wording: "The Freelancer will pay no more than the Fees." }] })).words.includes(BLANKS));
   });
 });
 

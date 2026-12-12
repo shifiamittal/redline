@@ -13,12 +13,12 @@ const sentence = planted[0]!.sentences[0]!;
 const answering = (quote: string) => scriptedModel({ flags: [{ checkId: "unlimited-liability", quotes: [quote] }] });
 const mustNotBeAsked: Model = async () => assert.fail("the model should not have been asked");
 
-async function post(body: unknown, model: Model | null, env = {}) {
+async function post(body: unknown, model: Model | null, env = {}, options: { timeoutMs?: number } = {}) {
   const request = new Request("http://localhost/api/analysis", {
     method: "POST",
     body: typeof body === "string" ? body : JSON.stringify(body),
   });
-  const response = await handleAnalysisRequest(request, { env, model: () => model });
+  const response = await handleAnalysisRequest(request, { env, model: () => model, ...options });
   assert.equal(response.headers.get("cache-control"), "no-store");
   return { status: response.status, body: await response.text() };
 }
@@ -80,6 +80,21 @@ describe("asking for an analysis", () => {
   });
 });
 
+test("gives up on time however many times the model is asked", async () => {
+  // Each reply comes well inside the limit, and together they don't.
+  const slow: Model = async (request) => {
+    await new Promise((resolve, reject) => {
+      const timer = setTimeout(resolve, 60);
+      request.signal!.addEventListener("abort", () => { clearTimeout(timer); reject(new Error("stopped")); });
+    });
+    return answering(sentence)(request);
+  };
+  assert.equal((await post({ text, freelanceAgreement }, slow)).status, 200);
+  const { status, body } = await post({ text, freelanceAgreement }, slow, {}, { timeoutMs: 90 });
+  assert.equal(status, 502);
+  assert.equal(JSON.parse(body).error.code, "failed");
+});
+
 test("a failure never repeats or logs the document", async () => {
   const written: unknown[] = [];
   const methods = ["log", "info", "warn", "error", "debug"] as const;
@@ -90,11 +105,12 @@ test("a failure never repeats or logs the document", async () => {
     replies.push(await post({ text, freelanceAgreement }, async () => { throw new Error(sentence); }));
     replies.push(await post({ text, freelanceAgreement }, scriptedModel({ flagsReply: { text: sentence } })));
     replies.push(await post({ text, freelanceAgreement }, scriptedModel({ summaryReply: { text: sentence } })));
+    replies.push(await post({ text, freelanceAgreement }, scriptedModel({ flags: [{ quotes: [sentence] }], offersReply: { text: sentence } })));
     replies.push(await post({ text, freelanceAgreement }, scriptedModel({ flags: [{ quotes: [sentence] }], flagsReply: { finishReason: "length" } })));
   } finally {
     for (const spy of spies) spy.mock.restore();
   }
-  assert.deepEqual(replies.map(({ status }) => status), [400, 502, 502, 502, 502]);
+  assert.deepEqual(replies.map(({ status }) => status), [400, 502, 502, 502, 502, 502]);
   for (const { body } of replies) assert.ok(!body.includes(sentence.slice(0, 20)));
   assert.ok(!written.some((entry) => String(entry).includes(sentence.slice(0, 20))));
 });

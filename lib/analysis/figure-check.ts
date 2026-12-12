@@ -11,6 +11,21 @@
  * can't show that a figure is used correctly.
  */
 export function unsupportedFigures(claim: string, sentences: readonly string[]): string[] {
+  return unsupported(claim, sentences).map(({ written }) => written);
+}
+
+/**
+ * The dates, sums of money and other large numbers in new wording that aren't in
+ * the document. New lengths of time and percentages are left out: wording that
+ * proposes a change may propose those.
+ */
+export function newDatesAndSums(wording: string, document: readonly string[]): string[] {
+  return unsupported(wording, document)
+    .filter(({ date, month, unit, value }) => date || month || unit === "date" || MONEY.has(unit ?? "") || (!unit && value! >= 100))
+    .map(({ written }) => written);
+}
+
+function unsupported(claim: string, sentences: readonly string[]): Figure[] {
   const present = sentences.map(read);
   const numbers = present.flatMap((sentence) => sentence.numbers);
   const dates = new Set(present.flatMap((sentence) => sentence.dates));
@@ -22,7 +37,7 @@ export function unsupportedFigures(claim: string, sentences: readonly string[]):
     const same = numbers.filter(({ value }) => value === figure.value);
     if (isLooseOne(figure)) return !same.some(({ noun }) => noun === figure.noun) && numbers.some(({ value, noun }) => value !== 1 && noun === figure.noun);
     return !same.some(({ unit }) => !unit || !figure.unit || unit === figure.unit);
-  }).map(({ written }) => written);
+  });
 }
 
 type Token = {
@@ -71,6 +86,7 @@ const UNITS = new Map([
   ["£", "£"], ["pound", "£"], ["gbp", "£"], ["sterling", "£"], ["$", "$"], ["dollar", "$"], ["usd", "$"], ["€", "€"], ["euro", "€"], ["eur", "€"],
   ["%", "%"], ["percent", "%"],
 ]);
+const MONEY = new Set(["£", "$", "€"]);
 const TIMES = new Set(["minute", "hour", "day", "week", "fortnight", "month", "year"]);
 /** Can come between a number and what it counts: "ten clear Working Days". */
 const PASSED_OVER = new Set("working business calendar clear full whole consecutive further additional extra more".split(" "));

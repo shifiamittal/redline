@@ -323,7 +323,7 @@ Guidance from .impeccable/surfaces/app-shell.md, not evidenced by any build yet:
 - The result screen is the landing sheet at working scale: same tabs, same tints, same note card. The sheet always gets the widest column.
 - The frame (a narrow rail on desktop with New check, Library, My red lines and account; a bottom bar on phone) follows the landing's resolved rule: a Page ground with Rule hairlines, and plum only on what can be pressed.
 - Working surfaces are white sheets on Page. Worst first is the vertical order of the flag list and of the notes on phone.
-- A counter-offer is kept visibly separate from the claim and the source sentence, as suggested wording with a copy button.
+- A counter-offer is kept visibly separate from the claim and the source sentence (built: see Suggested Wording).
 - The primary action uses the built Primary Button (plum fill, white text).
 
 ## Elevation & Depth
@@ -365,6 +365,11 @@ A solid severity-coloured tab, absolutely placed at the flagged line, protruding
 A white card with a solid severity head strip (severity word left, rank such as "1 of 4, worst first" right), the claim in Atkinson, then a "From clause" line in Muted Ink pointing at the sentence tinted on the sheet. The landing build does not repeat the quote inside the card (the direction contract asked for it); the evidence is the tinted line beside it. Announced through a polite live region.
 
 Placement: under the sheet below 75rem. From 75rem the note pins in the tab column at the tab's width, in the free space directly below its tab; if it would reach the next tab, it goes directly above its tab instead (clear of the previous one); if neither fits, it falls back under the sheet. The tabs themselves never shift to make room. Pinned, the head drops the severity word (the tab beside it says it), the claim drops to Note Compact, and the "From clause" line is hidden because the tab sits on its tinted sentence.
+
+In the app the note also holds the suggested wording, so it is taller. There it pins beside the sheet only if it also fits in the window; otherwise it goes under its paragraph. It is held by the edge that touches the tab, so it grows away from the tab.
+
+### Suggested Wording (app note)
+A counter-offer, below the claim and after a Rule hairline: an Atkinson 700 heading, "Suggested wording"; a line saying Redline wrote it and it isn't in the contract; the wording in Atkinson on Paper inside a 1px dashed Muted Ink outline; a secondary button, "Copy this wording"; then a status line in text. Never on a severity tint and never in Literata, which belong to the contract's own words.
 
 ### Source Quote
 The exact sentence, word for word, in Literata on its severity tint, padded 0.55rem 0.8rem. Always directly under the claim it supports.

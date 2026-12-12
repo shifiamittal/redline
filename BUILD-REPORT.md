@@ -47,6 +47,9 @@ first that is not done. Agents are briefed from
 | New server check: a summary point with a date, amount or other number missing from its own sentences is dropped | The model gave start dates its quoted sentence did not contain. In testing this dropped nothing wrongly |
 | That number check does not apply to flags | Dropping a true High flag because a number was worded differently does more harm |
 | The summary shows three points, with a button for the rest | Showing all ten pushed the flags far down the page |
+| Counter-offers are a third model call, made after the source check | None is ever written for a dropped flag, and the flags call stays short enough for long contracts. It adds about 3 seconds |
+| If a flag has no usable counter-offer after a second try, the whole analysis is an error | The other choices were to hide a risk or show a flag without wording. The cost is that a repeated failure blocks the result |
+| Temporary browser profiles and downloads this build made were deleted partway through | The disk had reached zero free space. Nothing of yours was touched |
 
 ## Notes to carry into the setup steps
 
@@ -63,6 +66,8 @@ first that is not done. Agents are briefed from
   https://openrouter.ai/workspaces/default/settings.
 - Vercel: Stop in the app may not cancel the provider call there unless
   `vercel.json` sets `supportsCancellation` for the route. Untested.
+- Free up disk space on the Mac: it reached zero during the build, with under
+  2 GB free after I removed the build's own temporary files.
 
 ## Known weaknesses in the analysis
 
@@ -71,9 +76,16 @@ first that is not done. Agents are briefed from
   flag on the notice clause also mentioned the exit fee from another clause.
 - **The model can miss risks without any sign.** Seen mostly on long documents
   with repeated parts, once in five runs even at 34,000 characters.
+- **A counter-offer for a misread flag can be bad advice.** In testing, "extra
+  revisions are paid at an hourly rate" was sometimes flagged as a Low risk,
+  though that money goes to the freelancer, and the suggested wording would have
+  left them worse off.
+- **The clean contract once got a false High** (an earlier-work licence clause) in
+  about 10 runs of ticket 07's testing.
 
 ## Model spend (limit $2)
 
 - Ticket 03: $0.08
 - Ticket 04: $0.02
 - Ticket 06: $0.10
+- Ticket 07: $0.05

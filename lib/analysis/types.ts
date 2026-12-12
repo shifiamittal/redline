@@ -17,6 +17,12 @@ export type Flag = {
   /** What the risk depends on, when that is the person's own situation. */
   dependsOn: string | null;
   sources: SourceSentence[];
+  /**
+   * New wording to suggest in place of the source sentences. Written by Redline
+   * and not in the document, so always show it as that. It may have blanks to
+   * fill in, such as "[amount]".
+   */
+  counterOffer: string;
 };
 
 /** Something the document says, in everyday words, with every sentence it rests on. Not a risk, so it has no severity. */

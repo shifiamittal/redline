@@ -4,24 +4,44 @@ import type { ModelFlag } from "./model-flag.ts";
 
 /** One summary point as the model sends it. */
 export type ModelPoint = { quotes: string[]; definitions: string[]; claim: string };
+/** One counter-offer as the model sends it. `flag` is the number the flag was given in the request. */
+export type ModelOffer = { flag: number; wording: string };
 
 type Script = {
   flags?: Partial<ModelFlag>[];
   points?: Partial<ModelPoint>[];
+  /** One list for each time counter-offers are asked for. Past the end, every flag gets plain wording. */
+  offers?: ModelOffer[][];
   /** Replaces parts of one whole reply, for a test about a reply that went wrong. */
   flagsReply?: Partial<ModelReply>;
   summaryReply?: Partial<ModelReply>;
+  offersReply?: Partial<ModelReply>;
 };
 
 export const flagsText = (...flags: Partial<ModelFlag>[]) => JSON.stringify({ flags: flags.map(modelFlag) });
 export const pointsText = (...points: Partial<ModelPoint>[]) =>
   JSON.stringify({ points: points.map((point) => ({ quotes: [], definitions: [], claim: "A point.", ...point })) });
+export const offersText = (...offers: ModelOffer[]) => JSON.stringify({ offers });
+export const plainWording = (flag: number) => `Suggested wording number ${flag}.`;
 
 export const asksForSummary = (request: ModelRequest) => request.schema.name === "contract_summary";
+export const asksForOffers = (request: ModelRequest) => request.schema.name === "counter_offers";
 
-/** A model that gives these replies, whatever the document says. An analysis asks it for the flags and for the summary. */
-export function scriptedModel({ flags = [], points = [], flagsReply, summaryReply }: Script = {}): Model {
-  return async (request) => asksForSummary(request)
-    ? { text: pointsText(...points), finishReason: "stop", ...summaryReply }
-    : { text: flagsText(...flags), finishReason: "stop", ...flagsReply };
+/** Each flag a request wants a counter-offer for, as the model is told about it. */
+export function flagsAskedAbout(request: ModelRequest): { flag: number; sentences: string[] }[] {
+  return request.messages[1]!.content.split("\n").filter((line) => line.startsWith('{"flag":')).map((line) => JSON.parse(line));
+}
+
+/**
+ * A model that gives these replies, whatever the document says. An analysis asks
+ * it for the flags and the summary, then for a counter-offer to each flag shown.
+ */
+export function scriptedModel({ flags = [], points = [], offers = [], flagsReply, summaryReply, offersReply }: Script = {}): Model {
+  let asked = 0;
+  return async (request) => {
+    if (asksForSummary(request)) return { text: pointsText(...points), finishReason: "stop", ...summaryReply };
+    if (!asksForOffers(request)) return { text: flagsText(...flags), finishReason: "stop", ...flagsReply };
+    const reply = offers[asked++] ?? flagsAskedAbout(request).map(({ flag }) => ({ flag, wording: plainWording(flag) }));
+    return { text: offersText(...reply), finishReason: "stop", ...offersReply };
+  };
 }

@@ -58,6 +58,7 @@ function isFlagOf(text: string, flag: Flag | null): boolean {
   return (
     typeof flag?.claim === "string" &&
     typeof flag.gist === "string" &&
+    typeof flag.counterOffer === "string" && flag.counterOffer.trim() !== "" &&
     SEVERITIES.includes(flag.severity) &&
     areSentencesOf(text, flag.sources)
   );

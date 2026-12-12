@@ -1,5 +1,6 @@
 import { askModel, delimited, DOCUMENT_IS_DATA, documentMessage, isListOfText, isObjectWith, isWords, objectSchema } from "./ask-model.ts";
 import type { AnalysisFailure, ModelAnswer } from "./ask-model.ts";
+import { askForCounterOffers } from "./counter-offer.ts";
 import type { Model } from "./model.ts";
 import { checksInForce, FIXED_CHECKS, isFixedCheck, OTHER, SEVERITIES, severityUnder } from "./red-lines.ts";
 import type { RedLine, Severity } from "./red-lines.ts";
@@ -121,7 +122,7 @@ export async function analyse(
   if (!risks.ok || !summary.ok) return failure!;
 
   const findSentence = createSourceCheck(text);
-  const flags: Flag[] = [];
+  const found: Omit<Flag, "counterOffer">[] = [];
   const dropped: Severity[] = [];
   for (const { quotes, costsPerson, checkId, paidOnlyAfterClientIsPaid, severity: suggested, ...said } of risks.value) {
     const check = checks.get(checkId);
@@ -132,7 +133,7 @@ export async function analyse(
       dropped.push(severity);
       continue;
     }
-    flags.push({
+    found.push({
       checkId,
       severity,
       gist: said.gist.trim(),
@@ -143,12 +144,17 @@ export async function analyse(
     });
   }
 
+  found.sort(worstFirst);
+  const offers = await askForCounterOffers(text, found, model, stopped);
+  if (!offers.ok) return offers;
+  const flags = found.map((flag, i): Flag => ({ ...flag, counterOffer: offers.value[i]! }));
+
   const droppedSerious = dropped.some(isSerious);
   return {
     ok: true,
     analysis: {
       summary: checkSummary(summary.value, findSentence),
-      flags: flags.sort(worstFirst),
+      flags,
       droppedClaims: droppedSerious ? "serious" : dropped.length > 0 ? "minor" : "none",
       noSeriousRisks: !droppedSerious && !flags.some((flag) => isSerious(flag.severity)),
       checks: [...checks.values()].map(({ id, text }) => ({ id, text })),
@@ -186,7 +192,7 @@ function isSerious(severity: Severity): boolean {
 }
 
 /** The fixed checks are both High, so nothing can come above them, late payment included. */
-function worstFirst(a: Flag, b: Flag): number {
+function worstFirst(a: Omit<Flag, "counterOffer">, b: Omit<Flag, "counterOffer">): number {
   return (
     SEVERITIES.indexOf(a.severity) - SEVERITIES.indexOf(b.severity) ||
     Number(isFixedCheck(b.checkId)) - Number(isFixedCheck(a.checkId)) ||

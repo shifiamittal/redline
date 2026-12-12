@@ -1,6 +1,6 @@
 "use client";
 
-import { Fragment, useCallback, useEffect, useId, useLayoutEffect, useMemo, useRef } from "react";
+import { Fragment, useCallback, useEffect, useId, useLayoutEffect, useMemo, useRef, useState } from "react";
 import type { KeyboardEvent } from "react";
 import type { Flag, SourceSentence } from "../../lib/analysis/types.ts";
 import { splitIntoBlocks } from "../../lib/text-layout.ts";
@@ -28,6 +28,8 @@ type SheetProps = {
 };
 
 const TAB_GAP = 8;
+/** What the note may grow by, in rem, when it says whether the wording was copied. */
+const NOTE_GROWTH = 7;
 
 /** The tab at a flag's main sentence. */
 export function firstTab(text: string, flags: Flag[], flag: number): OpenTab {
@@ -194,6 +196,7 @@ function Note({ id, flag, rank, total, elsewhere, onJump, onShow }: NoteProps) {
             ))}
           </div>
         )}
+        <CounterOffer wording={flag.counterOffer} replaces={flag.sources.length === 1 ? "sentence" : "sentences"} />
         {total > 1 && (
           <div className={styles.moves}>
             {rank > 0 && <button type="button" className="link-button" onClick={() => onJump(rank - 1)}>Previous flag</button>}
@@ -205,11 +208,44 @@ function Note({ id, flag, rank, total, elsewhere, onJump, onShow }: NoteProps) {
   );
 }
 
+/** Redline's own wording, kept apart from everything the contract says. */
+function CounterOffer({ wording, replaces }: { wording: string; replaces: "sentence" | "sentences" }) {
+  const headingId = useId();
+  const [copied, setCopied] = useState<"yes" | "refused" | null>(null);
+
+  async function copy() {
+    // Emptied first, so that a second press is announced too.
+    setCopied(null);
+    try {
+      await navigator.clipboard.writeText(wording);
+      setCopied("yes");
+    } catch {
+      setCopied("refused");
+    }
+  }
+
+  return (
+    <section className={styles.offer} aria-labelledby={headingId}>
+      <h3 id={headingId}>Suggested wording</h3>
+      <p>
+        Redline wrote this to replace the flagged {replaces}. It isn&rsquo;t in your contract.
+        {/\[[^\]]+\]/.test(wording) && " Fill in anything in [square brackets] before you send it."}
+      </p>
+      <p className={styles.wording}>{wording}</p>
+      <button type="button" className="button button-secondary" onClick={copy}>Copy this wording</button>
+      <p role="status" className={styles.copied}>
+        {copied === "yes" && "Copied to your clipboard."}
+        {copied === "refused" && "Your browser didn\u2019t let Redline copy this. Select the wording above and copy it yourself."}
+      </p>
+    </section>
+  );
+}
+
 /**
  * Puts each tab at the line it is about, and the note where it fits. Tabs in one
  * block that would overlap are stacked, and the block grows to hold them, so a tab
  * never leaves its own paragraph. The note goes beside the sheet, under its tab or
- * above it, if nothing is in the way. Otherwise it goes under the paragraph.
+ * above it, if nothing is in the way and it fits in the window. Otherwise it goes under the paragraph.
  */
 function arrangeSheet(sheet: HTMLElement) {
   const tabs = [...sheet.querySelectorAll<HTMLElement>(`.${styles.tab}`)];
@@ -231,18 +267,22 @@ function arrangeSheet(sheet: HTMLElement) {
   const note = sheet.querySelector<HTMLElement>(`.${styles.note}`);
   if (!note) return;
   delete note.dataset.beside;
-  note.style.top = "";
+  note.style.top = note.style.bottom = "";
   if (note.dataset.elsewhere || !window.matchMedia("(min-width: 75rem)").matches) return;
 
   // Measured beside the sheet, where it takes no room from the text.
   note.dataset.beside = "true";
   const at = tabs.findIndex((tab) => tab.getAttribute("aria-expanded") === "true");
   const tab = tabs[at]!.getBoundingClientRect();
-  const origin = note.parentElement!.getBoundingClientRect().top;
+  const block = note.parentElement!.getBoundingClientRect();
   const below = tabs[at + 1]?.getBoundingClientRect().top ?? sheet.getBoundingClientRect().bottom;
   const above = tabs[at - 1]?.getBoundingClientRect().bottom ?? sheet.getBoundingClientRect().top;
-  if (tab.bottom + note.offsetHeight + TAB_GAP <= below) note.style.top = `${tab.bottom - origin}px`;
-  else if (tab.top - note.offsetHeight - TAB_GAP >= above) note.style.top = `${tab.top - note.offsetHeight - origin}px`;
+  const room = note.offsetHeight + TAB_GAP + NOTE_GROWTH * parseFloat(getComputedStyle(document.documentElement).fontSize);
+  // In this narrow column a long note can outgrow the window, and then it reads better under the paragraph.
+  const fits = tab.height + room <= window.innerHeight;
+  // Held by the edge that touches the tab, so it grows away from it.
+  if (fits && tab.bottom + room <= below) note.style.top = `${tab.bottom - block.top}px`;
+  else if (fits && tab.top - room >= above) note.style.bottom = `${block.bottom - tab.top}px`;
   else delete note.dataset.beside;
 }
 

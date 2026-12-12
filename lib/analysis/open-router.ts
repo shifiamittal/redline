@@ -4,8 +4,9 @@ const CHAT_COMPLETIONS = "https://openrouter.ai/api/v1/chat/completions";
 
 /**
  * The most a reply may use, the model's reasoning included. The longest document
- * accepted, full of risky clauses, has needed about half of this. A reply that
- * needs more is cut off, which is an error and never half a result.
+ * accepted, full of risky clauses, has needed about 12,000 for its flags, which
+ * is why counter-offers are asked for separately. A reply that needs more is cut
+ * off, which is an error and never half a result.
  */
 export const MAX_REPLY_TOKENS = 16_000;
 
