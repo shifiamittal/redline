@@ -4,7 +4,7 @@ import { analyse } from "./analyse.ts";
 import type { AnalysisFailure } from "./ask-model.ts";
 import { connectModel } from "./model.ts";
 import type { Model } from "./model.ts";
-import { MAX_DOCUMENT_LENGTH } from "./types.ts";
+import { MAX_DOCUMENT_LENGTH, TOO_LONG } from "./types.ts";
 import type { DocumentInput } from "./types.ts";
 
 /** Room for the longest document with every character escaped or three bytes long. */
@@ -31,9 +31,7 @@ export async function handleAnalysisRequest(
 
     const body = await readBody(request, MAX_BODY_BYTES);
     const input = body === "too-long" ? body : parseDocument(body);
-    if (input === "too-long") {
-      return problem(413, "too-long", "That document is too long for Redline to check in full, so it hasn't been checked.");
-    }
+    if (input === "too-long") return problem(413, "too-long", TOO_LONG);
     if (!input) return problem(400, "bad-request", "There was no contract text to check. Choose a file or paste the text, then try again.");
 
     const connected = model();

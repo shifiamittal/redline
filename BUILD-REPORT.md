@@ -35,6 +35,10 @@ first that is not done. Agents are briefed from
 | A fragment of a sentence is dropped, as is a list item quoted without its lead-in | Alone it can say the opposite of the full sentence |
 | A PDF with any picture-only page is rejected, with the page number. This includes a scanned signature page | Its terms would go unread and the result would look complete |
 | A sentence interrupted by a page header or footer usually loses its flag | The text is never cleaned up, so the sentence is not there word for word. The user is told something was left out |
+| Documents over 60,000 characters (about 20 pages) are refused, with a message | On longer ones the model finished normally but left risks out without saying so. 28 of 88 were found in one 93,000-character test |
+| Every request carries `data_collection: deny` and `zdr: true` (zero data retention) | PRD.md requires the no-keeping, no-training settings. Fireworks serves your model with both on |
+| Product copy still does not say the provider keeps nothing | You have to confirm the account settings first |
+| Temperature is 0 | The model has to copy sentences exactly |
 
 ## Notes to carry into the setup steps
 
@@ -44,3 +48,22 @@ first that is not done. Agents are briefed from
   `VERCEL` is missing while Supabase is absent, the server takes the site for a
   local copy and lets anyone analyse.
 - Redeploy after changing the Supabase variables: pages read them at build time.
+- OpenRouter account, to check by hand: https://openrouter.ai/settings/privacy
+  (choose "ZDR only", turn off providers that train on data), input and output
+  logging off at https://openrouter.ai/workspaces/default/observability, and
+  "OpenRouter Use of Inputs/Outputs" off at
+  https://openrouter.ai/workspaces/default/settings.
+- Vercel: Stop in the app may not cancel the provider call there unless
+  `vercel.json` sets `supportsCancellation` for the route. Untested.
+
+## Known weaknesses in the analysis
+
+- **A claim can say something its sentence does not.** The source check proves the
+  sentence is in the document, not that it was read correctly. Seen in testing: a
+  flag on the notice clause also mentioned the exit fee from another clause.
+- **The model can miss risks without any sign.** Seen mostly on long documents
+  with repeated parts, once in five runs even at 34,000 characters.
+
+## Model spend (limit $2)
+
+- Ticket 03: $0.08

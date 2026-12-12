@@ -18,5 +18,15 @@ export type DocumentInput = {
   freelanceAgreement?: boolean | undefined;
 };
 
-/** The longest document accepted, in characters. About 60 pages. */
-export const MAX_DOCUMENT_LENGTH = 200_000;
+/**
+ * The longest document accepted, in characters. Far less than the model can
+ * hold, because it can finish normally, leave risks out and give no sign of it.
+ * That happened at 93,000 characters, and also at 34,000 when a contract repeated
+ * the same clauses in several parts. Run `npm run smoke` on long documents before
+ * raising this.
+ */
+export const MAX_DOCUMENT_LENGTH = 60_000;
+
+/** For a person whose document is over the limit. */
+export const TOO_LONG =
+  "That document is too long for Redline to check in full, so it hasn't been checked. The limit is 60,000 characters, which is about 20 pages.";

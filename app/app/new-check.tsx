@@ -3,6 +3,7 @@
 import { useEffect, useId, useRef, useState } from "react";
 import type { FormEvent, ReactNode } from "react";
 import { requestAnalysis } from "../../lib/analysis/request-analysis.ts";
+import { MAX_DOCUMENT_LENGTH, TOO_LONG } from "../../lib/analysis/types.ts";
 import type { Analysis } from "../../lib/analysis/types.ts";
 import { readPdf } from "../../lib/document-reader.ts";
 import type { ReadRejection } from "../../lib/document-reader.ts";
@@ -57,7 +58,9 @@ function NewCheckFor({ userId }: { userId: string }) {
     const result = await readPdf(file).catch(() => null);
     if (thisRead !== latestRead.current) return;
     setReadingFile(false);
-    if (result?.ok) {
+    if (result?.ok && result.text.length > MAX_DOCUMENT_LENGTH) {
+      setProblem({ message: TOO_LONG });
+    } else if (result?.ok) {
       setDraft((current) => ({ ...current, file: { name: file.name, text: result.text } }));
     } else {
       setProblem({ message: result ? explainRejection(result) : "Redline couldn't load what it needs to open a PDF. Check your internet connection, then try again." });
@@ -69,6 +72,7 @@ function NewCheckFor({ userId }: { userId: string }) {
     if (readingFile) return setProblem({ message: "Redline is still opening your PDF. Wait a moment, then try again." });
     const text = draft.file?.text ?? draft.pasted;
     if (!text.trim()) return setProblem({ message: "Choose a PDF or paste the text of your contract first." });
+    if (text.length > MAX_DOCUMENT_LENGTH) return setProblem({ message: TOO_LONG });
     if (!understood) return setProblem({ message: "Tick the box to say your contract's text can be sent to an AI provider. Nothing has been sent." });
 
     const controller = new AbortController();
@@ -98,22 +102,13 @@ function NewCheckFor({ userId }: { userId: string }) {
 
   if (stage.name === "checking") {
     return (
-      <div className={styles.screen}>
-        <ScreenTitle focused>Checking your contract</ScreenTitle>
-        <div className={`sheet ${styles.stack}`}>
-          <p role="status">Redline has sent the text and is waiting for the answer. Keep this page open.</p>
-          <button
-            type="button"
-            className="button button-secondary"
-            onClick={() => {
-              inFlight.current?.abort();
-              setStage({ name: "choosing" });
-            }}
-          >
-            Stop
-          </button>
-        </div>
-      </div>
+      <Checking
+        onStop={() => {
+          inFlight.current?.abort();
+          setProblem({ message: "You stopped the check, so your contract hasn't been checked. Its text may already have reached the AI provider." });
+          setStage({ name: "choosing" });
+        }}
+      />
     );
   }
 
@@ -216,6 +211,46 @@ function NewCheckFor({ userId }: { userId: string }) {
       </form>
     </div>
   );
+}
+
+/**
+ * The wait for an answer. Nothing reports how far along the AI provider is, so
+ * this says only what is being waited for and for how long.
+ */
+function Checking({ onStop }: { onStop: () => void }) {
+  const [seconds, setSeconds] = useState(0);
+  useEffect(() => {
+    const started = performance.now();
+    const timer = setInterval(() => setSeconds(Math.floor((performance.now() - started) / 1000)), 1000);
+    return () => clearInterval(timer);
+  }, []);
+
+  return (
+    <div className={styles.screen}>
+      <ScreenTitle focused>Checking your contract</ScreenTitle>
+      <div className={`sheet ${styles.stack}`}>
+        <p>Redline sends your contract&rsquo;s text to an AI provider, which looks for clauses that could cost you. When the answer comes back, Redline checks that each sentence it quotes is in your contract, word for word.</p>
+        <div>
+          {/* Starts empty, because screen readers announce a change and not what was there already. */}
+          <p role="status">{seconds > 0 && waitingMessage(seconds)}</p>
+          <p role="timer" className="quiet-text">{formatWait(seconds)}</p>
+        </div>
+        <button type="button" className="button button-secondary" onClick={onStop}>Stop</button>
+      </div>
+    </div>
+  );
+}
+
+function waitingMessage(seconds: number): string {
+  if (seconds < 30) return "Waiting for the AI provider's answer. Keep this page open.";
+  return "Still waiting. This is slower than usual. If there's no answer after 4 minutes, Redline stops and tells you.";
+}
+
+function formatWait(seconds: number): string {
+  const minutes = Math.floor(seconds / 60);
+  const rest = seconds % 60;
+  const unit = (count: number, name: string) => `${count} ${name}${count === 1 ? "" : "s"}`;
+  return `${minutes > 0 ? `${unit(minutes, "minute")} ` : ""}${unit(rest, "second")} so far`;
 }
 
 /** Focused when it replaces a form, so a screen reader announces the change. */
