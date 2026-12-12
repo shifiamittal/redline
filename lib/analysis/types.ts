@@ -35,6 +35,15 @@ export type Summary = {
   someDropped: boolean;
 };
 
+/** What Redline can say to a question about the document. The server decides which, and the three are never worded alike. */
+export type Answer =
+  /** `partial` when the document answers only some of what was asked. */
+  | { outcome: "answered"; claims: SummaryPoint[]; partial: boolean }
+  /** The document doesn't answer it. */
+  | { outcome: "not-answered" }
+  /** An answer came back that no sentence backs. Says nothing about whether the document answers it. */
+  | { outcome: "unbacked" };
+
 export type Analysis = {
   summary: Summary;
   /** Worst first. Within a severity, fixed checks and then the order of the document. */
@@ -63,6 +72,8 @@ export type DocumentInput = {
   freelanceAgreement: FreelanceAnswer;
 };
 
+export type QuestionInput = { text: string; question: string };
+
 /**
  * The longest document accepted, in characters. Far less than the model can
  * hold, because it can finish normally, leave risks out and give no sign of it.
@@ -75,3 +86,9 @@ export const MAX_DOCUMENT_LENGTH = 60_000;
 /** For a person whose document is over the limit. */
 export const TOO_LONG =
   "That document is too long for Redline to check in full, so it hasn't been checked. The limit is 60,000 characters, which is about 20 pages.";
+
+/** In characters. Room for a few sentences, and too little to paste a second contract into. */
+export const MAX_QUESTION_LENGTH = 500;
+
+/** For a person whose question is over the limit. */
+export const QUESTION_TOO_LONG = "That question is too long. Keep it under 500 characters and ask one thing at a time.";

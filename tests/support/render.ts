@@ -24,6 +24,7 @@ registerHooks({
 const { createElement } = await import("react");
 const { renderToStaticMarkup } = await import("react-dom/server");
 const { AnalysisResult } = await import("../../app/components/analysis-result.tsx");
+const { AnswerTo } = await import("../../app/components/question-box.tsx");
 
 type ResultProps = Parameters<typeof AnalysisResult>[0];
 
@@ -31,10 +32,14 @@ export function renderResult(props: ResultProps): string {
   return renderToStaticMarkup(createElement(AnalysisResult, props));
 }
 
+export function renderAnswer(props: Parameters<typeof AnswerTo>[0]): string {
+  return renderToStaticMarkup(createElement(AnswerTo, props));
+}
+
 /** The words alone, as a reader would meet them. */
 export function wordsIn(html: string): string {
   return html
-    .replace(/<\/?(?:p|li|h2|div|button|blockquote|ol|ul|section)\b[^>]*>/g, "\n")
+    .replace(/<\/?(?:p|li|h[23]|div|button|blockquote|ol|ul|section)\b[^>]*>/g, "\n")
     .replace(/<[^>]+>/g, "")
     .replace(/&#x27;|’/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, "&")
     .replace(/[ \t]+/g, " ").replace(/\s*\n\s*/g, "\n");

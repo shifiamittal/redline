@@ -1,0 +1,33 @@
+/* Quiet like the summary: an answer isn't a flag, so its sentence sits on the desk's colour and never on a severity tint. */
+.box { padding: 1.25rem; background: var(--paper); box-shadow: var(--shadow-list); font-size: 1rem; line-height: 1.5; }
+.box h2 { margin-bottom: .6rem; font: 600 1.4rem/1.25 var(--serif); }
+.form { display: grid; gap: 1rem; max-width: 44rem; }
+.field { display: grid; gap: .4rem; }
+.field label { font-weight: 700; }
+.field textarea {
+  width: 100%; min-height: 4.5rem; resize: vertical; padding: .6rem .8rem;
+  font: 400 1.125rem/1.45 var(--sans); color: var(--ink); background: var(--paper);
+  border: 1px solid var(--muted); border-radius: 3px;
+}
+.field textarea:read-only { background: var(--page); }
+.field textarea[aria-invalid="true"] { border: 2px solid var(--ink); }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.1rem; }
+.spoken { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+.asked { list-style: none; margin-top: 1.5rem; padding: 0; }
+/* Clears the bar of screens at the bottom of a phone when it is scrolled to. */
+.asked > li { scroll-margin-bottom: 5rem; display: grid; gap: .6rem; padding: 1.25rem 0; border-top: 1px solid var(--rule); overflow-wrap: anywhere; }
+.asked > li:last-child { padding-bottom: 0; }
+.question { font: 700 1.1rem/1.4 var(--sans); white-space: pre-line; max-width: 44rem; }
+.asked > li > p { max-width: 44rem; }
+.claim { display: grid; gap: .5rem; }
+.claim + .claim { margin-top: .6rem; }
+.claim p { font-size: 1.1rem; }
+.sources { display: grid; gap: .5rem; padding: .55rem .8rem; background: var(--page); font: 400 1rem/1.65 var(--serif); }
+
+/* Room for each claim to have its sentences beside it, on the summary's columns. */
+@media (min-width: 60rem) {
+  .box { padding-block: 1.5rem; }
+  .claim { grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 1.75rem; align-items: start; }
+  .claim p { padding-top: .5rem; }
+}

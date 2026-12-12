@@ -8,7 +8,7 @@ import type { Analysis, FreelanceAnswer } from "../../lib/analysis/types.ts";
 import { readPdf } from "../../lib/document-reader.ts";
 import type { ReadRejection } from "../../lib/document-reader.ts";
 import { AnalysisResult } from "../components/analysis-result.tsx";
-import { useAccount } from "../components/account-provider.tsx";
+import { getAccessToken, useAccount } from "../components/account-provider.tsx";
 import styles from "./new-check.module.css";
 
 type ChosenFile = { name: string; text: string };
@@ -88,11 +88,7 @@ function NewCheckFor({ userId }: { userId: string }) {
     setProblem(null);
     setStage({ name: "checking" });
     try {
-      let token: string | null = null;
-      if (account.status === "signed-in") {
-        const { data } = await account.supabase.auth.getSession();
-        token = data.session?.access_token ?? null;
-      }
+      const token = await getAccessToken(account);
       controller.signal.throwIfAborted();
       const reply = await requestAnalysis({ text, freelanceAgreement }, { token, signal: controller.signal });
       if (reply.ok) {

@@ -5,12 +5,14 @@
  *   npm run smoke                         both fixture contracts
  *   npm run smoke -- path/to/document.txt
  *
- * A .json file of the same name may list planted clauses to look for. Invented
- * documents only: the text goes to the AI provider.
+ * A .json file of the same name may list planted clauses to look for, and
+ * questions the document does and doesn't answer. Invented documents only: the
+ * text goes to the AI provider.
  */
 import { existsSync, readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { analyse } from "../lib/analysis/analyse.ts";
+import { answerQuestion } from "../lib/analysis/answer.ts";
 import { faultIn } from "../lib/analysis/counter-offer.ts";
 import { unsupportedFigures } from "../lib/analysis/figure-check.ts";
 import { connectModel } from "../lib/analysis/model.ts";
@@ -19,9 +21,10 @@ import { SEVERITIES, STARTER_RED_LINES } from "../lib/analysis/red-lines.ts";
 import type { Severity } from "../lib/analysis/red-lines.ts";
 import { createSourceCheck, findEvery } from "../lib/analysis/source-check.ts";
 import { MAX_DOCUMENT_LENGTH, TOO_LONG } from "../lib/analysis/types.ts";
-import type { Flag, SourceSentence } from "../lib/analysis/types.ts";
+import type { Answer, Flag, SourceSentence } from "../lib/analysis/types.ts";
 
 type Planted = { id: string; severity: Severity; sentences: string[] };
+type AnswerFile = { planted: Planted[]; answerable?: string[]; unanswerable?: string[] };
 type Sent = { checkId?: string; claim: string; quotes: string[]; definitions?: string[] };
 
 const fixture = (name: string) => fileURLToPath(new URL(`../tests/fixtures/${name}.txt`, import.meta.url));
@@ -38,27 +41,13 @@ async function check(path: string): Promise<void> {
   const text = readFileSync(path, "utf8");
   if (text.length > MAX_DOCUMENT_LENGTH) stop(TOO_LONG);
 
-  /** The app never sees a dropped claim, so replies are kept on their way past. */
-  const replies: ModelReply[] = [];
-  let modelError = "";
-  const watched: Model = async (request) => {
-    try {
-      const reply = await model(request);
-      replies.push(reply);
-      return reply;
-    } catch (error) {
-      modelError = (error as Error).message;
-      throw error;
-    }
-  };
-
+  const { replies, watched, error } = watch();
   const started = performance.now();
   const outcome = await analyse({ text, freelanceAgreement: "yes", redLines: STARTER_RED_LINES }, watched);
   const seconds = ((performance.now() - started) / 1000).toFixed(1);
 
   console.log(`\n${path}\n${text.length} characters, ${seconds} seconds`);
   for (const { usage, finishReason } of replies) {
-    spent += usage?.cost ?? 0;
     const cost = usage?.cost === undefined ? "unknown" : `$${usage.cost.toFixed(6)}`;
     console.log(`Served by ${usage?.provider ?? "unknown"}, finished with "${finishReason}"`);
     console.log(`${usage?.inputTokens ?? "?"} tokens in, ${usage?.outputTokens ?? "?"} out (${usage?.reasoningTokens ?? "?"} of them reasoning), cost ${cost}`);
@@ -68,7 +57,7 @@ async function check(path: string): Promise<void> {
     const fault = faultIn(wording, text);
     if (fault) console.log(`\nREFUSED COUNTER-OFFER: ${wording}\n   ${fault}`);
   }
-  if (!outcome.ok) stop(`No result: ${outcome.reason}. ${modelError}`);
+  if (!outcome.ok) stop(`No result: ${outcome.reason}. ${error()}`);
 
   const { summary, flags, droppedClaims, noSeriousRisks } = outcome.analysis;
   const findSentence = createSourceCheck(text);
@@ -106,7 +95,7 @@ async function check(path: string): Promise<void> {
 
   const answersPath = path.replace(/\.txt$/, ".json");
   if (answersPath === path || !existsSync(answersPath)) return;
-  const planted: Planted[] = JSON.parse(readFileSync(answersPath, "utf8")).planted;
+  const { planted, answerable = [], unanswerable = [] }: AnswerFile = JSON.parse(readFileSync(answersPath, "utf8"));
   let found = 0;
   let right = 0;
   for (const { id, severity, sentences } of planted) {
@@ -123,10 +112,69 @@ async function check(path: string): Promise<void> {
     console.log(`   ${verdict}: ${id}, expected ${severity}, got ${under}. ${quoted} of ${sentences.length} sentences quoted`);
   }
   console.log(`Planted clauses: ${found} of ${planted.length} found, ${right} with the expected severity.`);
+
+  console.log("\nQUESTIONS");
+  let wrong = 0;
+  for (const question of answerable) if (!(await ask(text, question, "answered", findSentence))) wrong++;
+  for (const question of unanswerable) if (!(await ask(text, question, "not-answered", findSentence))) wrong++;
+  console.log(`\nQuestions: ${answerable.length + unanswerable.length} asked, ${wrong} with the wrong outcome.`);
+}
+
+/** Prints what a person would be told, and returns whether it was the expected outcome. */
+async function ask(text: string, question: string, expected: Answer["outcome"], findSentence: (quote: string) => SourceSentence | null): Promise<boolean> {
+  const { replies, watched, error } = watch();
+  const result = await answerQuestion({ text, question }, watched);
+  if (!result.ok) {
+    console.log(`\nWRONG: ${question}\n   no answer: ${result.reason}. ${error()}`);
+    return false;
+  }
+  const { answer } = result;
+  const partly = answer.outcome === "answered" && answer.partial ? ", in part" : "";
+  console.log(`\n${answer.outcome === expected ? "right" : "WRONG"}: ${question}\n   ${answer.outcome}${partly}`);
+  if (answer.outcome === "answered") {
+    for (const { claim, sources } of answer.claims) {
+      console.log(`   ${claim}`);
+      printSources(sources);
+    }
+  }
+  if (answer.outcome === "unbacked") {
+    const { coverage, claims = [] } = read(replies[0]!);
+    console.log(`   the model said "${coverage}", with ${claims.length} claims`);
+    for (const { claim, quotes, definitions = [] } of claims) {
+      console.log(`   claim: ${claim}`);
+      const found: string[] = [];
+      for (const quote of [...quotes, ...definitions]) {
+        const source = findSentence(quote);
+        if (source) found.push(source.text);
+        console.log(`   ${source ? ">" : "not a whole sentence in the document:"} ${quote.replace(/\s+/g, " ")}`);
+      }
+      const missing = unsupportedFigures(claim, found);
+      if (missing.length > 0) console.log(`   not in its own sentences: ${missing.join(", ")}`);
+    }
+  }
+  return answer.outcome === expected;
+}
+
+/** The app never sees a dropped claim, so replies are kept on their way past. */
+function watch(): { replies: ModelReply[]; watched: Model; error: () => string } {
+  const replies: ModelReply[] = [];
+  let message = "";
+  const watched: Model = async (request) => {
+    try {
+      const reply = await model(request);
+      replies.push(reply);
+      spent += reply.usage?.cost ?? 0;
+      return reply;
+    } catch (error) {
+      message = (error as Error).message;
+      throw error;
+    }
+  };
+  return { replies, watched, error: () => message };
 }
 
 /** A reply that isn't JSON has nothing to print. */
-function read(reply: ModelReply): { points?: Sent[]; flags?: Sent[]; offers?: { wording: string }[] } {
+function read(reply: ModelReply): { coverage?: string; claims?: Sent[]; points?: Sent[]; flags?: Sent[]; offers?: { wording: string }[] } {
   try {
     return JSON.parse(reply.text) ?? {};
   } catch {

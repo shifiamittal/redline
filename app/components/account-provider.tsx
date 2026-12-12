@@ -32,6 +32,13 @@ export function useAccount(): Account {
   return use(AccountContext);
 }
 
+/** What the server asks for, or null on a local copy with no accounts. */
+export async function getAccessToken(account: Account): Promise<string | null> {
+  if (account.status !== "signed-in") return null;
+  const { data } = await account.supabase.auth.getSession();
+  return data.session?.access_token ?? null;
+}
+
 export function AccountProvider({ mode, children }: { mode: AccountMode; children: ReactNode }) {
   const [account, setAccount] = useState<Account>(
     mode.kind === "accounts" ? { status: "loading" } : { status: mode.kind },

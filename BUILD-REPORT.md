@@ -50,6 +50,9 @@ first that is not done. Agents are briefed from
 | Counter-offers are a third model call, made after the source check | None is ever written for a dropped flag, and the flags call stays short enough for long contracts. It adds about 3 seconds |
 | If a flag has no usable counter-offer after a second try, the whole analysis is an error | The other choices were to hide a risk or show a flag without wording. The cost is that a repeated failure blocks the result |
 | Temporary browser profiles and downloads this build made were deleted partway through | The disk had reached zero free space. Nothing of yours was touched |
+| If one part of an answer fails its check, the whole answer is withheld and reported as unbacked | What was left could read as the complete answer |
+| An answer claiming the contract says nothing about something is withheld | No sentence can prove that something is missing. It is caught by word patterns, so unusual phrasing could slip through |
+| Questions are limited to 500 characters, and each is answered without knowledge of earlier ones | Smallest version that meets the ticket. Follow-up questions have to be asked in full |
 
 ## Notes to carry into the setup steps
 
@@ -82,6 +85,9 @@ first that is not done. Agents are briefed from
   left them worse off.
 - **The clean contract once got a false High** (an earlier-work licence clause) in
   about 10 runs of ticket 07's testing.
+- **Answers can stretch their sentence.** "Can I work for other design clients?"
+  can open with "You may work for other clients, but", though the sentence only
+  bans rivals. The sentence is always shown.
 
 ## Model spend (limit $2)
 
@@ -89,3 +95,4 @@ first that is not done. Agents are briefed from
 - Ticket 04: $0.02
 - Ticket 06: $0.10
 - Ticket 07: $0.05
+- Ticket 08: $0.08

@@ -1,18 +1,10 @@
-import { askModel, DOCUMENT_IS_DATA, documentMessage, isListOfText, isObjectWith, isWords, objectSchema } from "./ask-model.ts";
+import { askModel, DOCUMENT_IS_DATA, documentMessage, isObjectWith, objectSchema } from "./ask-model.ts";
 import type { ModelAnswer } from "./ask-model.ts";
-import { unsupportedFigures } from "./figure-check.ts";
+import { backPoint, isModelPoint, POINT_SCHEMA } from "./backed-point.ts";
+import type { ModelPoint } from "./backed-point.ts";
 import type { Model } from "./model.ts";
-import { findEvery } from "./source-check.ts";
 import type { SourceSentence } from "./source-check.ts";
-import type { Summary, SummaryPoint } from "./types.ts";
-
-/** What the model is asked for. A point's quotes are unproven until checked. */
-type ModelPoint = {
-  quotes: string[];
-  /** Sentences that set a date or amount the quotes only name. Asked for apart, or the model gives the date without them. */
-  definitions: string[];
-  claim: string;
-};
+import type { Summary } from "./types.ts";
 
 const INSTRUCTIONS = `You write a short summary of a contract for the person who has been asked to sign it. They are not a lawyer. Say what they would be agreeing to.
 
@@ -49,17 +41,7 @@ Use only what the contract says. If it says nothing that can be summarised, retu
 
 Reply with one JSON object and nothing else, in this form: {"points": [...]}`;
 
-const LIST_OF_TEXT = { type: "array", items: { type: "string" } };
-const REPLY_SCHEMA = objectSchema({
-  points: {
-    type: "array",
-    items: objectSchema({
-      quotes: LIST_OF_TEXT,
-      definitions: LIST_OF_TEXT,
-      claim: { type: "string" },
-    } satisfies Record<keyof ModelPoint, unknown>),
-  },
-});
+const REPLY_SCHEMA = objectSchema({ points: { type: "array", items: POINT_SCHEMA } });
 
 /** The model's own summary, not yet checked against the document. */
 export function askForSummary(text: string, model: Model, signal: AbortSignal): Promise<ModelAnswer<ModelPoint[]>> {
@@ -79,20 +61,11 @@ export function askForSummary(text: string, model: Model, signal: AbortSignal): 
 
 /** Keeps only the points whose every sentence is in the document, and whose every figure is in those sentences. */
 export function checkSummary(asked: ModelPoint[], findSentence: (quote: string) => SourceSentence | null): Summary {
-  const points: SummaryPoint[] = [];
-  for (const { quotes, definitions, claim } of asked) {
-    const sources = quotes.length > 0 ? findEvery(findSentence, [...quotes, ...definitions]) : null;
-    if (!sources || unsupportedFigures(claim, sources.map(({ text }) => text)).length > 0) continue;
-    points.push({ claim: claim.trim(), sources });
-  }
+  const points = asked.map((point) => backPoint(point, findSentence)).filter((point) => point !== null);
   return { points, someDropped: points.length < asked.length };
 }
 
 function parseReply(reply: unknown): ModelPoint[] | null {
   if (!isObjectWith(reply, "points") || !Array.isArray(reply.points)) return null;
   return reply.points.every(isModelPoint) ? reply.points : null;
-}
-
-function isModelPoint(value: unknown): value is ModelPoint {
-  return isObjectWith(value, "quotes", "definitions", "claim") && isListOfText(value.quotes) && isListOfText(value.definitions) && isWords(value.claim);
 }

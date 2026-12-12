@@ -5,6 +5,7 @@ import type { Analysis } from "../../lib/analysis/types.ts";
 import { ContractSheet, firstTab } from "./contract-sheet.tsx";
 import type { OpenTab } from "./contract-sheet.tsx";
 import { ContractSummary } from "./contract-summary.tsx";
+import { QuestionBox } from "./question-box.tsx";
 import styles from "./analysis-result.module.css";
 
 /**
@@ -64,6 +65,8 @@ export function AnalysisResult({ text, analysis }: { text: string; analysis: Ana
         </div>
         <Checks analysis={analysis} />
       </section>
+
+      <QuestionBox text={text} />
 
       <section className={styles.document} aria-labelledby="document-title">
         <h2 id="document-title" className={styles.documentTitle}>Your contract</h2>

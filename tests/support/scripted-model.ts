@@ -7,24 +7,31 @@ export type ModelPoint = { quotes: string[]; definitions: string[]; claim: strin
 /** One counter-offer as the model sends it. `flag` is the number the flag was given in the request. */
 export type ModelOffer = { flag: number; wording: string };
 
+/** An answer to a question as the model sends it. */
+export type ModelAnswer = { coverage: string; unanswered?: string[]; claims: Partial<ModelPoint>[] };
+
 type Script = {
   flags?: Partial<ModelFlag>[];
   points?: Partial<ModelPoint>[];
   /** One list for each time counter-offers are asked for. Past the end, every flag gets plain wording. */
   offers?: ModelOffer[][];
+  answer?: ModelAnswer;
   /** Replaces parts of one whole reply, for a test about a reply that went wrong. */
   flagsReply?: Partial<ModelReply>;
   summaryReply?: Partial<ModelReply>;
   offersReply?: Partial<ModelReply>;
+  answerReply?: Partial<ModelReply>;
 };
 
 export const flagsText = (...flags: Partial<ModelFlag>[]) => JSON.stringify({ flags: flags.map(modelFlag) });
-export const pointsText = (...points: Partial<ModelPoint>[]) =>
-  JSON.stringify({ points: points.map((point) => ({ quotes: [], definitions: [], claim: "A point.", ...point })) });
+const modelPoint = (point: Partial<ModelPoint>): ModelPoint => ({ quotes: [], definitions: [], claim: "A point.", ...point });
+export const pointsText = (...points: Partial<ModelPoint>[]) => JSON.stringify({ points: points.map(modelPoint) });
+export const answerText = ({ coverage, unanswered = [], claims }: ModelAnswer) => JSON.stringify({ coverage, unanswered, claims: claims.map(modelPoint) });
 export const offersText = (...offers: ModelOffer[]) => JSON.stringify({ offers });
 export const plainWording = (flag: number) => `Suggested wording number ${flag}.`;
 
 export const asksForSummary = (request: ModelRequest) => request.schema.name === "contract_summary";
+export const asksForAnswer = (request: ModelRequest) => request.schema.name === "contract_answer";
 export const asksForOffers = (request: ModelRequest) => request.schema.name === "counter_offers";
 
 /** Each flag a request wants a counter-offer for, as the model is told about it. */
@@ -35,11 +42,13 @@ export function flagsAskedAbout(request: ModelRequest): { flag: number; sentence
 /**
  * A model that gives these replies, whatever the document says. An analysis asks
  * it for the flags and the summary, then for a counter-offer to each flag shown.
+ * A question asks it once, for an answer.
  */
-export function scriptedModel({ flags = [], points = [], offers = [], flagsReply, summaryReply, offersReply }: Script = {}): Model {
+export function scriptedModel({ flags = [], points = [], offers = [], answer = { coverage: "none", claims: [] }, flagsReply, summaryReply, offersReply, answerReply }: Script = {}): Model {
   let asked = 0;
   return async (request) => {
     if (asksForSummary(request)) return { text: pointsText(...points), finishReason: "stop", ...summaryReply };
+    if (asksForAnswer(request)) return { text: answerText(answer), finishReason: "stop", ...answerReply };
     if (!asksForOffers(request)) return { text: flagsText(...flags), finishReason: "stop", ...flagsReply };
     const reply = offers[asked++] ?? flagsAskedAbout(request).map(({ flag }) => ({ flag, wording: plainWording(flag) }));
     return { text: offersText(...reply), finishReason: "stop", ...offersReply };
