@@ -70,6 +70,8 @@ To make Node available in every terminal, add the `export` line to `~/.zshrc`.
 - Safari, Firefox, a real phone and screen readers. Screens were viewed in Chrome at
   phone and laptop widths.
 - The OpenRouter account's privacy settings.
+- `npm ci` on a fresh copy of the repo. I tried it and the disk filled up. npm's dry
+  run finds the lockfile consistent with `package.json`, but that installs nothing.
 - Two tabs changing the same list or library at the same instant.
 
 ## Answers the owner gave before leaving
@@ -167,8 +169,8 @@ To make Node available in every terminal, add the `export` line to `~/.zshrc`.
   https://openrouter.ai/workspaces/default/settings.
 - Vercel: Stop in the app may not cancel the provider call there unless
   `vercel.json` sets `supportsCancellation` for the route. Untested.
-- Free up disk space on the Mac. It reached zero during the build and has about
-  7 GB free now.
+- Free up disk space on the Mac. It reached zero during the build and had under
+  300 MB free on 13 December. `npm ci` needs about 1 GB, so do this first.
 - Run the two files in `supabase/migrations/` in date order: red lines first.
 - Supabase backups can hold a deleted document until the backup expires. Check
   your plan's backup period.
