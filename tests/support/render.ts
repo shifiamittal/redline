@@ -1,0 +1,41 @@
+/**
+ * Renders the app's own components to HTML, so a test can read the words a
+ * person is shown. Node strips types but not JSX, so TypeScript compiles .tsx
+ * files as they load. Every class in a CSS module is named after itself.
+ */
+import { readFileSync } from "node:fs";
+import { registerHooks } from "node:module";
+import { fileURLToPath } from "node:url";
+import ts from "typescript";
+
+registerHooks({
+  load(url, context, nextLoad) {
+    if (url.endsWith(".module.css")) {
+      return { format: "module", shortCircuit: true, source: "export default new Proxy({}, { get: (_, name) => name });" };
+    }
+    if (!url.endsWith(".tsx")) return nextLoad(url, context);
+    const { outputText } = ts.transpileModule(readFileSync(fileURLToPath(url), "utf8"), {
+      compilerOptions: { jsx: ts.JsxEmit.ReactJSX, module: ts.ModuleKind.ESNext, target: ts.ScriptTarget.ES2023 },
+    });
+    return { format: "module", shortCircuit: true, source: outputText };
+  },
+});
+
+const { createElement } = await import("react");
+const { renderToStaticMarkup } = await import("react-dom/server");
+const { AnalysisResult } = await import("../../app/components/analysis-result.tsx");
+
+type ResultProps = Parameters<typeof AnalysisResult>[0];
+
+export function renderResult(props: ResultProps): string {
+  return renderToStaticMarkup(createElement(AnalysisResult, props));
+}
+
+/** The words alone, as a reader would meet them. */
+export function wordsIn(html: string): string {
+  return html
+    .replace(/<\/?(?:p|li|h2|div|button|blockquote|ol|ul|section)\b[^>]*>/g, "\n")
+    .replace(/<[^>]+>/g, "")
+    .replace(/&#x27;|’/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, "&")
+    .replace(/[ \t]+/g, " ").replace(/\s*\n\s*/g, "\n");
+}

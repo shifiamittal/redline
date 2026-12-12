@@ -36,15 +36,20 @@ export async function askModel<T>(
 }
 
 /**
- * Hands the model a document as data. The document sits between two copies of a
- * marker made up after it arrived, so nothing written in it can close the block.
- * Pair it with `DOCUMENT_IS_DATA` in the system message.
+ * Text that isn't Redline's own, between two copies of a marker made up after it
+ * arrived, so nothing written in it can close the block.
  */
+export function delimited(label: string, text: string): { marker: string; block: string } {
+  const marker = `${label} ${randomUUID()}`;
+  return { marker, block: `${marker}\n${text}\n${marker}` };
+}
+
+/** Hands the model a document as data. Pair it with `DOCUMENT_IS_DATA` in the system message. */
 export function documentMessage(text: string, task: string): ModelMessage {
-  const marker = `CONTRACT ${randomUUID()}`;
+  const { marker, block } = delimited("CONTRACT", text);
   return {
     role: "user",
-    content: `The contract is between the two lines that read "${marker}".\n\n${marker}\n${text}\n${marker}\n\n${task}`,
+    content: `The contract is between the two lines that read "${marker}".\n\n${block}\n\n${task}`,
   };
 }
 

@@ -4,6 +4,7 @@ import { analyse } from "../lib/analysis/analyse.ts";
 import { readPdf } from "../lib/document-reader.ts";
 import { readFixture } from "./support/fixtures.ts";
 import { layOutPages, makePdf } from "./support/make-pdf.ts";
+import { modelFlag } from "./support/model-flag.ts";
 
 const contract = readFixture("adhesion-contract");
 const planted = contract.planted.flatMap((risk) => risk.sentences);
@@ -19,8 +20,8 @@ async function readContract() {
 }
 
 async function sourcesFor(text: string, quote: string) {
-  const outcome = await analyse({ text }, async () => ({
-    text: JSON.stringify({ flags: [{ claim: "A claim.", quotes: [quote] }] }),
+  const outcome = await analyse({ text, freelanceAgreement: "yes", redLines: [] }, async () => ({
+    text: JSON.stringify({ flags: [modelFlag({ quotes: [quote] })] }),
     finishReason: "stop",
   }));
   assert.ok(outcome.ok);

@@ -4,7 +4,7 @@ import { useEffect, useId, useRef, useState } from "react";
 import type { FormEvent, ReactNode } from "react";
 import { requestAnalysis } from "../../lib/analysis/request-analysis.ts";
 import { MAX_DOCUMENT_LENGTH, TOO_LONG } from "../../lib/analysis/types.ts";
-import type { Analysis } from "../../lib/analysis/types.ts";
+import type { Analysis, FreelanceAnswer } from "../../lib/analysis/types.ts";
 import { readPdf } from "../../lib/document-reader.ts";
 import type { ReadRejection } from "../../lib/document-reader.ts";
 import { AnalysisResult } from "../components/analysis-result.tsx";
@@ -12,7 +12,7 @@ import { useAccount } from "../components/account-provider.tsx";
 import styles from "./new-check.module.css";
 
 type ChosenFile = { name: string; text: string };
-type Draft = { pasted: string; file: ChosenFile | null };
+type Draft = { pasted: string; file: ChosenFile | null; freelanceAgreement: FreelanceAnswer | null };
 type Problem = { message: string; signedOut?: boolean };
 
 type Stage =
@@ -20,7 +20,13 @@ type Stage =
   | { name: "checking" }
   | { name: "done"; text: string; title: string; analysis: Analysis };
 
-const EMPTY: Draft = { pasted: "", file: null };
+const EMPTY: Draft = { pasted: "", file: null, freelanceAgreement: null };
+
+const ANSWERS: readonly { answer: FreelanceAnswer; label: string }[] = [
+  { answer: "yes", label: "Yes" },
+  { answer: "no", label: "No" },
+  { answer: "not-sure", label: "I’m not sure" },
+];
 
 /**
  * The document being worked on, kept in this tab's memory so that having to sign
@@ -71,8 +77,10 @@ function NewCheckFor({ userId }: { userId: string }) {
     event.preventDefault();
     if (readingFile) return setProblem({ message: "Redline is still opening your PDF. Wait a moment, then try again." });
     const text = draft.file?.text ?? draft.pasted;
+    const { freelanceAgreement } = draft;
     if (!text.trim()) return setProblem({ message: "Choose a PDF or paste the text of your contract first." });
     if (text.length > MAX_DOCUMENT_LENGTH) return setProblem({ message: TOO_LONG });
+    if (!freelanceAgreement) return setProblem({ message: "Say whether this is a freelance agreement. Choose “I’m not sure” if you can’t tell." });
     if (!understood) return setProblem({ message: "Tick the box to say your contract's text can be sent to an AI provider. Nothing has been sent." });
 
     const controller = new AbortController();
@@ -86,7 +94,7 @@ function NewCheckFor({ userId }: { userId: string }) {
         token = data.session?.access_token ?? null;
       }
       controller.signal.throwIfAborted();
-      const reply = await requestAnalysis({ text }, { token, signal: controller.signal });
+      const reply = await requestAnalysis({ text, freelanceAgreement }, { token, signal: controller.signal });
       if (reply.ok) {
         setStage({ name: "done", text, title: draft.file?.name ?? "Pasted text", analysis: reply.analysis });
       } else {
@@ -193,6 +201,25 @@ function NewCheckFor({ userId }: { userId: string }) {
           )}
         </section>
 
+        <fieldset className={styles.question} aria-describedby={`${id}-question-help`}>
+          <legend>Is this a freelance agreement?</legend>
+          <p id={`${id}-question-help`} className="quiet-text">That&rsquo;s a contract for work you do for a client on your own behalf. Redline runs the same checks on any contract, but it&rsquo;s tuned for this kind.</p>
+          <div className={styles.answers}>
+            {ANSWERS.map(({ answer, label }) => (
+              <label key={answer}>
+                <input
+                  type="radio"
+                  name={`${id}-freelance`}
+                  required
+                  checked={draft.freelanceAgreement === answer}
+                  onChange={() => setDraft({ ...draft, freelanceAgreement: answer })}
+                />
+                {label}
+              </label>
+            ))}
+          </div>
+        </fieldset>
+
         {problem && (
           <div role="alert" className="notice">
             <p>{problem.message}</p>
@@ -262,9 +289,10 @@ function ScreenTitle({ focused = false, children }: { focused?: boolean; childre
   return <h1 ref={heading} tabIndex={-1} className={`screen-title ${styles.title}`}>{children}</h1>;
 }
 
-function resultTitle({ flags }: Analysis): string {
-  if (flags.length === 0) return "No flags to show";
-  return flags.length === 1 ? "1 flag to read" : `${flags.length} flags to read`;
+function resultTitle({ flags, noSeriousRisks }: Analysis): string {
+  if (flags.length === 0) return noSeriousRisks ? "Nothing flagged" : "No flags to show";
+  const kind = noSeriousRisks ? "minor flag" : "flag";
+  return `${flags.length} ${kind}${flags.length === 1 ? "" : "s"} to read`;
 }
 
 function explainRejection(rejection: ReadRejection): string {

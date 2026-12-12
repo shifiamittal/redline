@@ -8,6 +8,7 @@ import { analyse } from "../lib/analysis/analyse.ts";
 import { connectModel } from "../lib/analysis/model.ts";
 import type { ModelRequest } from "../lib/analysis/model.ts";
 import { readFixture } from "./support/fixtures.ts";
+import { modelFlag } from "./support/model-flag.ts";
 
 const KEY = "sk-or-invented-key-for-tests";
 const ENV = { OPENROUTER_API_KEY: KEY, OPENROUTER_MODEL: "invented/model-from-env" };
@@ -119,15 +120,15 @@ describe("what comes back", () => {
   });
 
   test("becomes flags when it goes through the analysis", async () => {
-    answering(200, completion({ message: { content: JSON.stringify({ flags: [{ quotes: [SENTENCE], claim: "A claim." }] }) } }));
-    const outcome = await analyse({ text }, connect());
+    answering(200, completion({ message: { content: JSON.stringify({ flags: [modelFlag({ quotes: [SENTENCE] })] }) } }));
+    const outcome = await analyse({ text, freelanceAgreement: "yes", redLines: [] }, connect());
     assert.ok(outcome.ok);
     assert.equal(outcome.analysis.flags[0]?.sources[0]?.text, SENTENCE);
   });
 
   test("is an error to the analysis when it ran out of room", async () => {
     answering(200, completion({ finish_reason: "length", message: { content: null } }));
-    assert.deepEqual(await analyse({ text }, connect()), { ok: false, reason: "cut-off" });
+    assert.deepEqual(await analyse({ text, freelanceAgreement: "yes", redLines: [] }, connect()), { ok: false, reason: "cut-off" });
   });
 });
 
@@ -153,7 +154,7 @@ describe("a failure is never a result, and repeats neither the key nor the docum
     test(name, async () => {
       answering(status, body);
       await failureOf(connect()(REQUEST));
-      assert.deepEqual(await analyse({ text }, connect()), { ok: false, reason: "failed" });
+      assert.deepEqual(await analyse({ text, freelanceAgreement: "yes", redLines: [] }, connect()), { ok: false, reason: "failed" });
     });
   }
 

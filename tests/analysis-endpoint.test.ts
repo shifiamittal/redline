@@ -3,11 +3,14 @@ import { describe, mock, test } from "node:test";
 import { handleAnalysisRequest } from "../lib/analysis/endpoint.ts";
 import type { Model } from "../lib/analysis/model.ts";
 import { MAX_DOCUMENT_LENGTH } from "../lib/analysis/types.ts";
+import { FIXED_CHECKS, STARTER_RED_LINES } from "../lib/analysis/red-lines.ts";
 import { readFixture } from "./support/fixtures.ts";
+import { modelFlag } from "./support/model-flag.ts";
 
 const { text, planted } = readFixture("adhesion-contract");
+const freelanceAgreement = "yes";
 const sentence = planted[0]!.sentences[0]!;
-const reply = (quote: string) => JSON.stringify({ flags: [{ claim: "A claim.", quotes: [quote] }] });
+const reply = (quote: string) => JSON.stringify({ flags: [modelFlag({ checkId: "unlimited-liability", quotes: [quote] })] });
 const answering = (quote: string): Model => async () => ({ text: reply(quote), finishReason: "stop" });
 const mustNotBeAsked: Model = async () => assert.fail("the model should not have been asked");
 
@@ -23,15 +26,26 @@ async function post(body: unknown, model: Model | null, env = {}) {
 
 describe("asking for an analysis", () => {
   test("returns flags whose sentences were found", async () => {
-    const { status, body } = await post({ text }, answering(sentence));
+    const { status, body } = await post({ text, freelanceAgreement }, answering(sentence));
     assert.equal(status, 200);
     assert.equal(JSON.parse(body).flags[0].sources[0].text, sentence);
   });
 
   test("never sends on a sentence that wasn't found, nor the claim made from it", async () => {
-    const { status, body } = await post({ text }, answering(sentence.replace("no upper", "an upper")));
+    const { status, body } = await post({ text, freelanceAgreement }, answering(sentence.replace("no upper", "an upper")));
     assert.equal(status, 200);
-    assert.deepEqual(JSON.parse(body), { flags: [], claimsDropped: true });
+    const { flags, droppedClaims, noSeriousRisks } = JSON.parse(body);
+    assert.deepEqual({ flags, droppedClaims, noSeriousRisks }, { flags: [], droppedClaims: "serious", noSeriousRisks: false });
+    // Nothing to say which check it came under, or what it said.
+    assert.ok(!body.includes("A claim.") && !body.includes("A gist") && !body.includes("an upper"));
+  });
+
+  test("runs the fixed checks and the starter red lines", async () => {
+    const { body } = await post({ text, freelanceAgreement }, answering(sentence));
+    assert.deepEqual(
+      JSON.parse(body).checks.map((check: { id: string }) => check.id),
+      [...FIXED_CHECKS, ...STARTER_RED_LINES].map((check) => check.id),
+    );
   });
 
   test("is refused before anything is read when the person isn't let in", async () => {
@@ -41,7 +55,7 @@ describe("asking for an analysis", () => {
   });
 
   test("says so when no model is connected", async () => {
-    const { status, body } = await post({ text }, null);
+    const { status, body } = await post({ text, freelanceAgreement }, null);
     assert.equal(status, 503);
     assert.equal(JSON.parse(body).error.code, "not-connected");
   });
@@ -49,11 +63,12 @@ describe("asking for an analysis", () => {
   const refused: [string, unknown, number][] = [
     ["not JSON", `{"text": "${sentence}`, 400],
     ["null", null, 400],
-    ["no text", {}, 400],
-    ["blank text", { text: " \n " }, 400],
-    ["text that isn't text", { text: [sentence] }, 400],
-    ["an unclear answer about the document type", { text, freelanceAgreement: "yes" }, 400],
-    ["a document over the limit", { text: "a ".repeat(MAX_DOCUMENT_LENGTH / 2 + 1) }, 413],
+    ["no text", { freelanceAgreement }, 400],
+    ["blank text", { text: " \n ", freelanceAgreement }, 400],
+    ["text that isn't text", { text: [sentence], freelanceAgreement }, 400],
+    ["no answer about the document type", { text }, 400],
+    ["an unclear answer about the document type", { text, freelanceAgreement: true }, 400],
+    ["a document over the limit", { freelanceAgreement, text: "a ".repeat(MAX_DOCUMENT_LENGTH / 2 + 1) }, 413],
     ["a body far over the limit", { text: "a".repeat(MAX_DOCUMENT_LENGTH * 7) }, 413],
   ];
   for (const [name, body, status] of refused) {
@@ -62,7 +77,7 @@ describe("asking for an analysis", () => {
 
   test("accepts a document exactly at the limit, whatever its characters", async () => {
     const longest = "\u0001".repeat(MAX_DOCUMENT_LENGTH - 1) + "a";
-    assert.equal((await post({ text: longest }, answering(sentence))).status, 200);
+    assert.equal((await post({ text: longest, freelanceAgreement }, answering(sentence))).status, 200);
   });
 });
 
@@ -73,9 +88,9 @@ test("a failure never repeats or logs the document", async () => {
   const replies = [];
   try {
     replies.push(await post(`{"text": ${sentence}`, mustNotBeAsked));
-    replies.push(await post({ text }, async () => { throw new Error(sentence); }));
-    replies.push(await post({ text }, async () => ({ text: sentence, finishReason: "stop" })));
-    replies.push(await post({ text }, async () => ({ text: reply(sentence), finishReason: "length" })));
+    replies.push(await post({ text, freelanceAgreement }, async () => { throw new Error(sentence); }));
+    replies.push(await post({ text, freelanceAgreement }, async () => ({ text: sentence, finishReason: "stop" })));
+    replies.push(await post({ text, freelanceAgreement }, async () => ({ text: reply(sentence), finishReason: "length" })));
   } finally {
     for (const spy of spies) spy.mock.restore();
   }

@@ -1,31 +1,44 @@
-/* Neutral until a flag has a severity, which then sets both. */
-.layout { --mark: #E9E3EE; --mark-line: var(--muted); display: grid; grid-template-columns: minmax(0, 1fr); gap: 2.5rem; align-items: start; }
-.flags { display: grid; gap: 1.1rem; max-width: 44rem; }
+.layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.5rem; max-width: 59rem; }
+.layout > :global(.notice) { max-width: 44rem; }
 
-.list { list-style: none; padding: 0; background: var(--paper); box-shadow: var(--shadow-list); }
-.flag { display: grid; gap: .9rem; padding: 1.25rem 1.25rem 1.1rem; }
-.flag + .flag { border-top: 1px solid var(--rule); }
-.claim { font-size: 1.1rem; line-height: 1.5; overflow-wrap: anywhere; }
-.source { display: grid; gap: .3rem; justify-items: start; font-size: 1rem; }
-.source blockquote { width: 100%; padding: .55rem .8rem; background: var(--mark); font: 400 1rem/1.65 var(--serif); overflow-wrap: anywhere; }
+.overview { background: var(--paper); box-shadow: var(--shadow-list); }
+.found { min-width: 0; display: grid; align-content: start; }
+.verdict { padding: 1.4rem 1.25rem 0; font: 400 1.2rem/1.45 var(--serif); }
+.lead { padding: 1.25rem 1.25rem 1.1rem; font-size: 1rem; line-height: 1.5; }
+.verdict + .lead { padding-top: .5rem; }
+.limits { padding: 1.1rem 1.25rem 1.25rem; font-size: 1rem; line-height: 1.5; color: var(--muted); }
 
-.document { min-width: 0; max-width: 46rem; }
+.flags { list-style: none; padding: 0; border-bottom: 1px solid var(--rule); }
+.flags li { border-top: 1px solid var(--rule); }
+.flag {
+  display: grid; grid-template-columns: 5.75rem minmax(0, 1fr); width: 100%; min-height: 2.75rem;
+  padding: 0; border: 0; background: none; color: var(--plum); text-align: left; cursor: pointer;
+  font: 400 1.1rem/1.4 var(--sans);
+}
+.flag[data-severity="High"] { --sev: var(--high); }
+.flag[data-severity="Medium"] { --sev: var(--medium); }
+.flag[data-severity="Low"] { --sev: var(--low); }
+.severity {
+  display: flex; align-items: center; padding: .6rem .5rem .6rem 1.25rem;
+  background: var(--sev); color: var(--on-severity);
+  font-weight: 800; font-size: .8rem; line-height: 1.2; letter-spacing: .07em; text-transform: uppercase;
+}
+.gist { align-self: center; padding: .6rem 1.1rem; overflow-wrap: anywhere; }
+.flag:hover .gist { text-decoration: underline; text-underline-offset: .2em; }
+.flag:focus-visible { outline-offset: 0; position: relative; }
+
+.checks { min-width: 0; padding: 1.25rem; border-top: 1px solid var(--rule); font-size: 1rem; line-height: 1.45; }
+.checks h2 { margin-bottom: .7rem; font: 700 1rem/1.3 var(--sans); color: var(--muted); }
+.checks ul { list-style: none; padding: 0; display: grid; gap: .5rem; }
+.checks li { overflow-wrap: anywhere; }
+.checks p { margin-top: 1rem; }
+
+.document { min-width: 0; margin-top: 1rem; }
 .documentTitle { margin-bottom: .9rem; font: 600 1.4rem/1.25 var(--serif); }
-.sheet {
-  display: grid; gap: .55rem; padding: 1.25rem 1.1rem 1.75rem;
-  background: var(--paper); box-shadow: var(--shadow-sheet);
-  font: 400 1rem/1.6 var(--serif); overflow-wrap: anywhere;
-}
-.sheet mark { background: var(--mark); color: inherit; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
-.sheet mark:focus { outline: none; }
-.sheet mark.open { box-shadow: inset 0 -2px var(--mark-line); }
 
-@media (min-width: 40rem) {
-  .sheet { padding: 2.5rem 2.75rem 3rem; font-size: 1.1rem; line-height: 1.75; }
-}
-/* The flags stay beside the sheet, so showing a sentence never hides its flag. */
 @media (min-width: 75rem) {
-  .layout { grid-template-columns: minmax(0, 46rem) minmax(20rem, 24rem); gap: 2.25rem; }
-  .document { grid-area: 1 / 1; }
-  .flags { grid-area: 1 / 2; position: sticky; top: 1.5rem; max-height: calc(100dvh - 3rem); overflow-y: auto; padding: .25rem .25rem 2rem; }
+  .overview { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); }
+  .checks { padding: 1.25rem 1.5rem 1.4rem; border-top: 0; border-left: 1px solid var(--rule); }
+  /* With every check flagged there is no second column. */
+  .found:only-child { grid-column: 1 / -1; }
 }

@@ -4,8 +4,9 @@ import { analyse } from "./analyse.ts";
 import type { AnalysisFailure } from "./ask-model.ts";
 import { connectModel } from "./model.ts";
 import type { Model } from "./model.ts";
-import { MAX_DOCUMENT_LENGTH, TOO_LONG } from "./types.ts";
-import type { DocumentInput } from "./types.ts";
+import { STARTER_RED_LINES } from "./red-lines.ts";
+import { FREELANCE_ANSWERS, MAX_DOCUMENT_LENGTH, TOO_LONG } from "./types.ts";
+import type { DocumentInput, FreelanceAnswer } from "./types.ts";
 
 /** Room for the longest document with every character escaped or three bytes long. */
 const MAX_BODY_BYTES = MAX_DOCUMENT_LENGTH * 6 + 1_000;
@@ -32,14 +33,14 @@ export async function handleAnalysisRequest(
     const body = await readBody(request, MAX_BODY_BYTES);
     const input = body === "too-long" ? body : parseDocument(body);
     if (input === "too-long") return problem(413, "too-long", TOO_LONG);
-    if (!input) return problem(400, "bad-request", "There was no contract text to check. Choose a file or paste the text, then try again.");
+    if (!input) return problem(400, "bad-request", "Redline needs your contract's text, and an answer to whether it's a freelance agreement. Fill in both, then try again.");
 
     const connected = model();
     if (!connected) {
       return problem(503, "not-connected", "Redline isn't connected to an AI provider yet, so it can't check contracts. Your contract wasn't sent to one.");
     }
 
-    const outcome = await analyse(input, connected, { signal: request.signal });
+    const outcome = await analyse({ ...input, redLines: STARTER_RED_LINES }, connected, { signal: request.signal });
     return outcome.ok ? reply(200, outcome.analysis) : problem(502, outcome.reason, FAILURES[outcome.reason]);
   } catch {
     return problem(500, "unexpected", "Something went wrong, so your contract hasn't been checked. Try again.");
@@ -69,8 +70,8 @@ function parseDocument(body: string): DocumentInput | "too-long" | null {
   if (typeof value !== "object" || value === null) return null;
   const { text, freelanceAgreement } = value as Record<string, unknown>;
   if (typeof text !== "string" || !text.trim()) return null;
-  if (freelanceAgreement !== undefined && typeof freelanceAgreement !== "boolean") return null;
-  return text.length > MAX_DOCUMENT_LENGTH ? "too-long" : { text, freelanceAgreement };
+  if (!FREELANCE_ANSWERS.includes(freelanceAgreement as FreelanceAnswer)) return null;
+  return text.length > MAX_DOCUMENT_LENGTH ? "too-long" : { text, freelanceAgreement: freelanceAgreement as FreelanceAnswer };
 }
 
 function problem(status: number, code: string, message: string): Response {

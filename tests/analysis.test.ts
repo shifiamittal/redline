@@ -2,7 +2,10 @@ import assert from "node:assert/strict";
 import { describe, test } from "node:test";
 import { analyse } from "../lib/analysis/analyse.ts";
 import type { Model, ModelReply, ModelRequest } from "../lib/analysis/model.ts";
+import { STARTER_RED_LINES } from "../lib/analysis/red-lines.ts";
 import { readFixture } from "./support/fixtures.ts";
+import { modelFlag } from "./support/model-flag.ts";
+import type { ModelFlag } from "./support/model-flag.ts";
 import { layOutPages } from "./support/make-pdf.ts";
 
 const contract = readFixture("adhesion-contract");
@@ -15,11 +18,14 @@ function scripted(reply: Partial<ModelReply>): Model {
   return async () => ({ text: "", finishReason: "stop", ...reply });
 }
 
-const flagsReply = (...flags: { claim: string; quotes: string[] }[]) =>
-  scripted({ text: JSON.stringify({ flags }) });
+const flagsReply = (...flags: Partial<ModelFlag>[]) =>
+  scripted({ text: JSON.stringify({ flags: flags.map(modelFlag) }) });
+
+const input = (text = contract.text) =>
+  ({ text, freelanceAgreement: "yes", redLines: STARTER_RED_LINES }) as const;
 
 async function flagsFor(quotes: string[], text = contract.text) {
-  const outcome = await analyse({ text }, flagsReply({ claim: "A claim.", quotes }));
+  const outcome = await analyse(input(text), flagsReply({ quotes }));
   assert.ok(outcome.ok);
   return outcome.analysis;
 }
@@ -28,12 +34,10 @@ const isShown = async (quote: string, text: string) => (await flagsFor([quote], 
 
 describe("a flag whose sentences are in the document", () => {
   test("is returned with the document's own words and where they are", async () => {
-    const { flags, claimsDropped } = await flagsFor([LIABILITY]);
+    const { flags, droppedClaims } = await flagsFor([LIABILITY]);
     const start = contract.text.indexOf(LIABILITY);
-    assert.deepEqual(flags, [
-      { claim: "A claim.", sources: [{ start, end: start + LIABILITY.length, text: LIABILITY }] },
-    ]);
-    assert.equal(claimsDropped, false);
+    assert.deepEqual(flags.map((flag) => flag.sources), [[{ start, end: start + LIABILITY.length, text: LIABILITY }]]);
+    assert.equal(droppedClaims, "none");
   });
 
   test("can rest on several sentences", async () => {
@@ -75,18 +79,20 @@ describe("a flag that can't be backed word for word is dropped whole", () => {
   };
   for (const [name, quotes] of Object.entries(cases)) {
     test(name, async () => {
-      assert.deepEqual(await flagsFor(quotes), { flags: [], claimsDropped: true });
+      const { flags, droppedClaims } = await flagsFor(quotes);
+      assert.deepEqual(flags, []);
+      assert.notEqual(droppedClaims, "none");
     });
   }
 
   test("without taking the other flags with it", async () => {
-    const outcome = await analyse({ text: contract.text }, flagsReply(
+    const outcome = await analyse(input(), flagsReply(
       { claim: "Bad.", quotes: [LIABILITY.replace("no upper", "an upper")] },
       { claim: "Good.", quotes: [LIABILITY] },
     ));
     assert.ok(outcome.ok);
     assert.deepEqual(outcome.analysis.flags.map((flag) => flag.claim), ["Good."]);
-    assert.equal(outcome.analysis.claimsDropped, true);
+    assert.notEqual(outcome.analysis.droppedClaims, "none");
   });
 });
 
@@ -142,7 +148,8 @@ describe("what counts as a whole sentence", () => {
 });
 
 describe("a reply that can't be relied on is an error, never a result", () => {
-  const good = JSON.stringify({ flags: [{ claim: "A claim.", quotes: [LIABILITY] }] });
+  const good = JSON.stringify({ flags: [modelFlag({ quotes: [LIABILITY] })] });
+  const oneFlag = (flag: object) => scripted({ text: JSON.stringify({ flags: [{ ...modelFlag({ quotes: [LIABILITY] }), ...flag }] }) });
   const cases: [string, Model, string][] = [
     ["cut off", scripted({ text: good, finishReason: "length" }), "cut-off"],
     ["stopped by a filter", scripted({ text: good, finishReason: "content_filter" }), "cut-off"],
@@ -155,27 +162,36 @@ describe("a reply that can't be relied on is an error, never a result", () => {
     ["no list of flags", scripted({ text: "{}" }), "malformed"],
     ["flags that aren't a list", scripted({ text: '{"flags":{}}' }), "malformed"],
     ["an unexpected field", scripted({ text: '{"flags":[],"verdict":"fine"}' }), "malformed"],
-    ["a flag with no quotes field", scripted({ text: '{"flags":[{"claim":"A claim."}]}' }), "malformed"],
-    ["a quote that isn't text", scripted({ text: '{"flags":[{"claim":"A claim.","quotes":[4]}]}' }), "malformed"],
-    ["a flag with no claim", scripted({ text: JSON.stringify({ flags: [{ claim: " ", quotes: [LIABILITY] }] }) }), "malformed"],
+    ["a flag with a field missing", oneFlag({ quotes: undefined }), "malformed"],
+    ["a flag with an unexpected field", oneFlag({ verdict: "fine" }), "malformed"],
+    ["a quote that isn't text", oneFlag({ quotes: [4] }), "malformed"],
+    ["a flag with no claim", oneFlag({ claim: " " }), "malformed"],
+    ["a flag with nothing to write on its tab", oneFlag({ gist: "" }), "malformed"],
+    ["a check nobody asked for", oneFlag({ checkId: "late-fee" }), "malformed"],
+    ["a check that is an object's own property name", oneFlag({ checkId: "constructor" }), "malformed"],
+    ["a severity that isn't one", oneFlag({ severity: "Critical" }), "malformed"],
+    ["an unclear answer about who it costs", oneFlag({ costsPerson: null }), "malformed"],
+    ["an unclear answer about who is paid first", oneFlag({ paidOnlyAfterClientIsPaid: "no" }), "malformed"],
     ["thrown", async () => { throw new Error(`could not send ${LIABILITY}`); }, "failed"],
   ];
   for (const [name, model, reason] of cases) {
     test(name, async () => {
-      assert.deepEqual(await analyse({ text: contract.text }, model), { ok: false, reason });
+      assert.deepEqual(await analyse(input(), model), { ok: false, reason });
     });
   }
 
   test("a complete reply with no flags is a result", async () => {
-    const outcome = await analyse({ text: contract.text }, flagsReply());
-    assert.deepEqual(outcome, { ok: true, analysis: { flags: [], claimsDropped: false } });
+    const outcome = await analyse(input(), flagsReply());
+    assert.ok(outcome.ok);
+    assert.deepEqual(outcome.analysis.flags, []);
+    assert.equal(outcome.analysis.droppedClaims, "none");
   });
 });
 
 describe("contract text is data", () => {
   async function messagesFor(text: string) {
     const requests: ModelRequest[] = [];
-    await analyse({ text }, async (request) => {
+    await analyse(input(text), async (request) => {
       requests.push(request);
       return { text: '{"flags":[]}', finishReason: "stop" };
     });

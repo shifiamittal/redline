@@ -39,6 +39,10 @@ first that is not done. Agents are briefed from
 | Every request carries `data_collection: deny` and `zdr: true` (zero data retention) | PRD.md requires the no-keeping, no-training settings. Fireworks serves your model with both on |
 | Product copy still does not say the provider keeps nothing | You have to confirm the account settings first |
 | Temperature is 0 | The model has to copy sentences exactly |
+| The server sets the severity of any flag under a listed check. The model sets it only for risks outside the list | The fixed checks must always be High, whatever the model says |
+| If the model itself marks an entry as costing the freelancer nothing, a Low one is discarded without a message. A High or Medium one counts as a dropped serious claim | PRD.md flags only what could cost money, work or income. A serious one must never disappear quietly |
+| The result says Redline can miss things and can misread a sentence | Both were seen in testing |
+| A note that doesn't fit beside its tab opens under its paragraph, not under the whole sheet as `DESIGN.md` says | A real contract is many screens long, so the note would be far from its sentence |
 
 ## Notes to carry into the setup steps
 
@@ -67,3 +71,4 @@ first that is not done. Agents are briefed from
 ## Model spend (limit $2)
 
 - Ticket 03: $0.08
+- Ticket 04: $0.02
