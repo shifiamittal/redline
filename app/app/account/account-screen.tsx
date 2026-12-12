@@ -44,6 +44,8 @@ export function AccountScreen() {
         )}
       </div>
       <p className={styles.legal}>
+        {/* With "#how" the landing page stays open for someone signed in. See OpenAppIfSignedIn. */}
+        <Link href="/#how">How Redline works</Link>
         <Link href="/privacy">Privacy policy</Link>
         <Link href="/terms">Terms</Link>
       </p>

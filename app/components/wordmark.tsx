@@ -9,7 +9,7 @@ export function Wordmark({ href, label }: { href: string; label: string }) {
       <span>Redline</span>
     </>
   );
-  // The landing page is a static file outside the app, so it needs a full page load.
+  // A full page load, so that someone signed in goes to the app even when they are already on the landing page.
   return href === "/" ? (
     <a className="wordmark" href={href} aria-label={label}>{content}</a>
   ) : (

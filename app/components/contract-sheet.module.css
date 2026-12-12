@@ -1,4 +1,4 @@
-/* The landing page's sheet, tabs and note (public/styles.css) at working scale. */
+/* The landing page's sheet, tabs and note (app/(landing)/landing.module.css) at working scale. */
 .wrap { --pad: 1rem; --tab-w: 4.4rem; position: relative; padding-right: var(--tab-w); }
 .sheet {
   position: relative; display: grid; gap: .55rem; padding: 1.25rem var(--pad) 1.75rem;

@@ -79,6 +79,10 @@ first that is not done. Agents are briefed from
 | The policy says Redline has no button for deleting an account | None was listed to build, and leaving it out would let people assume there is one |
 | The terms say what went wrong in testing, including missed risks and mild clauses ranked High | The evaluation showed it, and people decide whether to sign using this |
 | The two pages set no governing law, liability limit, age limit or privacy rights | A qualified person has to decide those |
+| The landing page is now a Next page with the same design, drawn from a stored result | The page and the sample can't drift apart. Altering a stored sentence fails the tests and the build |
+| The sample is the first result the real analysis gave, unedited | Choosing a better one would misrepresent the product. It probably missed one risk: clause 3.1 gives ownership without mentioning payment. The page says a check that flagged nothing could still have missed something |
+| The page says what Redline gets wrong in testing | The evaluation showed it |
+| The summary is left off the sample, and the page says it is only part of the result | The existing design has no place for it |
 
 ## Notes to carry into the setup steps
 
@@ -178,3 +182,5 @@ Faults it found, none of them fixed:
 - Ticket 05: about $0.04 (estimated, possibly slightly over)
 - Ticket 10: under $0.01 (estimated)
 - Ticket 12: $0.08 (reported by OpenRouter)
+- Ticket 13: under $0.01, one run
+- Final smoke run: $0.009, two runs

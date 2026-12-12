@@ -1,7 +1,7 @@
 import Link from "next/link";
 import styles from "./site-footer.module.css";
 
-/** The footer of every page outside the app. The landing page has its own copy in public/index.html. */
+/** The footer of every page outside the app. */
 export function SiteFooter() {
   return (
     <footer className={styles.foot}>

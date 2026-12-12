@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { ReactNode } from "react";
 import { SiteFooter } from "../components/site-footer.tsx";
 import { Wordmark } from "../components/wordmark.tsx";
@@ -10,8 +11,7 @@ export default function LegalLayout({ children }: { children: ReactNode }) {
       <header className={styles.top}>
         <Wordmark href="/" label="Redline home" />
         <nav aria-label="Site">
-          {/* The landing page is a static file outside the app, so it needs a full page load. */}
-          <a href="/#how">How it works</a>
+          <Link href="/#how">How it works</Link>
         </nav>
       </header>
       <main id="main" tabIndex={-1} className={styles.main}>
