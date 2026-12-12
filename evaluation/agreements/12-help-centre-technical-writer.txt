@@ -1,0 +1,62 @@
+Working together: agreement for freelance technical writing
+
+Polderwick Software BV, Utrecht (we, us)
+Joost van Kwikkelaar, freelance technical writer (you)
+Start date: 2 February 2026
+
+This is the agreement we use with the freelancers who help us for more than a few weeks. We've kept it short. The question above each part tells you what it is about.
+
+What will you do?
+
+You'll write and maintain the articles in our online help centre, which explains our accounting software to small businesses. We expect this to take about two days a week. Elke, our support lead, keeps the list of articles that need attention and puts them in order of importance.
+
+You work for yourself. You choose your hours and your place of work, you can send a suitable replacement if you tell us first, and you can have as many other clients as you like, including other software companies.
+
+What do you earn?
+
+You earn €480 for a full working day and €240 for half a day, plus VAT. You keep a simple record of the days you worked and send it with your invoice in the first week of the next month.
+
+Our bookkeeper approves invoices at the end of the month in which they arrive, and the money is in your account two calendar months after that approval.
+
+We don't pay travel costs for visits to our office, because you decide whether to come. If we ask you to travel somewhere else, we pay the train fare.
+
+Who owns the articles?
+
+An article becomes ours, including the copyright, once we've paid the invoice that covers it. Screenshots of our software are ours from the beginning, because the software is ours.
+
+If you use your own templates, style guide or checklists, they stay yours, and we may keep using the articles that were made with them.
+
+You can tell people that you wrote for us and link to the help centre.
+
+How do we check the work?
+
+Elke reads each article within a week. If something is factually wrong you fix it in your own time, and if we simply want it different you fix it in ours. One of our developers checks technical details before an article goes online, so you don't carry that alone.
+
+What about confidential things?
+
+You'll see features before our customers do. Keep them to yourself until we release them. The same goes for customer names that you come across in support tickets. This stays in force for a year after you stop working with us.
+
+What if something goes wrong?
+
+Mistakes happen. If a mistake of yours costs us money, you pay at most the amount we paid you in the three months before the mistake, and nothing at all for lost turnover. That limit doesn't protect someone who causes damage deliberately. For us the same rules apply towards you.
+
+Can the arrangements change?
+
+Our software changes all the time and so does the work. We may adjust the day price, the number of days and the working arrangements in this agreement at the start of a calendar quarter, and we'll send you a message at least two weeks ahead to tell you what will be different. Other changes are made together and in writing.
+
+How long does it last?
+
+The first period is six months, and after that we simply carry on for six months at a time unless you or we have said no at least two months before a period runs out.
+
+If the budget for the help centre is cut, we can stop within a period by telling you a week in advance, and we pay for the days you've worked up to then.
+
+You can also stop within a period if you're ill for longer than four weeks or if we pay you more than 30 days late.
+
+What if we disagree?
+
+Talk to Elke first, and then to our director. If that doesn't help, either of us can go to the court in Utrecht. Dutch law applies to this agreement.
+
+Signed in Utrecht on 26 January 2026
+
+Polderwick Software BV: Margriet Oosterlinden, Director
+Joost van Kwikkelaar

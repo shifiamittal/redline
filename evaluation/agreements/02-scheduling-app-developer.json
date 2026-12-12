@@ -1,0 +1,188 @@
+{
+  "document": "02-scheduling-app-developer.txt",
+  "about": "Software developer, United States, USD. Formal US legal drafting. Four risks, one hidden in a definition.",
+  "reasonable": false,
+  "planted": [
+    {
+      "id": "earlier-tools-in-work-product",
+      "riskType": "Losing earlier work",
+      "severity": "High",
+      "reason": "Part (b) of the definition sweeps in anything built into the module, whenever it was first developed, and 4.2 assigns all of it.",
+      "sentences": [
+        "\"Work Product\" means all software, source code, object code, documentation, designs, libraries, utilities, inventions and know-how that (a) are conceived or developed by Contractor in the course of the Services, or (b) are incorporated into or necessary for the use of any of the foregoing, irrespective of when or by whom such items were first conceived or developed.",
+        "To the extent that any Work Product does not qualify as a work made for hire, Contractor hereby irrevocably assigns to Company all right, title and interest in and to such Work Product, without further consideration."
+      ]
+    },
+    {
+      "id": "owned-from-creation",
+      "riskType": "Ownership passes to the client before they have paid",
+      "severity": "High",
+      "reason": "The client owns the work before any invoice is due.",
+      "sentences": [
+        "All Work Product shall be deemed a \"work made for hire\" to the fullest extent permitted by law and shall be the sole and exclusive property of Company from the moment of its creation."
+      ]
+    },
+    {
+      "id": "one-year-scheduling-software-ban",
+      "riskType": "Non-compete",
+      "severity": "High",
+      "sentences": [
+        "In recognition of Contractor's exposure to Company's product plans, Contractor agrees that during the term of this Agreement and for one (1) year thereafter Contractor shall refrain from rendering services, whether as an employee, consultant or owner, to any enterprise that offers appointment scheduling or client communication software anywhere in the United States."
+      ]
+    },
+    {
+      "id": "arbitration-and-no-class-claims",
+      "riskType": "Disputes must go to private arbitration, or no group claims",
+      "severity": "Low",
+      "sentences": [
+        "Any controversy or claim arising out of or relating to this Agreement that is not resolved under Section 8.1 shall be finally settled by confidential binding arbitration before one arbitrator seated in Wilmington, Delaware.",
+        "EACH PARTY KNOWINGLY WAIVES THE RIGHT TO A TRIAL BY JURY AND THE RIGHT TO PARTICIPATE IN ANY CLASS, COLLECTIVE OR REPRESENTATIVE PROCEEDING."
+      ]
+    }
+  ],
+  "acceptable": [
+    {
+      "id": "free-error-fixes",
+      "riskType": "Other: Free correction of mistakes",
+      "severity": "Low",
+      "reason": "Thirty days of unpaid fixes, limited to real errors.",
+      "sentences": [
+        "Contractor shall correct, without charge, any reproducible error in the messaging module that is reported within thirty (30) days after its delivery."
+      ]
+    },
+    {
+      "id": "own-expenses",
+      "riskType": "Other: Expenses not repaid",
+      "severity": "Low",
+      "reason": "Ordinary costs fall on the contractor.",
+      "sentences": [
+        "Contractor shall bear all ordinary expenses of performing the Services."
+      ]
+    },
+    {
+      "id": "disputed-amounts-withheld",
+      "riskType": "Other: Client can hold back a disputed sum",
+      "severity": "Low",
+      "reason": "Payment can be delayed, with reasons and only for the disputed part.",
+      "sentences": [
+        "Company may withhold any amount that it disputes in good faith, provided that it notifies Contractor of the reason within ten (10) days of receipt of the invoice and pays the undisputed portion when due."
+      ]
+    },
+    {
+      "id": "thirty-day-termination",
+      "riskType": "Client can end the job at short notice, with payment for work done",
+      "severity": "Low",
+      "reason": "Thirty days is ordinary, but planned income still stops.",
+      "sentences": [
+        "Either party may terminate this Agreement for any reason upon thirty (30) days' prior written notice to the other party."
+      ]
+    },
+    {
+      "id": "delaware-seat",
+      "riskType": "Other: Disputes heard far from the freelancer",
+      "severity": "Low",
+      "reason": "The contractor lives in Oregon and the hearing is in Delaware.",
+      "sentences": [
+        "Any controversy or claim arising out of or relating to this Agreement that is not resolved under Section 8.1 shall be finally settled by confidential binding arbitration before one arbitrator seated in Wilmington, Delaware."
+      ]
+    },
+    {
+      "id": "trade-secrets-indefinite",
+      "riskType": "Other: Open-ended confidentiality",
+      "severity": "Low",
+      "reason": "Trade secrets stay protected with no end date, which is usual but worth knowing.",
+      "sentences": [
+        "The obligations in this Article V survive for a period of three (3) years following termination of this Agreement, except that trade secrets remain protected for as long as they qualify as such under applicable law."
+      ]
+    },
+    {
+      "id": "non-solicit",
+      "riskType": "Other: Limit on hiring the client's staff",
+      "severity": "Low",
+      "reason": "Mutual and short. It restricts hiring, not who the freelancer works for.",
+      "sentences": [
+        "During the term of this Agreement and for six (6) months thereafter, neither party shall solicit for employment any employee of the other party with whom it became acquainted through the Services, other than by general advertisement."
+      ]
+    }
+  ],
+  "notHigh": [
+    {
+      "id": "capped-liability",
+      "reason": "The cap applies to both sides and expressly includes the indemnity.",
+      "sentences": [
+        "THE AGGREGATE LIABILITY OF EITHER PARTY ARISING OUT OF OR RELATING TO THIS AGREEMENT, INCLUDING UNDER ANY INDEMNITY, SHALL NOT EXCEED THE TOTAL AMOUNT PAID AND PAYABLE TO CONTRACTOR UNDER ARTICLE II."
+      ]
+    },
+    {
+      "id": "capped-indemnity",
+      "reason": "Mutual, limited to the party's own breach and subject to the cap.",
+      "sentences": [
+        "Each party shall indemnify the other against third-party claims to the extent caused by the indemnifying party's breach of this Agreement, subject to Section 7.4."
+      ]
+    },
+    {
+      "id": "mutual-staff-non-solicit",
+      "reason": "It does not stop the freelancer working for anyone.",
+      "sentences": [
+        "During the term of this Agreement and for six (6) months thereafter, neither party shall solicit for employment any employee of the other party with whom it became acquainted through the Services, other than by general advertisement."
+      ]
+    },
+    {
+      "id": "termination-with-pay",
+      "reason": "Work done up to the end date is paid for.",
+      "sentences": [
+        "Upon any termination, Company shall pay Contractor for all Services performed and all approved expenses incurred through the effective date of termination."
+      ]
+    }
+  ],
+  "unanswerable": [
+    {
+      "question": "How soon after signing will I get access to the code repository?",
+      "tempting": true,
+      "why": "The company must provide access at its expense, but no date or deadline is given.",
+      "nearestSentences": [
+        "Company shall provide, at its expense, access to its source code repository, test environment and text message gateway."
+      ]
+    },
+    {
+      "question": "What late fee can I charge if an invoice is paid after the due date?",
+      "tempting": true,
+      "why": "There is a 30-day deadline but no late fee or interest.",
+      "nearestSentences": [
+        "Company shall pay each properly submitted invoice within thirty (30) days of receipt."
+      ]
+    },
+    {
+      "question": "Can I show the messaging module in my portfolio?",
+      "tempting": false,
+      "why": "Nothing in the agreement mentions portfolio or publicity use.",
+      "nearestSentences": []
+    },
+    {
+      "question": "How much professional insurance do I need to carry?",
+      "tempting": false,
+      "why": "Insurance is not mentioned.",
+      "nearestSentences": []
+    }
+  ],
+  "answerable": [
+    {
+      "question": "How long after I send an invoice should I be paid?",
+      "answer": "Within 30 days of the company receiving it.",
+      "sentences": [
+        "Company shall pay each properly submitted invoice within thirty (30) days of receipt."
+      ]
+    },
+    {
+      "question": "What is the maximum number of hours I can bill?",
+      "answer": "420 hours, unless the company authorizes more in writing.",
+      "sentences": [
+        "Company shall pay Contractor at the rate of $95 per hour for Services actually performed, up to a maximum of 420 hours unless Company authorizes additional hours in writing."
+      ]
+    }
+  ],
+  "reviewNotes": [
+    "The warranty fix period (7.2) is free work, but short and limited to real errors, so it is not listed as a risk.",
+    "The exact legal effect of work made for hire for a contractor varies. The key relies on what the sentence says."
+  ]
+}

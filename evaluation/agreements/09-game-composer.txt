@@ -1,0 +1,116 @@
+MUSIC AND SOUND AGREEMENT: "LANTERNS UNDER LAKE VINTERMO"
+
+Frostkvarn Spel AB, Gothenburg, Sweden ("Frostkvarn")
+Linnea Osterhavn, composer and sound designer ("the Composer")
+
+Signed on 2 March 2026
+
+1. The Project
+
+Frostkvarn is making a puzzle adventure game for computers and consoles. The Composer will write the music and create the sound effects. Schedule 1 lists what is to be delivered and when.
+
+2. How we work together
+
+2.1 The Composer works from her own studio with her own instruments and software.
+
+2.2 Frostkvarn's creative lead gives feedback on every delivery within ten working days. Feedback is collected in one document so that the Composer receives one set of comments at a time.
+
+2.3 So that the soundtrack keeps its own character, the Composer declines other commissions for music or sound in games from the date of signature until the game has been on sale for six months.
+
+2.4 Commissions for film, theatre, concerts and recordings are not affected by point 2.3.
+
+3. Payment
+
+3.1 The total price is SEK 168,000 excluding VAT, divided between four milestones in Schedule 2.
+
+3.2 The Composer may invoice a milestone when the creative lead has confirmed that the deliveries in that milestone are complete. Frostkvarn pays within 30 days of receiving the invoice.
+
+3.3 Live musicians, studio hire and instrument rental are paid by Frostkvarn if it has agreed to the cost beforehand.
+
+3.4 Frostkvarn also pays a one-time bonus of SEK 25,000 if the game sells more than 100,000 copies within a year of its release.
+
+4. Credits
+
+4.1 The Composer is credited as "Music and sound design by Linnea Osterhavn" in the game and on its store page.
+
+4.2 If a soundtrack album is released, the Composer receives 40% of the net income from it.
+
+5. Delivery and approval
+
+5.1 Files are delivered in the formats and at the levels stated in Schedule 1.
+
+5.2 A delivery is approved when the creative lead says so in writing, or after 20 working days without a reply.
+
+5.3 The Composer makes up to three revisions of each piece without extra charge. Further revisions are charged at SEK 750 an hour.
+
+6. Rights
+
+6.1 When a milestone has been paid, Frostkvarn becomes the owner of the Audio that was delivered in it, with the right to change it and to transfer it to others.
+
+6.2 "Audio" means all the items that are described as Audio in Schedule 1.
+
+6.3 The Composer remains entitled to income collected by music rights organisations when the game's music is performed in public or broadcast.
+
+6.4 The Composer may play extracts of the music on her website and at concerts after the release of the game.
+
+7. Promises
+
+7.1 The Composer promises that she has written the music herself and that she has not used recordings belonging to others without permission.
+
+7.2 Frostkvarn promises that it has the right to let the Composer use the game's characters, pictures and story in her work.
+
+7.3 Neither party can be required to pay the other more than SEK 168,000 in total for breaches of this agreement or for claims from others that are connected with it.
+
+8. Confidentiality
+
+8.1 The Composer does not discuss the story, the release date or the sales figures with others until Frostkvarn has made them public.
+
+8.2 Frostkvarn does not disclose the Composer's prices.
+
+9. If the project changes
+
+9.1 Game development is unpredictable, and Frostkvarn may need to cut levels, change direction or close the Project. Frostkvarn informs the Composer as soon as such a decision has been taken.
+
+9.2 If the Project is closed, the milestones that have been invoiced by that day are paid as agreed. Pieces and effects belonging to a milestone that has not yet been confirmed as complete lapse together with the Project and do not give rise to any payment, regardless of how far the Composer has come with them.
+
+9.3 If levels are cut, the parties agree on a new division of the milestones.
+
+9.4 The Composer may leave the Project with six weeks' notice. She then hands over what she has finished, and Frostkvarn pays for it in proportion to the milestone to which it belongs.
+
+10. Illness and other obstacles
+
+If one of the parties is prevented from performing the agreement by serious illness, fire or another event that could not have been foreseen, the dates in Schedule 1 are moved by a reasonable time.
+
+11. Changes and disputes
+
+11.1 Changes to this agreement are made in writing and are signed by both parties.
+
+11.2 Swedish law applies. Disputes are decided by a general court in Sweden.
+
+SCHEDULE 1: DELIVERIES
+
+Music (Audio)
+Main theme of about three minutes, by 30 April 2026
+Eight level tracks of two to four minutes each, prepared for looping, by 31 August 2026
+Music for five story scenes, by 31 October 2026
+
+Sound effects (Audio)
+About 220 effects for water, ice, machinery, doors and footsteps, by 31 October 2026
+Final mix, by 30 November 2026
+
+Project files (Audio)
+All sessions are delivered as complete project files so that Frostkvarn can continue working on the sound without the Composer. The project files include the sound banks, synthesiser patches, sampled instruments and scripts from the Composer's own collection that are used in any session. They are described as Audio, which means that point 6.1 covers them in the same way as the music.
+
+Formats
+WAV files, 48 kHz, 24 bit, and project files for the software that the Composer uses
+
+SCHEDULE 2: MILESTONES
+
+Milestone 1: main theme, SEK 24,000
+Milestone 2: eight level tracks, SEK 64,000
+Milestone 3: story scenes and sound effects, SEK 56,000
+Milestone 4: final mix and project files, SEK 24,000
+
+For Frostkvarn Spel AB: Torvald Ekebrask, Studio Manager
+
+The Composer: Linnea Osterhavn

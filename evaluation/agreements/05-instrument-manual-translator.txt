@@ -1,0 +1,87 @@
+FRAMEWORK AGREEMENT FOR TRANSLATION WORK
+
+between
+
+Dornvogel Instrumentenbau GmbH, Stuttgart ("we" or "us")
+
+and
+
+Ottokar Lindenquast, freelance translator from German into English ("you")
+
+Why this agreement exists
+
+We make measuring instruments and we need our manuals, safety sheets and website in English. We expect to send you several jobs a year. This agreement sets out the terms that apply to every job, so that each order can be short.
+
+1. How a job is agreed
+
+1.1 We send you the source text with a proposed deadline and the number of words.
+1.2 You may accept or decline any job, and declining one has no effect on later jobs.
+1.3 A job is agreed when you confirm it by email. If an order and this agreement say different things, this agreement applies unless the order says clearly that it is meant to replace a particular clause and both of us have confirmed it.
+
+2. Your work
+
+2.1 You translate accurately and in good, natural English, following our style sheet and our term list.
+2.2 You do the translation yourself. If you want a colleague to help with a large job, ask us first.
+2.3 You may use translation memory software. You may not put our texts through a public machine translation website, because some of them describe products that have not been announced.
+2.4 If something in the source text looks wrong or unclear, you ask us rather than guess.
+
+3. Price and payment
+
+3.1 The standard price is €0.14 for each word of the source text, and €52 an hour for editing.
+3.2 For jobs that we need within 48 hours we pay 30% more.
+3.3 You invoice each job on delivery and we pay within 21 days of the date of the invoice.
+3.4 If we pay late, you may charge the interest that German law allows between businesses.
+3.5 VAT is added where the law requires it.
+3.6 Each January we will talk about prices, and a new price applies only if both of us agree to it.
+
+4. Checking and corrections
+
+4.1 We read your translation within 15 working days of delivery.
+4.2 If we find mistakes, you correct them without charge within a reasonable time.
+4.3 If a serious mistake is still there after you have had two chances to correct it, we may reduce the price of that job by a fair amount, but not below half.
+4.4 Changes of taste, or changes caused by a new version of the source text, are paid at the hourly price.
+
+5. Rights in the translations
+
+5.1 You give us the exclusive right to use a finished translation, everywhere and without a time limit, from the moment we have paid for it.
+5.2 Until then we may use the translation only to check it.
+5.3 Your own dictionaries, term collections, macros and translation memories stay yours, including entries that you add while working for us, but you remove our product names and confidential details before you use them for anyone else.
+5.4 If a delivered file contains some of that material, we may keep using it as part of the file at no extra cost.
+
+6. Confidential material
+
+6.1 You keep our unpublished texts and drawings secret and store them on a device that is protected by a password.
+6.2 You delete our source texts when we ask you to, except for one copy that you may keep as proof of your work.
+6.3 The duty of secrecy ends when the product concerned has been announced, and in any case five years after the job.
+
+7. Working for others
+
+7.1 You decide when, where and how you work, and you are not our employee.
+7.2 You are free to translate for anyone else, including other makers of measuring instruments, as long as you respect section 6.
+7.3 If another customer asks you to translate a text about a legal dispute with us, please tell us that you have a conflict, without giving us any details.
+
+8. If something goes wrong
+
+8.1 Our engineers check every safety sheet before it is published, and the responsibility for the technical content is ours.
+8.2 If you cause us a loss by carelessness, the most you have to pay is twice the price of the job concerned, and never more than €5,000 for all jobs in one calendar year.
+8.3 This limit does not apply to loss that someone causes on purpose, or to injury to life or health for which the law does not allow a limit.
+8.4 We are responsible to you on the same basis.
+8.5 Neither of us is in breach if illness, a power failure or another event outside our control causes a delay, as long as the other is told quickly.
+
+9. How long this lasts
+
+9.1 This agreement starts on 1 February 2026 and has no fixed end.
+9.2 Either of us may end it by giving four weeks' notice in writing, and no reason is needed.
+9.3 Jobs that have been agreed before the notice are finished and paid for as normal. If we cancel a job that has been agreed, we pay for the words already translated and 25% of the price of the rest.
+
+10. Final points
+
+10.1 Changes to this agreement have to be made in writing and signed by both of us.
+10.2 German law applies. The courts in Stuttgart deal with any dispute.
+10.3 If one clause turns out to be invalid, the others stay in force.
+
+Stuttgart, 22 January 2026
+
+For Dornvogel Instrumentenbau GmbH: Walburga Steinhettich, Technical Documentation
+
+Translator: Ottokar Lindenquast

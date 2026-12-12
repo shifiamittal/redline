@@ -1,0 +1,145 @@
+CONTRACT FOR INSTRUCTIONAL DESIGN SERVICES
+
+between
+
+INVERCORRIE SKILLS TRUST, a charity registered in Scotland (the "Trust")
+
+and
+
+EUPHEMIA DRUMLANOCH, self-employed instructional designer (the "Designer")
+
+Contract reference: IST/LD/026
+Date of last signature: 1 April 2026
+
+PART 1: KEY TERMS
+
+Course: "Working Safely with Lift Trucks", a blended course for warehouse trainees
+Fee: £24,600 in total, divided as shown in Part 4
+Start date: 13 April 2026
+Planned completion date: 30 November 2026
+Trust's project lead: Mungo Abernairn
+VAT: the Designer is registered for VAT, and VAT is payable in addition to the Fee
+
+PART 2: TERMS AND CONDITIONS
+
+1. Interpretation
+
+1.1 In this Contract, "Course Materials" means the workbook, the trainer's guide, the online lessons and the assessment questions described in Part 3.
+1.2 "Background Materials" means lesson templates, question banks, interactive components, images and methods that the Designer owned before the start date or creates for other purposes.
+1.3 "Working Day" means a day from Monday to Friday, excluding bank holidays in Scotland and the period from 24 December to 3 January.
+1.4 The Key Terms in Part 1 prevail if there is a conflict between them and another part of this Contract.
+
+2. The Services
+
+2.1 The Designer will design and write the Course Materials.
+2.2 The Designer will carry out the work with the skill and care reasonably expected of an experienced instructional designer.
+2.3 The Designer will meet the project lead by video call every two weeks and will send a short note of progress before each call.
+2.4 The Designer will visit the Trust's training centre twice to observe lessons, and the Trust will pay mileage at 45p a mile.
+2.5 The Designer may use subcontractors for voice recording, illustration and proofreading. The Designer will remain responsible for the quality of their work.
+
+3. What the Trust will do
+
+3.1 The Trust will provide the technical content of the course, including lifting limits, inspection procedures and extracts from the applicable regulations.
+3.2 The Trust will have the Course Materials checked by a qualified lift truck instructor before any trainee uses them, and the Trust accepts responsibility for their technical and legal accuracy.
+3.3 The Trust will provide at least six trainees to test the pilot lessons.
+3.4 If the Trust does not provide something by the date agreed, the later dates will be extended by the length of the delay. If the delay lasts for more than 20 Working Days, the Designer may invoice for work done so far on the stage that is affected.
+
+4. Dates
+
+4.1 The dates for each stage are set out in Part 4.
+4.2 The Designer acknowledges that the Trust has enrolled trainees for January 2027 and that delivery by the planned completion date is of importance to the Trust.
+4.3 If the Designer expects to miss a date, the Designer will tell the project lead and propose a new one, and the Trust will not refuse a reasonable proposal.
+4.4 If the Course Materials have not been completed by 28 February 2027 because of the Designer's delay, the Trust may appoint another person to complete them, and will pay the Designer for everything completed by that date.
+
+5. Review and acceptance
+
+5.1 The Trust will send its comments on each stage within 15 Working Days.
+5.2 The Fee includes one full revision of each stage and the correction of errors.
+5.3 The Trust will not reject work because of a matter that it could have raised at an earlier stage.
+5.4 If the Trust has neither accepted nor commented on a stage within 25 Working Days, the stage is accepted.
+
+6. Payment
+
+6.1 The Designer may invoice for a stage when it has been accepted.
+6.2 The Trust will pay each valid invoice within 30 days of receiving it.
+6.3 The course is supported by a grant, but the Trust will pay the Designer whether or not it receives the grant.
+6.4 The Trust may hold back payment of any part of an invoice that it disputes in good faith, but only if it explains the dispute within ten Working Days and pays the rest on time.
+6.5 The Designer may charge statutory interest on late payments.
+6.6 The Designer will keep records of time and expenses for three years and will let the grant provider's auditor see them on reasonable notice.
+
+7. Rights in the Course Materials
+
+7.1 The Designer will transfer the copyright in the Course Materials for each stage to the Trust with effect from the date on which the Trust pays the invoice for that stage.
+7.2 The Background Materials are not transferred, whether or not they are used in the Course Materials.
+7.3 The Designer grants the Trust a permanent and royalty-free licence to use, copy and adapt any Background Materials that are included in the Course Materials, so that the Trust can run and update the course. The Trust may pass on the benefit of that licence to other training charities that run the course, but not to a commercial training provider.
+7.4 The licence in clause 7.3 does not prevent the Designer from using, selling or licensing the Background Materials in any way.
+7.5 The Designer agrees not to object if the Trust updates the Course Materials after they have been delivered, and the Trust will remove the Designer's name from an updated version if the Designer asks it to.
+7.6 The Designer may show extracts from the Course Materials to prospective customers, up to a limit of ten pages and two online lessons.
+
+8. Confidentiality and data protection
+
+8.1 Each party will keep confidential any information that the other identifies as confidential.
+8.2 The Designer will not record the names of trainees in the results of the pilot test.
+8.3 The Designer will not disclose any accident report that the Trust provides as background, at any time during or after this Contract, unless it has been made public or the law requires disclosure.
+8.4 Subject to clause 8.3, this clause 8 ends two years after the planned completion date.
+
+9. Conflicts of interest
+
+9.1 The Designer will tell the Trust before accepting work on another lift truck course that is to be delivered before 30 November 2026. The purpose of telling the Trust is to allow the parties to discuss timetables, and the Trust has no right to prevent the Designer from accepting the work.
+
+10. Liability
+
+10.1 The Designer confirms that the Course Materials will not knowingly infringe the rights of another person.
+10.2 The Designer will reimburse the Trust for sums that a court orders the Trust to pay because the Designer copied another person's work without permission, up to the limit in clause 10.3.
+10.3 The total liability of the Designer to the Trust under or in connection with this Contract, including under clause 10.2 and including liability for negligence, is limited to £24,600.
+10.4 Nothing in this Contract excludes or limits a liability that cannot be excluded or limited by law, such as liability for death or personal injury caused by negligence.
+10.5 The Trust's total liability to the Designer, in addition to payment of the Fee, is limited to £24,600.
+10.6 Neither party is liable to the other for loss of income or loss of reputation.
+
+11. Insurance
+
+11.1 The Designer will hold professional indemnity insurance with a limit of at least £250,000 until six months after the planned completion date.
+11.2 The amount of that insurance does not increase the limit in clause 10.3.
+
+12. Ending this Contract
+
+12.1 Either party may end this Contract by giving at least six weeks' notice in writing.
+12.2 If the grant provider withdraws its support, the Trust may end this Contract by giving three weeks' notice in writing.
+12.3 If this Contract ends under clause 12.1 or 12.2, the Trust will pay for every accepted stage, and will pay for any stage in progress according to the proportion of the work that has been done.
+12.4 Either party may end this Contract at once if the other has committed a serious breach and has not corrected it within 15 Working Days of a written request. The Trust will still pay for accepted stages and for usable work delivered before that date.
+12.5 No charge is payable by either party merely because it has ended this Contract.
+12.6 This Contract ends when the last stage has been paid for, and it is not renewed automatically.
+
+13. Disputes
+
+13.1 If a dispute cannot be settled by the project lead and the Designer within 20 Working Days, they will consider in good faith whether to ask a mediator to help.
+13.2 Either party may go to the sheriff court at any time, whether or not mediation has been tried.
+
+14. General
+
+14.1 The Designer is self-employed and is responsible for income tax and national insurance on the Fee.
+14.2 This Contract can be varied only in writing and only if both parties sign the variation. The Trust may issue new guidance on its house style, and if following it would add more than half a day's work, the Designer may charge for the additional time at £320 a day.
+14.3 Neither party may transfer this Contract without the consent of the other.
+14.4 If part of this Contract is invalid, the remainder is not affected.
+14.5 Notices will be sent by email to the project lead or to the Designer, and will also be posted if they concern the ending of this Contract.
+14.6 This Contract is governed by the law of Scotland.
+
+PART 3: COURSE MATERIALS
+
+Workbook: about 80 pages, with diagrams
+Trainer's guide: about 40 pages, with a plan for each lesson
+Online lessons: ten lessons of 15 to 20 minutes, suitable for a phone or a computer
+Assessment: a bank of 120 multiple-choice questions, with answers and explanations
+
+The online lessons will work with the Trust's existing learning platform. Captions will be provided for all spoken content. The text will be suitable for a reader aged twelve.
+
+PART 4: STAGES, DATES AND FEES
+
+Stage 1: course outline and two sample lessons, 22 May 2026, £4,200
+Stage 2: draft workbook and trainer's guide, 31 July 2026, £6,800
+Stage 3: pilot version of the online lessons, 25 September 2026, £7,400
+Stage 4: final versions of all Course Materials, 30 November 2026, £6,200
+
+Signed for Invercorrie Skills Trust: Isla Kettlemuir, Director of Learning
+
+Signed by the Designer: Euphemia Drumlanoch

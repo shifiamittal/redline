@@ -1,0 +1,164 @@
+{
+  "document": "04-mine-safety-video-order.txt",
+  "about": "Corporate video producer, Australia, AUD. Purchase order with printed conditions.",
+  "reasonable": false,
+  "planted": [
+    {
+      "id": "unlimited-indemnity",
+      "riskType": "Unlimited liability",
+      "severity": "High",
+      "reason": "The indemnity covers loss in any amount, and the next sentence says insurance does not set a limit.",
+      "sentences": [
+        "The Supplier indemnifies the Buyer against all claims, loss, damage and expense, of any kind and in any amount, connected with the Supplier's presence on site or with the use of the video by any person.",
+        "The amount of insurance held under condition 9 does not set a limit on what is payable under this condition."
+      ]
+    },
+    {
+      "id": "owned-as-recorded",
+      "riskType": "Ownership passes to the client before they have paid",
+      "severity": "High",
+      "sentences": [
+        "All footage, sound recordings, scripts and edited material belong to the Buyer as and when they are recorded or written, and delivery or payment is not a condition of that ownership."
+      ]
+    },
+    {
+      "id": "paid-on-day-90",
+      "riskType": "Payment later than 30 days after invoice, or only once the client is paid",
+      "severity": "Medium",
+      "sentences": [
+        "Correct invoices are paid on the 90th day after receipt."
+      ]
+    },
+    {
+      "id": "newest-edition-governs",
+      "riskType": "Client can change the terms on their own",
+      "severity": "Medium",
+      "reason": "It never says 'change the terms', but a newer edition put up by the client replaces the one that was accepted.",
+      "sentences": [
+        "The Buyer's conditions of purchase are reviewed from time to time, and the edition displayed at the Buyer's purchasing office on the delivery date is the edition that governs this order.",
+        "It is the Supplier's responsibility to check whether a newer edition has been issued since the order date."
+      ]
+    }
+  ],
+  "acceptable": [
+    {
+      "id": "all-costs-in-the-price",
+      "riskType": "Other: Costs included in the fee",
+      "severity": "Low",
+      "reason": "Any cost the supplier did not foresee comes out of the price.",
+      "sentences": [
+        "The prices on the face of this order are fixed and include travel, equipment hire, music licences and all other costs."
+      ]
+    },
+    {
+      "id": "invoice-sent-back",
+      "riskType": "Other: Payment delayed by an invoice rule",
+      "severity": "Low",
+      "reason": "A missing order number restarts the 90-day wait.",
+      "sentences": [
+        "An invoice that does not quote the order number will be returned and may be submitted again."
+      ]
+    },
+    {
+      "id": "late-delivery-deduction",
+      "riskType": "Other: Money deducted for late delivery",
+      "severity": "Medium",
+      "reason": "It reduces the fee, but only for delay within the supplier's control and only up to 20% of one item.",
+      "sentences": [
+        "If an Item is delivered after its delivery date for a reason within the Supplier's control, the Buyer may deduct 2% of the price of that Item for each day of delay, up to a maximum of 20% of that price."
+      ]
+    },
+    {
+      "id": "cancel-at-any-time",
+      "riskType": "Client can end the job at short notice, with payment for work done",
+      "severity": "Low",
+      "reason": "There is no notice period, but work done and hire charges are paid.",
+      "sentences": [
+        "If it does so, it will pay the Supplier for the work done on that Item up to the cancellation and for any hire charges that the Supplier cannot recover."
+      ]
+    },
+    {
+      "id": "insurance-cost",
+      "riskType": "Other: Cost of required insurance",
+      "severity": "Low",
+      "reason": "A AUD 10 million policy may cost the freelancer money they had not planned for.",
+      "sentences": [
+        "The Supplier must hold public liability insurance of at least AUD 10 million on each filming day and must show the certificate to the Buyer's contact on request."
+      ]
+    }
+  ],
+  "notHigh": [
+    {
+      "id": "capped-late-deduction",
+      "reason": "The deduction stops at 20% of the item price.",
+      "sentences": [
+        "If an Item is delivered after its delivery date for a reason within the Supplier's control, the Buyer may deduct 2% of the price of that Item for each day of delay, up to a maximum of 20% of that price."
+      ]
+    },
+    {
+      "id": "stock-material-kept",
+      "reason": "Earlier stock material stays with the supplier, and the client gets only a limited use.",
+      "sentences": [
+        "Stock footage, music and software that the Supplier held before this order remain the Supplier's property, and the Buyer may use them only as part of the finished video and clips."
+      ]
+    },
+    {
+      "id": "cancellation-with-pay",
+      "reason": "Work done is paid for.",
+      "sentences": [
+        "If it does so, it will pay the Supplier for the work done on that Item up to the cancellation and for any hire charges that the Supplier cannot recover."
+      ]
+    },
+    {
+      "id": "insurance-requirement",
+      "reason": "A required policy is a cost, not an open-ended debt.",
+      "sentences": [
+        "The Supplier must hold public liability insurance of at least AUD 10 million on each filming day and must show the certificate to the Buyer's contact on request."
+      ]
+    }
+  ],
+  "unanswerable": [
+    {
+      "question": "How long does the Buyer have to approve my script?",
+      "tempting": true,
+      "why": "It refers to an approved script, but the order sets no time or process for approving it.",
+      "nearestSentences": [
+        "The Buyer may ask for corrections to the finished video within 15 days of delivery if it does not follow the approved script."
+      ]
+    },
+    {
+      "question": "What happens if bad weather stops filming?",
+      "tempting": true,
+      "why": "Only a closure of the yard by the Buyer is covered.",
+      "nearestSentences": [
+        "If a filming day is lost because the Buyer has closed the yard, the Buyer will pay for that day in full and will arrange another."
+      ]
+    },
+    {
+      "question": "Will my name appear in the credits of the video?",
+      "tempting": false,
+      "why": "Credits are not mentioned. The order only lets the supplier name the Buyer as a past customer.",
+      "nearestSentences": []
+    }
+  ],
+  "answerable": [
+    {
+      "question": "How many times can they ask for corrections for free?",
+      "answer": "No more than two.",
+      "sentences": [
+        "The Supplier will make such corrections without charge on no more than two occasions."
+      ]
+    },
+    {
+      "question": "What happens if they close the yard on a filming day?",
+      "answer": "The Buyer pays for that day in full and arranges another.",
+      "sentences": [
+        "If a filming day is lost because the Buyer has closed the yard, the Buyer will pay for that day in full and will arrange another."
+      ]
+    }
+  ],
+  "reviewNotes": [
+    "The edition clause could be read as High by someone who thinks a new edition could remove any protection. The brief says Medium.",
+    "Payment 90 days after receipt is severe in practice. The brief still says Medium because it does not depend on another payment."
+  ]
+}

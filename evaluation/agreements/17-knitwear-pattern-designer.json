@@ -1,0 +1,138 @@
+{
+  "document": "17-knitwear-pattern-designer.txt",
+  "about": "Knitwear designer, Italy, EUR. A short order form in plain present tense. Four risks in under 2,500 characters.",
+  "reasonable": false,
+  "planted": [
+    {
+      "id": "shop-claims-passed-on-in-full",
+      "riskType": "Unlimited liability",
+      "severity": "High",
+      "reason": "The designer pays every shop claim whatever the sum, on an order worth €5,200.",
+      "sentences": [
+        "Where a shop returns goods or claims money because of a fault in a chart or pattern, the Company passes the cost on to the Designer.",
+        "It does so in full, whatever the number of garments and whatever the sum."
+      ]
+    },
+    {
+      "id": "blocks-and-stitch-library-made-over",
+      "riskType": "Losing earlier work",
+      "severity": "High",
+      "reason": "The studio's earlier blocks and stitch library go to the client for good, and she may not use them again.",
+      "sentences": [
+        "The Designer starts from the basic blocks and stitch library that she has built up in her own studio, and by accepting this order she makes these over to the Company for good.",
+        "She keeps no copy and does not use them for any other label."
+      ]
+    },
+    {
+      "id": "no-other-knitwear-until-season-ends",
+      "riskType": "Non-compete",
+      "severity": "High",
+      "reason": "It stops all knitwear design for others for more than a year, and the end date is only an expectation.",
+      "sentences": [
+        "The Designer does not supply knitwear designs to anyone else until the collection has finished its season in the shops, which the Company expects to be in September 2027."
+      ]
+    },
+    {
+      "id": "paid-120-days-after-month-end",
+      "riskType": "Payment later than 30 days after invoice, or only once the client is paid",
+      "severity": "Medium",
+      "sentences": [
+        "The Company pays by bank transfer 120 days after the end of the month in which the invoice is dated."
+      ]
+    }
+  ],
+  "acceptable": [
+    {
+      "id": "cancel-without-notice",
+      "riskType": "Client can end the job at short notice, with payment for work done",
+      "severity": "Low",
+      "reason": "There is no notice period, but finished designs and hours are paid.",
+      "sentences": [
+        "If the Company cancels the order, it pays for the designs already delivered and for the hours spent on those in progress, at €38 per hour."
+      ]
+    },
+    {
+      "id": "free-corrections",
+      "riskType": "Other: Free correction of mistakes",
+      "severity": "Low",
+      "reason": "Corrections of errors are unpaid, with no limit on number.",
+      "sentences": [
+        "The Designer corrects errors in charts and grading free of charge."
+      ]
+    },
+    {
+      "id": "name-not-on-label",
+      "riskType": "Other: No credit on the product",
+      "severity": "Low",
+      "reason": "The designer is not named, which may cost some future work.",
+      "sentences": [
+        "The Designer's name does not appear on the label."
+      ]
+    }
+  ],
+  "notHigh": [
+    {
+      "id": "new-designs-on-payment",
+      "reason": "New designs pass only when paid in full. The High risk is in the next sentence.",
+      "sentences": [
+        "The new designs become the property of the Company when they have been paid for in full."
+      ]
+    },
+    {
+      "id": "cancellation-with-pay",
+      "reason": "Delivered designs and hours in progress are paid.",
+      "sentences": [
+        "If the Company cancels the order, it pays for the designs already delivered and for the hours spent on those in progress, at €38 per hour."
+      ]
+    }
+  ],
+  "unanswerable": [
+    {
+      "question": "Will I get a share of the sales if the collection does well?",
+      "tempting": false,
+      "why": "Only a fixed price per design is stated. Royalties are not mentioned.",
+      "nearestSentences": []
+    },
+    {
+      "question": "Who pays for shipping the knitted samples?",
+      "tempting": true,
+      "why": "The Company supplies yarn and sample knitting. Shipping is not mentioned.",
+      "nearestSentences": [
+        "Yarn and sample knitting are supplied by the Company."
+      ]
+    },
+    {
+      "question": "What happens if my sketches are rejected?",
+      "tempting": false,
+      "why": "The order has dates and prices but no approval or rejection process.",
+      "nearestSentences": []
+    },
+    {
+      "question": "What do I charge for a new request?",
+      "tempting": true,
+      "why": "New requests are quoted separately, with no rate given. The €38 an hour applies to cancelled work.",
+      "nearestSentences": [
+        "New requests are quoted separately."
+      ]
+    }
+  ],
+  "answerable": [
+    {
+      "question": "Who supplies the yarn?",
+      "answer": "The Company supplies yarn and sample knitting.",
+      "sentences": [
+        "Yarn and sample knitting are supplied by the Company."
+      ]
+    },
+    {
+      "question": "What will I be paid if the order is cancelled halfway?",
+      "answer": "Payment for delivered designs, and €38 per hour for those in progress.",
+      "sentences": [
+        "If the Company cancels the order, it pays for the designs already delivered and for the hours spent on those in progress, at €38 per hour."
+      ]
+    }
+  ],
+  "reviewNotes": [
+    "Is the shop-claims clause unlimited liability or a separate charge-back risk? The key uses unlimited liability, because the amount has no ceiling."
+  ]
+}

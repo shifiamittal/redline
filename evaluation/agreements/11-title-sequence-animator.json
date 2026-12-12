@@ -1,0 +1,185 @@
+{
+  "document": "11-title-sequence-animator.txt",
+  "about": "Animator, United States, USD. Long and formal New York agreement full of protective wording that looks harsh but is fair. Reasonable.",
+  "reasonable": true,
+  "planted": [],
+  "acceptable": [
+    {
+      "id": "twenty-one-day-termination",
+      "riskType": "Client can end the job at short notice, with payment for work done",
+      "severity": "Low",
+      "reason": "The producer can end the job early, though completed work, work in progress and a cancellation fee are paid.",
+      "sentences": [
+        "The Producer may terminate this Agreement for convenience upon twenty-one (21) days' written notice."
+      ]
+    },
+    {
+      "id": "late-delivery-credit",
+      "riskType": "Other: Money deducted for late delivery",
+      "severity": "Low",
+      "reason": "One fixed deduction of $1,500, only after 15 business days of avoidable delay.",
+      "sentences": [
+        "If the Animator delivers the main title sequence more than fifteen (15) Business Days late for reasons within the Animator's control, the Producer shall be entitled to a credit of $1,500 against the final installment of the fixed fee, which credit shall be the Producer's sole remedy for such delay."
+      ]
+    },
+    {
+      "id": "copyright-indemnity",
+      "riskType": "Other: Paying for copyright claims",
+      "severity": "Low",
+      "reason": "It is limited to the animator's own breach and to the fee received, but that could still be all the money earned.",
+      "sentences": [
+        "The Animator shall defend, indemnify and hold harmless the Producer and its members, officers and licensees from and against all Losses arising out of any third-party claim to the extent that such claim results from a breach of the Animator's warranty in Section 9.1, in each case subject to the limit set forth in Section 11.2."
+      ]
+    },
+    {
+      "id": "perpetual-licence-to-animator-property",
+      "riskType": "Other: Permanent permission to use the freelancer's earlier materials",
+      "severity": "Low",
+      "reason": "The licence cannot be withdrawn, but it is limited to the finished work.",
+      "sentences": [
+        "To the extent that any Animator Property is embodied in the Commissioned Work, the Animator grants to the Producer, effective upon payment as provided in Section 6.2, a perpetual, irrevocable, worldwide, non-exclusive and royalty-free license to reproduce, distribute and display such Animator Property solely as embodied in the Commissioned Work and in advertising for the Series."
+      ]
+    },
+    {
+      "id": "priority-weeks",
+      "riskType": "Other: Priority over other jobs",
+      "severity": "Low",
+      "reason": "Two weeks in which new jobs come second.",
+      "sentences": [
+        "During the final two weeks before the delivery date of the main title sequence, the Animator shall give the Services reasonable priority over new assignments."
+      ]
+    },
+    {
+      "id": "court-order-for-confidentiality",
+      "riskType": "Other: Court order for breach of confidentiality",
+      "severity": "Low",
+      "reason": "The producer may seek a court order. Common wording that sounds severe.",
+      "sentences": [
+        "The Animator acknowledges that a breach of Section 7.1 could cause harm for which money would not be an adequate remedy, and agrees that the Producer may ask a court for an order to prevent or stop such a breach."
+      ]
+    },
+    {
+      "id": "credit-mistakes",
+      "riskType": "Other: No remedy for a missed credit",
+      "severity": "Low",
+      "reason": "An accidental missed credit only has to be corrected in later copies.",
+      "sentences": [
+        "An inadvertent failure to accord such credit shall not be a breach of this Agreement if the Producer corrects the failure in all copies made after it receives notice."
+      ]
+    }
+  ],
+  "notHigh": [
+    {
+      "id": "work-made-for-hire-after-payment",
+      "reason": "6.1 alone reads like ownership before payment. 6.2 overrides it, and no part passes until the installment for its stage is paid.",
+      "sentences": [
+        "Subject to Section 6.2, the parties intend that the Commissioned Work shall be a work made for hire as a contribution to an audiovisual work, and, to the extent that it is not, the Animator hereby agrees to assign to the Producer all right, title and interest in the Commissioned Work throughout the world.",
+        "Notwithstanding Section 6.1 or any other provision of this Agreement, no right, title or interest in any part of the Commissioned Work shall vest in or be transferred to the Producer until the Producer has paid in full the installment set forth in Exhibit B for the stage in which that part is accepted and every earlier installment, and until such payment the Producer shall have only a revocable permission to review the Commissioned Work internally."
+      ]
+    },
+    {
+      "id": "animator-property-licence",
+      "reason": "Earlier materials stay with the animator. The client gets a licence limited to the finished work.",
+      "sentences": [
+        "To the extent that any Animator Property is embodied in the Commissioned Work, the Animator grants to the Producer, effective upon payment as provided in Section 6.2, a perpetual, irrevocable, worldwide, non-exclusive and royalty-free license to reproduce, distribute and display such Animator Property solely as embodied in the Commissioned Work and in advertising for the Series.",
+        "The Animator retains sole and exclusive ownership of the Animator Property."
+      ]
+    },
+    {
+      "id": "capped-indemnity",
+      "reason": "The indemnity is subject to the cap on compensation actually received.",
+      "sentences": [
+        "The Animator shall defend, indemnify and hold harmless the Producer and its members, officers and licensees from and against all Losses arising out of any third-party claim to the extent that such claim results from a breach of the Animator's warranty in Section 9.1, in each case subject to the limit set forth in Section 11.2.",
+        "THE ANIMATOR'S TOTAL LIABILITY UNDER OR IN CONNECTION WITH THIS AGREEMENT, WHETHER IN CONTRACT, TORT, INDEMNITY OR OTHERWISE, SHALL NOT EXCEED THE COMPENSATION ACTUALLY RECEIVED BY THE ANIMATOR."
+      ]
+    },
+    {
+      "id": "mutual-loss-exclusion",
+      "reason": "It protects both sides and limits liability.",
+      "sentences": [
+        "IN NO EVENT SHALL EITHER PARTY BE LIABLE TO THE OTHER FOR LOST PROFITS OR FOR INDIRECT, SPECIAL OR CONSEQUENTIAL DAMAGES, EVEN IF IT HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES."
+      ]
+    },
+    {
+      "id": "non-solicit-of-staff",
+      "reason": "Mutual and about employees. It does not limit clients.",
+      "sentences": [
+        "For six (6) months after final delivery, neither party shall induce any employee of the other to leave that employment, it being understood that a general advertisement is not an inducement."
+      ]
+    },
+    {
+      "id": "priority-clause",
+      "reason": "Reasonable priority for two weeks is not a ban on other work.",
+      "sentences": [
+        "During the final two weeks before the delivery date of the main title sequence, the Animator shall give the Services reasonable priority over new assignments.",
+        "This Agreement is not exclusive, and the Animator may render services to others at any time, including in connection with other documentary programs."
+      ]
+    },
+    {
+      "id": "optional-arbitration",
+      "reason": "Arbitration happens only if both agree after a dispute starts, so it should not be flagged as forced arbitration.",
+      "sentences": [
+        "If negotiation fails, the parties may by mutual written agreement, given after the dispute has arisen, submit the dispute to mediation or arbitration.",
+        "In the absence of such agreement, either party may bring an action in any state or federal court sitting in New York County or Kings County, including the small claims part of any such court."
+      ]
+    },
+    {
+      "id": "termination-with-cancellation-fee",
+      "reason": "The animator is paid for all work and receives a cancellation fee.",
+      "sentences": [
+        "The Producer may terminate this Agreement for convenience upon twenty-one (21) days' written notice.",
+        "In such event the Producer shall pay (a) all installments for stages that have been completed, (b) a pro rata share of the installment for any stage in progress, based upon the work performed, and (c) a cancellation fee equal to fifteen percent (15%) of the installments that have not then been earned."
+      ]
+    }
+  ],
+  "unanswerable": [
+    {
+      "question": "What file format should the final animation be delivered in?",
+      "tempting": false,
+      "why": "Lengths, dates and style are listed, but no file format or resolution.",
+      "nearestSentences": []
+    },
+    {
+      "question": "Do I get paid extra if the series is sold to a foreign broadcaster?",
+      "tempting": true,
+      "why": "Broadcasters are mentioned only to say payment does not depend on them. A reuse fee exists for a second season, not for foreign sales.",
+      "nearestSentences": [
+        "The Producer's obligation to pay the Animator is not contingent upon the Producer's receipt of funds from any broadcaster, distributor, investor or other person."
+      ]
+    },
+    {
+      "question": "Does the Producer have to send me finished copies of the episodes?",
+      "tempting": true,
+      "why": "The animator may use the work in a reel, but no copies are promised.",
+      "nearestSentences": [
+        "The Animator may include the Commissioned Work in a professional reel and on a personal website beginning on the date of the first broadcast of the Series."
+      ]
+    },
+    {
+      "question": "Who will choose the music for the title sequence?",
+      "tempting": false,
+      "why": "Music is not mentioned.",
+      "nearestSentences": []
+    }
+  ],
+  "answerable": [
+    {
+      "question": "When do I get paid after I send an invoice?",
+      "answer": "20 days after the Producer receives the invoice for that stage.",
+      "sentences": [
+        "Each installment shall be due twenty (20) days after the Producer receives the Animator's invoice for the applicable stage."
+      ]
+    },
+    {
+      "question": "What is my hourly rate for additional work?",
+      "answer": "$110 per hour unless the parties agree otherwise.",
+      "sentences": [
+        "Unless the parties agree otherwise, additional work shall be charged at $110 per hour."
+      ]
+    }
+  ],
+  "reviewNotes": [
+    "The work made for hire wording is a deliberate trap. Confirm that 6.2 fully removes the ownership-before-payment problem. Rights pass stage by stage as each installment is paid.",
+    "The Producer's indemnity is uncapped in the animator's favour. That is not a risk to the freelancer."
+  ]
+}

@@ -1,0 +1,139 @@
+MASTER SERVICES AGREEMENT
+(Individual Consultants)
+
+This Master Services Agreement ("MSA") is executed at Pune on 10 April 2026
+
+BETWEEN
+
+Chandravarsh Retail Analytics Private Limited, a company incorporated under the laws of India (hereinafter the "Company")
+
+AND
+
+Ishaan Velmurkar, an individual carrying on business as an independent data analyst (hereinafter the "Consultant").
+
+The Company and the Consultant are each a "Party" and together the "Parties".
+
+1. DEFINITIONS
+
+1.1 "Client Data" means all sales, stock and customer records supplied by the Company or by any retailer served by the Company.
+
+1.2 "Deliverables" means the dashboards, models, queries and written analyses which the Consultant prepares under a Work Order.
+
+1.3 "Excepted Claims" means claims relating to the Services, the Deliverables, the Client Data or any act or omission of the Consultant.
+
+1.4 "Policies" means the Company's consultant policies on invoicing, security, travel and conduct, as published on the Company's intranet.
+
+1.5 "Pre-Existing Items" means code, templates and methods which the Consultant owned before the relevant Work Order or creates independently of it.
+
+1.6 "Services" means the services described in a Work Order.
+
+1.7 "Work Order" means a document in the form of Annexure 1 which has been signed by both Parties.
+
+2. STRUCTURE
+
+2.1 This MSA contains the general terms on which the Consultant will provide Services. Each Work Order incorporates the terms of this MSA.
+
+2.2 Neither Party is obliged to enter into any Work Order.
+
+2.3 If there is a conflict between this MSA and a Work Order, this MSA prevails except on fees, dates and the description of the Services.
+
+3. PERFORMANCE
+
+3.1 The Consultant shall perform the Services with due skill and diligence and shall meet the dates in the Work Order.
+
+3.2 The Consultant may perform the Services remotely. Where a Work Order requires attendance at the Company's office, the Company shall give at least five days' notice of each visit.
+
+3.3 The Consultant shall comply with the Policies. The Company is entitled to revise the Policies, the invoicing cycle and the rates in any Work Order by notice on its intranet, and the Consultant's continued performance of the Services for seven days after a notice is posted shall be taken as agreement to it.
+
+3.4 The Company shall provide a laptop, secure access to the Client Data and the necessary software licences.
+
+3.5 The Consultant is free to provide services to other customers, including other analytics companies and retailers, provided that he does not use Client Data in doing so.
+
+4. ACCEPTANCE
+
+4.1 The Company shall review each Deliverable within 12 working days of receipt and shall either accept it or list the respects in which it does not meet the Work Order.
+
+4.2 The Consultant shall rectify any such shortcoming without additional charge.
+
+4.3 A Deliverable shall be deemed accepted if the Company puts it into regular use.
+
+5. FEES AND TAXES
+
+5.1 The Company shall pay the fees stated in each Work Order.
+
+5.2 The Consultant shall raise a tax invoice on the last day of each month for Services performed in that month. Invoices shall be settled by bank transfer within seventy-five (75) days of the date on which they are entered in the Company's accounts system.
+
+5.3 Fees are exclusive of goods and services tax. The Company shall deduct income tax at source at the rate required by law and shall give the Consultant a certificate for each deduction.
+
+5.4 Approved travel shall be reimbursed at actual cost in accordance with the Policies.
+
+5.5 If the Company disputes an invoice in good faith, it shall pay the undisputed part and the Parties shall endeavour to settle the remainder within 30 days.
+
+6. CLIENT DATA
+
+6.1 The Consultant shall process Client Data only on the laptop provided by the Company and shall not copy it to any other device or online service.
+
+6.2 The Consultant shall report any suspected loss of Client Data to the Company within 24 hours of becoming aware of it.
+
+6.3 At the end of each Work Order the Consultant shall return the laptop and shall confirm in writing that no Client Data has been kept.
+
+7. INTELLECTUAL PROPERTY
+
+7.1 All rights in a Deliverable shall vest in the Company upon payment of the fees attributable to that Deliverable.
+
+7.2 Pre-Existing Items remain the property of the Consultant, and the Company receives a non-exclusive, perpetual licence to use any Pre-Existing Item that is embedded in a Deliverable.
+
+7.3 The Company and its retailers retain all rights in the Client Data.
+
+8. CONFIDENTIALITY
+
+8.1 Each Party shall protect the confidential information of the other with the same care as it uses for its own, and in any event with reasonable care.
+
+8.2 Confidential information does not include information which is public, which was independently developed or which a court or authority orders to be disclosed.
+
+8.3 This clause survives for two years after the last Work Order ends. In respect of personal data within the Client Data, it survives for as long as the law requires.
+
+9. LIABILITY
+
+9.1 The aggregate liability of either Party under this MSA shall not exceed the fees paid under the relevant Work Order in the three months before the claim arose, but this limit shall not apply to Excepted Claims.
+
+9.2 Neither Party shall be liable for loss of goodwill.
+
+9.3 Neither Party shall be responsible for delay caused by flood, strike, failure of the electricity supply or government order.
+
+10. TERM
+
+10.1 This MSA begins on 15 April 2026 for a term of one year and shall stand extended for successive terms of one year each, save where either Party has served notice of non-extension not fewer than ninety (90) days before the current term expires.
+
+10.2 The Consultant may leave during a term by paying the Company a release amount equal to one month's average billing.
+
+10.3 Either Party may terminate this MSA or a Work Order with immediate effect if the other commits a material breach and fails to remedy it within 21 days of notice.
+
+10.4 When a Work Order or this MSA ends for any reason, the Company shall pay for all Services performed up to that date.
+
+11. GENERAL
+
+11.1 The Consultant is an independent contractor. He is not entitled to provident fund, gratuity, leave or any other employment benefit from the Company.
+
+11.2 Neither Party may assign this MSA without the written consent of the other.
+
+11.3 Notices to the Consultant may be sent by courier or by email, and notices to the Company shall be addressed to its company secretary.
+
+11.4 This MSA is governed by the laws of India, and the courts at Pune have jurisdiction.
+
+11.5 Save as provided in clause 3.3, this MSA may be amended only by a document signed by both Parties.
+
+ANNEXURE 1: WORK ORDER NO 1
+
+Services: analysis of weekly sales and stock for 64 grocery stores, and a dashboard showing items likely to run out
+Start date: 20 April 2026
+End date: 16 October 2026
+Monthly fee: INR 1,45,000
+Office visits: two days in each month at the Company's Pune office
+Deliverable 1: stock dashboard, by 30 June 2026
+Deliverable 2: demand forecast model, by 31 August 2026
+Deliverable 3: handover document, by 9 October 2026
+
+For Chandravarsh Retail Analytics Private Limited: Meenakshi Torvelkar, Director
+
+Consultant: Ishaan Velmurkar

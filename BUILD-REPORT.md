@@ -71,6 +71,8 @@ first that is not done. Agents are briefed from
 | A library holds up to 200 documents | It stops a runaway script filling the database, and is far more than a freelancer needs |
 | Questions and their answers are not saved with a document | The ticket lists what is saved and they are not on it. The screen says so |
 | If a session expires, the unsaved result comes back when the same person signs in again in that tab | It is held in memory only. Nothing is written to browser storage |
+| The evaluation agreements were written by an agent that was not allowed to see the analysis code, the prompts or the known failures | Otherwise the test would be shaped around what the product already does well |
+| Keys also list flags a fair reader could raise, and clauses that must not be High | A real find should not count as a mistake, and a false High has to be caught |
 
 ## Notes to carry into the setup steps
 
@@ -93,6 +95,11 @@ first that is not done. Agents are briefed from
 - Supabase backups can hold a deleted document until the backup expires. Check
   your plan's backup period.
 - Signing out in one tab closes an unsaved result in another without a warning.
+- Answer keys need a lawyer or very experienced freelancer. Start with agreements
+  15, 10, 03, 14, 06, 13 and 08, where the judgement is closest. The same agent
+  wrote the agreements and the keys, so it may have missed the same thing in both.
+- The evaluation agreements are up to 16,700 characters, so they don't test long
+  contracts.
 
 ## Known weaknesses in the analysis
 

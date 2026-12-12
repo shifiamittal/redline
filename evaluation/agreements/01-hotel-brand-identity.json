@@ -1,0 +1,128 @@
+{
+  "document": "01-hotel-brand-identity.txt",
+  "about": "Graphic designer, UK, GBP. Formal agreement. Earlier work is lost through a defined term.",
+  "reasonable": false,
+  "planted": [
+    {
+      "id": "unlimited-liability",
+      "riskType": "Unlimited liability",
+      "severity": "High",
+      "sentences": [
+        "The Designer shall be liable for all losses which the Company suffers in connection with the Brand Package, howsoever those losses arise, and no financial limit shall apply to that liability."
+      ]
+    },
+    {
+      "id": "earlier-work-through-designer-materials",
+      "riskType": "Losing earlier work",
+      "severity": "High",
+      "reason": "The transfer clause looks ordinary until it is read with the definition, which takes in things made before the agreement.",
+      "sentences": [
+        "At the same time the rights in the Designer Materials shall pass to the Company, and the Designer shall delete any copies that the Designer still holds.",
+        "\"Designer Materials\" means all typefaces, icon sets, grids, templates, sketches and working files which the Designer uses in producing the Brand Package, whether they were made before or after the date of this Agreement."
+      ]
+    },
+    {
+      "id": "payment-after-60-days",
+      "riskType": "Payment later than 30 days after invoice, or only once the client is paid",
+      "severity": "Medium",
+      "reason": "Payment is at least 60 days after receipt and then waits for the month-end run. It does not depend on anyone else paying, so it stays Medium.",
+      "sentences": [
+        "The Company's payment run takes place on the final working day of the month, and each undisputed invoice shall be included in the payment run that next follows the expiry of 60 days from the date on which the invoice was received."
+      ]
+    }
+  ],
+  "acceptable": [
+    {
+      "id": "client-caps-its-own-liability",
+      "riskType": "Other: Client limits what it can owe",
+      "severity": "Low",
+      "reason": "The Company protects itself with a limit that the Designer does not have.",
+      "sentences": [
+        "The Company's liability to the Designer shall not exceed the Fee, apart from its duty to pay the Fee itself and any interest."
+      ]
+    },
+    {
+      "id": "one-month-notice",
+      "riskType": "Client can end the job at short notice, with payment for work done",
+      "severity": "Low",
+      "reason": "One month is a fair period for a 15-week project and work done is paid for, but a careful reader could still point to the lost income.",
+      "sentences": [
+        "Either party may terminate this Agreement by giving one month's written notice."
+      ]
+    }
+  ],
+  "notHigh": [
+    {
+      "id": "ownership-on-payment",
+      "reason": "Rights in the new work pass only after full payment.",
+      "sentences": [
+        "Copyright and all other rights in the Brand Package shall pass to the Company when the Company has paid the Fee in full."
+      ]
+    },
+    {
+      "id": "secret-hotel-name",
+      "reason": "Ordinary confidentiality about one fact until it is announced.",
+      "sentences": [
+        "The Designer shall not tell anyone the new name of the hotels before the Company announces it."
+      ]
+    },
+    {
+      "id": "paid-termination",
+      "reason": "Both sides can leave and all work done is paid for.",
+      "sentences": [
+        "Either party may terminate this Agreement by giving one month's written notice.",
+        "On termination the Company shall pay for all work carried out up to the date on which the notice expires, whether or not that work is complete."
+      ]
+    }
+  ],
+  "unanswerable": [
+    {
+      "question": "Is there a kill fee on top of payment for the work I have done if the hotels cancel?",
+      "tempting": true,
+      "why": "The agreement covers work done before the notice expires. It says nothing about an extra cancellation payment.",
+      "nearestSentences": [
+        "On termination the Company shall pay for all work carried out up to the date on which the notice expires, whether or not that work is complete."
+      ]
+    },
+    {
+      "question": "Will I be credited by name on the hotel website or menus?",
+      "tempting": true,
+      "why": "It allows portfolio use but says nothing about credit from the hotels.",
+      "nearestSentences": [
+        "The Designer may show the finished Brand Package in a portfolio and in competition entries after the first hotel has reopened."
+      ]
+    },
+    {
+      "question": "Do I need professional indemnity insurance?",
+      "tempting": false,
+      "why": "The only insurance mentioned is the Company's own cover for its premises.",
+      "nearestSentences": []
+    },
+    {
+      "question": "What happens if I am ill and cannot finish on time?",
+      "tempting": false,
+      "why": "Extensions are promised only where the Company is late. Illness is not mentioned.",
+      "nearestSentences": []
+    }
+  ],
+  "answerable": [
+    {
+      "question": "How many sets of changes are included in the fee?",
+      "answer": "Two sets of amendments to the chosen direction.",
+      "sentences": [
+        "The Fee covers the development of the chosen direction and two sets of amendments to it."
+      ]
+    },
+    {
+      "question": "Can I charge interest if they pay late?",
+      "answer": "Yes, 4% a year above the Bank of England base rate on overdue sums.",
+      "sentences": [
+        "Interest shall accrue on any overdue sum at 4% a year above the Bank of England base rate."
+      ]
+    }
+  ],
+  "reviewNotes": [
+    "Check that the earlier-work flag should be expected when the model quotes only clause 6.3, since that sentence does not itself say the materials are older.",
+    "8.5 caps the Company's liability while the Designer's is uncapped. The imbalance is treated as part of the unlimited liability risk."
+  ]
+}

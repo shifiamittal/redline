@@ -1,0 +1,149 @@
+{
+  "document": "06-agency-product-photographer.txt",
+  "about": "Product photographer, Canada, CAD. Advertising agency master terms with an assignment sheet.",
+  "reasonable": false,
+  "planted": [
+    {
+      "id": "library-uploads-taken",
+      "riskType": "Losing earlier work",
+      "severity": "High",
+      "reason": "The forty sample photographs were made before any job for this agency. The clause is presented as an administrative step.",
+      "sentences": [
+        "Photographs placed in the shared library, and the copyright in them, become the Agency's from the date of upload so that the Agency can offer them to Brands without further clearance."
+      ]
+    },
+    {
+      "id": "paid-only-when-brand-pays",
+      "riskType": "Payment later than 30 days after invoice, or only once the client is paid",
+      "severity": "High",
+      "reason": "The fee is paid after the Brand's money clears, and a shoot the Brand does not pay for is the photographer's loss.",
+      "sentences": [
+        "The Photographer's invoice will be processed for payment in the week after the Brand's funds for that shoot clear in the Agency's account.",
+        "The Photographer accepts that the Agency passes fees along and does not advance them, and that a shoot for which the Brand does not pay is a loss that the Agency and the Photographer each carry for themselves."
+      ]
+    },
+    {
+      "id": "yearly-rollover-and-refund",
+      "riskType": "Automatic renewal or a fee for leaving",
+      "severity": "Medium",
+      "reason": "It continues unless notice is given in one particular month, and leaving at another time means paying retainers back.",
+      "sentences": [
+        "When the First Year is over they continue for another twelve months, and so on from year to year, unless the Photographer has written to the Agency in the tenth month of the year then running to say that the Photographer wishes to stop.",
+        "A Photographer who stops at any other time will refund the monthly retainers received in the year then running, as a contribution to the cost of finding a replacement."
+      ]
+    }
+  ],
+  "acceptable": [
+    {
+      "id": "accepted-by-silence",
+      "riskType": "Other: Work accepted by saying nothing",
+      "severity": "Low",
+      "reason": "Missing a message for two business days commits the photographer to a shoot.",
+      "sentences": [
+        "An Assignment Sheet that has not been turned down by then is treated as accepted."
+      ]
+    },
+    {
+      "id": "brands-are-off-limits",
+      "riskType": "Non-compete",
+      "severity": "High",
+      "reason": "The photographer cannot take direct work from a business that is currently a Brand. It is narrow, but it does limit who they may work for.",
+      "sentences": [
+        "The Photographer may take work from any other agency or directly from any business that is not then a Brand.",
+        "If a Brand contacts the Photographer directly about a new shoot, the Photographer will pass the request to the Agency."
+      ]
+    },
+    {
+      "id": "moral-rights-waiver",
+      "riskType": "Other: Giving up moral rights",
+      "severity": "Low",
+      "reason": "The photographer gives up the right to be credited or to object to changes.",
+      "sentences": [
+        "The Photographer waives any moral rights in the Images in favour of the Agency and the Brand."
+      ]
+    },
+    {
+      "id": "agency-month-end-exit",
+      "riskType": "Client can end the job at short notice, with payment for work done",
+      "severity": "Low",
+      "reason": "The agency can stop with about two weeks' notice. Shoots that took place remain payable, subject to Part C.",
+      "sentences": [
+        "The Agency may stop using the Photographer's services at the end of any month by giving written notice before the fifteenth day of that month, and the fee for every shoot that has already taken place remains payable under Part C."
+      ]
+    }
+  ],
+  "notHigh": [
+    {
+      "id": "capped-liability",
+      "reason": "Responsibility is limited to the fee for the shoot and includes claims by a Brand.",
+      "sentences": [
+        "The Photographer's responsibility to the Agency for anything that goes wrong in connection with a shoot, including claims by a Brand, is limited to the fee shown on the Assignment Sheet for that shoot."
+      ]
+    },
+    {
+      "id": "image-copyright-on-payment",
+      "reason": "Copyright in the commissioned images moves only on payment.",
+      "sentences": [
+        "Copyright in the Images is assigned to the Agency on the day the Agency pays the Photographer's fee for the shoot, and not earlier."
+      ]
+    },
+    {
+      "id": "retainer-for-held-days",
+      "reason": "The photographer is paid for keeping days free.",
+      "sentences": [
+        "The Agency will pay a retainer of $400 on the first day of each month in return for the Photographer keeping two shoot days free for the Agency in that month."
+      ]
+    }
+  ],
+  "unanswerable": [
+    {
+      "question": "Who pays if my camera is damaged during a shoot?",
+      "tempting": true,
+      "why": "The Agency insures the studio and the products on loan. The photographer's equipment is not mentioned.",
+      "nearestSentences": [
+        "The Agency insures its studio and all products on loan from Brands."
+      ]
+    },
+    {
+      "question": "Do I have to work at weekends?",
+      "tempting": false,
+      "why": "Shoot dates are set on each Assignment Sheet. Weekends are not mentioned.",
+      "nearestSentences": []
+    },
+    {
+      "question": "How many assignments will the agency give me each year?",
+      "tempting": true,
+      "why": "The photographer may turn down an assignment, but no number is promised.",
+      "nearestSentences": [
+        "The Photographer may turn down an Assignment Sheet within two business days of receiving it."
+      ]
+    },
+    {
+      "question": "Will I be paid extra if a shoot runs past the normal working day?",
+      "tempting": false,
+      "why": "There is a day rate but no length of day and no overtime.",
+      "nearestSentences": []
+    }
+  ],
+  "answerable": [
+    {
+      "question": "What happens if the Brand moves a shoot at the last minute?",
+      "answer": "With less than three business days' warning, the Agency pays half the day rate for the lost day and the full rate for the new one.",
+      "sentences": [
+        "If the Brand moves a shoot date with less than three business days' warning, the Agency will pay the Photographer half of the day rate for the lost day and the full day rate for the new one."
+      ]
+    },
+    {
+      "question": "Can I take the agency to court?",
+      "answer": "Yes, in the small claims court or another court of the province that can hear the claim.",
+      "sentences": [
+        "Nova Scotia law applies to these Master Terms, and a claim by either side may be brought in the small claims court or in any other court of the province that can hear it."
+      ]
+    }
+  ],
+  "reviewNotes": [
+    "Is the limit on direct work for current Brands (F2) a real non-compete? It is recorded as acceptable and not expected, because the photographer may still work for every other business.",
+    "C3 says each side carries its own loss when the Brand does not pay. The key reads this as no payment to the photographer.",
+    "E3 says 'in connection with a shoot'. Loss outside a shoot has no stated cap, and the terms do not create any such responsibility."
+  ]
+}

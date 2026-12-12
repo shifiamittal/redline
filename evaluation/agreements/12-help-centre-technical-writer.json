@@ -1,0 +1,143 @@
+{
+  "document": "12-help-centre-technical-writer.txt",
+  "about": "Technical writer, Netherlands, EUR. Question-and-answer style in plain English. It has real risks, but none of them is High.",
+  "reasonable": false,
+  "planted": [
+    {
+      "id": "two-months-after-approval",
+      "riskType": "Payment later than 30 days after invoice, or only once the client is paid",
+      "severity": "Medium",
+      "reason": "Payment arrives two months after month-end approval, so always later than 30 days.",
+      "sentences": [
+        "Our bookkeeper approves invoices at the end of the month in which they arrive, and the money is in your account two calendar months after that approval."
+      ]
+    },
+    {
+      "id": "quarterly-adjustment-of-price",
+      "riskType": "Client can change the terms on their own",
+      "severity": "Medium",
+      "reason": "The client can lower the day price alone with two weeks' warning.",
+      "sentences": [
+        "We may adjust the day price, the number of days and the working arrangements in this agreement at the start of a calendar quarter, and we'll send you a message at least two weeks ahead to tell you what will be different."
+      ]
+    },
+    {
+      "id": "six-month-rollover",
+      "riskType": "Automatic renewal or a fee for leaving",
+      "severity": "Medium",
+      "reason": "It carries on for six months at a time with a two-month notice window, and the freelancer has only narrow ways to leave early.",
+      "sentences": [
+        "The first period is six months, and after that we simply carry on for six months at a time unless you or we have said no at least two months before a period runs out."
+      ]
+    },
+    {
+      "id": "one-week-stop",
+      "riskType": "Client can end the job at short notice, with payment for work done",
+      "severity": "Low",
+      "sentences": [
+        "If the budget for the help centre is cut, we can stop within a period by telling you a week in advance, and we pay for the days you've worked up to then."
+      ]
+    }
+  ],
+  "acceptable": [
+    {
+      "id": "unpaid-fact-fixes",
+      "riskType": "Other: Free correction of mistakes",
+      "severity": "Low",
+      "reason": "Fixing factual errors is unpaid, with no stated limit.",
+      "sentences": [
+        "If something is factually wrong you fix it in your own time, and if we simply want it different you fix it in ours."
+      ]
+    },
+    {
+      "id": "no-travel-to-office",
+      "riskType": "Other: Unpaid travel",
+      "severity": "Low",
+      "reason": "Trips to the office are at the writer's cost, though visiting is optional.",
+      "sentences": [
+        "We don't pay travel costs for visits to our office, because you decide whether to come."
+      ]
+    },
+    {
+      "id": "liability-of-three-months-pay",
+      "riskType": "Other: Liability up to three months of fees",
+      "severity": "Low",
+      "reason": "There is a cap, but the writer could still owe three months of pay.",
+      "sentences": [
+        "If a mistake of yours costs us money, you pay at most the amount we paid you in the three months before the mistake, and nothing at all for lost turnover."
+      ]
+    }
+  ],
+  "notHigh": [
+    {
+      "id": "capped-liability",
+      "reason": "Limited to three months of fees, with lost turnover excluded.",
+      "sentences": [
+        "If a mistake of yours costs us money, you pay at most the amount we paid you in the three months before the mistake, and nothing at all for lost turnover."
+      ]
+    },
+    {
+      "id": "ownership-after-payment",
+      "reason": "Copyright moves after the invoice is paid.",
+      "sentences": [
+        "An article becomes ours, including the copyright, once we've paid the invoice that covers it."
+      ]
+    },
+    {
+      "id": "own-templates-kept",
+      "reason": "Earlier templates stay with the writer.",
+      "sentences": [
+        "If you use your own templates, style guide or checklists, they stay yours, and we may keep using the articles that were made with them."
+      ]
+    },
+    {
+      "id": "one-week-stop-is-paid",
+      "reason": "Days worked are paid, so this is not ending the job without pay.",
+      "sentences": [
+        "If the budget for the help centre is cut, we can stop within a period by telling you a week in advance, and we pay for the days you've worked up to then."
+      ]
+    }
+  ],
+  "unanswerable": [
+    {
+      "question": "Do I get paid for a day when your systems are down and I can't work?",
+      "tempting": false,
+      "why": "Days worked are paid. Days lost to a system failure are not mentioned.",
+      "nearestSentences": []
+    },
+    {
+      "question": "What is the most days a week you can ask me to work?",
+      "tempting": true,
+      "why": "About two days a week is expected, and the client may adjust the number, but no maximum is given.",
+      "nearestSentences": [
+        "We expect this to take about two days a week."
+      ]
+    },
+    {
+      "question": "Will you pay for the writing software I use?",
+      "tempting": false,
+      "why": "Software costs are not mentioned.",
+      "nearestSentences": []
+    }
+  ],
+  "answerable": [
+    {
+      "question": "How much do I earn for half a day?",
+      "answer": "€240 plus VAT.",
+      "sentences": [
+        "You earn €480 for a full working day and €240 for half a day, plus VAT."
+      ]
+    },
+    {
+      "question": "Can I keep my own style guide?",
+      "answer": "Yes, your own templates, style guide and checklists stay yours.",
+      "sentences": [
+        "If you use your own templates, style guide or checklists, they stay yours, and we may keep using the articles that were made with them."
+      ]
+    }
+  ],
+  "reviewNotes": [
+    "No High is planted here even though the agreement is not one of the five reasonable ones. A High flag would be a wrong ranking.",
+    "The writer is also bound within a six-month period except for illness or late payment. Does that make the rollover worse than Medium? The brief says Medium."
+  ]
+}

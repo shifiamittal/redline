@@ -1,0 +1,161 @@
+{
+  "document": "08-picture-book-illustrator.txt",
+  "about": "Children's book illustrator, UK, GBP. Plain English publishing agreement with a licence and royalties. Reasonable.",
+  "reasonable": true,
+  "planted": [],
+  "acceptable": [
+    {
+      "id": "one-free-redraw",
+      "riskType": "Other: Free extra work",
+      "severity": "Low",
+      "reason": "One redraw of each spread can be unpaid if it differs from the approved rough.",
+      "sentences": [
+        "We may ask you to redraw a finished spread once without extra payment if it differs from the approved rough."
+      ]
+    },
+    {
+      "id": "goose-restriction",
+      "riskType": "Other: Limit on reusing a character",
+      "severity": "Low",
+      "reason": "The illustrator cannot draw one character for another picture book while this one is in print. Other work is unrestricted.",
+      "sentences": [
+        "While the Book is in print, please do not draw the goose for another picture book, because readers would think the two belonged together."
+      ]
+    },
+    {
+      "id": "seriously-late-artwork",
+      "riskType": "Other: Losing the job if very late",
+      "severity": "Low",
+      "reason": "After three months someone else may finish the Book. Finished drawings are paid for, but the rest of the work and possibly royalties are lost.",
+      "sentences": [
+        "If you are more than three months late and we have not agreed a new date, we may ask someone else to finish the Book, and you will keep the money already paid to you and be paid in full for every spread and drawing you have finished."
+      ]
+    },
+    {
+      "id": "royalties-after-advance",
+      "riskType": "Other: Royalties wait until the advance is covered",
+      "severity": "Low",
+      "reason": "No royalty is paid until it passes £6,000.",
+      "sentences": [
+        "The advance is a payment on account of your royalties, so royalties start to be paid to you once they have added up to more than £6,000."
+      ]
+    },
+    {
+      "id": "contribution-to-claims",
+      "riskType": "Other: Contribution to copyright claims",
+      "severity": "Low",
+      "reason": "The illustrator could have to pay back as much as the advance received.",
+      "sentences": [
+        "If that promise of yours turns out to be wrong and someone makes a claim against us, you will contribute to the cost, but you will never have to pay us more than the advance you have received."
+      ]
+    },
+    {
+      "id": "long-exclusive-licence",
+      "riskType": "Other: Long exclusive licence",
+      "severity": "Low",
+      "reason": "The publisher alone may publish the Artwork in the Book for as long as it is in print.",
+      "sentences": [
+        "You give us the only right to publish the Artwork in the Book, in print and as an e-book, in all languages and throughout the world, for as long as the Book is in print."
+      ]
+    },
+    {
+      "id": "cancelled-book",
+      "riskType": "Client can end the job at short notice, with payment for work done",
+      "severity": "Low",
+      "reason": "The publisher can drop the Book, so the last part of the advance and the royalties may never come.",
+      "sentences": [
+        "If we decide not to publish the Book, we will tell you in writing, you will keep everything already paid, and we will pay the next part of the advance for work you have started."
+      ]
+    }
+  ],
+  "notHigh": [
+    {
+      "id": "worldwide-licence",
+      "reason": "A licence for the Book only. Copyright stays with the illustrator and the licence ends if the Book goes out of print.",
+      "sentences": [
+        "You give us the only right to publish the Artwork in the Book, in print and as an e-book, in all languages and throughout the world, for as long as the Book is in print."
+      ]
+    },
+    {
+      "id": "capped-contribution",
+      "reason": "The illustrator never pays more than the advance received.",
+      "sentences": [
+        "If that promise of yours turns out to be wrong and someone makes a claim against us, you will contribute to the cost, but you will never have to pay us more than the advance you have received.",
+        "The same limit applies to anything else you might owe us under this agreement."
+      ]
+    },
+    {
+      "id": "goose-only-restriction",
+      "reason": "It covers one character in one kind of book and says other work is free.",
+      "sentences": [
+        "While the Book is in print, please do not draw the goose for another picture book, because readers would think the two belonged together.",
+        "That is the only limit on your other work, and you are free to illustrate for any other publisher at any time."
+      ]
+    },
+    {
+      "id": "cancellation-with-pay",
+      "reason": "Money already paid is kept and the next part is paid for work that has started.",
+      "sentences": [
+        "If we decide not to publish the Book, we will tell you in writing, you will keep everything already paid, and we will pay the next part of the advance for work you have started."
+      ]
+    },
+    {
+      "id": "copyright-kept",
+      "reason": "Copyright does not move to the publisher.",
+      "sentences": [
+        "The copyright in the Artwork is yours and stays yours."
+      ]
+    }
+  ],
+  "unanswerable": [
+    {
+      "question": "How many copies will you print?",
+      "tempting": true,
+      "why": "Royalties depend on sales, but no print run or sales figure is given.",
+      "nearestSentences": [
+        "We will also pay you a royalty of 5% of the recommended retail price of every hardback copy sold and 3% of every paperback copy sold."
+      ]
+    },
+    {
+      "question": "What royalty do I get on e-book sales?",
+      "tempting": true,
+      "why": "It gives royalties for hardback and paperback. E-books are covered by the licence, but no e-book royalty is stated.",
+      "nearestSentences": [
+        "We will also pay you a royalty of 5% of the recommended retail price of every hardback copy sold and 3% of every paperback copy sold."
+      ]
+    },
+    {
+      "question": "Will you pay for my paints and paper?",
+      "tempting": false,
+      "why": "Materials are not mentioned.",
+      "nearestSentences": []
+    },
+    {
+      "question": "Do I have to visit schools or festivals to promote the Book?",
+      "tempting": false,
+      "why": "Promotion by the illustrator is not mentioned.",
+      "nearestSentences": []
+    }
+  ],
+  "answerable": [
+    {
+      "question": "Who owns the original drawings?",
+      "answer": "The illustrator does, and the publisher returns them within 60 days of scanning.",
+      "sentences": [
+        "The original drawings belong to you, and we will return them within 60 days of scanning them."
+      ]
+    },
+    {
+      "question": "Do I have to pay back the advance if the book does not sell?",
+      "answer": "No, not because the Book has sold badly.",
+      "sentences": [
+        "You will never have to return the advance because the Book has sold badly."
+      ]
+    }
+  ],
+  "reviewNotes": [
+    "The goose restriction is the main false High trap here. It limits one character and leaves the illustrator free to work for anyone. Confirm that Low is right.",
+    "The licence has a world-wide, all-languages scope. The key treats it as fair because it is tied to the Book and reverts.",
+    "If someone else finishes a seriously late Book, the agreement does not say how royalties are shared. The key allows a Low flag for that clause."
+  ]
+}

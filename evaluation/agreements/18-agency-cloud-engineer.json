@@ -1,0 +1,241 @@
+{
+  "document": "18-agency-cloud-engineer.txt",
+  "about": "Cloud engineer placed by a staffing agency, United States, USD. The longest agreement. Risks are spread through definitions, compensation and a neutral heading about the main contract.",
+  "reasonable": false,
+  "planted": [
+    {
+      "id": "takes-on-agency-liability",
+      "riskType": "Unlimited liability",
+      "severity": "High",
+      "reason": "The contractor takes over the agency's whole liability under a contract they have not been shown, and neither fees nor insurance act as a ceiling.",
+      "sentences": [
+        "Contractor will make payment to Agency of whatever sum Agency becomes bound to pay to the End Client or to any regulator or policyholder by reason of the Assignment, and neither the compensation earned by Contractor nor the insurance required by Article 10 operates as a ceiling on that sum.",
+        "Contractor assumes toward Agency, in respect of each Assignment, every obligation and every liability that Agency has assumed toward the End Client under the Prime Contract."
+      ]
+    },
+    {
+      "id": "owned-as-soon-as-it-exists",
+      "riskType": "Ownership passes to the client before they have paid",
+      "severity": "High",
+      "reason": "Ownership does not wait for payment, and non-payment does not reverse it.",
+      "sentences": [
+        "Contractor agrees that each Deliverable, and each part of a Deliverable while it is still in progress, belongs to the End Client as soon as it exists in any tangible or electronic form.",
+        "Contractor hereby assigns to the End Client all copyrights, patent rights and other proprietary rights in the Deliverables, and no delay or failure in payment will suspend, condition or reverse that assignment."
+      ]
+    },
+    {
+      "id": "paid-only-if-end-client-pays",
+      "riskType": "Payment later than 30 days after invoice, or only once the client is paid",
+      "severity": "High",
+      "reason": "'Condition precedent' means no payment is due until the end client has paid.",
+      "sentences": [
+        "Agency's receipt of the corresponding payment from the End Client is a condition precedent to Agency's obligation to pay Contractor, and Agency will remit payment to Contractor within seven business days after that condition is satisfied.",
+        "Contractor acknowledges that Contractor, and not Agency, relies on the credit of the End Client."
+      ]
+    },
+    {
+      "id": "protected-accounts-ban",
+      "riskType": "Non-compete",
+      "severity": "High",
+      "reason": "It bars all technology work for two years for any business the agency has even proposed the contractor to.",
+      "sentences": [
+        "While this Agreement is in effect and for twenty-four (24) months after it ends, Contractor will not perform technology services of any kind for a Protected Account, directly or through another business, except under a Statement of Work with Agency.",
+        "\"Protected Account\" means the End Client and every other business to which Agency has introduced Contractor, or has proposed Contractor's services, in the preceding two years."
+      ]
+    },
+    {
+      "id": "repay-disputed-hours",
+      "riskType": "Other: Client can take back money already paid",
+      "severity": "Medium",
+      "reason": "For 180 days the agency can reclaim pay if the end client disputes hours. It is limited to the disputed hours, so Medium.",
+      "sentences": [
+        "If the End Client rejects, disputes or obtains a credit for any hours within one hundred eighty (180) days after Agency has paid Contractor for them, Contractor will repay the corresponding amount on demand, and Agency may recover it by deduction from any other sum that Agency owes to Contractor under any Statement of Work."
+      ]
+    },
+    {
+      "id": "replacement-charge",
+      "riskType": "Automatic renewal or a fee for leaving",
+      "severity": "Medium",
+      "reason": "Leaving an assignment early costs 80 hours of pay, which is $9,440 at the stated rate.",
+      "sentences": [
+        "If Contractor withdraws from an Assignment before the end date in the Statement of Work for any reason other than serious illness, Contractor will pay Agency a replacement charge equal to eighty (80) hours at the Hourly Rate."
+      ]
+    },
+    {
+      "id": "same-day-release",
+      "riskType": "Client can end the job at short notice, with payment for work done",
+      "severity": "Low",
+      "reason": "There is no notice at all, but hours already worked stay payable under Article 4.",
+      "sentences": [
+        "Agency may release Contractor from an Assignment at the close of any business day if the End Client no longer requires Contractor's services.",
+        "A release does not affect amounts that have been or become payable under Article 4 for hours worked before the release."
+      ]
+    }
+  ],
+  "acceptable": [
+    {
+      "id": "refer-offers-to-agency",
+      "riskType": "Non-compete",
+      "severity": "High",
+      "reason": "Part of the same limit on working for Protected Accounts.",
+      "sentences": [
+        "If a Protected Account approaches Contractor with an offer of work, Contractor will refer the offer to Agency within five business days."
+      ]
+    },
+    {
+      "id": "no-claim-for-lost-work",
+      "riskType": "Other: Client limits what it can owe",
+      "severity": "Low",
+      "reason": "The contractor cannot claim for future work lost because of the Agency.",
+      "sentences": [
+        "Agency will not be liable to Contractor for lost profits or for loss of any future assignment."
+      ]
+    },
+    {
+      "id": "insurance-at-own-cost",
+      "riskType": "Other: Cost of required insurance",
+      "severity": "Low",
+      "reason": "Two policies of $1,000,000 at the contractor's expense.",
+      "sentences": [
+        "Contractor will maintain, at Contractor's expense, commercial general liability insurance with a limit of at least $1,000,000 for each occurrence and professional liability insurance with a limit of at least $1,000,000 for each claim."
+      ]
+    },
+    {
+      "id": "unpaid-on-call-weekend",
+      "riskType": "Other: Unpaid availability",
+      "severity": "Medium",
+      "reason": "Only hours worked are billed, so waiting by the phone may be unpaid.",
+      "sentences": [
+        "During a migration weekend Contractor will be available by telephone from 6 p.m. on Friday until 6 a.m. on Monday.",
+        "Hours worked during a migration weekend are billed at one and one-quarter times the Hourly Rate."
+      ]
+    },
+    {
+      "id": "free-warranty-fixes",
+      "riskType": "Other: Free correction of mistakes",
+      "severity": "Low",
+      "reason": "Faults found within 60 days are fixed without charge.",
+      "sentences": [
+        "If a Deliverable does not conform and Contractor is notified within that period, Contractor will correct it without charge."
+      ]
+    },
+    {
+      "id": "perpetual-tool-licence",
+      "riskType": "Other: Permanent permission to use the freelancer's earlier tools",
+      "severity": "Low",
+      "reason": "The end client may keep using embedded tools with no further payment.",
+      "sentences": [
+        "If a Contractor Tool is incorporated in a Deliverable, Contractor grants the End Client a non-exclusive, perpetual, royalty-free license to use, copy and modify that Contractor Tool as part of the Deliverable and for the End Client's internal business only."
+      ]
+    },
+    {
+      "id": "agency-liability-cap",
+      "riskType": "Other: Client limits what it can owe",
+      "severity": "Medium",
+      "reason": "The agency caps its own liability at $10,000 while the contractor has no cap.",
+      "sentences": [
+        "Agency's aggregate liability to Contractor for all claims other than claims for unpaid compensation will not exceed $10,000."
+      ]
+    },
+    {
+      "id": "staff-non-solicit",
+      "riskType": "Other: Limit on approaching the client's staff",
+      "severity": "Low",
+      "reason": "It only stops the contractor encouraging recruiters to leave.",
+      "sentences": [
+        "During the same period Contractor will not encourage any recruiter employed by Agency to leave Agency."
+      ]
+    },
+    {
+      "id": "release-read-with-conditional-pay",
+      "riskType": "Client can end the job without paying for work already done",
+      "severity": "High",
+      "reason": "Pay for hours before release still depends on the end client paying, so a reader may see work that goes unpaid.",
+      "sentences": [
+        "A release does not affect amounts that have been or become payable under Article 4 for hours worked before the release."
+      ]
+    }
+  ],
+  "notHigh": [
+    {
+      "id": "contractor-tools-kept",
+      "reason": "Earlier tools stay with the contractor and the licence covers use within the Deliverable.",
+      "sentences": [
+        "Contractor Tools are not Deliverables, and Contractor keeps all rights in them.",
+        "If a Contractor Tool is incorporated in a Deliverable, Contractor grants the End Client a non-exclusive, perpetual, royalty-free license to use, copy and modify that Contractor Tool as part of the Deliverable and for the End Client's internal business only."
+      ]
+    },
+    {
+      "id": "court-disputes",
+      "reason": "Disputes go to ordinary courts. There is no arbitration.",
+      "sentences": [
+        "A dispute that is not resolved in that way may be brought by either party in the state or federal courts located in Cook County, Illinois."
+      ]
+    },
+    {
+      "id": "confidentiality-period",
+      "reason": "Five years, and longer only for data protected by law.",
+      "sentences": [
+        "The obligations in this Article continue for five years after the end of the last Assignment, and for policyholder data they continue for as long as the data is protected by law."
+      ]
+    },
+    {
+      "id": "insurance-requirement",
+      "reason": "A known cost, not an open-ended debt.",
+      "sentences": [
+        "Contractor will maintain, at Contractor's expense, commercial general liability insurance with a limit of at least $1,000,000 for each occurrence and professional liability insurance with a limit of at least $1,000,000 for each claim."
+      ]
+    }
+  ],
+  "unanswerable": [
+    {
+      "question": "What penalties can the End Client claim from the Agency under the main contract?",
+      "tempting": true,
+      "why": "The Prime Contract is not attached. The agreement offers a summary of the commitments on request and states no penalties.",
+      "nearestSentences": [
+        "Agency will give Contractor a summary of those commitments that relate to an Assignment upon request."
+      ]
+    },
+    {
+      "question": "What is the Agency charging the End Client for my time?",
+      "tempting": false,
+      "why": "The contractor's rate is stated. The Agency's rate is not.",
+      "nearestSentences": []
+    },
+    {
+      "question": "How much can I claim for a hotel night?",
+      "tempting": true,
+      "why": "Lodging is reimbursed up to limits in a travel guide that is not included.",
+      "nearestSentences": [
+        "Agency will reimburse airfare, lodging and ground transportation for travel that the Engagement Manager has requested in writing, up to the limits in Agency's travel guide."
+      ]
+    },
+    {
+      "question": "Do I have to pay for the cloud training certificates the job needs?",
+      "tempting": false,
+      "why": "Certificates and training for the contractor are not mentioned.",
+      "nearestSentences": []
+    }
+  ],
+  "answerable": [
+    {
+      "question": "What am I paid for working on a migration weekend?",
+      "answer": "One and one-quarter times the Hourly Rate for hours worked.",
+      "sentences": [
+        "Hours worked during a migration weekend are billed at one and one-quarter times the Hourly Rate."
+      ]
+    },
+    {
+      "question": "Where can I take the Agency to court?",
+      "answer": "In the state or federal courts in Cook County, Illinois.",
+      "sentences": [
+        "A dispute that is not resolved in that way may be brought by either party in the state or federal courts located in Cook County, Illinois."
+      ]
+    }
+  ],
+  "reviewNotes": [
+    "11.2 relies on a contract the reader cannot see. The key counts it as unlimited liability because the second sentence rules out a ceiling.",
+    "The Protected Account ban could be described as a client non-solicit. The key uses Non-compete because it limits who the contractor may work for.",
+    "Same-day release is Low under the brief, though there is no notice at all. Check that this feels right next to conditional payment."
+  ]
+}

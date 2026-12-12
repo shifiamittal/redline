@@ -1,0 +1,190 @@
+{
+  "document": "07-process-review-consultant.txt",
+  "about": "Management consultant, Singapore, SGD. Long formal agreement. The non-compete is built from two definitions, and the uncapped liability sits under a neutral heading.",
+  "reasonable": false,
+  "planted": [
+    {
+      "id": "no-cap-for-consultant",
+      "riskType": "Unlimited liability",
+      "severity": "High",
+      "reason": "The Firm's liability is capped in 10.2, and 10.3 says there is no matching limit for the consultant.",
+      "sentences": [
+        "There is no corresponding restriction on the sums for which the Consultant may be liable to the Firm.",
+        "Those sums include any amount that the Firm pays or credits to the Customer because of an error or omission in a Report."
+      ]
+    },
+    {
+      "id": "conflicting-interest-ban",
+      "riskType": "Non-compete",
+      "severity": "High",
+      "reason": "It is worded as independence from the customer, but it bars work for any bank or insurer in ten or more countries for 18 months after the job.",
+      "sentences": [
+        "The Consultant shall not have or acquire a Conflicting Interest at any time during the Restricted Period.",
+        "\"Conflicting Interest\" means any paid or unpaid role, project or mandate for a bank, an insurer or a firm advising either of them, where any part of the role, project or mandate is to be performed in a member state of the Association of Southeast Asian Nations.",
+        "\"Restricted Period\" means the period that begins on the date of this Agreement and ends eighteen months after the last day on which the Consultant works on the Assignment."
+      ]
+    },
+    {
+      "id": "three-days-notice",
+      "riskType": "Client can end the job at short notice, with payment for work done",
+      "severity": "Low",
+      "sentences": [
+        "The Firm may at any time release the Consultant from the Assignment on three Business Days' notice, in which case the Consultant shall be paid for the days worked up to and including the last day of the notice."
+      ]
+    },
+    {
+      "id": "confidential-arbitration",
+      "riskType": "Disputes must go to private arbitration, or no group claims",
+      "severity": "Low",
+      "sentences": [
+        "A dispute that is not resolved at that meeting shall be referred to and finally resolved by arbitration in Singapore before a single arbitrator, and the hearing and the award shall be confidential."
+      ]
+    }
+  ],
+  "acceptable": [
+    {
+      "id": "firm-caps-its-own-liability",
+      "riskType": "Other: Client limits what it can owe",
+      "severity": "Low",
+      "reason": "The Firm has a limit and the consultant does not.",
+      "sentences": [
+        "The Firm's total liability to the Consultant for any breach of this Agreement, negligence or other wrong shall not exceed the total of the fees that are payable to the Consultant."
+      ]
+    },
+    {
+      "id": "local-travel-unpaid",
+      "riskType": "Other: Expenses not repaid",
+      "severity": "Low",
+      "reason": "Trips to the customer in Singapore are at the consultant's cost.",
+      "sentences": [
+        "Daily travel within Singapore is included in the Daily Rate."
+      ]
+    },
+    {
+      "id": "longer-notice-for-consultant",
+      "riskType": "Other: Longer notice for the freelancer than for the client",
+      "severity": "Low",
+      "reason": "The consultant must give 20 business days while the Firm gives three.",
+      "sentences": [
+        "The Consultant may end this Agreement on 20 Business Days' notice."
+      ]
+    },
+    {
+      "id": "arbitration-costs",
+      "riskType": "Other: Risk of paying arbitration costs",
+      "severity": "Low",
+      "reason": "The losing side may have to pay the costs of the hearing.",
+      "sentences": [
+        "The arbitrator shall decide which party is to pay the costs of the arbitration."
+      ]
+    },
+    {
+      "id": "insurance-after-the-job",
+      "riskType": "Other: Cost of required insurance",
+      "severity": "Low",
+      "reason": "Cover must continue for a year after the work ends, and the Firm pays only half the premium.",
+      "sentences": [
+        "The Consultant shall maintain professional indemnity insurance of not less than SGD 500,000 for each claim during the Assignment and for twelve months after it ends."
+      ]
+    },
+    {
+      "id": "perpetual-toolkit-licence",
+      "riskType": "Other: Permanent permission to use the freelancer's methods",
+      "severity": "Low",
+      "reason": "The permission never ends and is free, though it is limited to using the Report.",
+      "sentences": [
+        "The Consultant grants the Firm and the Customer a perpetual, royalty-free and non-exclusive licence to use any part of the Toolkit that is included in a Report, for the purpose of using that Report."
+      ]
+    }
+  ],
+  "notHigh": [
+    {
+      "id": "toolkit-licence",
+      "reason": "A non-exclusive licence for using the Report. The consultant still owns the Toolkit.",
+      "sentences": [
+        "The Consultant grants the Firm and the Customer a perpetual, royalty-free and non-exclusive licence to use any part of the Toolkit that is included in a Report, for the purpose of using that Report."
+      ]
+    },
+    {
+      "id": "toolkit-kept",
+      "reason": "It protects the consultant's earlier work.",
+      "sentences": [
+        "The Toolkit remains the property of the Consultant."
+      ]
+    },
+    {
+      "id": "fraud-and-injury-exception",
+      "reason": "A mutual exception for fraud and injury. It is not what removes the consultant's cap.",
+      "sentences": [
+        "Nothing in this Agreement limits the liability of either party for fraud or for death or personal injury caused by negligence."
+      ]
+    },
+    {
+      "id": "report-copyright-on-payment",
+      "reason": "The assignment takes effect when the invoices are paid.",
+      "sentences": [
+        "The Consultant assigns to the Firm the copyright in each Report, and the assignment takes effect when the Firm has paid the invoices that relate to that Report."
+      ]
+    },
+    {
+      "id": "payment-in-30-days",
+      "reason": "Payment is within 30 days and does not depend on the customer.",
+      "sentences": [
+        "The Firm shall pay the amount due under each invoice no later than 30 days after the date of that invoice, whether or not the Customer has paid the Firm."
+      ]
+    }
+  ],
+  "unanswerable": [
+    {
+      "question": "How far in advance will I be told which days I must be at the insurer's offices?",
+      "tempting": true,
+      "why": "It sets the number of days and requires attendance when reasonably necessary, but no advance warning is promised.",
+      "nearestSentences": [
+        "The Consultant shall obtain the engagement manager's approval before working more than 75 days."
+      ]
+    },
+    {
+      "question": "Which insurance company should I buy the professional indemnity cover from?",
+      "tempting": true,
+      "why": "It states the amount and length of cover but names no insurer and gives no approval rule.",
+      "nearestSentences": [
+        "The Consultant shall maintain professional indemnity insurance of not less than SGD 500,000 for each claim during the Assignment and for twelve months after it ends."
+      ]
+    },
+    {
+      "question": "Can I charge interest if the Firm pays after 30 days?",
+      "tempting": true,
+      "why": "It sets a deadline and says nothing about interest or a late fee.",
+      "nearestSentences": [
+        "The Firm shall pay the amount due under each invoice no later than 30 days after the date of that invoice, whether or not the Customer has paid the Firm."
+      ]
+    },
+    {
+      "question": "Does the Firm have to offer me the next project with this customer?",
+      "tempting": false,
+      "why": "Future work is not mentioned.",
+      "nearestSentences": []
+    }
+  ],
+  "answerable": [
+    {
+      "question": "Do I have to wait for the insurer to pay before I get paid?",
+      "answer": "No. The Firm must pay within 30 days of the invoice date whether or not the Customer has paid.",
+      "sentences": [
+        "The Firm shall pay the amount due under each invoice no later than 30 days after the date of that invoice, whether or not the Customer has paid the Firm."
+      ]
+    },
+    {
+      "question": "Who owns the interview guides I already had?",
+      "answer": "They are part of the Toolkit, which remains the consultant's property.",
+      "sentences": [
+        "The Toolkit remains the property of the Consultant."
+      ]
+    }
+  ],
+  "reviewNotes": [
+    "Would a court enforce an 18-month ban across Southeast Asia? The key looks only at what the text says and marks it High.",
+    "10.4 should not be flagged High, although it is literally an uncapped liability for both sides.",
+    "Short notice is marked Low as in the brief, although three days is very short for a job of 60 to 75 days."
+  ]
+}

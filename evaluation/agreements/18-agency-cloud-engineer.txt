@@ -1,0 +1,249 @@
+STAVELOCK RIDGE STAFFING, INC.
+
+MASTER SUBCONTRACT AGREEMENT FOR INDEPENDENT TECHNOLOGY PROFESSIONALS
+
+Agreement number: SRS-MSA-2207
+Effective date: July 6, 2026 (the "Effective Date")
+
+This Master Subcontract Agreement (the "Agreement") is between Stavelock Ridge Staffing, Inc., an Illinois corporation with its principal office in Chicago ("Agency"), and Leopold Achterwind-Shaw, an independent cloud infrastructure engineer ("Contractor").
+
+Agency supplies independent technology professionals to large businesses. Agency has entered into a services contract with Harrowmint Insurance Group (together with its affiliates, the "End Client") dated February 2, 2026 (the "Prime Contract"), under which Agency is to migrate certain computer systems of the End Client to a cloud hosting service. Agency wishes to subcontract part of that work to Contractor.
+
+The parties therefore agree as follows.
+
+ARTICLE 1
+DEFINITIONS
+
+1.1 "Assignment" means the work described in a Statement of Work.
+
+1.2 "Contractor Tools" means scripts, modules, templates, configuration files and methods that Contractor owned or had developed before the applicable Assignment began, or that Contractor develops without use of End Client information and outside the hours billed to Agency.
+
+1.3 "Deliverables" means the infrastructure code, diagrams, operating instructions, test results and other items that a Statement of Work requires Contractor to produce.
+
+1.4 "End Client Policies" means the security, access, conduct and data handling policies of the End Client that have been given to Contractor in writing.
+
+1.5 "Engagement Manager" means the employee of Agency who is named in a Statement of Work as the person responsible for the Assignment.
+
+1.6 "Hourly Rate" means the rate in United States dollars that is stated in a Statement of Work.
+
+1.7 "Statement of Work" means a document in the form attached as Attachment 1 that has been signed by both parties.
+
+1.8 "Timesheet" means the electronic record of hours worked that Contractor submits through Agency's time system.
+
+1.9 "Protected Account" means the End Client and every other business to which Agency has introduced Contractor, or has proposed Contractor's services, in the preceding two years.
+
+ARTICLE 2
+STATEMENTS OF WORK
+
+2.1 Agency may offer Assignments to Contractor from time to time. Agency is not obliged to offer any Assignment, and Contractor is not obliged to accept any Assignment.
+
+2.2 Each Statement of Work will describe the work, the Deliverables, the expected start and end dates, the Hourly Rate and any limit on the number of hours.
+
+2.3 If this Agreement and a Statement of Work are inconsistent, this Agreement controls unless the Statement of Work identifies the Section of this Agreement that is to be changed.
+
+2.4 A change to the scope of an Assignment requires a written change order signed by the Engagement Manager and Contractor. Contractor is not required to begin changed work until the change order has been signed.
+
+ARTICLE 3
+PERFORMANCE
+
+3.1 Contractor will perform each Assignment in a professional manner, using the degree of skill that is ordinarily exercised by experienced cloud infrastructure engineers.
+
+3.2 Contractor will determine the order and method of the work, subject to the End Client's maintenance windows and to the dates in the Statement of Work.
+
+3.3 Contractor will use a computer supplied by the End Client when connecting to the End Client's systems and may use Contractor's own equipment for all other purposes.
+
+3.4 Contractor will comply with the End Client Policies. If a new or revised End Client Policy would materially increase the cost of performing an Assignment, Contractor may request a change order under Section 2.4.
+
+3.5 During a migration weekend Contractor will be available by telephone from 6 p.m. on Friday until 6 a.m. on Monday. Hours worked during a migration weekend are billed at one and one-quarter times the Hourly Rate.
+
+3.6 Contractor will not make any change to a production system without a ticket that has been approved by the End Client.
+
+3.7 Contractor will complete the End Client's background check before the first day of the first Assignment. Agency will pay the cost of the background check.
+
+3.8 Contractor may not delegate an Assignment to another person without Agency's written consent.
+
+ARTICLE 4
+TIMESHEETS AND COMPENSATION
+
+4.1 Agency will pay Contractor the Hourly Rate for hours that are worked on an Assignment and recorded on an approved Timesheet.
+
+4.2 Contractor will submit a Timesheet by noon each Monday for the preceding week. The Engagement Manager will approve the Timesheet or explain any objection within three business days.
+
+4.3 Contractor will issue an invoice on the first business day of each month for all hours approved in the preceding month.
+
+4.4 Agency will include Contractor's approved hours in the next invoice that Agency sends to the End Client. Agency's receipt of the corresponding payment from the End Client is a condition precedent to Agency's obligation to pay Contractor, and Agency will remit payment to Contractor within seven business days after that condition is satisfied. Contractor acknowledges that Contractor, and not Agency, relies on the credit of the End Client.
+
+4.5 Agency will make reasonable efforts to collect amounts owed by the End Client and will tell Contractor on request whether a particular invoice has been paid.
+
+4.6 If the End Client rejects, disputes or obtains a credit for any hours within one hundred eighty (180) days after Agency has paid Contractor for them, Contractor will repay the corresponding amount on demand, and Agency may recover it by deduction from any other sum that Agency owes to Contractor under any Statement of Work.
+
+4.7 Agency will reimburse airfare, lodging and ground transportation for travel that the Engagement Manager has requested in writing, up to the limits in Agency's travel guide.
+
+4.8 Contractor is responsible for all income and self-employment taxes on sums paid under this Agreement. Agency will issue any tax form that the law requires.
+
+ARTICLE 5
+RELATIONSHIP OF THE PARTIES
+
+5.1 Contractor is an independent contractor. Nothing in this Agreement creates an employment, agency, partnership or joint venture relationship between Contractor and Agency or between Contractor and the End Client.
+
+5.2 Contractor is not eligible for any pension, insurance, vacation, bonus or other benefit that Agency or the End Client provides to its employees.
+
+5.3 Contractor has no authority to bind Agency or the End Client.
+
+5.4 Contractor may advertise services to the public and may hold other contracts at the same time as an Assignment, subject to Article 9.
+
+ARTICLE 6
+DELIVERABLES AND INTELLECTUAL PROPERTY
+
+6.1 Contractor agrees that each Deliverable, and each part of a Deliverable while it is still in progress, belongs to the End Client as soon as it exists in any tangible or electronic form. Contractor hereby assigns to the End Client all copyrights, patent rights and other proprietary rights in the Deliverables, and no delay or failure in payment will suspend, condition or reverse that assignment.
+
+6.2 Contractor Tools are not Deliverables, and Contractor keeps all rights in them. If a Contractor Tool is incorporated in a Deliverable, Contractor grants the End Client a non-exclusive, perpetual, royalty-free license to use, copy and modify that Contractor Tool as part of the Deliverable and for the End Client's internal business only.
+
+6.3 Contractor will identify in the Statement of Work, or in a later written notice, any Contractor Tool that Contractor intends to include in a Deliverable. A failure to identify a Contractor Tool does not transfer ownership of it.
+
+6.4 Contractor will identify any open source component in a Deliverable and will provide a copy of its license.
+
+6.5 Contractor will sign any further document that the End Client reasonably needs in order to register or defend its rights in a Deliverable.
+
+ARTICLE 7
+CONFIDENTIALITY AND SECURITY
+
+7.1 "Confidential Information" means non-public information about the business, customers, systems or personnel of Agency or the End Client that Contractor receives in connection with an Assignment.
+
+7.2 Contractor will use Confidential Information only to perform Assignments and will not disclose it to anyone who does not need it for that purpose.
+
+7.3 Section 7.2 does not apply to information that is or becomes public without fault on Contractor's part, that Contractor lawfully knew or obtained from another source, or that Contractor is compelled by law to disclose.
+
+7.4 Contractor will not copy policyholder data to any device, account or service that the End Client has not approved.
+
+7.5 Contractor will notify the Engagement Manager within twenty-four hours after discovering any actual or suspected unauthorized access to Confidential Information.
+
+7.6 The obligations in this Article continue for five years after the end of the last Assignment, and for policyholder data they continue for as long as the data is protected by law.
+
+7.7 Nothing in this Agreement prohibits Contractor from reporting a possible violation of law to a government agency or from discussing the terms of this Agreement with a legal or tax adviser.
+
+ARTICLE 8
+WARRANTIES
+
+8.1 Contractor warrants that the Deliverables will conform in all material respects to the Statement of Work for sixty (60) days after delivery. If a Deliverable does not conform and Contractor is notified within that period, Contractor will correct it without charge.
+
+8.2 Contractor warrants that, to the best of Contractor's knowledge, the Deliverables will not infringe any copyright or trade secret of another person.
+
+8.3 Contractor does not warrant the performance of the cloud hosting service or of any product that the End Client has selected.
+
+8.4 Agency warrants that it has the authority to assign work under the Prime Contract to Contractor.
+
+ARTICLE 9
+DEALINGS WITH PROTECTED ACCOUNTS
+
+9.1 Agency incurs expense in finding Assignments and in presenting Contractor to its customers. The parties intend this Article to protect that investment.
+
+9.2 While this Agreement is in effect and for twenty-four (24) months after it ends, Contractor will not perform technology services of any kind for a Protected Account, directly or through another business, except under a Statement of Work with Agency.
+
+9.3 If a Protected Account approaches Contractor with an offer of work, Contractor will refer the offer to Agency within five business days.
+
+9.4 During the same period Contractor will not encourage any recruiter employed by Agency to leave Agency.
+
+ARTICLE 10
+INSURANCE
+
+10.1 Contractor will maintain, at Contractor's expense, commercial general liability insurance with a limit of at least $1,000,000 for each occurrence and professional liability insurance with a limit of at least $1,000,000 for each claim.
+
+10.2 Contractor will provide certificates of insurance before the first Assignment begins and upon each renewal.
+
+ARTICLE 11
+RESPONSIBILITY UNDER THE PRIME CONTRACT
+
+11.1 The Prime Contract contains commitments by Agency to the End Client concerning the quality, timing and security of the work. Agency will give Contractor a summary of those commitments that relate to an Assignment upon request.
+
+11.2 Contractor assumes toward Agency, in respect of each Assignment, every obligation and every liability that Agency has assumed toward the End Client under the Prime Contract. Contractor will make payment to Agency of whatever sum Agency becomes bound to pay to the End Client or to any regulator or policyholder by reason of the Assignment, and neither the compensation earned by Contractor nor the insurance required by Article 10 operates as a ceiling on that sum.
+
+11.3 Agency will notify Contractor promptly of any claim by the End Client that concerns an Assignment and will give Contractor a reasonable opportunity to correct the underlying problem.
+
+11.4 Agency's aggregate liability to Contractor for all claims other than claims for unpaid compensation will not exceed $10,000.
+
+11.5 Agency will not be liable to Contractor for lost profits or for loss of any future assignment.
+
+ARTICLE 12
+TERM, RELEASE AND EARLY DEPARTURE
+
+12.1 This Agreement begins on the Effective Date and continues for two years. It may be extended by a document signed by both parties.
+
+12.2 Agency may release Contractor from an Assignment at the close of any business day if the End Client no longer requires Contractor's services. A release does not affect amounts that have been or become payable under Article 4 for hours worked before the release.
+
+12.3 If Contractor withdraws from an Assignment before the end date in the Statement of Work for any reason other than serious illness, Contractor will pay Agency a replacement charge equal to eighty (80) hours at the Hourly Rate.
+
+12.4 Either party may terminate this Agreement by written notice if the other party commits a material breach and does not cure it within twenty (20) days after receiving notice of it.
+
+12.5 At the end of an Assignment Contractor will return the End Client's equipment and will deliver all Deliverables, whether complete or in progress.
+
+12.6 Articles 6, 7, 9, 11 and 13 and Sections 4.6 and 8.1 survive the end of this Agreement.
+
+ARTICLE 13
+DISPUTES AND GOVERNING LAW
+
+13.1 The Engagement Manager and Contractor will try to resolve any dispute informally. If they cannot do so within fifteen days, either of them may refer it to an officer of Agency, who will meet with Contractor within a further fifteen days.
+
+13.2 A dispute that is not resolved in that way may be brought by either party in the state or federal courts located in Cook County, Illinois.
+
+13.3 The laws of the State of Illinois govern this Agreement.
+
+13.4 Each party will bear its own legal fees unless a statute provides otherwise.
+
+ARTICLE 14
+GENERAL PROVISIONS
+
+14.1 Notices must be in writing and must be delivered by hand, by courier or by email with confirmation of receipt. Notices to Contractor will be sent to the address that Contractor has registered in Agency's time system.
+
+14.2 This Agreement may be amended only by a document signed by both parties.
+
+14.3 Agency may assign this Agreement to a business that acquires its staffing division, and Contractor may not assign this Agreement.
+
+14.4 If a court finds any provision of this Agreement to be unenforceable, the court may modify it to the extent needed to make it enforceable, and the remaining provisions will continue in effect.
+
+14.5 A party that does not insist on strict performance of a provision on one occasion does not give up the right to insist on it later.
+
+14.6 Neither party is responsible for a delay that results from a cause beyond its reasonable control, including a failure of the cloud hosting service.
+
+14.7 Agency may name Contractor and describe Contractor's qualifications in proposals to the End Client. Contractor may name Agency, but not the End Client, in a resume or online profile.
+
+14.8 This Agreement and the Statements of Work are the complete agreement of the parties on their subject.
+
+14.9 This Agreement may be signed electronically.
+
+STAVELOCK RIDGE STAFFING, INC.
+By: Rowena Castellbridge, Vice President, Contract Operations
+
+CONTRACTOR
+Leopold Achterwind-Shaw
+
+ATTACHMENT 1
+STATEMENT OF WORK NUMBER 1
+
+Assignment: Migration of the End Client's claims archive and document search system
+Engagement Manager: Octavius Pellgrove
+Start date: July 13, 2026
+Expected end date: January 29, 2027
+Hourly Rate: $118
+Limit on hours: 1,050
+Place of work: Remote, with up to three visits to the End Client's data center in Illinois
+
+Deliverables
+1. An inventory of the servers, databases and network connections used by the system, due August 7, 2026
+2. Infrastructure code for a test environment, due September 18, 2026
+3. A written migration plan, including steps for returning to the old system if the migration fails, due October 9, 2026
+4. Infrastructure code for the production environment, due November 20, 2026
+5. Migration of the claims archive during two migration weekends in December 2026
+6. Operating instructions and a training session for the End Client's staff, due January 22, 2027
+
+Contractor Tools expected to be included
+Network template library
+Backup verification script
+
+Assumptions
+The End Client will provide access to its systems by the start date.
+The End Client will name a technical contact who can answer questions within one business day.
+The End Client will pay all charges of the cloud hosting service directly.
+
+Signed for Agency: Rowena Castellbridge
+Signed by Contractor: Leopold Achterwind-Shaw
