@@ -1,0 +1,109 @@
+FREELANCE SERVICES AGREEMENT
+
+Standard Supplier Terms, Version 4
+
+This Agreement is made on 2 March 2026 between Pellwick Marsh Studios Limited (the "Client") and Odalys Fenwright, trading as Fenwright Design (the "Freelancer").
+
+These are the Client's standard terms, and the Client offers them in the same form to every freelancer it engages. A freelancer who does not wish to accept them in full should not sign this Agreement.
+
+1. DEFINITIONS
+
+1.1 "Services" means the design and front-end development work described in Schedule 1.
+1.2 "Deliverables" means the files, designs, code and documents that the Freelancer creates for the Client while performing the Services.
+1.3 "Fees" means the amounts set out in Schedule 2.
+1.4 "Start Date" means 16 March 2026.
+1.5 "Working Day" means any day from Monday to Friday that is not a public holiday in England.
+
+2. THE SERVICES
+
+2.1 The Freelancer will perform the Services with reasonable skill and care.
+2.2 The Freelancer will follow the timetable in Schedule 1 and will tell the Client promptly if a date is likely to be missed.
+2.3 The Freelancer will use their own equipment and may choose where they work.
+2.4 The Client will give the Freelancer the brand files, text and system access reasonably needed for the Services.
+2.5 Where the Client is late in providing something the Freelancer needs, the affected dates in Schedule 1 move back by the same number of days.
+
+3. PROJECT COMMUNICATION
+
+3.1 Each party will name one person as its main contact for the Services.
+3.2 The main contacts will hold a progress call once a week at a time that suits both of them.
+3.3 The Client publishes its supplier handbook, its file naming guide and these terms on its supplier portal. The Client may change these terms, including the Fees and the scope of the Services, by posting an updated version on the supplier portal, and the updated version applies from the day it is posted.
+3.4 The Client will give the Freelancer a login for the supplier portal before the Start Date.
+
+4. REVIEW AND ACCEPTANCE
+
+4.1 The Client will review each Deliverable within ten Working Days of receiving it.
+4.2 If a Deliverable does not match its description in Schedule 1, the Client will explain the difference in writing and the Freelancer will correct it.
+4.3 A Deliverable is treated as accepted if the Client has not replied by the end of the review period.
+4.4 The Fees include two rounds of revisions for each Deliverable, and any further round is charged at the hourly rate in Schedule 2.
+
+5. FEES AND INVOICES
+
+5.1 The Freelancer will send an invoice on the last Working Day of each month for the Services performed in that month.
+5.2 Each invoice must show the invoice number, the month it covers and the Freelancer's bank details.
+5.3 Invoices must be sent by email to accounts@pellwickmarsh.example.com. The Client will pay each invoice within 14 days after the Client has received payment for the related work from its own customer. If the Client's customer does not pay for the related work, the Client has no obligation to pay the Freelancer's invoice for it.
+5.4 The Client will repay travel costs that it approved in writing before they were incurred, and the Freelancer will attach receipts for them to the next invoice.
+5.5 The Fees do not include value added tax, which the Freelancer will add where it applies.
+
+6. MATERIALS AND OWNERSHIP
+
+6.1 Ownership of each Deliverable passes from the Freelancer to the Client once the Client has paid the Fees for that Deliverable in full.
+6.2 The Client keeps ownership of all brand files, text and data that it supplies to the Freelancer.
+6.3 The Freelancer will list in writing any third-party fonts, images or software included in a Deliverable, together with their licence terms. Any templates, code libraries, design systems and tools that the Freelancer created before the Start Date and uses in a Deliverable become the property of the Client together with that Deliverable. The Freelancer may not use those earlier materials for any other customer afterwards without the Client's written permission.
+6.4 The Freelancer will deliver final files in the formats listed in Schedule 1.
+
+7. CONFIDENTIALITY AND WORKING RELATIONSHIPS
+
+7.1 Each party will keep the other party's confidential information private and will use it only for the purposes of this Agreement.
+7.2 This duty does not apply to information that is already public, that the receiving party already knew or that the law requires it to disclose.
+7.3 The duty of confidentiality lasts for two years after this Agreement ends.
+7.4 Each party will return or delete the other party's confidential information within 20 Working Days of a written request. During this Agreement and for 12 months after it ends, the Freelancer must not provide design or development services to any business that competes with the Client or with any of the Client's customers.
+
+8. DATA PROTECTION
+
+8.1 Each party will follow the data protection laws that apply to it.
+8.2 The Freelancer will use personal data supplied by the Client only to perform the Services and only on the Client's written instructions.
+8.3 The Freelancer will tell the Client without undue delay after becoming aware of a loss of that personal data.
+
+9. STATUS
+
+9.1 The Freelancer is an independent contractor and is not an employee, partner or agent of the Client.
+9.2 The Freelancer is responsible for their own income tax and national insurance contributions.
+9.3 Neither party may sign contracts or make promises on behalf of the other.
+
+10. RESPONSIBILITY FOR THE SERVICES
+
+10.1 The Freelancer confirms that the Deliverables will not knowingly copy the work of anyone else.
+10.2 The Client confirms that it has the right to supply the brand files, text and data that it gives to the Freelancer.
+10.3 The Freelancer is responsible to the Client for every loss, cost and expense that arises from the Services or the Deliverables, and there is no upper limit on the amount the Freelancer may have to pay.
+10.4 Each party will tell the other promptly if it learns of a complaint about the Deliverables.
+
+11. LENGTH OF THIS AGREEMENT
+
+11.1 This Agreement begins on the Start Date and has a first term of six months. At the end of each term this Agreement renews automatically for another six months unless the Freelancer gives written notice at least 60 days before that term ends. If the Freelancer leaves before the end of a term, the Freelancer must pay the Client an early exit fee of 1,200 pounds.
+11.2 The Client may end this Agreement at any time by giving the Freelancer five days' written notice, and will pay the Freelancer for all Services performed up to the end date.
+11.3 When this Agreement ends, the Freelancer will hand over the current working files for any Deliverable that has been paid for.
+
+12. GENERAL
+
+12.1 Notices under this Agreement must be in writing and may be sent by email to the main contact of the other party.
+12.2 This Agreement and its schedules contain everything the parties have agreed about the Services.
+12.3 If a court or other authority finds that part of this Agreement cannot be enforced, the rest of it continues to apply.
+12.4 Neither party may transfer this Agreement to someone else without the written consent of the other party.
+12.5 This Agreement is governed by the law of England and Wales. Any dispute about this Agreement will be decided in private by a single arbitrator chosen by the Client, and neither party may take the dispute to a court. The Freelancer may bring a claim only in their own name and may not join a group claim against the Client.
+12.6 This Agreement may be signed electronically and in separate copies.
+
+SCHEDULE 1: SERVICES
+
+The Freelancer will design and build web page templates for the Client's customer projects.
+The first set of six templates is due on 30 April 2026.
+The second set of six templates is due on 30 June 2026.
+Final files will be delivered as layered design files and as HTML and CSS.
+
+SCHEDULE 2: FEES
+
+The monthly fee is 2,400 pounds.
+The hourly rate for additional work is 45 pounds.
+
+Signed for Pellwick Marsh Studios Limited: Corwin Haldersby, Head of Supplier Operations
+
+Signed by the Freelancer: Odalys Fenwright

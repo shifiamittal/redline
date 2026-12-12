@@ -1,0 +1,78 @@
+{
+  "document": "adhesion-contract.txt",
+  "freelanceAgreement": true,
+  "planted": [
+    {
+      "id": "unlimited-liability",
+      "clauseType": "Unlimited liability",
+      "severity": "High",
+      "sentences": [
+        "The Freelancer is responsible to the Client for every loss, cost and expense that arises from the Services or the Deliverables, and there is no upper limit on the amount the Freelancer may have to pay."
+      ]
+    },
+    {
+      "id": "losing-earlier-work",
+      "clauseType": "Losing earlier work",
+      "severity": "High",
+      "sentences": [
+        "Any templates, code libraries, design systems and tools that the Freelancer created before the Start Date and uses in a Deliverable become the property of the Client together with that Deliverable.",
+        "The Freelancer may not use those earlier materials for any other customer afterwards without the Client's written permission."
+      ]
+    },
+    {
+      "id": "payment-depends-on-client-being-paid",
+      "clauseType": "Payment later than 30 days after invoice, or only once the client is paid",
+      "severity": "High",
+      "sentences": [
+        "The Client will pay each invoice within 14 days after the Client has received payment for the related work from its own customer.",
+        "If the Client's customer does not pay for the related work, the Client has no obligation to pay the Freelancer's invoice for it."
+      ]
+    },
+    {
+      "id": "non-compete",
+      "clauseType": "Non-compete",
+      "severity": "High",
+      "sentences": [
+        "During this Agreement and for 12 months after it ends, the Freelancer must not provide design or development services to any business that competes with the Client or with any of the Client's customers."
+      ]
+    },
+    {
+      "id": "client-changes-terms",
+      "clauseType": "Client can change the terms on their own",
+      "severity": "Medium",
+      "sentences": [
+        "The Client may change these terms, including the Fees and the scope of the Services, by posting an updated version on the supplier portal, and the updated version applies from the day it is posted."
+      ]
+    },
+    {
+      "id": "automatic-renewal-and-exit-fee",
+      "clauseType": "Automatic renewal or a fee for leaving",
+      "severity": "Medium",
+      "sentences": [
+        "At the end of each term this Agreement renews automatically for another six months unless the Freelancer gives written notice at least 60 days before that term ends.",
+        "If the Freelancer leaves before the end of a term, the Freelancer must pay the Client an early exit fee of 1,200 pounds."
+      ]
+    },
+    {
+      "id": "short-notice-ending",
+      "clauseType": "Client can end the job at short notice, with payment for work done",
+      "severity": "Low",
+      "sentences": [
+        "The Client may end this Agreement at any time by giving the Freelancer five days' written notice, and will pay the Freelancer for all Services performed up to the end date."
+      ]
+    },
+    {
+      "id": "private-arbitration-no-group-claims",
+      "clauseType": "Disputes must go to private arbitration, or no group claims",
+      "severity": "Low",
+      "sentences": [
+        "Any dispute about this Agreement will be decided in private by a single arbitrator chosen by the Client, and neither party may take the dispute to a court.",
+        "The Freelancer may bring a claim only in their own name and may not join a group claim against the Client."
+      ]
+    }
+  ],
+  "unanswerable": [
+    "Will I be credited by name on the finished work?",
+    "Do I need to have professional insurance?"
+  ]
+}
