@@ -31,6 +31,10 @@ first that is not done. Agents are briefed from
 | Signing out affects only the current browser | Least surprising |
 | Form errors are in ordinary ink, not red | `DESIGN.md` keeps red for High flags |
 | The secondary button, form fields and notice box are new | `DESIGN.md` had none. They use its colours and spacing |
+| A quote may differ from the document only in spacing and line breaks; what is shown is always the document's own text | PDFs break lines inside sentences. Every other character must match |
+| A fragment of a sentence is dropped, as is a list item quoted without its lead-in | Alone it can say the opposite of the full sentence |
+| A PDF with any picture-only page is rejected, with the page number. This includes a scanned signature page | Its terms would go unread and the result would look complete |
+| A sentence interrupted by a page header or footer usually loses its flag | The text is never cleaned up, so the sentence is not there word for word. The user is told something was left out |
 
 ## Notes to carry into the setup steps
 

@@ -1,6 +1,8 @@
-import { redirect } from "next/navigation";
+import type { Metadata } from "next";
+import { NewCheck } from "./new-check.tsx";
 
-/** Account is the only screen so far. The first real screen takes this address. */
-export default function AppHome() {
-  redirect("/app/account");
+export const metadata: Metadata = { title: "New check" };
+
+export default function NewCheckPage() {
+  return <NewCheck />;
 }

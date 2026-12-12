@@ -1,0 +1,85 @@
+import assert from "node:assert/strict";
+import { describe, mock, test } from "node:test";
+import { handleAnalysisRequest } from "../lib/analysis/endpoint.ts";
+import type { Model } from "../lib/analysis/model.ts";
+import { MAX_DOCUMENT_LENGTH } from "../lib/analysis/types.ts";
+import { readFixture } from "./support/fixtures.ts";
+
+const { text, planted } = readFixture("adhesion-contract");
+const sentence = planted[0]!.sentences[0]!;
+const reply = (quote: string) => JSON.stringify({ flags: [{ claim: "A claim.", quotes: [quote] }] });
+const answering = (quote: string): Model => async () => ({ text: reply(quote), finishReason: "stop" });
+const mustNotBeAsked: Model = async () => assert.fail("the model should not have been asked");
+
+async function post(body: unknown, model: Model | null, env = {}) {
+  const request = new Request("http://localhost/api/analysis", {
+    method: "POST",
+    body: typeof body === "string" ? body : JSON.stringify(body),
+  });
+  const response = await handleAnalysisRequest(request, { env, model: () => model });
+  assert.equal(response.headers.get("cache-control"), "no-store");
+  return { status: response.status, body: await response.text() };
+}
+
+describe("asking for an analysis", () => {
+  test("returns flags whose sentences were found", async () => {
+    const { status, body } = await post({ text }, answering(sentence));
+    assert.equal(status, 200);
+    assert.equal(JSON.parse(body).flags[0].sources[0].text, sentence);
+  });
+
+  test("never sends on a sentence that wasn't found, nor the claim made from it", async () => {
+    const { status, body } = await post({ text }, answering(sentence.replace("no upper", "an upper")));
+    assert.equal(status, 200);
+    assert.deepEqual(JSON.parse(body), { flags: [], claimsDropped: true });
+  });
+
+  test("is refused before anything is read when the person isn't let in", async () => {
+    const { status, body } = await post("not even JSON", mustNotBeAsked, { VERCEL: "1" });
+    assert.equal(status, 503);
+    assert.equal(JSON.parse(body).error.code, "accounts-not-configured");
+  });
+
+  test("says so when no model is connected", async () => {
+    const { status, body } = await post({ text }, null);
+    assert.equal(status, 503);
+    assert.equal(JSON.parse(body).error.code, "not-connected");
+  });
+
+  const refused: [string, unknown, number][] = [
+    ["not JSON", `{"text": "${sentence}`, 400],
+    ["null", null, 400],
+    ["no text", {}, 400],
+    ["blank text", { text: " \n " }, 400],
+    ["text that isn't text", { text: [sentence] }, 400],
+    ["an unclear answer about the document type", { text, freelanceAgreement: "yes" }, 400],
+    ["a document over the limit", { text: "a ".repeat(MAX_DOCUMENT_LENGTH / 2 + 1) }, 413],
+    ["a body far over the limit", { text: "a".repeat(MAX_DOCUMENT_LENGTH * 7) }, 413],
+  ];
+  for (const [name, body, status] of refused) {
+    test(`refuses ${name}`, async () => assert.equal((await post(body, mustNotBeAsked)).status, status));
+  }
+
+  test("accepts a document exactly at the limit, whatever its characters", async () => {
+    const longest = "\u0001".repeat(MAX_DOCUMENT_LENGTH - 1) + "a";
+    assert.equal((await post({ text: longest }, answering(sentence))).status, 200);
+  });
+});
+
+test("a failure never repeats or logs the document", async () => {
+  const written: unknown[] = [];
+  const methods = ["log", "info", "warn", "error", "debug"] as const;
+  const spies = methods.map((method) => mock.method(console, method, (...args: unknown[]) => written.push(args)));
+  const replies = [];
+  try {
+    replies.push(await post(`{"text": ${sentence}`, mustNotBeAsked));
+    replies.push(await post({ text }, async () => { throw new Error(sentence); }));
+    replies.push(await post({ text }, async () => ({ text: sentence, finishReason: "stop" })));
+    replies.push(await post({ text }, async () => ({ text: reply(sentence), finishReason: "length" })));
+  } finally {
+    for (const spy of spies) spy.mock.restore();
+  }
+  assert.deepEqual(replies.map(({ status }) => status), [400, 502, 502, 502]);
+  for (const { body } of replies) assert.ok(!body.includes(sentence.slice(0, 20)));
+  assert.ok(!written.some((entry) => String(entry).includes(sentence.slice(0, 20))));
+});
