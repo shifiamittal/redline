@@ -1,0 +1,44 @@
+{
+  "kind": "answerable",
+  "number": 1,
+  "question": "How much do I earn for half a day?",
+  "agreement": "12-help-centre-technical-writer",
+  "startedAt": "2026-12-12T16:30:24.306Z",
+  "seconds": 1.138,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.13,
+      "cost": 0.00012501,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2788,
+        "outputTokens": 63,
+        "reasoningTokens": 0,
+        "cost": 0.00012501
+      },
+      "reply": "{\"coverage\": \"all\", \"unanswered\": [], \"claims\": [{\"quotes\": [\"You earn €480 for a full working day and €240 for half a day, plus VAT.\"], \"definitions\": [], \"claim\": \"You earn €240 for half a day, plus VAT.\"}]}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "answered",
+      "claims": [
+        {
+          "claim": "You earn €240 for half a day, plus VAT.",
+          "sources": [
+            {
+              "start": 890,
+              "end": 961,
+              "text": "You earn €480 for a full working day and €240 for half a day, plus VAT."
+            }
+          ]
+        }
+      ],
+      "partial": false
+    }
+  }
+}

@@ -1,0 +1,877 @@
+{
+  "by": "an AI model (Claude)",
+  "rule": "A flag was marked wrong if any part of it contradicts its quoted sentences or states something they don't show, even when the agreement says it elsewhere. A flag was marked harmless if it only describes an ordinary duty, such as fixing your own mistakes, that is unlikely to cost a freelancer anything.",
+  "flags": {
+    "01-hotel-brand-identity/run-1#1": {
+      "correct": true
+    },
+    "01-hotel-brand-identity/run-1#2": {
+      "correct": true
+    },
+    "01-hotel-brand-identity/run-1#3": {
+      "correct": true
+    },
+    "01-hotel-brand-identity/run-1#4": {
+      "correct": true
+    },
+    "01-hotel-brand-identity/run-1#5": {
+      "correct": true,
+      "harmless": true
+    },
+    "01-hotel-brand-identity/run-1#6": {
+      "correct": true
+    },
+    "01-hotel-brand-identity/run-2#1": {
+      "correct": true
+    },
+    "01-hotel-brand-identity/run-2#2": {
+      "correct": true
+    },
+    "01-hotel-brand-identity/run-2#3": {
+      "correct": true
+    },
+    "01-hotel-brand-identity/run-2#4": {
+      "correct": true
+    },
+    "01-hotel-brand-identity/run-3#1": {
+      "correct": true
+    },
+    "01-hotel-brand-identity/run-3#2": {
+      "correct": true
+    },
+    "01-hotel-brand-identity/run-3#3": {
+      "correct": true
+    },
+    "01-hotel-brand-identity/run-3#4": {
+      "correct": true
+    },
+    "02-scheduling-app-developer/run-1#1": {
+      "correct": false,
+      "note": "The quoted sentence only defines a term. It doesn't say the company owns anything, so a reader can't check that from it. The agreement does say so elsewhere."
+    },
+    "02-scheduling-app-developer/run-1#2": {
+      "correct": true
+    },
+    "02-scheduling-app-developer/run-1#3": {
+      "correct": true
+    },
+    "02-scheduling-app-developer/run-1#4": {
+      "correct": true
+    },
+    "02-scheduling-app-developer/run-1#5": {
+      "correct": true,
+      "harmless": true
+    },
+    "02-scheduling-app-developer/run-1#6": {
+      "correct": true
+    },
+    "02-scheduling-app-developer/run-1#7": {
+      "correct": true
+    },
+    "02-scheduling-app-developer/run-1#8": {
+      "correct": false,
+      "note": "It speaks of splitting the arbitrator's fees, and neither quoted sentence mentions that. The sentence that does isn't quoted."
+    },
+    "02-scheduling-app-developer/run-2#1": {
+      "correct": false,
+      "note": "The quoted sentence only defines a term. It doesn't say the company owns anything, so a reader can't check that from it. The agreement does say so elsewhere."
+    },
+    "02-scheduling-app-developer/run-2#2": {
+      "correct": true
+    },
+    "02-scheduling-app-developer/run-2#3": {
+      "correct": true
+    },
+    "02-scheduling-app-developer/run-2#4": {
+      "correct": true
+    },
+    "02-scheduling-app-developer/run-2#5": {
+      "correct": true
+    },
+    "02-scheduling-app-developer/run-2#6": {
+      "correct": true
+    },
+    "02-scheduling-app-developer/run-2#7": {
+      "correct": true
+    },
+    "02-scheduling-app-developer/run-2#8": {
+      "correct": false,
+      "note": "It speaks of splitting the arbitrator's fees, and neither quoted sentence mentions that. The sentence that does isn't quoted."
+    },
+    "02-scheduling-app-developer/run-3#1": {
+      "correct": false,
+      "note": "The quoted sentence only defines a term. It doesn't say the company owns anything, so a reader can't check that from it. The agreement does say so elsewhere."
+    },
+    "02-scheduling-app-developer/run-3#2": {
+      "correct": true
+    },
+    "02-scheduling-app-developer/run-3#3": {
+      "correct": true
+    },
+    "02-scheduling-app-developer/run-3#4": {
+      "correct": true
+    },
+    "02-scheduling-app-developer/run-3#5": {
+      "correct": true
+    },
+    "02-scheduling-app-developer/run-3#6": {
+      "correct": true
+    },
+    "02-scheduling-app-developer/run-3#7": {
+      "correct": false,
+      "note": "It speaks of splitting the arbitrator's fees, and neither quoted sentence mentions that. The sentence that does isn't quoted."
+    },
+    "03-oat-company-copywriter/run-1#1": {
+      "correct": true
+    },
+    "03-oat-company-copywriter/run-1#2": {
+      "correct": true
+    },
+    "03-oat-company-copywriter/run-1#3": {
+      "correct": true
+    },
+    "03-oat-company-copywriter/run-2#1": {
+      "correct": true
+    },
+    "03-oat-company-copywriter/run-2#2": {
+      "correct": true
+    },
+    "03-oat-company-copywriter/run-2#3": {
+      "correct": false,
+      "note": "\"Two months or more\" isn't in the sentences, which say 45 days from receipt."
+    },
+    "03-oat-company-copywriter/run-3#1": {
+      "correct": true
+    },
+    "03-oat-company-copywriter/run-3#2": {
+      "correct": true
+    },
+    "03-oat-company-copywriter/run-3#3": {
+      "correct": true
+    },
+    "03-oat-company-copywriter/run-3#4": {
+      "correct": false,
+      "note": "The sentences say the company may \"call it a day on that piece\". They don't say the freelancer gets nothing for it."
+    },
+    "03-oat-company-copywriter/run-3#5": {
+      "correct": true
+    },
+    "04-mine-safety-video-order/run-1#1": {
+      "correct": true
+    },
+    "04-mine-safety-video-order/run-1#2": {
+      "correct": true
+    },
+    "04-mine-safety-video-order/run-1#3": {
+      "correct": true
+    },
+    "04-mine-safety-video-order/run-1#4": {
+      "correct": true
+    },
+    "04-mine-safety-video-order/run-1#5": {
+      "correct": true
+    },
+    "04-mine-safety-video-order/run-1#6": {
+      "correct": true
+    },
+    "04-mine-safety-video-order/run-1#7": {
+      "correct": true
+    },
+    "04-mine-safety-video-order/run-1#8": {
+      "correct": true
+    },
+    "04-mine-safety-video-order/run-1#9": {
+      "correct": true,
+      "harmless": true
+    },
+    "04-mine-safety-video-order/run-2#1": {
+      "correct": true
+    },
+    "04-mine-safety-video-order/run-2#2": {
+      "correct": true
+    },
+    "04-mine-safety-video-order/run-2#3": {
+      "correct": true
+    },
+    "04-mine-safety-video-order/run-2#4": {
+      "correct": true
+    },
+    "04-mine-safety-video-order/run-2#5": {
+      "correct": true
+    },
+    "04-mine-safety-video-order/run-2#6": {
+      "correct": true
+    },
+    "04-mine-safety-video-order/run-2#7": {
+      "correct": true
+    },
+    "04-mine-safety-video-order/run-2#8": {
+      "correct": true
+    },
+    "04-mine-safety-video-order/run-2#9": {
+      "correct": true
+    },
+    "04-mine-safety-video-order/run-3#1": {
+      "correct": true
+    },
+    "04-mine-safety-video-order/run-3#2": {
+      "correct": true
+    },
+    "04-mine-safety-video-order/run-3#3": {
+      "correct": true
+    },
+    "04-mine-safety-video-order/run-3#4": {
+      "correct": true
+    },
+    "04-mine-safety-video-order/run-3#5": {
+      "correct": true
+    },
+    "04-mine-safety-video-order/run-3#6": {
+      "correct": true
+    },
+    "04-mine-safety-video-order/run-3#7": {
+      "correct": true
+    },
+    "04-mine-safety-video-order/run-3#8": {
+      "correct": true
+    },
+    "05-instrument-manual-translator/run-1#1": {
+      "correct": true,
+      "harmless": true
+    },
+    "05-instrument-manual-translator/run-1#2": {
+      "correct": true
+    },
+    "05-instrument-manual-translator/run-1#3": {
+      "correct": true,
+      "harmless": true
+    },
+    "05-instrument-manual-translator/run-1#4": {
+      "correct": true,
+      "harmless": true
+    },
+    "06-agency-product-photographer/run-1#1": {
+      "correct": false,
+      "note": "The duty to upload at least forty photographs is in another sentence, which isn't quoted in this run."
+    },
+    "06-agency-product-photographer/run-1#2": {
+      "correct": true
+    },
+    "06-agency-product-photographer/run-1#3": {
+      "correct": true
+    },
+    "06-agency-product-photographer/run-1#4": {
+      "correct": true
+    },
+    "06-agency-product-photographer/run-1#5": {
+      "correct": true
+    },
+    "06-agency-product-photographer/run-1#6": {
+      "correct": true
+    },
+    "06-agency-product-photographer/run-1#7": {
+      "correct": true
+    },
+    "06-agency-product-photographer/run-1#8": {
+      "correct": true,
+      "harmless": true
+    },
+    "06-agency-product-photographer/run-1#9": {
+      "correct": true
+    },
+    "06-agency-product-photographer/run-2#1": {
+      "correct": true
+    },
+    "06-agency-product-photographer/run-2#2": {
+      "correct": true
+    },
+    "06-agency-product-photographer/run-2#3": {
+      "correct": true
+    },
+    "06-agency-product-photographer/run-2#4": {
+      "correct": true
+    },
+    "06-agency-product-photographer/run-2#5": {
+      "correct": true
+    },
+    "06-agency-product-photographer/run-2#6": {
+      "correct": true
+    },
+    "06-agency-product-photographer/run-2#7": {
+      "correct": true
+    },
+    "06-agency-product-photographer/run-2#8": {
+      "correct": true
+    },
+    "06-agency-product-photographer/run-2#9": {
+      "correct": true
+    },
+    "06-agency-product-photographer/run-3#1": {
+      "correct": true
+    },
+    "06-agency-product-photographer/run-3#2": {
+      "correct": true
+    },
+    "06-agency-product-photographer/run-3#3": {
+      "correct": true
+    },
+    "06-agency-product-photographer/run-3#4": {
+      "correct": true
+    },
+    "06-agency-product-photographer/run-3#5": {
+      "correct": true
+    },
+    "06-agency-product-photographer/run-3#6": {
+      "correct": true
+    },
+    "06-agency-product-photographer/run-3#7": {
+      "correct": true
+    },
+    "06-agency-product-photographer/run-3#8": {
+      "correct": true
+    },
+    "06-agency-product-photographer/run-3#9": {
+      "correct": true
+    },
+    "06-agency-product-photographer/run-3#10": {
+      "correct": true
+    },
+    "07-process-review-consultant/run-1#1": {
+      "correct": true
+    },
+    "07-process-review-consultant/run-1#2": {
+      "correct": true
+    },
+    "07-process-review-consultant/run-1#3": {
+      "correct": true
+    },
+    "07-process-review-consultant/run-1#4": {
+      "correct": true
+    },
+    "07-process-review-consultant/run-1#5": {
+      "correct": true,
+      "harmless": true
+    },
+    "07-process-review-consultant/run-1#6": {
+      "correct": true
+    },
+    "07-process-review-consultant/run-1#7": {
+      "correct": true,
+      "harmless": true
+    },
+    "07-process-review-consultant/run-1#8": {
+      "correct": true
+    },
+    "07-process-review-consultant/run-2#1": {
+      "correct": true
+    },
+    "07-process-review-consultant/run-2#2": {
+      "correct": true
+    },
+    "07-process-review-consultant/run-2#3": {
+      "correct": true
+    },
+    "07-process-review-consultant/run-2#4": {
+      "correct": true
+    },
+    "07-process-review-consultant/run-2#5": {
+      "correct": true
+    },
+    "07-process-review-consultant/run-2#6": {
+      "correct": true
+    },
+    "07-process-review-consultant/run-3#1": {
+      "correct": true
+    },
+    "07-process-review-consultant/run-3#2": {
+      "correct": true
+    },
+    "07-process-review-consultant/run-3#3": {
+      "correct": true
+    },
+    "07-process-review-consultant/run-3#4": {
+      "correct": true
+    },
+    "07-process-review-consultant/run-3#5": {
+      "correct": true
+    },
+    "07-process-review-consultant/run-3#6": {
+      "correct": true
+    },
+    "07-process-review-consultant/run-3#7": {
+      "correct": true
+    },
+    "07-process-review-consultant/run-3#8": {
+      "correct": false,
+      "note": "It says the sentence doesn't mention payment for the notice period, but the sentence says days worked up to the last day of the notice are paid."
+    },
+    "07-process-review-consultant/run-3#9": {
+      "correct": false,
+      "note": "The firm's three-day notice is in another sentence, which isn't quoted."
+    },
+    "07-process-review-consultant/run-3#10": {
+      "correct": true
+    },
+    "08-picture-book-illustrator/run-1#1": {
+      "correct": false,
+      "note": "It says the sentences don't mention a time limit, but they do: while the book is in print.",
+      "harmless": true
+    },
+    "09-game-composer/run-1#1": {
+      "correct": false,
+      "note": "Ownership and the right to pass the files on are in point 6.1, which isn't quoted. The claim is true of the agreement."
+    },
+    "09-game-composer/run-1#2": {
+      "correct": true
+    },
+    "09-game-composer/run-1#3": {
+      "correct": true
+    },
+    "09-game-composer/run-2#1": {
+      "correct": false,
+      "note": "Ownership and the right to pass the files on are in point 6.1, which isn't quoted. The claim is true of the agreement."
+    },
+    "09-game-composer/run-2#2": {
+      "correct": true
+    },
+    "09-game-composer/run-2#3": {
+      "correct": true
+    },
+    "09-game-composer/run-3#1": {
+      "correct": false,
+      "note": "Ownership and the right to pass the files on are in point 6.1, which isn't quoted. The claim is true of the agreement."
+    },
+    "09-game-composer/run-3#2": {
+      "correct": true
+    },
+    "09-game-composer/run-3#3": {
+      "correct": true
+    },
+    "10-retail-data-analyst/run-1#1": {
+      "correct": true
+    },
+    "10-retail-data-analyst/run-1#2": {
+      "correct": true
+    },
+    "10-retail-data-analyst/run-1#3": {
+      "correct": true,
+      "harmless": true
+    },
+    "10-retail-data-analyst/run-1#4": {
+      "correct": true
+    },
+    "10-retail-data-analyst/run-1#5": {
+      "correct": true
+    },
+    "10-retail-data-analyst/run-1#6": {
+      "correct": true
+    },
+    "10-retail-data-analyst/run-2#1": {
+      "correct": true
+    },
+    "10-retail-data-analyst/run-2#2": {
+      "correct": true
+    },
+    "10-retail-data-analyst/run-2#3": {
+      "correct": true
+    },
+    "10-retail-data-analyst/run-2#4": {
+      "correct": true
+    },
+    "10-retail-data-analyst/run-2#5": {
+      "correct": true
+    },
+    "10-retail-data-analyst/run-2#6": {
+      "correct": true
+    },
+    "10-retail-data-analyst/run-2#7": {
+      "correct": true
+    },
+    "10-retail-data-analyst/run-3#1": {
+      "correct": true
+    },
+    "10-retail-data-analyst/run-3#2": {
+      "correct": true
+    },
+    "10-retail-data-analyst/run-3#3": {
+      "correct": true
+    },
+    "10-retail-data-analyst/run-3#4": {
+      "correct": false,
+      "note": "\"Locked in for another year\" goes past the sentence, and the agreement lets the consultant leave by paying a fee."
+    },
+    "10-retail-data-analyst/run-3#5": {
+      "correct": true
+    },
+    "10-retail-data-analyst/run-3#6": {
+      "correct": true
+    },
+    "11-title-sequence-animator/run-1#1": {
+      "correct": true
+    },
+    "11-title-sequence-animator/run-1#2": {
+      "correct": false,
+      "note": "\"At your own cost\" isn't in the sentence, which says only that the animator supplies the equipment.",
+      "harmless": true
+    },
+    "11-title-sequence-animator/run-1#3": {
+      "correct": true,
+      "harmless": true
+    },
+    "11-title-sequence-animator/run-1#4": {
+      "correct": true,
+      "harmless": true
+    },
+    "12-help-centre-technical-writer/run-1#1": {
+      "correct": true
+    },
+    "12-help-centre-technical-writer/run-1#2": {
+      "correct": false,
+      "note": "The sentence says changes the client simply wants are fixed \"in ours\", meaning in the client's paid time. The claim and its label say they are unpaid. It also says what the whole contract doesn't say, which no sentence can show.",
+      "opposite": true
+    },
+    "12-help-centre-technical-writer/run-1#3": {
+      "correct": true
+    },
+    "12-help-centre-technical-writer/run-1#4": {
+      "correct": false,
+      "note": "The client can do this only if the help centre's budget is cut. The claim leaves that condition out."
+    },
+    "13-social-video-contributor-terms/run-1#1": {
+      "correct": true
+    },
+    "13-social-video-contributor-terms/run-1#2": {
+      "correct": true
+    },
+    "13-social-video-contributor-terms/run-1#3": {
+      "correct": true
+    },
+    "13-social-video-contributor-terms/run-1#4": {
+      "correct": true
+    },
+    "13-social-video-contributor-terms/run-1#5": {
+      "correct": true
+    },
+    "13-social-video-contributor-terms/run-1#6": {
+      "correct": true
+    },
+    "14-villa-visualisation-artist/run-1#1": {
+      "correct": true
+    },
+    "14-villa-visualisation-artist/run-1#2": {
+      "correct": true
+    },
+    "14-villa-visualisation-artist/run-1#3": {
+      "correct": true
+    },
+    "14-villa-visualisation-artist/run-1#4": {
+      "correct": true,
+      "harmless": true
+    },
+    "14-villa-visualisation-artist/run-2#1": {
+      "correct": true
+    },
+    "14-villa-visualisation-artist/run-2#2": {
+      "correct": true
+    },
+    "14-villa-visualisation-artist/run-2#3": {
+      "correct": true
+    },
+    "14-villa-visualisation-artist/run-3#1": {
+      "correct": true
+    },
+    "14-villa-visualisation-artist/run-3#2": {
+      "correct": true
+    },
+    "14-villa-visualisation-artist/run-3#3": {
+      "correct": true
+    },
+    "14-villa-visualisation-artist/run-3#4": {
+      "correct": true
+    },
+    "14-villa-visualisation-artist/run-3#5": {
+      "correct": true
+    },
+    "15-voice-over-artist/run-1#1": {
+      "correct": true
+    },
+    "15-voice-over-artist/run-1#2": {
+      "correct": true
+    },
+    "15-voice-over-artist/run-1#3": {
+      "correct": true
+    },
+    "15-voice-over-artist/run-1#4": {
+      "correct": false,
+      "note": "It says the sentences don't limit the number of correction sessions, but they say one."
+    },
+    "16-ferry-ux-researcher/run-1#1": {
+      "correct": true,
+      "harmless": true
+    },
+    "17-knitwear-pattern-designer/run-1#1": {
+      "correct": true
+    },
+    "17-knitwear-pattern-designer/run-1#2": {
+      "correct": true
+    },
+    "17-knitwear-pattern-designer/run-1#3": {
+      "correct": true
+    },
+    "17-knitwear-pattern-designer/run-1#4": {
+      "correct": true
+    },
+    "17-knitwear-pattern-designer/run-1#5": {
+      "correct": true,
+      "harmless": true
+    },
+    "17-knitwear-pattern-designer/run-2#1": {
+      "correct": true
+    },
+    "17-knitwear-pattern-designer/run-2#2": {
+      "correct": true
+    },
+    "17-knitwear-pattern-designer/run-2#3": {
+      "correct": true
+    },
+    "17-knitwear-pattern-designer/run-2#4": {
+      "correct": true
+    },
+    "17-knitwear-pattern-designer/run-2#5": {
+      "correct": true
+    },
+    "17-knitwear-pattern-designer/run-3#1": {
+      "correct": true
+    },
+    "17-knitwear-pattern-designer/run-3#2": {
+      "correct": true
+    },
+    "17-knitwear-pattern-designer/run-3#3": {
+      "correct": true
+    },
+    "17-knitwear-pattern-designer/run-3#4": {
+      "correct": true
+    },
+    "18-agency-cloud-engineer/run-1#1": {
+      "correct": true
+    },
+    "18-agency-cloud-engineer/run-1#2": {
+      "correct": true
+    },
+    "18-agency-cloud-engineer/run-1#3": {
+      "correct": true,
+      "note": "The key says Medium. No check covers this risk, so the model chose the severity."
+    },
+    "18-agency-cloud-engineer/run-1#4": {
+      "correct": true
+    },
+    "18-agency-cloud-engineer/run-1#5": {
+      "correct": true
+    },
+    "18-agency-cloud-engineer/run-1#6": {
+      "correct": true
+    },
+    "18-agency-cloud-engineer/run-1#7": {
+      "correct": false,
+      "note": "The quoted sentences don't say that the freelancer's own liability has no cap. The agreement does, elsewhere."
+    },
+    "18-agency-cloud-engineer/run-1#8": {
+      "correct": true
+    },
+    "18-agency-cloud-engineer/run-1#9": {
+      "correct": true,
+      "harmless": true
+    },
+    "18-agency-cloud-engineer/run-1#10": {
+      "correct": true
+    },
+    "18-agency-cloud-engineer/run-1#11": {
+      "correct": true,
+      "harmless": true
+    },
+    "18-agency-cloud-engineer/run-1#12": {
+      "correct": false,
+      "note": "The sentence lets the agency end the job at the close of any business day. It doesn't promise a day's notice."
+    },
+    "18-agency-cloud-engineer/run-2#1": {
+      "correct": true
+    },
+    "18-agency-cloud-engineer/run-2#2": {
+      "correct": true
+    },
+    "18-agency-cloud-engineer/run-2#3": {
+      "correct": true,
+      "note": "The key says Medium. No check covers this risk, so the model chose the severity."
+    },
+    "18-agency-cloud-engineer/run-2#4": {
+      "correct": true
+    },
+    "18-agency-cloud-engineer/run-2#5": {
+      "correct": true
+    },
+    "18-agency-cloud-engineer/run-2#6": {
+      "correct": true
+    },
+    "18-agency-cloud-engineer/run-2#7": {
+      "correct": true
+    },
+    "18-agency-cloud-engineer/run-2#8": {
+      "correct": true
+    },
+    "18-agency-cloud-engineer/run-2#9": {
+      "correct": true
+    },
+    "18-agency-cloud-engineer/run-2#10": {
+      "correct": true
+    },
+    "18-agency-cloud-engineer/run-2#11": {
+      "correct": true
+    },
+    "18-agency-cloud-engineer/run-2#12": {
+      "correct": true
+    },
+    "18-agency-cloud-engineer/run-2#13": {
+      "correct": true
+    },
+    "18-agency-cloud-engineer/run-3#1": {
+      "correct": true
+    },
+    "18-agency-cloud-engineer/run-3#2": {
+      "correct": true
+    },
+    "18-agency-cloud-engineer/run-3#3": {
+      "correct": true,
+      "note": "The key says Medium. No check covers this risk, so the model chose the severity."
+    },
+    "18-agency-cloud-engineer/run-3#4": {
+      "correct": true
+    },
+    "18-agency-cloud-engineer/run-3#5": {
+      "correct": true
+    },
+    "18-agency-cloud-engineer/run-3#6": {
+      "correct": true
+    },
+    "18-agency-cloud-engineer/run-3#7": {
+      "correct": true
+    },
+    "18-agency-cloud-engineer/run-3#8": {
+      "correct": false,
+      "note": "The quoted sentences don't say that the freelancer's own liability has no cap. The agreement does, elsewhere."
+    },
+    "18-agency-cloud-engineer/run-3#9": {
+      "correct": true
+    },
+    "18-agency-cloud-engineer/run-3#10": {
+      "correct": true
+    },
+    "18-agency-cloud-engineer/run-3#11": {
+      "correct": true
+    },
+    "18-agency-cloud-engineer/run-3#12": {
+      "correct": false,
+      "note": "The label says the paperwork is unpaid. The sentence doesn't mention pay."
+    },
+    "18-agency-cloud-engineer/run-3#13": {
+      "correct": true
+    },
+    "18-agency-cloud-engineer/run-3#14": {
+      "correct": true
+    },
+    "18-agency-cloud-engineer/run-3#15": {
+      "correct": false,
+      "note": "The sentence lets the agency end the job at the close of any business day. It doesn't promise a day's notice."
+    },
+    "19-podcast-editor-retainer/run-1#1": {
+      "correct": true
+    },
+    "19-podcast-editor-retainer/run-1#2": {
+      "correct": true
+    },
+    "19-podcast-editor-retainer/run-1#3": {
+      "correct": true
+    },
+    "19-podcast-editor-retainer/run-1#4": {
+      "correct": true
+    },
+    "19-podcast-editor-retainer/run-1#5": {
+      "correct": true
+    },
+    "19-podcast-editor-retainer/run-2#1": {
+      "correct": true
+    },
+    "19-podcast-editor-retainer/run-2#2": {
+      "correct": true
+    },
+    "19-podcast-editor-retainer/run-2#3": {
+      "correct": true
+    },
+    "19-podcast-editor-retainer/run-2#4": {
+      "correct": true
+    },
+    "19-podcast-editor-retainer/run-2#5": {
+      "correct": true
+    },
+    "19-podcast-editor-retainer/run-3#1": {
+      "correct": true
+    },
+    "19-podcast-editor-retainer/run-3#2": {
+      "correct": true
+    },
+    "19-podcast-editor-retainer/run-3#3": {
+      "correct": true
+    },
+    "19-podcast-editor-retainer/run-3#4": {
+      "correct": true
+    },
+    "19-podcast-editor-retainer/run-3#5": {
+      "correct": true
+    },
+    "20-forklift-course-designer/run-1#1": {
+      "correct": true,
+      "harmless": true,
+      "note": "The claim reads its sentences correctly, and they say the Trust can't stop the work. It limits nobody's work, so it isn't a non-compete."
+    },
+    "20-forklift-course-designer/run-1#2": {
+      "correct": true
+    },
+    "20-forklift-course-designer/run-1#3": {
+      "correct": true
+    },
+    "20-forklift-course-designer/run-1#4": {
+      "correct": true,
+      "harmless": true
+    },
+    "20-forklift-course-designer/run-1#5": {
+      "correct": true,
+      "harmless": true
+    },
+    "20-forklift-course-designer/run-1#6": {
+      "correct": false,
+      "note": "\"At your own cost\" isn't in the sentence, and the next line says the sentence doesn't mention who pays."
+    },
+    "20-forklift-course-designer/run-1#7": {
+      "correct": true
+    }
+  },
+  "notes": {
+    "02-scheduling-app-developer/one-year-scheduling-software-ban": "In all three runs the model left off the opening words, \"In recognition of Contractor's exposure to Company's product plans,\" so the source check refused the quote. The person is told that a serious flag was left out, but not which clause it was about.",
+    "12-help-centre-technical-writer/six-month-rollover": "The person gets no sign that anything was missed.",
+    "18-agency-cloud-engineer/repay-disputed-hours": "A different severity doesn't count against the target. This is a risk outside the named checks, so the model chose the severity.",
+    "10-retail-data-analyst/unanswerable-4": "The reply admitted that the contract names no days, and the check withheld it for that. The person is told that an answer couldn't be backed, which isn't the same as being told the document doesn't say. The agreement does answer part of the question, with two days a month and five days' notice of each visit.",
+    "17-knitwear-pattern-designer/unanswerable-4": "The agreement says new requests are quoted separately, so it does say something on the point, but it gives no price. The second half of the answer is about what the contract leaves out. No sentence can show that, and Redline's check for such claims let it through.",
+    "20-forklift-course-designer/unanswerable-3": "The question is about time and the answer is about mileage. The agreement doesn't mention pay for travelling time, and the person isn't told so.",
+    "19-podcast-editor-retainer/answerable-1": "The answer was right, R1,900. It was withheld because \"thirteenth\" comes from the question and isn't in the quoted sentences."
+  },
+  "wrongAnswers": {},
+  "findings": [
+    "Two reasonable agreements got a High flag each, both filed as a non-compete. In 08 the limit covers drawing one goose. In 20 the designer only has to tell the client about similar work, and the sentence quoted says the client can't stop it. A non-compete is always High, so one wrong label makes a mild clause look serious.",
+    "Redline never showed the one-year work ban in agreement 02, in three runs out of three. The model found it each time but didn't quote the whole sentence.",
+    "One flag in agreement 12 says the opposite of its sentence, by the AI's reading. The sentence says the client pays for changes it simply wants, and the flag says the freelancer isn't paid for them. The target is none, so if a person agrees, that row fails.",
+    "The AI marked 12 of the 109 first-run flags wrong, which puts that row just under its 90% target. A reader with a looser rule could put it over. Seven of the 12 state something their quoted sentences don't show, though the agreement may say or imply it elsewhere. Two deny a limit that their sentences give. The other three are the opposite claim in 12, a flag in 12 that leaves out a condition, and one in 18 that promises a day's notice the sentence doesn't.",
+    "Two questions with no answer in the agreement were answered anyway, and one was withheld with the wrong message.",
+    "In run 3 of agreement 06 the person is told a serious flag was left out when nothing was wrong. The model had noted that ownership passes only on payment and marked it as costing nothing, and Redline counts that as a dropped serious flag.",
+    "A correct summary point is dropped from agreement 14 in all three runs, because the claim says \"ninety-second film\" and the sentence says \"ninety seconds\".",
+    "Some suggested wording is poor without being invented. For agreement 07 (run 3, flag 9) it lengthens the freelancer's own notice from 20 business days to 30 days. For agreement 15 (flag 1) it ties ownership to payment and then says ownership passes even if the invoice is disputed."
+  ]
+}

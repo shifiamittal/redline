@@ -1,0 +1,471 @@
+{
+  "kind": "analysis",
+  "run": 3,
+  "agreement": "06-agency-product-photographer",
+  "startedAt": "2026-12-12T16:31:31.824Z",
+  "seconds": 13.049,
+  "calls": [
+    {
+      "asked": "contract_summary",
+      "seconds": 6.915,
+      "cost": 0.000511425,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2723,
+        "outputTokens": 1536,
+        "reasoningTokens": 0,
+        "cost": 0.000511425
+      },
+      "reply": "{\"points\": [\n{\"quotes\": [\"Each Assignment Sheet will state the Agency's client (the \\\"Brand\\\"), the products to be photographed, the shoot date, the number of finished images and the fee.\"], \"definitions\": [], \"claim\": \"You photograph products for the agency's clients. Each shoot is set out in an assignment sheet that names the client, the products, the shoot date, the number of finished images and the fee.\"}, {\"quotes\": [\"The Photographer may turn down an Assignment Sheet within two business days of receiving it. An Assignment Sheet that has not been turned down by then is treated as accepted.\"], \"definitions\": [], \"claim\": \"You can turn down a shoot within two business days of getting the assignment sheet; if you don't, it counts as accepted.\"}, {\"quotes\": [\"The Photographer will supply cameras, lenses and computers. The Agency will supply the studio, the products and a stylist.\"], \"definitions\": [], \"claim\": \"You bring your own cameras, lenses and computers; the agency provides the studio, the products and a stylist.\"}, {\"quotes\": [\"If the Brand moves a shoot date with less than three business days' warning, the Agency will pay the Photographer half of the day rate for the lost day and the full day rate for the new one.\"], \"definitions\": [], \"claim\": \"If the client moves a shoot with less than three business days' notice, the agency pays you half the day rate for the lost day and the full day rate for the new one.\"}, {\"quotes\": [\"Copyright in the Images is assigned to the Agency on the day the Agency pays the Photographer's fee for the shoot, and not earlier.\"], \"definitions\": [], \"claim\": \"The agency owns the copyright in your photographs from the shoot, but only from the day it pays your fee for that shoot.\"}, {\"quotes\": [\"To help the Agency match photographers with Brands, the Photographer will upload a selection of at least forty photographs to the Agency's shared library when signing these Master Terms.\", \"Photographs placed in the shared library, and the copyright in them, become the Agency's from the date of upload so that the Agency can offer them to Brands without further clearance.\"], \"definitions\": [], \"claim\": \"When you sign, you must upload at least forty photographs to the agency's shared library, and those photographs and their copyright become the agency's from the moment you upload them.\"}, {\"quotes\": [\"The Photographer may display Images in a personal portfolio once the Brand's campaign has been published.\", \"The Photographer waives any moral rights in the Images in favour of the Agency and the Brand.\"], \"definitions\": [], \"claim\": \"You may show the photographs in your own portfolio only after the client's campaign is published, and you give up your moral rights in them to the agency and the client.\"}, {\"quotes\": [\"The Photographer will send one invoice for each Assignment Sheet within ten days after delivering the final Images.\", \"The Photographer's invoice will be processed for payment in the week after the Brand's funds for that shoot clear in the Agency's account.\", \"The Photographer accepts that the Agency passes fees along and does not advance them, and that a shoot for which the Brand does not pay is a loss that the Agency and the Photographer each carry for themselves.\"], \"definitions\": [], \"claim\": \"You invoice within ten days of delivering the final images. You are paid only in the week after the client's money clears in the agency's account, and if the client never pays, you and the agency each bear that loss yourselves.\"}, {\"quotes\": [\"Parking, courier charges and props will be reimbursed if a receipt is sent with the invoice and the cost was approved by the Agency's producer.\"], \"definitions\": [], \"claim\": \"The agency repays parking, courier charges and props only if you send a receipt with the invoice and the agency's producer approved the cost.\"}, {\"quotes\": [\"The Agency will pay a retainer of $400 on the first day of each month in return for the Photographer keeping two shoot days free for the Agency in that month. The retainer is paid whether or not the days are used, and it is set off against the fee for any shoot that takes place on them.\"], \"definitions\": [], \"claim\": \"The agency pays you a $400 retainer on the first day of each month for keeping two shoot days free for it. You keep the retainer even if the days go unused, but it is deducted from the fee for any shoot held on them.\"}, {\"quotes\": [\"These Master Terms start on the date of signature and run for twelve months (the \\\"First Year\\\").\", \"When the First Year is over they continue for another twelve months, and so on from year to year, unless the Photographer has written to the Agency in the tenth month of the year then running to say that the Photographer wishes to stop.\"], \"definitions\": [\"These Master Terms start on the date of signature and run for twelve months (the \\\"First Year\\\").\"], \"claim\": \"The contract starts when you sign and runs for 12 months, then renews for another 12 months and so on, unless you write to the agency in the tenth month of the current year to say you want to stop.\"}, {\"quotes\": [\"A Photographer who stops at any other time will refund the monthly retainers received in the year then running, as a contribution to the cost of finding a replacement.\"], \"definitions\": [], \"claim\": \"If you leave at any time other than the tenth-month window, you must pay back the monthly retainers you received in the current year.\"}, {\"quotes\": [\"The Agency may stop using the Photographer's services at the end of any month by giving written notice before the fifteenth day of that month, and the fee for every shoot that has already taken place remains payable under Part C.\"], \"definitions\": [], \"claim\": \"The agency can end your services at the end of any month by giving written notice before the fifteenth day of that month; fees for shoots already done stay payable.\"}, {\"quotes\": [\"The Photographer's responsibility to the Agency for anything that goes wrong in connection with a shoot, including claims by a Brand, is limited to the fee shown on the Assignment Sheet for that shoot.\"], \"definitions\": [], \"claim\": \"If anything goes wrong with a shoot, including claims by the client, the most you can owe the agency is the fee shown on the assignment sheet for that shoot.\"}, {\"quotes\": [\"The Photographer will not disclose a Brand's unreleased products. This obligation ends when the product goes on sale.\"], \"definitions\": [], \"claim\": \"You must keep a client's unreleased products secret until they go on sale.\"}, {\"quotes\": [\"The Photographer may take work from any other agency or directly from any business that is not then a Brand. If a Brand contacts the Photographer directly about a new shoot, the Photographer will pass the request to the Agency.\"], \"definitions\": [], \"claim\": \"You may work for any other agency or business, but if one of the agency's existing clients approaches you directly about a new shoot, you must pass the request to the agency.\"}, {\"quotes\": [\"The Photographer is an independent contractor who decides how the Images are to be made, within the creative brief.\"], \"definitions\": [], \"claim\": \"You work for yourself and decide how the photographs are made, within the creative brief.\"}]}"
+    },
+    {
+      "asked": "contract_risks",
+      "seconds": 10.062,
+      "cost": 0.000651535,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 3355,
+        "outputTokens": 1999,
+        "reasoningTokens": 147,
+        "cost": 0.000651535
+      },
+      "reply": "{\"flags\":[{\"quotes\":[\"To help the Agency match photographers with Brands, the Photographer will upload a selection of at least forty photographs to the Agency's shared library when signing these Master Terms.\",\"Photographs placed in the shared library, and the copyright in them, become the Agency's from the date of upload so that the Agency can offer them to Brands without further clearance.\"],\"reading\":\"The Photographer gives up forty existing photographs and their copyright to the Agency on upload, and the Agency gains the right to sell them.\",\"costsPerson\":true,\"checkId\":\"losing-earlier-work\",\"paidOnlyAfterClientIsPaid\":false,\"severity\":\"High\",\"claim\":\"You must hand over at least forty of your existing photos when you sign, and the copyright in them becomes the Agency's the moment you upload them.\",\"notCovered\":\"any payment to you for those photographs\",\"dependsOn\":\"you have a back catalogue of usable photos\",\"gist\":\"Hand over 40 photos with copyright on signing\"},{\"quotes\":[\"Copyright in the Images is assigned to the Agency on the day the Agency pays the Photographer's fee for the shoot, and not earlier.\"],\"reading\":\"The Agency gains copyright in the Images only on the day it pays the fee, so the Photographer keeps ownership until then.\",\"costsPerson\":false,\"checkId\":\"ownership-before-payment\",\"paidOnlyAfterClientIsPaid\":false,\"severity\":\"Low\",\"claim\":\"Copyright in the shoot images passes to the Agency only on the day it pays your fee, not before.\",\"notCovered\":null,\"dependsOn\":null,\"gist\":\"Copyright passes only on payment\"},{\"quotes\":[\"The Photographer waives any moral rights in the Images in favour of the Agency and the Brand.\"],\"reading\":\"The Photographer gives up moral rights in the Images, and the Agency and Brand gain control over how they are used.\",\"costsPerson\":true,\"checkId\":\"other\",\"paidOnlyAfterClientIsPaid\":false,\"severity\":\"Medium\",\"claim\":\"You give up your moral rights in the images to the Agency and the Brand.\",\"notCovered\":\"whether this ends when the contract ends\",\"dependsOn\":\"you care about how your work is credited or altered\",\"gist\":\"You waive moral rights\"},{\"quotes\":[\"The Agency bills the Brand on the first day of the month after the final Images are approved.\",\"The Photographer's invoice will be processed for payment in the week after the Brand's funds for that shoot clear in the Agency's account.\"],\"reading\":\"The Photographer is paid only after the Brand's money has cleared in the Agency's account, and the Agency gains by holding the funds first.\",\"costsPerson\":true,\"checkId\":\"late-payment\",\"paidOnlyAfterClientIsPaid\":true,\"severity\":\"High\",\"claim\":\"Your invoice is only processed in the week after the Brand's money has cleared in the Agency's account, so you wait for the Agency to be paid first.\",\"notCovered\":\"a deadline by which the Brand must pay\",\"dependsOn\":\"the Brand is slow to pay\",\"gist\":\"Paid only after the Brand pays\"},{\"quotes\":[\"The Photographer accepts that the Agency passes fees along and does not advance them, and that a shoot for which the Brand does not pay is a loss that the Agency and the Photographer each carry for themselves.\"],\"reading\":\"If the Brand never pays, the Photographer loses the fee for the shoot and carries that loss alone, and the Agency avoids paying it.\",\"costsPerson\":true,\"checkId\":\"other\",\"paidOnlyAfterClientIsPaid\":false,\"severity\":\"High\",\"claim\":\"If the Brand does not pay for a shoot, you carry that loss yourself and get nothing for the work.\",\"notCovered\":\"any cap on how many unpaid shoots you must absorb\",\"dependsOn\":\"the Brand's finances are uncertain\",\"gist\":\"Unpaid Brand means you lose your fee\"},{\"quotes\":[\"When the First Year is over they continue for another twelve months, and so on from year to year, unless the Photographer has written to the Agency in the tenth month of the year then running to say that the Photographer wishes to stop.\"],\"reading\":\"The contract renews automatically for another twelve months unless the Photographer writes in the tenth month to stop it, and the Agency gains a locked-in term.\",\"costsPerson\":true,\"checkId\":\"renewal-or-exit-fee\",\"paidOnlyAfterClientIsPaid\":false,\"severity\":\"Medium\",\"claim\":\"The contract renews itself for another twelve months each year unless you write to the Agency in the tenth month to say you want to stop.\",\"notCovered\":\"how the notice must be delivered\",\"dependsOn\":\"you might forget the tenth-month window\",\"gist\":\"Auto-renews unless you cancel in month ten\"},{\"quotes\":[\"A Photographer who stops at any other time will refund the monthly retainers received in the year then running, as a contribution to the cost of finding a replacement.\"],\"reading\":\"The Photographer must pay back the retainers received in the current year if they leave outside the tenth-month window, and the Agency gains the money.\",\"costsPerson\":true,\"checkId\":\"renewal-or-exit-fee\",\"paidOnlyAfterClientIsPaid\":false,\"severity\":\"High\",\"claim\":\"If you leave at any time other than the tenth-month window, you must pay back every monthly retainer you received in the current year.\",\"notCovered\":\"whether the refund is reduced by work already done\",\"dependsOn\":\"you are early in the contract year\",\"gist\":\"Pay back retainers if you leave early\"},{\"quotes\":[\"The Agency may stop using the Photographer's services at the end of any month by giving written notice before the fifteenth day of that month, and the fee for every shoot that has already taken place remains payable under Part C.\"],\"reading\":\"The Agency can end the relationship with about two weeks' notice at the end of any month, while shoots already done stay payable.\",\"costsPerson\":true,\"checkId\":\"short-notice-ending\",\"paidOnlyAfterClientIsPaid\":false,\"severity\":\"Medium\",\"claim\":\"The Agency can stop using your services at the end of any month with written notice before the fifteenth of that month, though shoots already done remain payable.\",\"notCovered\":\"payment for shoots booked but not yet taken place\",\"dependsOn\":\"you rely on the retainer days for steady income\",\"gist\":\"Agency can end on two weeks' notice\"},{\"quotes\":[\"If a Brand contacts the Photographer directly about a new shoot, the Photographer will pass the request to the Agency.\"],\"reading\":\"The Photographer must hand over direct approaches from Brands to the Agency, and the Agency gains the chance to take the job.\",\"costsPerson\":true,\"checkId\":\"non-compete\",\"paidOnlyAfterClientIsPaid\":false,\"severity\":\"Medium\",\"claim\":\"If a Brand contacts you directly about a new shoot, you must pass the request to the Agency instead of taking it yourself.\",\"notCovered\":\"whether the Agency pays you anything for referrals you pass on\",\"dependsOn\":\"Brands often approach you directly\",\"gist\":\"Must pass Brand approaches to Agency\"},{\"quotes\":[\"The Photographer may display Images in a personal portfolio once the Brand's campaign has been published.\"],\"reading\":\"The Photographer cannot show the Images in their portfolio until the Brand's campaign is published, and the Agency and Brand gain control over when the work is seen.\",\"costsPerson\":true,\"checkId\":\"other\",\"paidOnlyAfterClientIsPaid\":false,\"severity\":\"Low\",\"claim\":\"You can only show the shoot images in your own portfolio once the Brand's campaign has been published.\",\"notCovered\":\"a deadline for the campaign to be published\",\"dependsOn\":\"campaigns often stay unpublished for a long time\",\"gist\":\"Portfolio use waits for campaign launch\"},{\"quotes\":[\"The Photographer will retouch the chosen Images for colour, dust and reflections.\",\"Compositing, or any retouching that takes longer than one hour for an Image, will be charged at the hourly rate on the Assignment Sheet.\"],\"reading\":\"The Photographer must do basic retouching within the fee, but is paid extra at the hourly rate for compositing or retouching beyond one hour per image.\",\"costsPerson\":false,\"checkId\":\"other\",\"paidOnlyAfterClientIsPaid\":false,\"severity\":\"Low\",\"claim\":\"Basic retouching is included in your fee, but compositing or retouching over an hour per image is paid at the hourly rate on the Assignment Sheet.\",\"notCovered\":null,\"dependsOn\":null,\"gist\":\"Extra retouching paid hourly\"},{\"quotes\":[\"The Photographer will send one invoice for each Assignment Sheet within ten days after delivering the final Images.\"],\"reading\":\"The Photographer must invoice within ten days of delivering the final images or may lose the ability to claim payment, and the Agency gains by that.\",\"costsPerson\":true,\"checkId\":\"other\",\"paidOnlyAfterClientIsPaid\":false,\"severity\":\"Low\",\"claim\":\"You must send one invoice per Assignment Sheet within ten days after delivering the final images.\",\"notCovered\":\"what happens if you invoice late\",\"dependsOn\":\"you often batch your invoicing\",\"gist\":\"Invoice within ten days of delivery\"}]}"
+    },
+    {
+      "asked": "counter_offers",
+      "seconds": 2.959,
+      "cost": 0.00028931,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 3250,
+        "outputTokens": 428,
+        "reasoningTokens": 0,
+        "cost": 0.00028931
+      },
+      "reply": "{\"offers\":[{\"flag\":1,\"wording\":\"To help the Agency match photographers with Brands, the Photographer may upload a selection of photographs to the Agency's shared library when signing these Master Terms. The Photographer keeps the copyright in any photographs placed in the shared library, and the Agency may show them to Brands for information only. The Agency will not use, publish or offer those photographs to Brands without the Photographer's written permission.\"},{\"flag\":2,\"wording\":\"The Agency will pay the Photographer's invoice within 30 days after the Photographer delivers the final Images, whether or not the Agency has been paid by the Brand.\"},{\"flag\":3,\"wording\":\"The Agency will pay the Photographer's fee for every shoot that takes place, whether or not the Brand pays the Agency for that shoot.\"},{\"flag\":4,\"wording\":\"The Photographer may take work directly from any business, including a Brand, and is free to accept or decline any request from a Brand without passing it to the Agency.\"},{\"flag\":5,\"wording\":\"The Photographer agrees that the Agency and the Brand may use the Images for the purposes of the Assignment Sheet, and the Photographer will not unreasonably withhold consent to any other use of the Images.\"},{\"flag\":6,\"wording\":\"These Master Terms will continue after the First Year only if the Agency and the Photographer agree in writing to a further twelve months.\"},{\"flag\":7,\"wording\":\"The Photographer may stop working under these Master Terms at any time by giving the Agency 30 days' written notice, and nothing is owed by the Photographer for stopping.\"},{\"flag\":8,\"wording\":\"The Photographer may display Images in a personal portfolio at any time after delivering them to the Agency.\"},{\"flag\":9,\"wording\":\"The Photographer will send one invoice for each Assignment Sheet within 30 days after delivering the final Images.\"},{\"flag\":10,\"wording\":\"The Agency may stop using the Photographer's services by giving the Photographer at least 30 days' written notice, and the fee for every shoot that has already taken place remains payable under Part C.\"}]}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "analysis": {
+      "summary": {
+        "points": [
+          {
+            "claim": "You photograph products for the agency's clients. Each shoot is set out in an assignment sheet that names the client, the products, the shoot date, the number of finished images and the fee.",
+            "sources": [
+              {
+                "start": 421,
+                "end": 580,
+                "text": "Each Assignment Sheet will state the Agency's client (the \"Brand\"), the products to be photographed, the shoot date, the number of finished images and the fee."
+              }
+            ]
+          },
+          {
+            "claim": "You can turn down a shoot within two business days of getting the assignment sheet; if you don't, it counts as accepted.",
+            "sources": [
+              {
+                "start": 586,
+                "end": 760,
+                "text": "The Photographer may turn down an Assignment Sheet within two business days of receiving it. An Assignment Sheet that has not been turned down by then is treated as accepted."
+              }
+            ]
+          },
+          {
+            "claim": "You bring your own cameras, lenses and computers; the agency provides the studio, the products and a stylist.",
+            "sources": [
+              {
+                "start": 766,
+                "end": 888,
+                "text": "The Photographer will supply cameras, lenses and computers. The Agency will supply the studio, the products and a stylist."
+              }
+            ]
+          },
+          {
+            "claim": "If the client moves a shoot with less than three business days' notice, the agency pays you half the day rate for the lost day and the full day rate for the new one.",
+            "sources": [
+              {
+                "start": 894,
+                "end": 1084,
+                "text": "If the Brand moves a shoot date with less than three business days' warning, the Agency will pay the Photographer half of the day rate for the lost day and the full day rate for the new one."
+              }
+            ]
+          },
+          {
+            "claim": "The agency owns the copyright in your photographs from the shoot, but only from the day it pays your fee for that shoot.",
+            "sources": [
+              {
+                "start": 1365,
+                "end": 1496,
+                "text": "Copyright in the Images is assigned to the Agency on the day the Agency pays the Photographer's fee for the shoot, and not earlier."
+              }
+            ]
+          },
+          {
+            "claim": "When you sign, you must upload at least forty photographs to the agency's shared library, and those photographs and their copyright become the agency's from the moment you upload them.",
+            "sources": [
+              {
+                "start": 1502,
+                "end": 1688,
+                "text": "To help the Agency match photographers with Brands, the Photographer will upload a selection of at least forty photographs to the Agency's shared library when signing these Master Terms."
+              },
+              {
+                "start": 1762,
+                "end": 1945,
+                "text": "Photographs placed in the shared library, and the copyright in them, become the Agency's from the date of upload so that the Agency can offer them to Brands without further clearance."
+              }
+            ]
+          },
+          {
+            "claim": "You may show the photographs in your own portfolio only after the client's campaign is published, and you give up your moral rights in them to the agency and the client.",
+            "sources": [
+              {
+                "start": 2251,
+                "end": 2356,
+                "text": "The Photographer may display Images in a personal portfolio once the Brand's campaign has been published."
+              },
+              {
+                "start": 2362,
+                "end": 2455,
+                "text": "The Photographer waives any moral rights in the Images in favour of the Agency and the Brand."
+              }
+            ]
+          },
+          {
+            "claim": "You invoice within ten days of delivering the final images. You are paid only in the week after the client's money clears in the agency's account, and if the client never pays, you and the agency each bear that loss yourselves.",
+            "sources": [
+              {
+                "start": 2588,
+                "end": 2703,
+                "text": "The Photographer will send one invoice for each Assignment Sheet within ten days after delivering the final Images."
+              },
+              {
+                "start": 2803,
+                "end": 2941,
+                "text": "The Photographer's invoice will be processed for payment in the week after the Brand's funds for that shoot clear in the Agency's account."
+              },
+              {
+                "start": 2942,
+                "end": 3151,
+                "text": "The Photographer accepts that the Agency passes fees along and does not advance them, and that a shoot for which the Brand does not pay is a loss that the Agency and the Photographer each carry for themselves."
+              }
+            ]
+          },
+          {
+            "claim": "The agency repays parking, courier charges and props only if you send a receipt with the invoice and the agency's producer approved the cost.",
+            "sources": [
+              {
+                "start": 3157,
+                "end": 3300,
+                "text": "Parking, courier charges and props will be reimbursed if a receipt is sent with the invoice and the cost was approved by the Agency's producer."
+              }
+            ]
+          },
+          {
+            "claim": "The agency pays you a $400 retainer on the first day of each month for keeping two shoot days free for it. You keep the retainer even if the days go unused, but it is deducted from the fee for any shoot held on them.",
+            "sources": [
+              {
+                "start": 3306,
+                "end": 3593,
+                "text": "The Agency will pay a retainer of $400 on the first day of each month in return for the Photographer keeping two shoot days free for the Agency in that month. The retainer is paid whether or not the days are used, and it is set off against the fee for any shoot that takes place on them."
+              }
+            ]
+          },
+          {
+            "claim": "The contract starts when you sign and runs for 12 months, then renews for another 12 months and so on, unless you write to the agency in the tenth month of the current year to say you want to stop.",
+            "sources": [
+              {
+                "start": 3613,
+                "end": 3708,
+                "text": "These Master Terms start on the date of signature and run for twelve months (the \"First Year\")."
+              },
+              {
+                "start": 3714,
+                "end": 3950,
+                "text": "When the First Year is over they continue for another twelve months, and so on from year to year, unless the Photographer has written to the Agency in the tenth month of the year then running to say that the Photographer wishes to stop."
+              },
+              {
+                "start": 3613,
+                "end": 3708,
+                "text": "These Master Terms start on the date of signature and run for twelve months (the \"First Year\")."
+              }
+            ]
+          },
+          {
+            "claim": "The agency can end your services at the end of any month by giving written notice before the fifteenth day of that month; fees for shoots already done stay payable.",
+            "sources": [
+              {
+                "start": 4129,
+                "end": 4358,
+                "text": "The Agency may stop using the Photographer's services at the end of any month by giving written notice before the fifteenth day of that month, and the fee for every shoot that has already taken place remains payable under Part C."
+              }
+            ]
+          },
+          {
+            "claim": "If anything goes wrong with a shoot, including claims by the client, the most you can owe the agency is the fee shown on the assignment sheet for that shoot.",
+            "sources": [
+              {
+                "start": 4575,
+                "end": 4776,
+                "text": "The Photographer's responsibility to the Agency for anything that goes wrong in connection with a shoot, including claims by a Brand, is limited to the fee shown on the Assignment Sheet for that shoot."
+              }
+            ]
+          },
+          {
+            "claim": "You must keep a client's unreleased products secret until they go on sale.",
+            "sources": [
+              {
+                "start": 5439,
+                "end": 5556,
+                "text": "The Photographer will not disclose a Brand's unreleased products. This obligation ends when the product goes on sale."
+              }
+            ]
+          },
+          {
+            "claim": "You may work for any other agency or business, but if one of the agency's existing clients approaches you directly about a new shoot, you must pass the request to the agency.",
+            "sources": [
+              {
+                "start": 5206,
+                "end": 5433,
+                "text": "The Photographer may take work from any other agency or directly from any business that is not then a Brand. If a Brand contacts the Photographer directly about a new shoot, the Photographer will pass the request to the Agency."
+              }
+            ]
+          },
+          {
+            "claim": "You work for yourself and decide how the photographs are made, within the creative brief.",
+            "sources": [
+              {
+                "start": 5085,
+                "end": 5200,
+                "text": "The Photographer is an independent contractor who decides how the Images are to be made, within the creative brief."
+              }
+            ]
+          }
+        ],
+        "someDropped": true
+      },
+      "flags": [
+        {
+          "checkId": "losing-earlier-work",
+          "severity": "High",
+          "gist": "Hand over 40 photos with copyright on signing",
+          "claim": "You must hand over at least forty of your existing photos when you sign, and the copyright in them becomes the Agency's the moment you upload them.",
+          "notCovered": "These sentences don't mention any payment to you for those photographs.",
+          "dependsOn": "This matters more if you have a back catalogue of usable photos.",
+          "sources": [
+            {
+              "start": 1502,
+              "end": 1688,
+              "text": "To help the Agency match photographers with Brands, the Photographer will upload a selection of at least forty photographs to the Agency's shared library when signing these Master Terms."
+            },
+            {
+              "start": 1762,
+              "end": 1945,
+              "text": "Photographs placed in the shared library, and the copyright in them, become the Agency's from the date of upload so that the Agency can offer them to Brands without further clearance."
+            }
+          ],
+          "counterOffer": "To help the Agency match photographers with Brands, the Photographer may upload a selection of photographs to the Agency's shared library when signing these Master Terms. The Photographer keeps the copyright in any photographs placed in the shared library, and the Agency may show them to Brands for information only. The Agency will not use, publish or offer those photographs to Brands without the Photographer's written permission."
+        },
+        {
+          "checkId": "late-payment",
+          "severity": "High",
+          "gist": "Paid only after the Brand pays",
+          "claim": "Your invoice is only processed in the week after the Brand's money has cleared in the Agency's account, so you wait for the Agency to be paid first.",
+          "notCovered": "These sentences don't mention a deadline by which the Brand must pay.",
+          "dependsOn": "This matters more if the Brand is slow to pay.",
+          "sources": [
+            {
+              "start": 2709,
+              "end": 2802,
+              "text": "The Agency bills the Brand on the first day of the month after the final Images are approved."
+            },
+            {
+              "start": 2803,
+              "end": 2941,
+              "text": "The Photographer's invoice will be processed for payment in the week after the Brand's funds for that shoot clear in the Agency's account."
+            }
+          ],
+          "counterOffer": "The Agency will pay the Photographer's invoice within 30 days after the Photographer delivers the final Images, whether or not the Agency has been paid by the Brand."
+        },
+        {
+          "checkId": "other",
+          "severity": "High",
+          "gist": "Unpaid Brand means you lose your fee",
+          "claim": "If the Brand does not pay for a shoot, you carry that loss yourself and get nothing for the work.",
+          "notCovered": "This sentence doesn't mention any cap on how many unpaid shoots you must absorb.",
+          "dependsOn": "This matters more if the Brand's finances are uncertain.",
+          "sources": [
+            {
+              "start": 2942,
+              "end": 3151,
+              "text": "The Photographer accepts that the Agency passes fees along and does not advance them, and that a shoot for which the Brand does not pay is a loss that the Agency and the Photographer each carry for themselves."
+            }
+          ],
+          "counterOffer": "The Agency will pay the Photographer's fee for every shoot that takes place, whether or not the Brand pays the Agency for that shoot."
+        },
+        {
+          "checkId": "non-compete",
+          "severity": "High",
+          "gist": "Must pass Brand approaches to Agency",
+          "claim": "If a Brand contacts you directly about a new shoot, you must pass the request to the Agency instead of taking it yourself.",
+          "notCovered": "This sentence doesn't mention whether the Agency pays you anything for referrals you pass on.",
+          "dependsOn": "This matters more if Brands often approach you directly.",
+          "sources": [
+            {
+              "start": 5315,
+              "end": 5433,
+              "text": "If a Brand contacts the Photographer directly about a new shoot, the Photographer will pass the request to the Agency."
+            }
+          ],
+          "counterOffer": "The Photographer may take work directly from any business, including a Brand, and is free to accept or decline any request from a Brand without passing it to the Agency."
+        },
+        {
+          "checkId": "other",
+          "severity": "Medium",
+          "gist": "You waive moral rights",
+          "claim": "You give up your moral rights in the images to the Agency and the Brand.",
+          "notCovered": "This sentence doesn't mention whether this ends when the contract ends.",
+          "dependsOn": "This matters more if you care about how your work is credited or altered.",
+          "sources": [
+            {
+              "start": 2362,
+              "end": 2455,
+              "text": "The Photographer waives any moral rights in the Images in favour of the Agency and the Brand."
+            }
+          ],
+          "counterOffer": "The Photographer agrees that the Agency and the Brand may use the Images for the purposes of the Assignment Sheet, and the Photographer will not unreasonably withhold consent to any other use of the Images."
+        },
+        {
+          "checkId": "renewal-or-exit-fee",
+          "severity": "Medium",
+          "gist": "Auto-renews unless you cancel in month ten",
+          "claim": "The contract renews itself for another twelve months each year unless you write to the Agency in the tenth month to say you want to stop.",
+          "notCovered": "This sentence doesn't mention how the notice must be delivered.",
+          "dependsOn": "This matters more if you might forget the tenth-month window.",
+          "sources": [
+            {
+              "start": 3714,
+              "end": 3950,
+              "text": "When the First Year is over they continue for another twelve months, and so on from year to year, unless the Photographer has written to the Agency in the tenth month of the year then running to say that the Photographer wishes to stop."
+            }
+          ],
+          "counterOffer": "These Master Terms will continue after the First Year only if the Agency and the Photographer agree in writing to a further twelve months."
+        },
+        {
+          "checkId": "renewal-or-exit-fee",
+          "severity": "Medium",
+          "gist": "Pay back retainers if you leave early",
+          "claim": "If you leave at any time other than the tenth-month window, you must pay back every monthly retainer you received in the current year.",
+          "notCovered": "This sentence doesn't mention whether the refund is reduced by work already done.",
+          "dependsOn": "This matters more if you are early in the contract year.",
+          "sources": [
+            {
+              "start": 3956,
+              "end": 4123,
+              "text": "A Photographer who stops at any other time will refund the monthly retainers received in the year then running, as a contribution to the cost of finding a replacement."
+            }
+          ],
+          "counterOffer": "The Photographer may stop working under these Master Terms at any time by giving the Agency 30 days' written notice, and nothing is owed by the Photographer for stopping."
+        },
+        {
+          "checkId": "other",
+          "severity": "Low",
+          "gist": "Portfolio use waits for campaign launch",
+          "claim": "You can only show the shoot images in your own portfolio once the Brand's campaign has been published.",
+          "notCovered": "This sentence doesn't mention a deadline for the campaign to be published.",
+          "dependsOn": "This matters more if campaigns often stay unpublished for a long time.",
+          "sources": [
+            {
+              "start": 2251,
+              "end": 2356,
+              "text": "The Photographer may display Images in a personal portfolio once the Brand's campaign has been published."
+            }
+          ],
+          "counterOffer": "The Photographer may display Images in a personal portfolio at any time after delivering them to the Agency."
+        },
+        {
+          "checkId": "other",
+          "severity": "Low",
+          "gist": "Invoice within ten days of delivery",
+          "claim": "You must send one invoice per Assignment Sheet within ten days after delivering the final images.",
+          "notCovered": "This sentence doesn't mention what happens if you invoice late.",
+          "dependsOn": "This matters more if you often batch your invoicing.",
+          "sources": [
+            {
+              "start": 2588,
+              "end": 2703,
+              "text": "The Photographer will send one invoice for each Assignment Sheet within ten days after delivering the final Images."
+            }
+          ],
+          "counterOffer": "The Photographer will send one invoice for each Assignment Sheet within 30 days after delivering the final Images."
+        },
+        {
+          "checkId": "short-notice-ending",
+          "severity": "Low",
+          "gist": "Agency can end on two weeks' notice",
+          "claim": "The Agency can stop using your services at the end of any month with written notice before the fifteenth of that month, though shoots already done remain payable.",
+          "notCovered": "This sentence doesn't mention payment for shoots booked but not yet taken place.",
+          "dependsOn": "This matters more if you rely on the retainer days for steady income.",
+          "sources": [
+            {
+              "start": 4129,
+              "end": 4358,
+              "text": "The Agency may stop using the Photographer's services at the end of any month by giving written notice before the fifteenth day of that month, and the fee for every shoot that has already taken place remains payable under Part C."
+            }
+          ],
+          "counterOffer": "The Agency may stop using the Photographer's services by giving the Photographer at least 30 days' written notice, and the fee for every shoot that has already taken place remains payable under Part C."
+        }
+      ],
+      "droppedClaims": "serious",
+      "noSeriousRisks": false,
+      "checks": [
+        {
+          "id": "unlimited-liability",
+          "text": "Unlimited liability: no cap on what the freelancer may have to pay"
+        },
+        {
+          "id": "losing-earlier-work",
+          "text": "Losing earlier work: the client takes ownership of things made before this job"
+        },
+        {
+          "id": "late-payment",
+          "text": "Payment later than 30 days after invoice, or only once the client is paid"
+        },
+        {
+          "id": "ownership-before-payment",
+          "text": "Ownership passes to the client before they have paid"
+        },
+        {
+          "id": "non-compete",
+          "text": "Non-compete: limits who else the freelancer may work for"
+        },
+        {
+          "id": "ending-without-pay",
+          "text": "Client can end the job without paying for work already done"
+        },
+        {
+          "id": "short-notice-ending",
+          "text": "Client can end the job at short notice, with payment for work done"
+        },
+        {
+          "id": "client-changes-terms",
+          "text": "Client can change the terms on their own"
+        },
+        {
+          "id": "private-arbitration",
+          "text": "Disputes must go to private arbitration, or no group claims"
+        },
+        {
+          "id": "renewal-or-exit-fee",
+          "text": "Automatic renewal or a fee for leaving"
+        }
+      ],
+      "untuned": false
+    }
+  }
+}

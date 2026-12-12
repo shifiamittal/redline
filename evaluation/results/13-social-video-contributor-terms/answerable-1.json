@@ -1,0 +1,44 @@
+{
+  "kind": "answerable",
+  "number": 1,
+  "question": "Do I have to pay a fee to leave?",
+  "agreement": "13-social-video-contributor-terms",
+  "startedAt": "2026-12-12T16:30:26.630Z",
+  "seconds": 1.474,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.472,
+      "cost": 0.00014961,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 3056,
+        "outputTokens": 81,
+        "reasoningTokens": 0,
+        "cost": 0.00014961
+      },
+      "reply": "{\"coverage\": \"all\", \"unanswered\": [], \"claims\": [{\"quotes\": [\"You can leave the network at any time by closing your account on the Dashboard. There is no charge for leaving.\"], \"definitions\": [], \"claim\": \"You pay no fee to leave; you can close your account on the Dashboard at any time, and there is no charge for leaving.\"}]}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "answered",
+      "claims": [
+        {
+          "claim": "You pay no fee to leave; you can close your account on the Dashboard at any time, and there is no charge for leaving.",
+          "sources": [
+            {
+              "start": 4322,
+              "end": 4433,
+              "text": "You can leave the network at any time by closing your account on the Dashboard. There is no charge for leaving."
+            }
+          ]
+        }
+      ],
+      "partial": false
+    }
+  }
+}

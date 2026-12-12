@@ -1,0 +1,44 @@
+{
+  "kind": "answerable",
+  "number": 1,
+  "question": "Who supplies the yarn?",
+  "agreement": "17-knitwear-pattern-designer",
+  "startedAt": "2026-12-12T16:30:37.855Z",
+  "seconds": 1.296,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.296,
+      "cost": 0.00010851,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2618,
+        "outputTokens": 48,
+        "reasoningTokens": 0,
+        "cost": 0.00010851
+      },
+      "reply": "{\"coverage\": \"all\", \"unanswered\": [], \"claims\": [{\"quotes\": [\"Yarn and sample knitting are supplied by the Company.\"], \"definitions\": [], \"claim\": \"The company supplies the yarn.\"}]}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "answered",
+      "claims": [
+        {
+          "claim": "The company supplies the yarn.",
+          "sources": [
+            {
+              "start": 816,
+              "end": 869,
+              "text": "Yarn and sample knitting are supplied by the Company."
+            }
+          ]
+        }
+      ],
+      "partial": false
+    }
+  }
+}

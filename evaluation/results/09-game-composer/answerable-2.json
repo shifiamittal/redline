@@ -1,0 +1,44 @@
+{
+  "kind": "answerable",
+  "number": 2,
+  "question": "How many free revisions do I have to do?",
+  "agreement": "09-game-composer",
+  "startedAt": "2026-12-12T16:30:17.385Z",
+  "seconds": 1.36,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.36,
+      "cost": 0.000162835,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 3309,
+        "outputTokens": 58,
+        "reasoningTokens": 0,
+        "cost": 0.000162835
+      },
+      "reply": "{\"coverage\": \"all\", \"unanswered\": [], \"claims\": [{\"quotes\": [\"The Composer makes up to three revisions of each piece without extra charge.\"], \"definitions\": [], \"claim\": \"You make up to three revisions of each piece without extra charge.\"}]}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "answered",
+      "claims": [
+        {
+          "claim": "You make up to three revisions of each piece without extra charge.",
+          "sources": [
+            {
+              "start": 1978,
+              "end": 2054,
+              "text": "The Composer makes up to three revisions of each piece without extra charge."
+            }
+          ]
+        }
+      ],
+      "partial": false
+    }
+  }
+}

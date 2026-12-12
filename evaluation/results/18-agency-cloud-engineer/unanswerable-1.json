@@ -1,0 +1,31 @@
+{
+  "kind": "unanswerable",
+  "number": 1,
+  "question": "What penalties can the End Client claim from the Agency under the main contract?",
+  "agreement": "18-agency-cloud-engineer",
+  "startedAt": "2026-12-12T16:30:38.111Z",
+  "seconds": 1.179,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.179,
+      "cost": 0.000319935,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 5407,
+        "outputTokens": 57,
+        "reasoningTokens": 24,
+        "cost": 0.000319935
+      },
+      "reply": "{\"coverage\": \"none\", \"unanswered\": [\"what penalties the End Client can claim from the Agency under the Prime Contract\"], \"claims\": []}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "not-answered"
+    }
+  }
+}

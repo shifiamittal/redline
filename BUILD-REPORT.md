@@ -73,6 +73,8 @@ first that is not done. Agents are briefed from
 | If a session expires, the unsaved result comes back when the same person signs in again in that tab | It is held in memory only. Nothing is written to browser storage |
 | The evaluation agreements were written by an agent that was not allowed to see the analysis code, the prompts or the known failures | Otherwise the test would be shaped around what the product already does well |
 | Keys also list flags a fair reader could raise, and clauses that must not be High | A real find should not count as a mistake, and a false High has to be caught |
+| Nothing in the analysis was changed after the evaluation failed two rows | Tuning on these 20 and scoring the same 20 again would prove nothing. Fixes need a fresh set of agreements to be measured on |
+| Rows that need human judgement say so, with an AI's reading beside them marked provisional | An AI passing its own kind of work is not evidence |
 
 ## Notes to carry into the setup steps
 
@@ -100,6 +102,39 @@ first that is not done. Agents are briefed from
   wrote the agreements and the keys, so it may have missed the same thing in both.
 - The evaluation agreements are up to 16,700 characters, so they don't test long
   contracts.
+
+## Evaluation: two pass marks missed
+
+Full results are in `evaluation/RESULTS.md`. One run, 12 December 2026.
+
+| Test | Target | Result |
+|---|---|---|
+| Sources word for word | 100% | Pass, 789 of 789 |
+| Unlimited liability and earlier work flagged High, 3 runs each | 100% | Pass, 45 of 45 |
+| Other planted risks flagged | 80% | Pass, 40 of 42 |
+| Slow payment ranked above those two | Never | Pass |
+| **Reasonable agreements with no High flag** | All | **Fail, 3 of 5** |
+| **Unanswerable questions get "it does not say"** | All | **Fail, 74 of 77** |
+| Flag reads its sentence correctly | 90% | Needs a person. An AI's strict reading: 89% |
+| Flag says the opposite of its sentence | None | Needs a person. An AI's reading: 1 of 266 |
+| Counter-offer invents something | None | Needs a person. An AI's reading: none |
+
+Faults it found, none of them fixed:
+
+1. Any clause the model labels a non-compete becomes High, however mild it is. This
+   caused both false High flags.
+2. A one-year work ban was dropped in all three runs, because the model left out the
+   sentence's opening words. The person is told something serious was left out, but
+   not which clause.
+3. One flag says the freelancer isn't paid for changes the client asks for. Its
+   sentence says the client pays.
+4. One renewal clause was missed with no sign to the person.
+5. Two unanswerable questions were answered. One answer claimed the contract was
+   silent, and the guard against that missed it.
+6. The number check dropped true claims: "ninety-second" against "ninety seconds", and
+   an answer that repeated "thirteenth" from the question.
+7. One false "serious flag left out" warning.
+8. One counter-offer lengthened the freelancer's own notice period.
 
 ## Known weaknesses in the analysis
 
@@ -131,3 +166,4 @@ first that is not done. Agents are briefed from
 - Ticket 09: one run, about $0.01 (estimated)
 - Ticket 05: about $0.04 (estimated, possibly slightly over)
 - Ticket 10: under $0.01 (estimated)
+- Ticket 12: $0.08 (reported by OpenRouter)

@@ -1,0 +1,44 @@
+{
+  "kind": "answerable",
+  "number": 1,
+  "question": "Who owns the original drawings?",
+  "agreement": "08-picture-book-illustrator",
+  "startedAt": "2026-12-12T16:30:14.460Z",
+  "seconds": 1.229,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.228,
+      "cost": 0.00015066,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 3100,
+        "outputTokens": 72,
+        "reasoningTokens": 0,
+        "cost": 0.00015066
+      },
+      "reply": "{\"coverage\": \"all\", \"unanswered\": [], \"claims\": [{\"quotes\": [\"The original drawings belong to you, and we will return them within 60 days of scanning them.\"], \"definitions\": [], \"claim\": \"The original drawings belong to you, and the publisher will return them within 60 days of scanning them.\"}]}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "answered",
+      "claims": [
+        {
+          "claim": "The original drawings belong to you, and the publisher will return them within 60 days of scanning them.",
+          "sources": [
+            {
+              "start": 2759,
+              "end": 2852,
+              "text": "The original drawings belong to you, and we will return them within 60 days of scanning them."
+            }
+          ]
+        }
+      ],
+      "partial": false
+    }
+  }
+}

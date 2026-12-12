@@ -1,0 +1,31 @@
+{
+  "kind": "unanswerable",
+  "number": 2,
+  "question": "What royalty do I get on e-book sales?",
+  "agreement": "08-picture-book-illustrator",
+  "startedAt": "2026-12-12T16:30:13.230Z",
+  "seconds": 1.229,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.229,
+      "cost": 0.00014331,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 3092,
+        "outputTokens": 45,
+        "reasoningTokens": 18,
+        "cost": 0.00014331
+      },
+      "reply": "{\"coverage\": \"none\", \"unanswered\": [\"what royalty you get on e-book sales\"], \"claims\": []}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "not-answered"
+    }
+  }
+}

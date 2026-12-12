@@ -1,0 +1,362 @@
+{
+  "kind": "analysis",
+  "run": 1,
+  "agreement": "10-retail-data-analyst",
+  "startedAt": "2026-12-12T16:29:23.947Z",
+  "seconds": 7.541,
+  "calls": [
+    {
+      "asked": "contract_summary",
+      "seconds": 5.141,
+      "cost": 0.0004475,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 3054,
+        "outputTokens": 1181,
+        "reasoningTokens": 0,
+        "cost": 0.0004475
+      },
+      "reply": "{\"points\": [\n{\"quotes\": [\"Services: analysis of weekly sales and stock for 64 grocery stores, and a dashboard showing items likely to run out\", \"Start date: 20 April 2026\", \"End date: 16 October 2026\"], \"definitions\": [], \"claim\": \"You will analyse weekly sales and stock for 64 grocery stores and build a dashboard showing items likely to run out, from 20 April 2026 to 16 October 2026.\"},\n{\"quotes\": [\"Monthly fee: INR 1,45,000\"], \"definitions\": [], \"claim\": \"The company pays you a monthly fee of INR 1,45,000.\"},\n{\"quotes\": [\"The Consultant shall raise a tax invoice on the last day of each month for Services performed in that month. Invoices shall be settled by bank transfer within seventy-five (75) days of the date on which they are entered in the Company's accounts system.\"], \"definitions\": [], \"claim\": \"You invoice on the last day of each month, and the company pays by bank transfer within 75 days of the invoice being entered in its accounts system.\"},\n{\"quotes\": [\"Fees are exclusive of goods and services tax. The Company shall deduct income tax at source at the rate required by law and shall give the Consultant a certificate for each deduction.\"], \"definitions\": [], \"claim\": \"Your fees do not include goods and services tax, and the company deducts income tax at source as the law requires and gives you a certificate for each deduction.\"},\n{\"quotes\": [\"All rights in a Deliverable shall vest in the Company upon payment of the fees attributable to that Deliverable.\", \"Pre-Existing Items remain the property of the Consultant, and the Company receives a non-exclusive, perpetual licence to use any Pre-Existing Item that is embedded in a Deliverable.\"], \"definitions\": [\"\\\"Pre-Existing Items\\\" means code, templates and methods which the Consultant owned before the relevant Work Order or creates independently of it.\"], \"claim\": \"The company owns the dashboards, models and analyses you produce once it pays for them. You keep anything you owned before or made independently, and the company may use it if it is built into your work.\"},\n{\"quotes\": [\"This MSA begins on 15 April 2026 for a term of one year and shall stand extended for successive terms of one year each, save where either Party has served notice of non-extension not fewer than ninety (90) days before the current term expires.\"], \"definitions\": [], \"claim\": \"The agreement starts on 15 April 2026 for one year and renews for further one-year terms unless either side gives notice at least 90 days before the term ends.\"},\n{\"quotes\": [\"The Consultant may leave during a term by paying the Company a release amount equal to one month's average billing.\"], \"definitions\": [], \"claim\": \"You can leave during a term by paying the company a release amount equal to one month's average billing.\"},\n{\"quotes\": [\"Either Party may terminate this MSA or a Work Order with immediate effect if the other commits a material breach and fails to remedy it within 21 days of notice.\", \"When a Work Order or this MSA ends for any reason, the Company shall pay for all Services performed up to that date.\"], \"definitions\": [], \"claim\": \"Either side can end the agreement immediately if the other seriously breaks it and does not fix it within 21 days of notice. When it ends, the company pays for all work done up to that date.\"},\n{\"quotes\": [\"The Consultant shall process Client Data only on the laptop provided by the Company and shall not copy it to any other device or online service.\", \"The Consultant shall report any suspected loss of Client Data to the Company within 24 hours of becoming aware of it.\", \"At the end of each Work Order the Consultant shall return the laptop and shall confirm in writing that no Client Data has been kept.\"], \"definitions\": [\"\\\"Client Data\\\" means all sales, stock and customer records supplied by the Company or by any retailer served by the Company.\"], \"claim\": \"You must use the company's sales, stock and customer records only on the laptop it provides, report any suspected loss of them within 24 hours, and return the laptop at the end of the work confirming nothing was kept.\"},\n{\"quotes\": [\"Each Party shall protect the confidential information of the other with the same care as it uses for its own, and in any event with reasonable care.\", \"This clause survives for two years after the last Work Order ends.\"], \"definitions\": [], \"claim\": \"You and the company both protect each other's confidential information with reasonable care, and this duty lasts two years after the last work order ends.\"},\n{\"quotes\": [\"The aggregate liability of either Party under this MSA shall not exceed the fees paid under the relevant Work Order in the three months before the claim arose, but this limit shall not apply to Excepted Claims.\"], \"definitions\": [\"\\\"Excepted Claims\\\" means claims relating to the Services, the Deliverables, the Client Data or any act or omission of the Consultant.\"], \"claim\": \"What either side may have to pay is capped at the fees paid under the relevant work order in the three months before the claim, but the cap does not apply to claims about your work, what you produce, or the client data.\"},\n{\"quotes\": [\"The Consultant is free to provide services to other customers, including other analytics companies and retailers, provided that he does not use Client Data in doing so.\"], \"definitions\": [], \"claim\": \"You may work for other customers, including other analytics companies and retailers, as long as you do not use the client data in doing so.\"}\n]}"
+    },
+    {
+      "asked": "contract_risks",
+      "seconds": 5.42,
+      "cost": 0.0005529,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 3692,
+        "outputTokens": 1104,
+        "reasoningTokens": 93,
+        "cost": 0.0005529
+      },
+      "reply": "{\"flags\":[{\"quotes\":[\"The Company is entitled to revise the Policies, the invoicing cycle and the rates in any Work Order by notice on its intranet, and the Consultant's continued performance of the Services for seven days after a notice is posted shall be taken as agreement to it.\"],\"reading\":\"The Company can change the policies, invoicing cycle and rates by posting a notice, and the Consultant is bound by working seven days after it, and the Company gains.\",\"costsPerson\":true,\"checkId\":\"client-changes-terms\",\"paidOnlyAfterClientIsPaid\":false,\"severity\":\"High\",\"claim\":\"The company can change the policies, the invoicing cycle and your rates just by posting a notice on its intranet. If you keep working for seven days after the notice, you have agreed to it.\",\"notCovered\":\"a limit on how much the rates can be changed\",\"dependsOn\":\"you keep working without reading the intranet\",\"gist\":\"Company can change rates by notice alone\"},{\"quotes\":[\"The Consultant shall rectify any such shortcoming without additional charge.\"],\"reading\":\"The Consultant must fix shortcomings in a Deliverable for no extra payment, and the Company gains.\",\"costsPerson\":true,\"checkId\":\"other\",\"paidOnlyAfterClientIsPaid\":false,\"severity\":\"Medium\",\"claim\":\"If the company lists ways a deliverable falls short, you must fix it without any extra charge.\",\"notCovered\":\"a limit on how many times it can demand fixes\",\"dependsOn\":\"the client is hard to please\",\"gist\":\"Unpaid rework on request\"},{\"quotes\":[\"Invoices shall be settled by bank transfer within seventy-five (75) days of the date on which they are entered in the Company's accounts system.\"],\"reading\":\"The Company pays the Consultant's invoices within 75 days of entry in its accounts system, and the Consultant waits for the money.\",\"costsPerson\":true,\"checkId\":\"late-payment\",\"paidOnlyAfterClientIsPaid\":false,\"severity\":\"Medium\",\"claim\":\"The company has 75 days from when your invoice is entered in its accounts system to pay you, not 30.\",\"notCovered\":\"a deadline for entering the invoice in its accounts system\",\"dependsOn\":\"you rely on steady cash flow\",\"gist\":\"Paid up to 75 days later\"},{\"quotes\":[\"The aggregate liability of either Party under this MSA shall not exceed the fees paid under the relevant Work Order in the three months before the claim arose, but this limit shall not apply to Excepted Claims.\",\"\\\"Excepted Claims\\\" means claims relating to the Services, the Deliverables, the Client Data or any act or omission of the Consultant.\"],\"reading\":\"The liability cap does not apply to claims about the Services, Deliverables, Client Data or any act or omission of the Consultant, so the Consultant may owe an uncapped amount and the Company gains.\",\"costsPerson\":true,\"checkId\":\"unlimited-liability\",\"paidOnlyAfterClientIsPaid\":false,\"severity\":\"High\",\"claim\":\"The cap on what each side owes does not apply to claims about the services, the deliverables, the client data or anything you do or fail to do. So there is no limit on what you could have to pay for those claims.\",\"notCovered\":\"a list of the kinds of loss you could owe\",\"dependsOn\":\"you handle sensitive client data\",\"gist\":\"No cap on what you owe\"},{\"quotes\":[\"This MSA begins on 15 April 2026 for a term of one year and shall stand extended for successive terms of one year each, save where either Party has served notice of non-extension not fewer than ninety (90) days before the current term expires.\"],\"reading\":\"The MSA renews itself for one-year terms unless a Party gives notice at least 90 days before the term ends, and the Consultant is bound by the renewal.\",\"costsPerson\":true,\"checkId\":\"renewal-or-exit-fee\",\"paidOnlyAfterClientIsPaid\":false,\"severity\":\"Low\",\"claim\":\"The agreement renews itself for another year unless someone gives notice at least 90 days before the current term ends.\",\"notCovered\":\"a reminder that notice is due\",\"dependsOn\":\"you might miss the notice deadline\",\"gist\":\"Auto-renews each year\"},{\"quotes\":[\"The Consultant may leave during a term by paying the Company a release amount equal to one month's average billing.\"],\"reading\":\"The Consultant who leaves during a term must pay the Company one month's average billing, and the Company gains.\",\"costsPerson\":true,\"checkId\":\"renewal-or-exit-fee\",\"paidOnlyAfterClientIsPaid\":false,\"severity\":\"Medium\",\"claim\":\"If you want to leave during a term, you must pay the company an amount equal to one month's average billing.\",\"notCovered\":\"how the average billing is worked out\",\"dependsOn\":\"you may want to end the work early\",\"gist\":\"Fee to leave mid-term\"}]}"
+    },
+    {
+      "asked": "counter_offers",
+      "seconds": 2.084,
+      "cost": 0.000320275,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 3347,
+        "outputTokens": 277,
+        "reasoningTokens": 0,
+        "cost": 0.000320275
+      },
+      "reply": "{\"offers\":[{\"flag\":1,\"wording\":\"The aggregate liability of either Party under this MSA shall not exceed the fees paid under the relevant Work Order in the three months before the claim arose. This limit applies to all claims, including claims relating to the Services, the Deliverables, the Client Data or any act or omission of a Party.\"},{\"flag\":2,\"wording\":\"The Company may propose changes to the Policies, the invoicing cycle and the rates in any Work Order, but any such change takes effect only if both Parties agree to it in writing.\"},{\"flag\":3,\"wording\":\"The Consultant shall rectify any such shortcoming without additional charge, provided that the shortcoming is reported within 12 working days of the Company's receipt of the Deliverable.\"},{\"flag\":4,\"wording\":\"Invoices shall be settled by bank transfer within thirty (30) days of the date of the invoice.\"},{\"flag\":5,\"wording\":\"This MSA begins on 15 April 2026 for a term of one year. It may be extended for a further term of one year only if both Parties agree to the extension in writing.\"},{\"flag\":6,\"wording\":\"The Consultant may leave during a term by giving the Company thirty (30) days' written notice, and nothing is payable by the Consultant for leaving.\"}]}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "analysis": {
+      "summary": {
+        "points": [
+          {
+            "claim": "The company pays you a monthly fee of INR 1,45,000.",
+            "sources": [
+              {
+                "start": 6941,
+                "end": 6966,
+                "text": "Monthly fee: INR 1,45,000"
+              }
+            ]
+          },
+          {
+            "claim": "You invoice on the last day of each month, and the company pays by bank transfer within 75 days of the invoice being entered in its accounts system.",
+            "sources": [
+              {
+                "start": 3037,
+                "end": 3290,
+                "text": "The Consultant shall raise a tax invoice on the last day of each month for Services performed in that month. Invoices shall be settled by bank transfer within seventy-five (75) days of the date on which they are entered in the Company's accounts system."
+              }
+            ]
+          },
+          {
+            "claim": "Your fees do not include goods and services tax, and the company deducts income tax at source as the law requires and gives you a certificate for each deduction.",
+            "sources": [
+              {
+                "start": 3296,
+                "end": 3479,
+                "text": "Fees are exclusive of goods and services tax. The Company shall deduct income tax at source at the rate required by law and shall give the Consultant a certificate for each deduction."
+              }
+            ]
+          },
+          {
+            "claim": "The company owns the dashboards, models and analyses you produce once it pays for them. You keep anything you owned before or made independently, and the company may use it if it is built into your work.",
+            "sources": [
+              {
+                "start": 4187,
+                "end": 4299,
+                "text": "All rights in a Deliverable shall vest in the Company upon payment of the fees attributable to that Deliverable."
+              },
+              {
+                "start": 4305,
+                "end": 4486,
+                "text": "Pre-Existing Items remain the property of the Consultant, and the Company receives a non-exclusive, perpetual licence to use any Pre-Existing Item that is embedded in a Deliverable."
+              },
+              {
+                "start": 1018,
+                "end": 1162,
+                "text": "\"Pre-Existing Items\" means code, templates and methods which the Consultant owned before the relevant Work Order or creates independently of it."
+              }
+            ]
+          },
+          {
+            "claim": "The agreement starts on 15 April 2026 for one year and renews for further one-year terms unless either side gives notice at least 90 days before the term ends.",
+            "sources": [
+              {
+                "start": 5500,
+                "end": 5743,
+                "text": "This MSA begins on 15 April 2026 for a term of one year and shall stand extended for successive terms of one year each, save where either Party has served notice of non-extension not fewer than ninety (90) days before the current term expires."
+              }
+            ]
+          },
+          {
+            "claim": "You can leave during a term by paying the company a release amount equal to one month's average billing.",
+            "sources": [
+              {
+                "start": 5750,
+                "end": 5865,
+                "text": "The Consultant may leave during a term by paying the Company a release amount equal to one month's average billing."
+              }
+            ]
+          },
+          {
+            "claim": "Either side can end the agreement immediately if the other seriously breaks it and does not fix it within 21 days of notice. When it ends, the company pays for all work done up to that date.",
+            "sources": [
+              {
+                "start": 5872,
+                "end": 6033,
+                "text": "Either Party may terminate this MSA or a Work Order with immediate effect if the other commits a material breach and fails to remedy it within 21 days of notice."
+              },
+              {
+                "start": 6040,
+                "end": 6156,
+                "text": "When a Work Order or this MSA ends for any reason, the Company shall pay for all Services performed up to that date."
+              }
+            ]
+          },
+          {
+            "claim": "You must use the company's sales, stock and customer records only on the laptop it provides, report any suspected loss of them within 24 hours, and return the laptop at the end of the work confirming nothing was kept.",
+            "sources": [
+              {
+                "start": 3750,
+                "end": 3894,
+                "text": "The Consultant shall process Client Data only on the laptop provided by the Company and shall not copy it to any other device or online service."
+              },
+              {
+                "start": 3900,
+                "end": 4017,
+                "text": "The Consultant shall report any suspected loss of Client Data to the Company within 24 hours of becoming aware of it."
+              },
+              {
+                "start": 4023,
+                "end": 4155,
+                "text": "At the end of each Work Order the Consultant shall return the laptop and shall confirm in writing that no Client Data has been kept."
+              },
+              {
+                "start": 482,
+                "end": 605,
+                "text": "\"Client Data\" means all sales, stock and customer records supplied by the Company or by any retailer served by the Company."
+              }
+            ]
+          },
+          {
+            "claim": "You and the company both protect each other's confidential information with reasonable care, and this duty lasts two years after the last work order ends.",
+            "sources": [
+              {
+                "start": 4585,
+                "end": 4733,
+                "text": "Each Party shall protect the confidential information of the other with the same care as it uses for its own, and in any event with reasonable care."
+              },
+              {
+                "start": 4903,
+                "end": 4969,
+                "text": "This clause survives for two years after the last Work Order ends."
+              }
+            ]
+          },
+          {
+            "claim": "What either side may have to pay is capped at the fees paid under the relevant work order in the three months before the claim, but the cap does not apply to claims about your work, what you produce, or the client data.",
+            "sources": [
+              {
+                "start": 5086,
+                "end": 5296,
+                "text": "The aggregate liability of either Party under this MSA shall not exceed the fees paid under the relevant Work Order in the three months before the claim arose, but this limit shall not apply to Excepted Claims."
+              },
+              {
+                "start": 740,
+                "end": 872,
+                "text": "\"Excepted Claims\" means claims relating to the Services, the Deliverables, the Client Data or any act or omission of the Consultant."
+              }
+            ]
+          },
+          {
+            "claim": "You may work for other customers, including other analytics companies and retailers, as long as you do not use the client data in doing so.",
+            "sources": [
+              {
+                "start": 2428,
+                "end": 2596,
+                "text": "The Consultant is free to provide services to other customers, including other analytics companies and retailers, provided that he does not use Client Data in doing so."
+              }
+            ]
+          }
+        ],
+        "someDropped": true
+      },
+      "flags": [
+        {
+          "checkId": "unlimited-liability",
+          "severity": "High",
+          "gist": "No cap on what you owe",
+          "claim": "The cap on what each side owes does not apply to claims about the services, the deliverables, the client data or anything you do or fail to do. So there is no limit on what you could have to pay for those claims.",
+          "notCovered": "These sentences don't mention a list of the kinds of loss you could owe.",
+          "dependsOn": "This matters more if you handle sensitive client data.",
+          "sources": [
+            {
+              "start": 5086,
+              "end": 5296,
+              "text": "The aggregate liability of either Party under this MSA shall not exceed the fees paid under the relevant Work Order in the three months before the claim arose, but this limit shall not apply to Excepted Claims."
+            },
+            {
+              "start": 740,
+              "end": 872,
+              "text": "\"Excepted Claims\" means claims relating to the Services, the Deliverables, the Client Data or any act or omission of the Consultant."
+            }
+          ],
+          "counterOffer": "The aggregate liability of either Party under this MSA shall not exceed the fees paid under the relevant Work Order in the three months before the claim arose. This limit applies to all claims, including claims relating to the Services, the Deliverables, the Client Data or any act or omission of a Party."
+        },
+        {
+          "checkId": "client-changes-terms",
+          "severity": "Medium",
+          "gist": "Company can change rates by notice alone",
+          "claim": "The company can change the policies, the invoicing cycle and your rates just by posting a notice on its intranet. If you keep working for seven days after the notice, you have agreed to it.",
+          "notCovered": "This sentence doesn't mention a limit on how much the rates can be changed.",
+          "dependsOn": "This matters more if you keep working without reading the intranet.",
+          "sources": [
+            {
+              "start": 2051,
+              "end": 2311,
+              "text": "The Company is entitled to revise the Policies, the invoicing cycle and the rates in any Work Order by notice on its intranet, and the Consultant's continued performance of the Services for seven days after a notice is posted shall be taken as agreement to it."
+            }
+          ],
+          "counterOffer": "The Company may propose changes to the Policies, the invoicing cycle and the rates in any Work Order, but any such change takes effect only if both Parties agree to it in writing."
+        },
+        {
+          "checkId": "other",
+          "severity": "Medium",
+          "gist": "Unpaid rework on request",
+          "claim": "If the company lists ways a deliverable falls short, you must fix it without any extra charge.",
+          "notCovered": "This sentence doesn't mention a limit on how many times it can demand fixes.",
+          "dependsOn": "This matters more if the client is hard to please.",
+          "sources": [
+            {
+              "start": 2788,
+              "end": 2864,
+              "text": "The Consultant shall rectify any such shortcoming without additional charge."
+            }
+          ],
+          "counterOffer": "The Consultant shall rectify any such shortcoming without additional charge, provided that the shortcoming is reported within 12 working days of the Company's receipt of the Deliverable."
+        },
+        {
+          "checkId": "late-payment",
+          "severity": "Medium",
+          "gist": "Paid up to 75 days later",
+          "claim": "The company has 75 days from when your invoice is entered in its accounts system to pay you, not 30.",
+          "notCovered": "This sentence doesn't mention a deadline for entering the invoice in its accounts system.",
+          "dependsOn": "This matters more if you rely on steady cash flow.",
+          "sources": [
+            {
+              "start": 3146,
+              "end": 3290,
+              "text": "Invoices shall be settled by bank transfer within seventy-five (75) days of the date on which they are entered in the Company's accounts system."
+            }
+          ],
+          "counterOffer": "Invoices shall be settled by bank transfer within thirty (30) days of the date of the invoice."
+        },
+        {
+          "checkId": "renewal-or-exit-fee",
+          "severity": "Medium",
+          "gist": "Auto-renews each year",
+          "claim": "The agreement renews itself for another year unless someone gives notice at least 90 days before the current term ends.",
+          "notCovered": "This sentence doesn't mention a reminder that notice is due.",
+          "dependsOn": "This matters more if you might miss the notice deadline.",
+          "sources": [
+            {
+              "start": 5500,
+              "end": 5743,
+              "text": "This MSA begins on 15 April 2026 for a term of one year and shall stand extended for successive terms of one year each, save where either Party has served notice of non-extension not fewer than ninety (90) days before the current term expires."
+            }
+          ],
+          "counterOffer": "This MSA begins on 15 April 2026 for a term of one year. It may be extended for a further term of one year only if both Parties agree to the extension in writing."
+        },
+        {
+          "checkId": "renewal-or-exit-fee",
+          "severity": "Medium",
+          "gist": "Fee to leave mid-term",
+          "claim": "If you want to leave during a term, you must pay the company an amount equal to one month's average billing.",
+          "notCovered": "This sentence doesn't mention how the average billing is worked out.",
+          "dependsOn": "This matters more if you may want to end the work early.",
+          "sources": [
+            {
+              "start": 5750,
+              "end": 5865,
+              "text": "The Consultant may leave during a term by paying the Company a release amount equal to one month's average billing."
+            }
+          ],
+          "counterOffer": "The Consultant may leave during a term by giving the Company thirty (30) days' written notice, and nothing is payable by the Consultant for leaving."
+        }
+      ],
+      "droppedClaims": "none",
+      "noSeriousRisks": false,
+      "checks": [
+        {
+          "id": "unlimited-liability",
+          "text": "Unlimited liability: no cap on what the freelancer may have to pay"
+        },
+        {
+          "id": "losing-earlier-work",
+          "text": "Losing earlier work: the client takes ownership of things made before this job"
+        },
+        {
+          "id": "late-payment",
+          "text": "Payment later than 30 days after invoice, or only once the client is paid"
+        },
+        {
+          "id": "ownership-before-payment",
+          "text": "Ownership passes to the client before they have paid"
+        },
+        {
+          "id": "non-compete",
+          "text": "Non-compete: limits who else the freelancer may work for"
+        },
+        {
+          "id": "ending-without-pay",
+          "text": "Client can end the job without paying for work already done"
+        },
+        {
+          "id": "short-notice-ending",
+          "text": "Client can end the job at short notice, with payment for work done"
+        },
+        {
+          "id": "client-changes-terms",
+          "text": "Client can change the terms on their own"
+        },
+        {
+          "id": "private-arbitration",
+          "text": "Disputes must go to private arbitration, or no group claims"
+        },
+        {
+          "id": "renewal-or-exit-fee",
+          "text": "Automatic renewal or a fee for leaving"
+        }
+      ],
+      "untuned": false
+    }
+  }
+}

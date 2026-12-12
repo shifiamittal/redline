@@ -1,0 +1,44 @@
+{
+  "kind": "answerable",
+  "number": 2,
+  "question": "Can I record audio guides for another company?",
+  "agreement": "15-voice-over-artist",
+  "startedAt": "2026-12-12T16:30:33.001Z",
+  "seconds": 1.179,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.178,
+      "cost": 0.000124585,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2779,
+        "outputTokens": 64,
+        "reasoningTokens": 0,
+        "cost": 0.000124585
+      },
+      "reply": "{\"coverage\": \"all\", \"unanswered\": [], \"claims\": [{\"quotes\": [\"The Artist remains free to record for anyone else, including other producers of audio guides.\"], \"definitions\": [], \"claim\": \"You remain free to record for anyone else, including other producers of audio guides.\"}]}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "answered",
+      "claims": [
+        {
+          "claim": "You remain free to record for anyone else, including other producers of audio guides.",
+          "sources": [
+            {
+              "start": 2589,
+              "end": 2682,
+              "text": "The Artist remains free to record for anyone else, including other producers of audio guides."
+            }
+          ]
+        }
+      ],
+      "partial": false
+    }
+  }
+}

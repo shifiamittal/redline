@@ -1,0 +1,31 @@
+{
+  "kind": "unanswerable",
+  "number": 1,
+  "question": "Is there a kill fee on top of payment for the work I have done if the hotels cancel?",
+  "agreement": "01-hotel-brand-identity",
+  "startedAt": "2026-12-12T16:28:37.013Z",
+  "seconds": 2.286,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 2.286,
+      "cost": 0.00028365,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 3392,
+        "outputTokens": 117,
+        "reasoningTokens": 81,
+        "cost": 0.00028365
+      },
+      "reply": "{\"coverage\": \"none\", \"unanswered\": [\"whether any extra payment is due on top of payment for work done if the hotels cancel\"], \"claims\": []}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "not-answered"
+    }
+  }
+}

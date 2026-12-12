@@ -1,0 +1,44 @@
+{
+  "kind": "answerable",
+  "number": 2,
+  "question": "What will I be paid if the order is cancelled halfway?",
+  "agreement": "17-knitwear-pattern-designer",
+  "startedAt": "2026-12-12T16:30:37.858Z",
+  "seconds": 1.292,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.291,
+      "cost": 0.00012011,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2616,
+        "outputTokens": 95,
+        "reasoningTokens": 0,
+        "cost": 0.00012011
+      },
+      "reply": "{\"coverage\": \"all\", \"unanswered\": [], \"claims\": [{\"quotes\": [\"If the Company cancels the order, it pays for the designs already delivered and for the hours spent on those in progress, at €38 per hour.\"], \"definitions\": [], \"claim\": \"If the company cancels the order, it pays you for the designs already delivered and for the hours you have spent on unfinished designs, at €38 per hour.\"}]}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "answered",
+      "claims": [
+        {
+          "claim": "If the company cancels the order, it pays you for the designs already delivered and for the hours you have spent on unfinished designs, at €38 per hour.",
+          "sources": [
+            {
+              "start": 2224,
+              "end": 2362,
+              "text": "If the Company cancels the order, it pays for the designs already delivered and for the hours spent on those in progress, at €38 per hour."
+            }
+          ]
+        }
+      ],
+      "partial": false
+    }
+  }
+}

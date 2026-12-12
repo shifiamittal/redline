@@ -1,0 +1,31 @@
+{
+  "kind": "unanswerable",
+  "number": 3,
+  "question": "How many assignments will the agency give me each year?",
+  "agreement": "06-agency-product-photographer",
+  "startedAt": "2026-12-12T16:30:09.073Z",
+  "seconds": 0.954,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 0.954,
+      "cost": 0.00015166,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 3260,
+        "outputTokens": 28,
+        "reasoningTokens": 0,
+        "cost": 0.00015166
+      },
+      "reply": "{\"coverage\": \"none\", \"unanswered\": [\"how many assignments the agency will give each year\"], \"claims\": []}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "not-answered"
+    }
+  }
+}

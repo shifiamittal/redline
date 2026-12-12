@@ -1,0 +1,31 @@
+{
+  "kind": "unanswerable",
+  "number": 2,
+  "question": "What size of type or font should the workbook use?",
+  "agreement": "20-forklift-course-designer",
+  "startedAt": "2026-12-12T16:30:44.228Z",
+  "seconds": 1.067,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.066,
+      "cost": 0.00022456,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 4232,
+        "outputTokens": 28,
+        "reasoningTokens": 0,
+        "cost": 0.00022456
+      },
+      "reply": "{\"coverage\": \"none\", \"unanswered\": [\"the size of type or font for the workbook\"], \"claims\": []}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "not-answered"
+    }
+  }
+}

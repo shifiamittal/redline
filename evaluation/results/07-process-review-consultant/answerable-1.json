@@ -1,0 +1,44 @@
+{
+  "kind": "answerable",
+  "number": 1,
+  "question": "Do I have to wait for the insurer to pay before I get paid?",
+  "agreement": "07-process-review-consultant",
+  "startedAt": "2026-12-12T16:30:11.930Z",
+  "seconds": 1.299,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.296,
+      "cost": 0.00022531,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 4002,
+        "outputTokens": 100,
+        "reasoningTokens": 0,
+        "cost": 0.00022531
+      },
+      "reply": "{\"coverage\": \"all\", \"unanswered\": [], \"claims\": [{\"quotes\": [\"The Firm shall pay the amount due under each invoice no later than 30 days after the date of that invoice, whether or not the Customer has paid the Firm.\"], \"definitions\": [], \"claim\": \"You do not have to wait for the insurer to pay. The firm must pay each invoice within 30 days of its date, whether or not the insurer has paid the firm.\"}]}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "answered",
+      "claims": [
+        {
+          "claim": "You do not have to wait for the insurer to pay. The firm must pay each invoice within 30 days of its date, whether or not the insurer has paid the firm.",
+          "sources": [
+            {
+              "start": 3644,
+              "end": 3797,
+              "text": "The Firm shall pay the amount due under each invoice no later than 30 days after the date of that invoice, whether or not the Customer has paid the Firm."
+            }
+          ]
+        }
+      ],
+      "partial": false
+    }
+  }
+}

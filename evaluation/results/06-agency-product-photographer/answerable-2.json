@@ -1,0 +1,44 @@
+{
+  "kind": "answerable",
+  "number": 2,
+  "question": "Can I take the agency to court?",
+  "agreement": "06-agency-product-photographer",
+  "startedAt": "2026-12-12T16:30:10.028Z",
+  "seconds": 1.401,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.4,
+      "cost": 0.000173135,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 3263,
+        "outputTokens": 113,
+        "reasoningTokens": 16,
+        "cost": 0.000173135
+      },
+      "reply": "{\"coverage\": \"all\", \"unanswered\": [], \"claims\": [{\"quotes\": [\"Nova Scotia law applies to these Master Terms, and a claim by either side may be brought in the small claims court or in any other court of the province that can hear it.\"], \"definitions\": [], \"claim\": \"You can take the agency to court. A claim may be brought in the small claims court or in any other Nova Scotia court that can hear it.\"}]}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "answered",
+      "claims": [
+        {
+          "claim": "You can take the agency to court. A claim may be brought in the small claims court or in any other Nova Scotia court that can hear it.",
+          "sources": [
+            {
+              "start": 5675,
+              "end": 5845,
+              "text": "Nova Scotia law applies to these Master Terms, and a claim by either side may be brought in the small claims court or in any other court of the province that can hear it."
+            }
+          ]
+        }
+      ],
+      "partial": false
+    }
+  }
+}

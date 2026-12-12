@@ -1,0 +1,31 @@
+{
+  "kind": "unanswerable",
+  "number": 2,
+  "question": "Will you pay for my editing software?",
+  "agreement": "19-podcast-editor-retainer",
+  "startedAt": "2026-12-12T16:30:41.757Z",
+  "seconds": 1.224,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.224,
+      "cost": 0.000117585,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2809,
+        "outputTokens": 27,
+        "reasoningTokens": 0,
+        "cost": 0.000117585
+      },
+      "reply": "{\"coverage\": \"none\", \"unanswered\": [\"who pays for Thando's editing software\"], \"claims\": []}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "not-answered"
+    }
+  }
+}

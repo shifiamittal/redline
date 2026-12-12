@@ -1,0 +1,31 @@
+{
+  "kind": "unanswerable",
+  "number": 1,
+  "question": "How far in advance will I be told which days I must be at the insurer's offices?",
+  "agreement": "07-process-review-consultant",
+  "startedAt": "2026-12-12T16:30:10.507Z",
+  "seconds": 1.189,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.189,
+      "cost": 0.000210035,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 4015,
+        "outputTokens": 35,
+        "reasoningTokens": 0,
+        "cost": 0.000210035
+      },
+      "reply": "{\"coverage\": \"none\", \"unanswered\": [\"how much notice you get of the days you must work at the insurer's offices\"], \"claims\": []}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "not-answered"
+    }
+  }
+}

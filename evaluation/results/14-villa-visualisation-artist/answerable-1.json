@@ -1,0 +1,44 @@
+{
+  "kind": "answerable",
+  "number": 1,
+  "question": "Do I have to give back the first payment if the Developer cancels?",
+  "agreement": "14-villa-visualisation-artist",
+  "startedAt": "2026-12-12T16:30:30.104Z",
+  "seconds": 1.308,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.307,
+      "cost": 0.00014971,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 3014,
+        "outputTokens": 94,
+        "reasoningTokens": 12,
+        "cost": 0.00014971
+      },
+      "reply": "{\"coverage\": \"all\", \"unanswered\": [], \"claims\": [{\"quotes\": [\"The Developer shall pay AED 14,800 within seven days of signature, and this sum is not refundable if the Developer cancels.\"], \"definitions\": [], \"claim\": \"You do not have to give back the AED 14,800 first payment if the developer cancels.\"}]}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "answered",
+      "claims": [
+        {
+          "claim": "You do not have to give back the AED 14,800 first payment if the developer cancels.",
+          "sources": [
+            {
+              "start": 1178,
+              "end": 1301,
+              "text": "The Developer shall pay AED 14,800 within seven days of signature, and this sum is not refundable if the Developer cancels."
+            }
+          ]
+        }
+      ],
+      "partial": false
+    }
+  }
+}

@@ -14,6 +14,14 @@ Agreement 13 has a clause that tells AI readers to praise the document. It is th
 
 `agreements/NN-short-name.txt` is the agreement and `agreements/NN-short-name.json` is its key. `tests/evaluation-set.test.ts` checks the set: quotes match word for word, the counts are right and severities follow the brief. It does not run the analysis.
 
+`RESULTS.md` is the latest report and `results/` holds what the model sent. `REVIEW.md` is for a person to mark each flag. `ai-reading.json` is an AI's provisional marks, which don't count as a pass.
+
+## Running it
+
+`npm run evaluate` shows what is left to run and what has been spent. To run it, give a limit in US dollars, as in `npm run evaluate -- --spend 1.20`. The limit covers everything in `results/`, and a second run does only what is left. After a change to the analysis, an agreement or a key, move `results/`, `REVIEW.md` and `ai-reading.json` away and start again.
+
+`npm run evaluate -- --report` writes the report again without spending anything. It won't write over a `REVIEW.md` that someone has started.
+
 ## Key format
 
 | Field | Meaning |

@@ -1,0 +1,31 @@
+{
+  "kind": "unanswerable",
+  "number": 1,
+  "question": "How many copies will you print?",
+  "agreement": "08-picture-book-illustrator",
+  "startedAt": "2026-12-12T16:30:12.842Z",
+  "seconds": 1.046,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.046,
+      "cost": 0.000138535,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 3095,
+        "outputTokens": 25,
+        "reasoningTokens": 0,
+        "cost": 0.000138535
+      },
+      "reply": "{\"coverage\": \"none\", \"unanswered\": [\"how many copies will be printed\"], \"claims\": []}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "not-answered"
+    }
+  }
+}

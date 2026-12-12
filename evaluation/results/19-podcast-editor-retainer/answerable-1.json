@@ -1,0 +1,31 @@
+{
+  "kind": "answerable",
+  "number": 1,
+  "question": "What do I earn for a thirteenth episode in a month?",
+  "agreement": "19-podcast-editor-retainer",
+  "startedAt": "2026-12-12T16:30:42.983Z",
+  "seconds": 1.245,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.244,
+      "cost": 0.00013261,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2806,
+        "outputTokens": 88,
+        "reasoningTokens": 0,
+        "cost": 0.00013261
+      },
+      "reply": "{\"coverage\": \"all\", \"unanswered\": [], \"claims\": [{\"quotes\": [\"The retainer is R21,600 a month and covers up to twelve episodes. Every episode above twelve is R1,900.\"], \"definitions\": [], \"claim\": \"You earn R1,900 for each episode above the twelve covered by the retainer, so a thirteenth episode pays R1,900.\"}]}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "unbacked"
+    }
+  }
+}
