@@ -4,8 +4,8 @@ import { claimProblems, findRisk, flagsIn } from "./score.ts";
 import { checkFor } from "./set.ts";
 import type { Agreement } from "./set.ts";
 
-/** What the follow-up set measures, over every run, with each failure listed. */
-export function describeFollowUp(results: Result[], agreements: Agreement[]): string {
+/** How the planted risks and reasonable agreements came out over every run, with each failure listed. */
+export function describeRuns(results: Result[], agreements: Agreement[]): string {
   const named = new Map(agreements.map((agreement) => [agreement.name, agreement]));
   const runs = results.filter((result) => result.kind === "analysis").map((result) => ({ result, ...named.get(result.agreement)! }));
   const findings = runs.flatMap(({ result, key, text }) => key.planted.map((risk) => findRisk(risk, result, text)));

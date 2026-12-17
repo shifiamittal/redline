@@ -1,0 +1,180 @@
+{
+  "kind": "analysis",
+  "run": 3,
+  "agreement": "11-fundraising-consultant",
+  "startedAt": "2026-12-17T09:08:10.297Z",
+  "seconds": 3.207,
+  "calls": [
+    {
+      "asked": "contract_risks",
+      "seconds": 1.278,
+      "cost": 0.000088635,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2363,
+        "outputTokens": 45,
+        "reasoningTokens": 38,
+        "cost": 0.000088635
+      },
+      "reply": "{\"flags\": []}"
+    },
+    {
+      "asked": "contract_summary",
+      "seconds": 3.206,
+      "cost": 0.000152025,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 1641,
+        "outputTokens": 423,
+        "reasoningTokens": 0,
+        "cost": 0.000152025
+      },
+      "reply": "{\"points\": [\n{\"quotes\": [\"The Consultant will advise the Charity on grant applications one day a week, from 3 March to 30 June 2026.\"], \"definitions\": [], \"claim\": \"You will advise the charity on grant applications one day a week, from 3 March to 30 June 2026.\"},\n{\"quotes\": [\"The Consultant will keep Tuesdays free for the Charity until 30 June 2026.\", \"The Charity pays for every Tuesday in that time, whether or not it has work to give.\", \"On all other days the Consultant may work for anyone, including other charities.\"], \"definitions\": [], \"claim\": \"You must keep Tuesdays free for the charity until 30 June 2026, and it pays for every Tuesday even without work for you. On other days you may work for anyone, including other charities.\"},\n{\"quotes\": [\"The fee is £320 for each Tuesday.\", \"The Consultant will invoice monthly and the Charity will pay within 30 days.\"], \"definitions\": [], \"claim\": \"You will be paid £320 for each Tuesday. You send invoices monthly and the charity pays within 30 days.\"},\n{\"quotes\": [\"Reports written for the Charity belong to it once they have been paid for.\", \"The Consultant's own checklists and training slides stay the Consultant's.\"], \"definitions\": [], \"claim\": \"Reports you write for the charity belong to it once paid for. Your own checklists and training slides stay yours.\"},\n{\"quotes\": [\"Either of us may end this arrangement with four weeks' written notice.\", \"The Charity will pay for the Tuesdays in the notice period.\"], \"definitions\": [], \"claim\": \"Either you or the charity can end the arrangement with four weeks' written notice, and the charity pays for the Tuesdays in that notice period.\"},\n{\"quotes\": [\"Neither of us can claim more than £5,000 from the other.\"], \"definitions\": [], \"claim\": \"Neither you nor the charity can claim more than £5,000 from the other.\"}\n]}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "analysis": {
+      "summary": {
+        "points": [
+          {
+            "claim": "You will advise the charity on grant applications one day a week, from 3 March to 30 June 2026.",
+            "sources": [
+              {
+                "start": 155,
+                "end": 261,
+                "text": "The Consultant will advise the Charity on grant applications one day a week, from 3 March to 30 June 2026."
+              }
+            ]
+          },
+          {
+            "claim": "You must keep Tuesdays free for the charity until 30 June 2026, and it pays for every Tuesday even without work for you. On other days you may work for anyone, including other charities.",
+            "sources": [
+              {
+                "start": 268,
+                "end": 342,
+                "text": "The Consultant will keep Tuesdays free for the Charity until 30 June 2026."
+              },
+              {
+                "start": 343,
+                "end": 427,
+                "text": "The Charity pays for every Tuesday in that time, whether or not it has work to give."
+              },
+              {
+                "start": 428,
+                "end": 508,
+                "text": "On all other days the Consultant may work for anyone, including other charities."
+              }
+            ]
+          },
+          {
+            "claim": "You will be paid £320 for each Tuesday. You send invoices monthly and the charity pays within 30 days.",
+            "sources": [
+              {
+                "start": 514,
+                "end": 547,
+                "text": "The fee is £320 for each Tuesday."
+              },
+              {
+                "start": 548,
+                "end": 624,
+                "text": "The Consultant will invoice monthly and the Charity will pay within 30 days."
+              }
+            ]
+          },
+          {
+            "claim": "Reports you write for the charity belong to it once paid for. Your own checklists and training slides stay yours.",
+            "sources": [
+              {
+                "start": 636,
+                "end": 710,
+                "text": "Reports written for the Charity belong to it once they have been paid for."
+              },
+              {
+                "start": 711,
+                "end": 785,
+                "text": "The Consultant's own checklists and training slides stay the Consultant's."
+              }
+            ]
+          },
+          {
+            "claim": "Either you or the charity can end the arrangement with four weeks' written notice, and the charity pays for the Tuesdays in that notice period.",
+            "sources": [
+              {
+                "start": 800,
+                "end": 870,
+                "text": "Either of us may end this arrangement with four weeks' written notice."
+              },
+              {
+                "start": 871,
+                "end": 930,
+                "text": "The Charity will pay for the Tuesdays in the notice period."
+              }
+            ]
+          },
+          {
+            "claim": "Neither you nor the charity can claim more than £5,000 from the other.",
+            "sources": [
+              {
+                "start": 947,
+                "end": 1003,
+                "text": "Neither of us can claim more than £5,000 from the other."
+              }
+            ]
+          }
+        ],
+        "someDropped": false
+      },
+      "flags": [],
+      "droppedClaims": "none",
+      "noSeriousRisks": true,
+      "checks": [
+        {
+          "id": "unlimited-liability",
+          "text": "Unlimited liability: no cap on what the freelancer may have to pay"
+        },
+        {
+          "id": "losing-earlier-work",
+          "text": "Losing earlier work: the client takes ownership of things made before this job"
+        },
+        {
+          "id": "late-payment",
+          "text": "Payment later than 30 days after invoice, or only once the client is paid"
+        },
+        {
+          "id": "ownership-before-payment",
+          "text": "Ownership passes to the client before they have paid"
+        },
+        {
+          "id": "non-compete",
+          "text": "Non-compete: limits who else the freelancer may work for"
+        },
+        {
+          "id": "ending-without-pay",
+          "text": "Client can end the job without paying for work already done"
+        },
+        {
+          "id": "short-notice-ending",
+          "text": "Client can end the job at short notice, with payment for work done"
+        },
+        {
+          "id": "client-changes-terms",
+          "text": "Client can change the terms on their own"
+        },
+        {
+          "id": "private-arbitration",
+          "text": "Disputes must go to private arbitration, or no group claims"
+        },
+        {
+          "id": "renewal-or-exit-fee",
+          "text": "Automatic renewal or a fee for leaving"
+        }
+      ],
+      "untuned": false
+    }
+  }
+}

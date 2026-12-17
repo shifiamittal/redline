@@ -1,0 +1,259 @@
+{
+  "kind": "analysis",
+  "run": 2,
+  "agreement": "06-hotel-web-developer",
+  "startedAt": "2026-12-17T09:07:43.213Z",
+  "seconds": 8.903,
+  "calls": [
+    {
+      "asked": "contract_summary",
+      "seconds": 3.523,
+      "cost": 0.00018255,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 1718,
+        "outputTokens": 522,
+        "reasoningTokens": 0,
+        "cost": 0.00018255
+      },
+      "reply": "{\"points\": [\n{\"quotes\": [\"The Developer shall design and build a booking website (the \\\"Website\\\") and launch it by 30 October 2026.\"], \"definitions\": [], \"claim\": \"You will design and build a booking website for the hotel and launch it by 30 October 2026.\"},\n{\"quotes\": [\"The Client shall pay a fee of £9,200 (the \\\"Fee\\\"), half on signature and half within 14 days after launch.\"], \"definitions\": [], \"claim\": \"The hotel pays you a fee of £9,200, half when you sign and half within 14 days after launch.\"},\n{\"quotes\": [\"Rights in the pages written for the Website pass to the Client when the Fee has been paid in full.\"], \"definitions\": [], \"claim\": \"The hotel owns the website pages once it has paid the fee in full.\"},\n{\"quotes\": [\"To avoid later uncertainty about who owns what, and in return for the Fee, the Developer transfers to the Client every code library that the Developer wrote before this Agreement and uses in the Website.\"], \"definitions\": [], \"claim\": \"You also transfer to the hotel every code library you wrote before this agreement and use in the website.\"},\n{\"quotes\": [\"Having regard to the Client's investment in the Website, the Developer shall not build a booking website for any other hotel within two years after the launch date.\"], \"definitions\": [], \"claim\": \"You may not build a booking website for any other hotel for two years after the launch date.\"},\n{\"quotes\": [\"Notwithstanding any other provision of this Agreement, and whether or not the Client has insured the same risk, the Developer shall make good every loss that the Client suffers in connection with the Website, however large.\"], \"definitions\": [], \"claim\": \"You must cover every loss the hotel suffers in connection with the website, however large, even if the hotel has insured that risk.\"},\n{\"quotes\": [\"The Client shall give the Developer photographs, prices and room descriptions by 1 August 2026.\"], \"definitions\": [], \"claim\": \"The hotel must give you photographs, prices and room descriptions by 1 August 2026.\"},\n{\"quotes\": [\"Either party may end this Agreement by giving 30 days' written notice.\", \"The Client shall pay for all work done up to the end date.\"], \"definitions\": [], \"claim\": \"Either side can end the agreement with 30 days' written notice, and the hotel must pay for all work done up to the end date.\"}\n]}"
+    },
+    {
+      "asked": "contract_risks",
+      "seconds": 4.158,
+      "cost": 0.000226885,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2443,
+        "outputTokens": 574,
+        "reasoningTokens": 102,
+        "cost": 0.000226885
+      },
+      "reply": "{\"flags\": [{\"quotes\": [\"the Developer transfers to the Client every code library that the Developer wrote before this Agreement and uses in the Website.\"], \"reading\": \"The Developer gives up ownership of code libraries written before the Agreement, and the Client gains them.\", \"costsPerson\": true, \"checkId\": \"losing-earlier-work\", \"paidOnlyAfterClientIsPaid\": false, \"barsOtherWork\": false, \"severity\": \"High\", \"claim\": \"You hand over ownership of code libraries you wrote before this job, in return for the fee.\", \"notCovered\": \"a limit on which libraries are transferred\", \"dependsOn\": \"you reuse your own code libraries in client work\", \"gist\": \"You give up your pre-existing code\"}, {\"quotes\": [\"the Developer shall not build a booking website for any other hotel within two years after the launch date.\"], \"reading\": \"The Developer may not build booking websites for any other hotel for two years after launch, and the Client gains exclusivity.\", \"costsPerson\": true, \"checkId\": \"non-compete\", \"paidOnlyAfterClientIsPaid\": false, \"barsOtherWork\": true, \"severity\": \"High\", \"claim\": \"For two years after launch, you cannot build a booking website for any other hotel.\", \"notCovered\": \"any payment to you for the two years you cannot compete\", \"dependsOn\": \"hotels are a main part of your work\", \"gist\": \"Can't work for other hotels for 2 years\"}, {\"quotes\": [\"the Developer shall make good every loss that the Client suffers in connection with the Website, however large.\"], \"reading\": \"The Developer pays every loss the Client suffers connected with the Website with no size limit, and the Client gains.\", \"costsPerson\": true, \"checkId\": \"unlimited-liability\", \"paidOnlyAfterClientIsPaid\": false, \"barsOtherWork\": false, \"severity\": \"High\", \"claim\": \"You must pay for every loss the hotel suffers connected with the website, however large.\", \"notCovered\": \"any cap on the amount you could owe\", \"dependsOn\": \"the website handles bookings and payments\", \"gist\": \"No cap on what you owe\"}]}"
+    },
+    {
+      "asked": "contract_sentences",
+      "seconds": 3.021,
+      "cost": 0.000155655,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 1717,
+        "outputTokens": 384,
+        "reasoningTokens": 0,
+        "cost": 0.000155655
+      },
+      "reply": "{\"entries\":[{\"entry\":1,\"reading\":\"The Developer gives the Client ownership of code libraries written before this Agreement and used in the Website, in return for the Fee.\",\"costsPerson\":true,\"checkId\":\"losing-earlier-work\",\"paidOnlyAfterClientIsPaid\":false,\"barsOtherWork\":false,\"severity\":\"High\",\"claim\":\"You must hand over ownership of code libraries you wrote before this job and use in the Website, in return for the Fee.\",\"notCovered\":\"what happens if the Fee is never paid\",\"dependsOn\":\"you have existing code libraries you plan to reuse\",\"gist\":\"Client owns your earlier code\"},{\"entry\":2,\"reading\":\"The Developer may not build a booking website for any other hotel for two years after launch, because of the Client's investment.\",\"costsPerson\":true,\"checkId\":\"non-compete\",\"paidOnlyAfterClientIsPaid\":false,\"barsOtherWork\":true,\"severity\":\"Medium\",\"claim\":\"For two years after launch, you cannot build a booking website for any other hotel.\",\"notCovered\":\"any payment to you for the two years you are restricted\",\"dependsOn\":\"other hotels are a big part of your market\",\"gist\":\"Can't build hotel booking sites for 2 years\"},{\"entry\":3,\"reading\":\"The Developer must cover every loss the Client suffers in connection with the Website, however large, even if the Client has insured the risk.\",\"costsPerson\":true,\"checkId\":\"unlimited-liability\",\"paidOnlyAfterClientIsPaid\":false,\"barsOtherWork\":false,\"severity\":\"High\",\"claim\":\"You must make good every loss the Client suffers in connection with the Website, however large, even if the Client has insured that risk.\",\"notCovered\":\"any cap on the amount you may owe\",\"dependsOn\":\"the project is large or high value\",\"gist\":\"No cap on what you owe\"}]}"
+    },
+    {
+      "asked": "counter_offers",
+      "seconds": 1.715,
+      "cost": 0.000097035,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 1733,
+        "outputTokens": 114,
+        "reasoningTokens": 0,
+        "cost": 0.000097035
+      },
+      "reply": "{\"offers\":[{\"flag\":1,\"wording\":\"The Developer grants the Client a licence to use, in and for the Website, every code library that the Developer wrote before this Agreement and uses in the Website. The Developer keeps ownership of those code libraries.\"},{\"flag\":2,\"wording\":\"The Developer shall make good losses that the Client suffers in connection with the Website, but the Developer's total liability under this Agreement shall not exceed the Fee.\"},{\"flag\":3,\"wording\":\"The Developer is free to build websites for any other client.\"}]}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "analysis": {
+      "summary": {
+        "points": [
+          {
+            "claim": "You will design and build a booking website for the hotel and launch it by 30 October 2026.",
+            "sources": [
+              {
+                "start": 154,
+                "end": 258,
+                "text": "The Developer shall design and build a booking website (the \"Website\") and launch it by 30 October 2026."
+              }
+            ]
+          },
+          {
+            "claim": "The hotel pays you a fee of £9,200, half when you sign and half within 14 days after launch.",
+            "sources": [
+              {
+                "start": 263,
+                "end": 368,
+                "text": "The Client shall pay a fee of £9,200 (the \"Fee\"), half on signature and half within 14 days after launch."
+              }
+            ]
+          },
+          {
+            "claim": "The hotel owns the website pages once it has paid the fee in full.",
+            "sources": [
+              {
+                "start": 373,
+                "end": 471,
+                "text": "Rights in the pages written for the Website pass to the Client when the Fee has been paid in full."
+              }
+            ]
+          },
+          {
+            "claim": "You also transfer to the hotel every code library you wrote before this agreement and use in the website.",
+            "sources": [
+              {
+                "start": 476,
+                "end": 679,
+                "text": "To avoid later uncertainty about who owns what, and in return for the Fee, the Developer transfers to the Client every code library that the Developer wrote before this Agreement and uses in the Website."
+              }
+            ]
+          },
+          {
+            "claim": "You may not build a booking website for any other hotel for two years after the launch date.",
+            "sources": [
+              {
+                "start": 684,
+                "end": 848,
+                "text": "Having regard to the Client's investment in the Website, the Developer shall not build a booking website for any other hotel within two years after the launch date."
+              }
+            ]
+          },
+          {
+            "claim": "You must cover every loss the hotel suffers in connection with the website, however large, even if the hotel has insured that risk.",
+            "sources": [
+              {
+                "start": 853,
+                "end": 1076,
+                "text": "Notwithstanding any other provision of this Agreement, and whether or not the Client has insured the same risk, the Developer shall make good every loss that the Client suffers in connection with the Website, however large."
+              }
+            ]
+          },
+          {
+            "claim": "The hotel must give you photographs, prices and room descriptions by 1 August 2026.",
+            "sources": [
+              {
+                "start": 1081,
+                "end": 1176,
+                "text": "The Client shall give the Developer photographs, prices and room descriptions by 1 August 2026."
+              }
+            ]
+          },
+          {
+            "claim": "Either side can end the agreement with 30 days' written notice, and the hotel must pay for all work done up to the end date.",
+            "sources": [
+              {
+                "start": 1181,
+                "end": 1251,
+                "text": "Either party may end this Agreement by giving 30 days' written notice."
+              },
+              {
+                "start": 1252,
+                "end": 1310,
+                "text": "The Client shall pay for all work done up to the end date."
+              }
+            ]
+          }
+        ],
+        "someDropped": false
+      },
+      "flags": [
+        {
+          "checkId": "losing-earlier-work",
+          "severity": "High",
+          "gist": "Client owns your earlier code",
+          "claim": "You must hand over ownership of code libraries you wrote before this job and use in the Website, in return for the Fee.",
+          "notCovered": "This sentence doesn't mention what happens if the Fee is never paid.",
+          "dependsOn": "This matters more if you have existing code libraries you plan to reuse.",
+          "sources": [
+            {
+              "start": 476,
+              "end": 679,
+              "text": "To avoid later uncertainty about who owns what, and in return for the Fee, the Developer transfers to the Client every code library that the Developer wrote before this Agreement and uses in the Website."
+            }
+          ],
+          "counterOffer": "The Developer grants the Client a licence to use, in and for the Website, every code library that the Developer wrote before this Agreement and uses in the Website. The Developer keeps ownership of those code libraries."
+        },
+        {
+          "checkId": "unlimited-liability",
+          "severity": "High",
+          "gist": "No cap on what you owe",
+          "claim": "You must make good every loss the Client suffers in connection with the Website, however large, even if the Client has insured that risk.",
+          "notCovered": "This sentence doesn't mention any cap on the amount you may owe.",
+          "dependsOn": "This matters more if the project is large or high value.",
+          "sources": [
+            {
+              "start": 853,
+              "end": 1076,
+              "text": "Notwithstanding any other provision of this Agreement, and whether or not the Client has insured the same risk, the Developer shall make good every loss that the Client suffers in connection with the Website, however large."
+            }
+          ],
+          "counterOffer": "The Developer shall make good losses that the Client suffers in connection with the Website, but the Developer's total liability under this Agreement shall not exceed the Fee."
+        },
+        {
+          "checkId": "non-compete",
+          "severity": "High",
+          "gist": "Can't build hotel booking sites for 2 years",
+          "claim": "For two years after launch, you cannot build a booking website for any other hotel.",
+          "notCovered": "This sentence doesn't mention any payment to you for the two years you are restricted.",
+          "dependsOn": "This matters more if other hotels are a big part of your market.",
+          "sources": [
+            {
+              "start": 684,
+              "end": 848,
+              "text": "Having regard to the Client's investment in the Website, the Developer shall not build a booking website for any other hotel within two years after the launch date."
+            }
+          ],
+          "counterOffer": "The Developer is free to build websites for any other client."
+        }
+      ],
+      "droppedClaims": "none",
+      "noSeriousRisks": false,
+      "checks": [
+        {
+          "id": "unlimited-liability",
+          "text": "Unlimited liability: no cap on what the freelancer may have to pay"
+        },
+        {
+          "id": "losing-earlier-work",
+          "text": "Losing earlier work: the client takes ownership of things made before this job"
+        },
+        {
+          "id": "late-payment",
+          "text": "Payment later than 30 days after invoice, or only once the client is paid"
+        },
+        {
+          "id": "ownership-before-payment",
+          "text": "Ownership passes to the client before they have paid"
+        },
+        {
+          "id": "non-compete",
+          "text": "Non-compete: limits who else the freelancer may work for"
+        },
+        {
+          "id": "ending-without-pay",
+          "text": "Client can end the job without paying for work already done"
+        },
+        {
+          "id": "short-notice-ending",
+          "text": "Client can end the job at short notice, with payment for work done"
+        },
+        {
+          "id": "client-changes-terms",
+          "text": "Client can change the terms on their own"
+        },
+        {
+          "id": "private-arbitration",
+          "text": "Disputes must go to private arbitration, or no group claims"
+        },
+        {
+          "id": "renewal-or-exit-fee",
+          "text": "Automatic renewal or a fee for leaving"
+        }
+      ],
+      "untuned": false
+    }
+  }
+}

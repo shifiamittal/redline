@@ -1,0 +1,155 @@
+{
+  "kind": "analysis",
+  "run": 1,
+  "agreement": "07-audio-guide-writer",
+  "startedAt": "2026-12-17T09:07:25.307Z",
+  "seconds": 3.724,
+  "calls": [
+    {
+      "asked": "contract_risks",
+      "seconds": 1.791,
+      "cost": 0.000107435,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2417,
+        "outputTokens": 104,
+        "reasoningTokens": 97,
+        "cost": 0.000107435
+      },
+      "reply": "{\"flags\": []}"
+    },
+    {
+      "asked": "contract_summary",
+      "seconds": 3.72,
+      "cost": 0.00017535,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 1692,
+        "outputTokens": 501,
+        "reasoningTokens": 0,
+        "cost": 0.00017535
+      },
+      "reply": "{\"points\": [\n{\"quotes\": [\"The Writer will write a script of about 9,000 words for the Museum's audio guide and deliver it by 15 January 2027.\"], \"definitions\": [], \"claim\": \"You will write a script of about 9,000 words for the museum's audio guide and deliver it by 15 January 2027.\"},\n{\"quotes\": [\"The Museum will pay £3,300: £1,100 on signature, £1,100 on the first draft and £1,100 on the final script. Each part is due within 21 days of the Writer's invoice.\"], \"definitions\": [], \"claim\": \"The museum pays £3,300 in three parts of £1,100 each, on signature, on the first draft and on the final script, each within 21 days of your invoice.\"},\n{\"quotes\": [\"The price includes one round of changes. Further changes are charged at £45 an hour.\"], \"definitions\": [], \"claim\": \"One round of changes is included in the price; further changes are charged at £45 an hour.\"},\n{\"quotes\": [\"The Writer owns the script until the last part is paid, and then the Museum owns it. Notes and research the Writer already had stay the Writer's.\"], \"definitions\": [], \"claim\": \"You own the script until the last payment, then the museum owns it. Notes and research you already had stay yours.\"},\n{\"quotes\": [\"So that deadlines don't collide, the Writer will let the Museum know if the Writer takes on another audio guide that is due before March 2027. The Museum can't object to that work or ask the Writer to turn it down.\"], \"definitions\": [], \"claim\": \"You must tell the museum if you take on another audio guide due before March 2027, but the museum cannot object to it or ask you to turn it down.\"},\n{\"quotes\": [\"If the Museum ends the job early, it will give 30 days' notice and pay for everything written by then.\"], \"definitions\": [], \"claim\": \"If the museum ends the job early, it must give 30 days' notice and pay for everything you have written by then.\"},\n{\"quotes\": [\"Neither side can claim more than £3,300 from the other.\"], \"definitions\": [], \"claim\": \"Neither you nor the museum can claim more than £3,300 from the other.\"}\n]}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "analysis": {
+      "summary": {
+        "points": [
+          {
+            "claim": "You will write a script of about 9,000 words for the museum's audio guide and deliver it by 15 January 2027.",
+            "sources": [
+              {
+                "start": 149,
+                "end": 264,
+                "text": "The Writer will write a script of about 9,000 words for the Museum's audio guide and deliver it by 15 January 2027."
+              }
+            ]
+          },
+          {
+            "claim": "One round of changes is included in the price; further changes are charged at £45 an hour.",
+            "sources": [
+              {
+                "start": 437,
+                "end": 521,
+                "text": "The price includes one round of changes. Further changes are charged at £45 an hour."
+              }
+            ]
+          },
+          {
+            "claim": "You own the script until the last payment, then the museum owns it. Notes and research you already had stay yours.",
+            "sources": [
+              {
+                "start": 526,
+                "end": 671,
+                "text": "The Writer owns the script until the last part is paid, and then the Museum owns it. Notes and research the Writer already had stay the Writer's."
+              }
+            ]
+          },
+          {
+            "claim": "You must tell the museum if you take on another audio guide due before March 2027, but the museum cannot object to it or ask you to turn it down.",
+            "sources": [
+              {
+                "start": 676,
+                "end": 890,
+                "text": "So that deadlines don't collide, the Writer will let the Museum know if the Writer takes on another audio guide that is due before March 2027. The Museum can't object to that work or ask the Writer to turn it down."
+              }
+            ]
+          },
+          {
+            "claim": "If the museum ends the job early, it must give 30 days' notice and pay for everything you have written by then.",
+            "sources": [
+              {
+                "start": 895,
+                "end": 997,
+                "text": "If the Museum ends the job early, it will give 30 days' notice and pay for everything written by then."
+              }
+            ]
+          },
+          {
+            "claim": "Neither you nor the museum can claim more than £3,300 from the other.",
+            "sources": [
+              {
+                "start": 1002,
+                "end": 1057,
+                "text": "Neither side can claim more than £3,300 from the other."
+              }
+            ]
+          }
+        ],
+        "someDropped": true
+      },
+      "flags": [],
+      "droppedClaims": "none",
+      "noSeriousRisks": true,
+      "checks": [
+        {
+          "id": "unlimited-liability",
+          "text": "Unlimited liability: no cap on what the freelancer may have to pay"
+        },
+        {
+          "id": "losing-earlier-work",
+          "text": "Losing earlier work: the client takes ownership of things made before this job"
+        },
+        {
+          "id": "late-payment",
+          "text": "Payment later than 30 days after invoice, or only once the client is paid"
+        },
+        {
+          "id": "ownership-before-payment",
+          "text": "Ownership passes to the client before they have paid"
+        },
+        {
+          "id": "non-compete",
+          "text": "Non-compete: limits who else the freelancer may work for"
+        },
+        {
+          "id": "ending-without-pay",
+          "text": "Client can end the job without paying for work already done"
+        },
+        {
+          "id": "short-notice-ending",
+          "text": "Client can end the job at short notice, with payment for work done"
+        },
+        {
+          "id": "client-changes-terms",
+          "text": "Client can change the terms on their own"
+        },
+        {
+          "id": "private-arbitration",
+          "text": "Disputes must go to private arbitration, or no group claims"
+        },
+        {
+          "id": "renewal-or-exit-fee",
+          "text": "Automatic renewal or a fee for leaving"
+        }
+      ],
+      "untuned": false
+    }
+  }
+}
