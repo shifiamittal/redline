@@ -1,0 +1,212 @@
+{
+  "kind": "analysis",
+  "run": 2,
+  "agreement": "12-training-designer",
+  "startedAt": "2026-12-17T09:04:18.359Z",
+  "seconds": 5.471,
+  "calls": [
+    {
+      "asked": "contract_summary",
+      "seconds": 3.332,
+      "cost": 0.00015965,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 1646,
+        "outputTokens": 452,
+        "reasoningTokens": 0,
+        "cost": 0.00015965
+      },
+      "reply": "{\"points\": [\n{\"quotes\": [\"The Designer will write a two-day induction course for warehouse staff and deliver it by 9 October 2026.\"], \"definitions\": [], \"claim\": \"You will write a two-day induction course for warehouse staff and deliver it by 9 October 2026.\"},\n{\"quotes\": [\"The Client will pay £4,800 within 30 days of the Designer's invoice, which the Designer may send on delivery.\"], \"definitions\": [], \"claim\": \"The client pays £4,800 within 30 days of your invoice, which you can send on delivery.\"},\n{\"quotes\": [\"The course belongs to the Client once it has been paid for.\", \"The Designer keeps exercises and slides made for earlier courses, and lets the Client use any that appear in this one.\"], \"definitions\": [], \"claim\": \"The course belongs to the client once paid for. You keep exercises and slides from earlier courses but let the client use any in this one.\"},\n{\"quotes\": [\"During the project and for six months after it, neither party will offer a job to anyone employed by the other.\"], \"definitions\": [], \"claim\": \"During the project and for six months after, you and the client will not offer jobs to each other's employees.\"},\n{\"quotes\": [\"The Designer is free to write courses for any other business, including other logistics companies.\"], \"definitions\": [], \"claim\": \"You are free to write courses for any other business, including other logistics companies.\"},\n{\"quotes\": [\"The Client may postpone the delivery date by agreement with the Designer.\"], \"definitions\": [], \"claim\": \"The client can postpone the delivery date if you agree.\"},\n{\"quotes\": [\"The Client may end this agreement with 30 days' notice and will pay for the work done up to the end date.\"], \"definitions\": [], \"claim\": \"The client can end the agreement with 30 days' notice and will pay for work done up to the end date.\"},\n{\"quotes\": [\"Neither party will have to pay the other more than £4,800.\"], \"definitions\": [], \"claim\": \"Neither side will have to pay the other more than £4,800.\"}\n]}"
+    },
+    {
+      "asked": "contract_risks",
+      "seconds": 3.986,
+      "cost": 0.000175635,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2293,
+        "outputTokens": 414,
+        "reasoningTokens": 264,
+        "cost": 0.000175635
+      },
+      "reply": "{\"flags\": [{\"quotes\": [\"The Designer keeps exercises and slides made for earlier courses, and lets the Client use any that appear in this one.\"], \"reading\": \"The Designer gives the Client use of exercises and slides made for earlier courses, and the Client gains.\", \"costsPerson\": true, \"checkId\": \"other\", \"paidOnlyAfterClientIsPaid\": false, \"severity\": \"Low\", \"claim\": \"You let the client use your exercises and slides from earlier courses whenever they appear in this one.\", \"notCovered\": \"any extra payment for using your earlier materials\", \"dependsOn\": \"your earlier materials are valuable to you\", \"gist\": \"Client can reuse your earlier materials\"}]}"
+    },
+    {
+      "asked": "counter_offers",
+      "seconds": 1.481,
+      "cost": 0.00006486,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 1514,
+        "outputTokens": 51,
+        "reasoningTokens": 0,
+        "cost": 0.00006486
+      },
+      "reply": "{\"offers\":[{\"flag\":1,\"wording\":\"The Designer keeps all exercises and slides made for earlier courses. The Client may use those that appear in this course only as part of the course, and the Designer keeps ownership of them.\"}]}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "analysis": {
+      "summary": {
+        "points": [
+          {
+            "claim": "You will write a two-day induction course for warehouse staff and deliver it by 9 October 2026.",
+            "sources": [
+              {
+                "start": 129,
+                "end": 233,
+                "text": "The Designer will write a two-day induction course for warehouse staff and deliver it by 9 October 2026."
+              }
+            ]
+          },
+          {
+            "claim": "The client pays £4,800 within 30 days of your invoice, which you can send on delivery.",
+            "sources": [
+              {
+                "start": 238,
+                "end": 347,
+                "text": "The Client will pay £4,800 within 30 days of the Designer's invoice, which the Designer may send on delivery."
+              }
+            ]
+          },
+          {
+            "claim": "The course belongs to the client once paid for. You keep exercises and slides from earlier courses but let the client use any in this one.",
+            "sources": [
+              {
+                "start": 352,
+                "end": 411,
+                "text": "The course belongs to the Client once it has been paid for."
+              },
+              {
+                "start": 412,
+                "end": 530,
+                "text": "The Designer keeps exercises and slides made for earlier courses, and lets the Client use any that appear in this one."
+              }
+            ]
+          },
+          {
+            "claim": "During the project and for six months after, you and the client will not offer jobs to each other's employees.",
+            "sources": [
+              {
+                "start": 535,
+                "end": 646,
+                "text": "During the project and for six months after it, neither party will offer a job to anyone employed by the other."
+              }
+            ]
+          },
+          {
+            "claim": "You are free to write courses for any other business, including other logistics companies.",
+            "sources": [
+              {
+                "start": 651,
+                "end": 749,
+                "text": "The Designer is free to write courses for any other business, including other logistics companies."
+              }
+            ]
+          },
+          {
+            "claim": "The client can postpone the delivery date if you agree.",
+            "sources": [
+              {
+                "start": 754,
+                "end": 827,
+                "text": "The Client may postpone the delivery date by agreement with the Designer."
+              }
+            ]
+          },
+          {
+            "claim": "The client can end the agreement with 30 days' notice and will pay for work done up to the end date.",
+            "sources": [
+              {
+                "start": 832,
+                "end": 937,
+                "text": "The Client may end this agreement with 30 days' notice and will pay for the work done up to the end date."
+              }
+            ]
+          },
+          {
+            "claim": "Neither side will have to pay the other more than £4,800.",
+            "sources": [
+              {
+                "start": 942,
+                "end": 1000,
+                "text": "Neither party will have to pay the other more than £4,800."
+              }
+            ]
+          }
+        ],
+        "someDropped": false
+      },
+      "flags": [
+        {
+          "checkId": "other",
+          "severity": "Low",
+          "gist": "Client can reuse your earlier materials",
+          "claim": "You let the client use your exercises and slides from earlier courses whenever they appear in this one.",
+          "notCovered": "This sentence doesn't mention any extra payment for using your earlier materials.",
+          "dependsOn": "This matters more if your earlier materials are valuable to you.",
+          "sources": [
+            {
+              "start": 412,
+              "end": 530,
+              "text": "The Designer keeps exercises and slides made for earlier courses, and lets the Client use any that appear in this one."
+            }
+          ],
+          "counterOffer": "The Designer keeps all exercises and slides made for earlier courses. The Client may use those that appear in this course only as part of the course, and the Designer keeps ownership of them."
+        }
+      ],
+      "droppedClaims": "none",
+      "noSeriousRisks": true,
+      "checks": [
+        {
+          "id": "unlimited-liability",
+          "text": "Unlimited liability: no cap on what the freelancer may have to pay"
+        },
+        {
+          "id": "losing-earlier-work",
+          "text": "Losing earlier work: the client takes ownership of things made before this job"
+        },
+        {
+          "id": "late-payment",
+          "text": "Payment later than 30 days after invoice, or only once the client is paid"
+        },
+        {
+          "id": "ownership-before-payment",
+          "text": "Ownership passes to the client before they have paid"
+        },
+        {
+          "id": "non-compete",
+          "text": "Non-compete: limits who else the freelancer may work for"
+        },
+        {
+          "id": "ending-without-pay",
+          "text": "Client can end the job without paying for work already done"
+        },
+        {
+          "id": "short-notice-ending",
+          "text": "Client can end the job at short notice, with payment for work done"
+        },
+        {
+          "id": "client-changes-terms",
+          "text": "Client can change the terms on their own"
+        },
+        {
+          "id": "private-arbitration",
+          "text": "Disputes must go to private arbitration, or no group claims"
+        },
+        {
+          "id": "renewal-or-exit-fee",
+          "text": "Automatic renewal or a fee for leaving"
+        }
+      ],
+      "untuned": false
+    }
+  }
+}

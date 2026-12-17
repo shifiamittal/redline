@@ -17,11 +17,14 @@ export const FIXED_CHECKS: readonly RedLine[] = [
 /** The one red line whose severity depends on what the clause says. */
 const LATE_PAYMENT = "late-payment";
 
+/** The one red line a clause can look like without being. */
+const NON_COMPETE = "non-compete";
+
 /** What a new person's list starts with. The wording and severities are PRD.md's. */
 export const STARTER_RED_LINES: readonly RedLine[] = [
   { id: LATE_PAYMENT, text: "Payment later than 30 days after invoice, or only once the client is paid", severity: "Medium" },
   { id: "ownership-before-payment", text: "Ownership passes to the client before they have paid", severity: "High" },
-  { id: "non-compete", text: "Non-compete: limits who else the freelancer may work for", severity: "High" },
+  { id: NON_COMPETE, text: "Non-compete: limits who else the freelancer may work for", severity: "High" },
   { id: "ending-without-pay", text: "Client can end the job without paying for work already done", severity: "High" },
   { id: "short-notice-ending", text: "Client can end the job at short notice, with payment for work done", severity: "Low" },
   { id: "client-changes-terms", text: "Client can change the terms on their own", severity: "Medium" },
@@ -52,6 +55,16 @@ export function isFixedCheck(id: string): boolean {
 /** Whether the person wrote it, as opposed to a starter red line or a fixed check. */
 export function isOwn({ id }: { id: string }): boolean {
   return !isFixedCheck(id) && !STARTER_RED_LINES.some((redLine) => redLine.id === id);
+}
+
+/**
+ * The check a flag belongs under, given where the model put it. A non-compete is
+ * always High, so a clause that leaves the person free to work for anyone, such as
+ * one about reusing this job's drawings, can't be one. It is still a risk, ranked
+ * like any other that no check describes.
+ */
+export function checkItFits(id: string, barsOtherWork: boolean): string {
+  return id === NON_COMPETE && !barsOtherWork ? OTHER : id;
 }
 
 /** The severity of a flag that came under a check. The model has no say in it. */

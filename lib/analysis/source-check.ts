@@ -21,6 +21,73 @@ export type SourceSentence = { start: number; end: number; text: string };
  * sentence isn't lost to a guess about punctuation.
  */
 export function createSourceCheck(document: string): (quote: string) => SourceSentence | null {
+  const placesOf = createSearch(document);
+  return (quote) => {
+    for (const { start, end } of saysSomething(collapse(quote)) ? placesOf(quote) : []) {
+      if (startsSentence(document, start) && endsSentence(document, end)) {
+        return { start, end, text: document.slice(start, end) };
+      }
+    }
+    return null;
+  };
+}
+
+/** Too little to tell which sentence a piece came from. */
+const MIN_PIECE_WORDS = 4;
+/** A "sentence" longer than this is more likely a page of text with no full stops. */
+const MAX_WHOLE_LENGTH = 2000;
+
+/**
+ * Finds the whole sentence that a quoted piece was copied out of, for a quote the
+ * source check refused. It says nothing about whether a claim made from the piece
+ * is true of the sentence, so that claim can't be kept.
+ *
+ * A model that leaves off a sentence's opening often gives what is left a capital,
+ * so the first letter may differ in case. Null if the piece isn't there, or is in
+ * two different sentences.
+ */
+export function createWholeSentenceFinder(document: string): (piece: string) => SourceSentence | null {
+  const placesOf = createSearch(document);
+  const findSentence = createSourceCheck(document);
+  return (quote) => {
+    const piece = collapse(quote);
+    if (piece.split(" ").length < MIN_PIECE_WORDS) return null;
+    const first = piece[0]!;
+    const spellings = new Set([piece, first.toLowerCase() + piece.slice(1), first.toUpperCase() + piece.slice(1)]);
+    const wholes = new Map<number, SourceSentence>();
+    for (const place of [...spellings].flatMap((spelling) => [...placesOf(spelling)])) {
+      const whole = widen(document, place);
+      if (!whole) return null;
+      wholes.set(whole.start, whole);
+    }
+    const [whole, another] = wholes.values();
+    if (!whole || another) return null;
+    const found = findSentence(whole.text);
+    return found?.start === whole.start && found.end === whole.end ? found : null;
+  };
+}
+
+/** Moves both ends outwards, a word at a time, to where a sentence begins and ends. */
+function widen(document: string, { start, end }: { start: number; end: number }): SourceSentence | null {
+  // A piece that begins or ends inside a word isn't a quote of anything.
+  if (/[\p{L}\p{N}]/u.test(document[start - 1] ?? "") || /[\p{L}\p{N}]/u.test(document[end] ?? "")) return null;
+  while (!startsSentence(document, start)) {
+    const left = document.slice(0, start).trimEnd().length;
+    if (left === 0 || end - start > MAX_WHOLE_LENGTH) return null;
+    start = lastTokenStart(document, left);
+  }
+  while (!endsSentence(document, end)) {
+    const next = /^\s*\S+/.exec(document.slice(end, end + MAX_WHOLE_LENGTH));
+    if (!next || end - start > MAX_WHOLE_LENGTH) return null;
+    end += next[0].length;
+  }
+  return { start, end, text: document.slice(start, end) };
+}
+
+const collapse = (text: string) => text.trim().replace(/\s+/g, " ");
+
+/** Every place some words are in a document, with any run of whitespace matching any other. */
+function createSearch(document: string): (words: string) => Generator<{ start: number; end: number }> {
   let collapsed = "";
   const rawIndex: number[] = [];
   for (const { index, 0: run } of document.matchAll(/\s+|\S+/g)) {
@@ -28,18 +95,12 @@ export function createSourceCheck(document: string): (quote: string) => SourceSe
     collapsed += isSpace ? " " : run;
     for (let i = 0; i < (isSpace ? 1 : run.length); i++) rawIndex.push(index + i);
   }
-
-  return (quote) => {
-    const wanted = quote.trim().replace(/\s+/g, " ");
-    if (!saysSomething(wanted)) return null;
+  return function* (words) {
+    const wanted = collapse(words);
+    if (!wanted) return;
     for (let at = collapsed.indexOf(wanted); at >= 0; at = collapsed.indexOf(wanted, at + 1)) {
-      const start = rawIndex[at]!;
-      const end = rawIndex[at + wanted.length - 1]! + 1;
-      if (startsSentence(document, start) && endsSentence(document, end)) {
-        return { start, end, text: document.slice(start, end) };
-      }
+      yield { start: rawIndex[at]!, end: rawIndex[at + wanted.length - 1]! + 1 };
     }
-    return null;
   };
 }
 

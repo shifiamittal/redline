@@ -10,8 +10,13 @@ export type ModelOffer = { flag: number; wording: string };
 /** An answer to a question as the model sends it. */
 export type ModelAnswer = { coverage: string; unanswered?: string[]; claims: Partial<ModelPoint>[] };
 
+/** What a set of whole sentences says, as the model sends it. */
+export type ModelEntry = Omit<ModelFlag, "quotes"> & { entry: number };
+
 type Script = {
   flags?: Partial<ModelFlag>[];
+  /** What it makes of whole sentences it first quoted only pieces of, one for each set. */
+  entries?: Partial<ModelEntry>[];
   points?: Partial<ModelPoint>[];
   /** One list for each time counter-offers are asked for. Past the end, every flag gets plain wording. */
   offers?: ModelOffer[][];
@@ -30,6 +35,14 @@ export const answerText = ({ coverage, unanswered = [], claims }: ModelAnswer) =
 export const offersText = (...offers: ModelOffer[]) => JSON.stringify({ offers });
 export const plainWording = (flag: number) => `Suggested wording number ${flag}.`;
 
+export function entriesText(...entries: Partial<ModelEntry>[]): string {
+  return JSON.stringify({ entries: entries.map((entry, i) => {
+    const { quotes: _, ...said } = modelFlag(entry);
+    return { entry: i + 1, ...said };
+  }) });
+}
+
+export const asksForReread = (request: ModelRequest) => request.schema.name === "contract_sentences";
 export const asksForSummary = (request: ModelRequest) => request.schema.name === "contract_summary";
 export const asksForAnswer = (request: ModelRequest) => request.schema.name === "contract_answer";
 export const asksForOffers = (request: ModelRequest) => request.schema.name === "counter_offers";
@@ -44,13 +57,14 @@ export function flagsAskedAbout(request: ModelRequest): { flag: number; sentence
  * it for the flags and the summary, then for a counter-offer to each flag shown.
  * A question asks it once, for an answer.
  */
-export function scriptedModel({ flags = [], points = [], offers = [], answer = { coverage: "none", claims: [] }, flagsReply, summaryReply, offersReply, answerReply }: Script = {}): Model {
+export function scriptedModel({ flags = [], entries = [], points = [], offers = [], answer = { coverage: "none", claims: [] }, flagsReply, summaryReply, offersReply, answerReply }: Script = {}): Model {
   let asked = 0;
   return async (request) => {
     if (asksForSummary(request)) return { text: pointsText(...points), finishReason: "stop", ...summaryReply };
     if (asksForAnswer(request)) return { text: answerText(answer), finishReason: "stop", ...answerReply };
     // The model is made to send this field whenever it's asked for, as the real one is.
     const own = JSON.stringify(request.schema).includes('"ownRedLines"') && { ownRedLines: [] };
+    if (asksForReread(request)) return { text: entriesText(...entries.map((entry) => ({ ...own, ...entry }))), finishReason: "stop" };
     if (!asksForOffers(request)) return { text: flagsText(...flags.map((flag) => ({ ...own, ...flag }))), finishReason: "stop", ...flagsReply };
     const reply = offers[asked++] ?? flagsAskedAbout(request).map(({ flag }) => ({ flag, wording: plainWording(flag) }));
     return { text: offersText(...reply), finishReason: "stop", ...offersReply };

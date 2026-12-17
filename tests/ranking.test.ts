@@ -75,6 +75,19 @@ describe("severity", () => {
     assert.equal(await severityOf({ checkId: "other", severity: "Low", paidOnlyAfterClientIsPaid: true }), "Low");
   });
 
+  test("of a clause that leaves the person free to work for anyone is the model's, because it isn't a non-compete", async () => {
+    for (const severity of ["High", "Medium", "Low"]) {
+      const { flags: [flag] } = await result([{ quotes: [LIABILITY], checkId: "non-compete", barsOtherWork: false, severity }]);
+      assert.deepEqual([flag?.checkId, flag?.severity], ["other", severity]);
+    }
+  });
+
+  test("of any other check stays as it is when the clause bars no other work", async () => {
+    for (const { id, severity } of [...FIXED_CHECKS, ...STARTER_RED_LINES].filter(({ id }) => id !== "non-compete")) {
+      assert.equal(await severityOf({ checkId: id, barsOtherWork: false, severity: "Low" }), severity);
+    }
+  });
+
   test("of a risk outside the list is the model's", async () => {
     for (const severity of ["High", "Medium", "Low"]) {
       assert.equal(await severityOf({ checkId: "other", severity }), severity);

@@ -1,0 +1,185 @@
+{
+  "kind": "analysis",
+  "run": 1,
+  "agreement": "09-manual-writer",
+  "startedAt": "2026-12-17T09:03:52.801Z",
+  "seconds": 3.174,
+  "calls": [
+    {
+      "asked": "contract_risks",
+      "seconds": 2.561,
+      "cost": 0.00010691,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2300,
+        "outputTokens": 137,
+        "reasoningTokens": 130,
+        "cost": 0.00010691
+      },
+      "reply": "{\"flags\": []}"
+    },
+    {
+      "asked": "contract_summary",
+      "seconds": 3.172,
+      "cost": 0.0001656,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 1662,
+        "outputTokens": 471,
+        "reasoningTokens": 0,
+        "cost": 0.0001656
+      },
+      "reply": "{\"points\": [\n{\"quotes\": [\"The Writer will write a user manual of about 60 pages for Oxbow's accounts program by 28 August 2026.\"], \"definitions\": [], \"claim\": \"You will write a user manual of about 60 pages for Oxbow's accounts program by 28 August 2026.\"},\n{\"quotes\": [\"Oxbow will pay £5,400 in three equal parts, each within 30 days of the Writer's invoice.\"], \"definitions\": [], \"claim\": \"Oxbow will pay you £5,400 in three equal parts, each within 30 days of your invoice.\"},\n{\"quotes\": [\"Oxbow will own the manual when it has paid for it.\", \"The Writer keeps any templates and style guides made before this agreement.\"], \"definitions\": [], \"claim\": \"Oxbow owns the manual once it has paid for it, and you keep any templates and style guides you made before the agreement.\"},\n{\"quotes\": [\"Either side may end this agreement with 30 days' notice.\", \"Oxbow will pay for all pages written by then, including drafts.\"], \"definitions\": [], \"claim\": \"Either side can end the agreement with 30 days' notice, and Oxbow will pay for all pages written by then, including drafts.\"},\n{\"quotes\": [\"Nothing in this agreement, and nothing said when it was discussed, means that the Writer must turn down work from other software companies.\", \"The Writer may work for Oxbow's competitors while this agreement lasts and afterwards.\"], \"definitions\": [], \"claim\": \"You are free to work for other software companies, including Oxbow's competitors, during and after the agreement.\"},\n{\"quotes\": [\"The Writer will not use Oxbow's private information in that other work.\", \"This promise ends two years after the manual is delivered.\"], \"definitions\": [], \"claim\": \"You must not use Oxbow's private information in your other work, and this promise ends two years after the manual is delivered.\"},\n{\"quotes\": [\"Nobody can claim more than £5,400 under this agreement, whatever goes wrong.\"], \"definitions\": [], \"claim\": \"No one can claim more than £5,400 under the agreement, whatever goes wrong.\"}\n]}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "analysis": {
+      "summary": {
+        "points": [
+          {
+            "claim": "You will write a user manual of about 60 pages for Oxbow's accounts program by 28 August 2026.",
+            "sources": [
+              {
+                "start": 139,
+                "end": 240,
+                "text": "The Writer will write a user manual of about 60 pages for Oxbow's accounts program by 28 August 2026."
+              }
+            ]
+          },
+          {
+            "claim": "Oxbow will pay you £5,400 in three equal parts, each within 30 days of your invoice.",
+            "sources": [
+              {
+                "start": 245,
+                "end": 333,
+                "text": "Oxbow will pay £5,400 in three equal parts, each within 30 days of the Writer's invoice."
+              }
+            ]
+          },
+          {
+            "claim": "Oxbow owns the manual once it has paid for it, and you keep any templates and style guides you made before the agreement.",
+            "sources": [
+              {
+                "start": 704,
+                "end": 754,
+                "text": "Oxbow will own the manual when it has paid for it."
+              },
+              {
+                "start": 755,
+                "end": 830,
+                "text": "The Writer keeps any templates and style guides made before this agreement."
+              }
+            ]
+          },
+          {
+            "claim": "Either side can end the agreement with 30 days' notice, and Oxbow will pay for all pages written by then, including drafts.",
+            "sources": [
+              {
+                "start": 916,
+                "end": 972,
+                "text": "Either side may end this agreement with 30 days' notice."
+              },
+              {
+                "start": 973,
+                "end": 1036,
+                "text": "Oxbow will pay for all pages written by then, including drafts."
+              }
+            ]
+          },
+          {
+            "claim": "You are free to work for other software companies, including Oxbow's competitors, during and after the agreement.",
+            "sources": [
+              {
+                "start": 338,
+                "end": 477,
+                "text": "Nothing in this agreement, and nothing said when it was discussed, means that the Writer must turn down work from other software companies."
+              },
+              {
+                "start": 478,
+                "end": 564,
+                "text": "The Writer may work for Oxbow's competitors while this agreement lasts and afterwards."
+              }
+            ]
+          },
+          {
+            "claim": "You must not use Oxbow's private information in your other work, and this promise ends two years after the manual is delivered.",
+            "sources": [
+              {
+                "start": 569,
+                "end": 640,
+                "text": "The Writer will not use Oxbow's private information in that other work."
+              },
+              {
+                "start": 641,
+                "end": 699,
+                "text": "This promise ends two years after the manual is delivered."
+              }
+            ]
+          },
+          {
+            "claim": "No one can claim more than £5,400 under the agreement, whatever goes wrong.",
+            "sources": [
+              {
+                "start": 835,
+                "end": 911,
+                "text": "Nobody can claim more than £5,400 under this agreement, whatever goes wrong."
+              }
+            ]
+          }
+        ],
+        "someDropped": false
+      },
+      "flags": [],
+      "droppedClaims": "none",
+      "noSeriousRisks": true,
+      "checks": [
+        {
+          "id": "unlimited-liability",
+          "text": "Unlimited liability: no cap on what the freelancer may have to pay"
+        },
+        {
+          "id": "losing-earlier-work",
+          "text": "Losing earlier work: the client takes ownership of things made before this job"
+        },
+        {
+          "id": "late-payment",
+          "text": "Payment later than 30 days after invoice, or only once the client is paid"
+        },
+        {
+          "id": "ownership-before-payment",
+          "text": "Ownership passes to the client before they have paid"
+        },
+        {
+          "id": "non-compete",
+          "text": "Non-compete: limits who else the freelancer may work for"
+        },
+        {
+          "id": "ending-without-pay",
+          "text": "Client can end the job without paying for work already done"
+        },
+        {
+          "id": "short-notice-ending",
+          "text": "Client can end the job at short notice, with payment for work done"
+        },
+        {
+          "id": "client-changes-terms",
+          "text": "Client can change the terms on their own"
+        },
+        {
+          "id": "private-arbitration",
+          "text": "Disputes must go to private arbitration, or no group claims"
+        },
+        {
+          "id": "renewal-or-exit-fee",
+          "text": "Automatic renewal or a fee for leaving"
+        }
+      ],
+      "untuned": false
+    }
+  }
+}

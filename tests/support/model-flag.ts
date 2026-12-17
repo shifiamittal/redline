@@ -7,6 +7,7 @@ export type ModelFlag = {
   /** Sent only when the person has written red lines. */
   ownRedLines?: string[];
   paidOnlyAfterClientIsPaid: boolean;
+  barsOtherWork: boolean;
   severity: string;
   claim: string;
   notCovered: string | null;
@@ -22,6 +23,7 @@ export function modelFlag(changes: Partial<ModelFlag> = {}): ModelFlag {
     costsPerson: true,
     checkId: "other",
     paidOnlyAfterClientIsPaid: false,
+    barsOtherWork: true,
     severity: "Medium",
     claim: "A claim.",
     notCovered: null,
