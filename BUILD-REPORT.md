@@ -46,7 +46,7 @@ To make Node available in every terminal, add the `export` line to `~/.zshrc`.
 
 ## Final checks
 
-- Typecheck and `npm run build` pass. `npm test` passes, 643 of 643.
+- Typecheck and `npm run build` pass. `npm test` passes, 665 of 665.
 - `npm run smoke` ran the two fixture contracts through the real model on 12
   December 2026.
   - Contract with planted risks: the model returned 8 flags and all 8 passed the
@@ -70,8 +70,6 @@ To make Node available in every terminal, add the `export` line to `~/.zshrc`.
 - Safari, Firefox, a real phone and screen readers. Screens were viewed in Chrome at
   phone and laptop widths.
 - The OpenRouter account's privacy settings.
-- `npm ci` on a fresh copy of the repo. I tried it and the disk filled up. npm's dry
-  run finds the lockfile consistent with `package.json`, but that installs nothing.
 - Two tabs changing the same list or library at the same instant.
 
 ## Answers the owner gave before leaving
@@ -153,6 +151,8 @@ To make Node available in every terminal, add the `export` line to `~/.zshrc`.
 | The sample is the first result the real analysis gave, unedited | Choosing a better one would misrepresent the product. It probably missed one risk: clause 3.1 gives ownership without mentioning payment. The page says a check that flagged nothing could still have missed something |
 | The page says what Redline gets wrong in testing | The evaluation showed it |
 | The summary is left off the sample, and the page says it is only part of the result | The existing design has no place for it |
+| A quote that is only a piece of a sentence is read again, as the whole sentence, in one more model call | Accepting the piece could show a claim its sentence contradicts. Dropping it hid a real ban. The extra call is made only when it's needed |
+| A clause the model files as a non-compete, but which bars no other work, is ranked by the model | Non-competes are always High, which is too much for a clause such as not reselling a finished mascot |
 
 ## Setup steps and things to settle
 
@@ -170,7 +170,8 @@ To make Node available in every terminal, add the `export` line to `~/.zshrc`.
 - Vercel: Stop in the app may not cancel the provider call there unless
   `vercel.json` sets `supportsCancellation` for the route. Untested.
 - Free up disk space on the Mac. It reached zero during the build and had under
-  300 MB free on 13 December. `npm ci` needs about 1 GB, so do this first.
+  300 MB free on 13 December. `npm ci` needs about 1 GB. It ran cleanly on
+  17 December with 2.2 GB free.
 - Run the two files in `supabase/migrations/` in date order: red lines first.
 - Supabase backups can hold a deleted document until the backup expires. Check
   your plan's backup period.
@@ -204,13 +205,15 @@ Full results are in `evaluation/RESULTS.md`. One run, 12 December 2026.
 | Flag says the opposite of its sentence | None | Needs a person. An AI's reading: 1 of 266 |
 | Counter-offer invents something | None | Needs a person. An AI's reading: none |
 
-Faults it found, none of them fixed:
+Faults it found. The first two were worked on afterwards, on 17 December, and the rest
+are not fixed:
 
 1. Any clause the model labels a non-compete becomes High, however mild it is. This
-   caused both false High flags.
+   caused both false High flags. **Mostly fixed.** It now has to make the person refuse
+   a customer or a kind of job. One false High remains in the five reasonable agreements.
 2. A one-year work ban was dropped in all three runs, because the model left out the
    sentence's opening words. The person is told something serious was left out, but
-   not which clause.
+   not which clause. **Fixed**, in every run measured.
 3. One flag says the freelancer isn't paid for changes the client asks for. Its
    sentence says the client pays.
 4. One renewal clause was missed with no sign to the person.
@@ -220,6 +223,12 @@ Faults it found, none of them fixed:
    an answer that repeated "thirteenth" from the question.
 7. One false "serious flag left out" warning.
 8. One counter-offer lengthened the freelancer's own notice period.
+
+The fixes were measured on 12 new agreements whose keys were committed first. Real bans
+shown went from 12 of 18 to 18 of 18, and reasonable runs with a High flag from 5 of 18
+to 1 of 18. The table above is the first evaluation and has not been changed. The pass
+mark for reasonable agreements is still missed. `evaluation/follow-up/RESULTS.md` has
+the details, including two things that got slightly worse.
 
 ## Known weaknesses in the analysis
 
@@ -243,7 +252,7 @@ Faults it found, none of them fixed:
 
 ## Model spend (limit $2)
 
-About $0.49 in total.
+About $0.61 in total.
 
 - Ticket 03: $0.08
 - Ticket 04: $0.02
@@ -256,3 +265,4 @@ About $0.49 in total.
 - Ticket 12: $0.08 (reported by OpenRouter)
 - Ticket 13: under $0.01, one run
 - Final smoke run: $0.009, two runs
+- The two fixes on 17 December: about $0.11 (reported by OpenRouter, rounded up)

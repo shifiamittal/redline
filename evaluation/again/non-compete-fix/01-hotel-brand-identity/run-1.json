@@ -1,0 +1,417 @@
+{
+  "kind": "analysis",
+  "run": 1,
+  "agreement": "01-hotel-brand-identity",
+  "startedAt": "2026-12-17T09:08:37.411Z",
+  "seconds": 11.547,
+  "calls": [
+    {
+      "asked": "contract_risks",
+      "seconds": 8.377,
+      "cost": 0.000429435,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 3547,
+        "outputTokens": 1053,
+        "reasoningTokens": 113,
+        "cost": 0.000429435
+      },
+      "reply": "{\"flags\":[{\"quotes\":[\"The Designer shall be liable for all losses which the Company suffers in connection with the Brand Package, howsoever those losses arise, and no financial limit shall apply to that liability.\"],\"reading\":\"The Designer pays all the Company's losses connected with the Brand Package with no cap, and the Company gains.\",\"costsPerson\":true,\"checkId\":\"unlimited-liability\",\"paidOnlyAfterClientIsPaid\":false,\"barsOtherWork\":false,\"severity\":\"High\",\"claim\":\"You must cover all losses the company suffers in connection with the Brand Package, however they arise, and there is no limit on what you could owe.\",\"notCovered\":\"a cap on what you may owe\",\"dependsOn\":\"the project is large or the brand is central to the company's business\",\"gist\":\"No cap on what you owe\"},{\"quotes\":[\"The Company's liability to the Designer shall not exceed the Fee, apart from its duty to pay the Fee itself and any interest.\"],\"reading\":\"The Company's own liability is capped at the Fee while the Designer's is not, so the Company gains.\",\"costsPerson\":true,\"checkId\":\"other\",\"paidOnlyAfterClientIsPaid\":false,\"barsOtherWork\":false,\"severity\":\"Medium\",\"claim\":\"The company's own liability to you is capped at the fee, while your liability to it has no cap in clause 8.4.\",\"notCovered\":\"a matching cap on your liability\",\"dependsOn\":\"you would face a large claim\",\"gist\":\"One-sided liability cap\"},{\"quotes\":[\"At the same time the rights in the Designer Materials shall pass to the Company, and the Designer shall delete any copies that the Designer still holds.\"],\"reading\":\"The Designer gives up rights in all working files, sketches, templates and typefaces, including ones made before the Agreement, and must delete held copies, and the Company gains.\",\"costsPerson\":true,\"checkId\":\"losing-earlier-work\",\"paidOnlyAfterClientIsPaid\":false,\"barsOtherWork\":false,\"severity\":\"High\",\"claim\":\"All your Designer Materials, including sketches, templates and working files you made before this job, become the company's property and you must delete any copies you still hold.\",\"notCovered\":\"payment for the materials you made earlier\",\"dependsOn\":\"you reuse your own templates, grids and icon sets across clients\",\"gist\":\"Your earlier work becomes theirs\"},{\"quotes\":[\"The Company's payment run takes place on the final working day of the month, and each undisputed invoice shall be included in the payment run that next follows the expiry of 60 days from the date on which the invoice was received.\"],\"reading\":\"The Designer is paid only in the company's monthly payment run at least 60 days after each invoice is received, and the Company gains by holding the money.\",\"costsPerson\":true,\"checkId\":\"late-payment\",\"paidOnlyAfterClientIsPaid\":false,\"barsOtherWork\":false,\"severity\":\"Medium\",\"claim\":\"Each invoice is paid at least 60 days after the company receives it, and only in its monthly payment run.\",\"notCovered\":\"a deposit or earlier milestone payment\",\"dependsOn\":\"you rely on steady cash flow\",\"gist\":\"Paid up to 60 days later\"},{\"quotes\":[\"The Designer may show the finished Brand Package in a portfolio and in competition entries after the first hotel has reopened.\"],\"reading\":\"The Designer cannot show the finished work in a portfolio or competitions until the first hotel reopens, and the Company gains control over when the work is seen.\",\"costsPerson\":true,\"checkId\":\"other\",\"paidOnlyAfterClientIsPaid\":false,\"barsOtherWork\":false,\"severity\":\"Low\",\"claim\":\"You can only show the finished Brand Package in your portfolio or in competition entries after the first hotel has reopened.\",\"notCovered\":\"a date for the first hotel reopening\",\"dependsOn\":\"you rely on your portfolio to win new work\",\"gist\":\"Portfolio use delayed\"},{\"quotes\":[\"The Designer warrants that the Brand Package will be original, apart from items disclosed under clause 6.5.\"],\"reading\":\"The Designer promises the Brand Package is original and bears the risk if it is not, and the Company gains a warranty.\",\"costsPerson\":true,\"checkId\":\"other\",\"paidOnlyAfterClientIsPaid\":false,\"barsOtherWork\":false,\"severity\":\"Low\",\"claim\":\"You promise the Brand Package will be original, apart from anything you disclose under clause 6.5.\",\"notCovered\":\"a limit on what an originality breach could cost you\",\"dependsOn\":\"your research or inspiration overlaps with existing designs\",\"gist\":\"You warrant originality\"}]}"
+    },
+    {
+      "asked": "contract_summary",
+      "seconds": 8.984,
+      "cost": 0.0004659,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2846,
+        "outputTokens": 1317,
+        "reasoningTokens": 0,
+        "cost": 0.0004659
+      },
+      "reply": "{\"points\":[\n{\"quotes\":[\"The Company appoints the Designer to create the Brand Package during the Project Period.\"],\"definitions\":[\"\\\"Brand Package\\\" means the logo, colour palette, signage designs, menu templates and brand guidelines listed in the Schedule.\",\"\\\"Project Period\\\" means the period from 16 February 2026 to 29 May 2026.\"],\"claim\":\"You will create the logo, colour palette, signage designs, menu templates and brand guidelines for the hotel company between 16 February 2026 and 29 May 2026.\"},\n{\"quotes\":[\"\\\"Fee\\\" means the sum of £11,400, excluding VAT.\",\"The Fee covers the development of the chosen direction and two sets of amendments to it.\",\"Amendments beyond those two sets shall be charged at £55 per hour, provided the Company has approved an estimate first.\"],\"definitions\":[\"\\\"Fee\\\" means the sum of £11,400, excluding VAT.\"],\"claim\":\"The company pays you £11,400 excluding VAT, which covers the chosen design direction and two sets of changes; further changes cost £55 per hour once you have given an estimate they approve.\"},\n{\"quotes\":[\"The Designer may invoice one third of the Fee on signature, one third when the Company chooses a direction and the balance on delivery of the complete Brand Package.\",\"The Company's payment run takes place on the final working day of the month, and each undisputed invoice shall be included in the payment run that next follows the expiry of 60 days from the date on which the invoice was received.\",\"Interest shall accrue on any overdue sum at 4% a year above the Bank of England base rate.\"],\"definitions\":[\"\\\"Fee\\\" means the sum of £11,400, excluding VAT.\"],\"claim\":\"You can invoice a third of the fee on signature, a third when they choose a direction, and the rest on delivery. Each undisputed invoice is paid in the monthly payment run after 60 days from receipt, with interest at 4% a year above the Bank of England base rate on late sums.\"},\n{\"quotes\":[\"The Company shall reimburse printing and proofing costs on production of receipts, provided that each item over £50 was approved beforehand.\"],\"definitions\":[],\"claim\":\"The company pays back your printing and proofing costs if you show receipts, but only for items over £50 that they approved in advance.\"},\n{\"quotes\":[\"Copyright and all other rights in the Brand Package shall pass to the Company when the Company has paid the Fee in full.\",\"At the same time the rights in the Designer Materials shall pass to the Company, and the Designer shall delete any copies that the Designer still holds.\",\"The Designer may show the finished Brand Package in a portfolio and in competition entries after the first hotel has reopened.\"],\"definitions\":[\"\\\"Fee\\\" means the sum of £11,400, excluding VAT.\",\"\\\"Designer Materials\\\" means all typefaces, icon sets, grids, templates, sketches and working files which the Designer uses in producing the Brand Package, whether they were made before or after the date of this Agreement.\"],\"claim\":\"The company owns the finished brand work and your working files once it has paid the fee in full, and you must delete any copies you still hold. You may show the finished work in your portfolio and in competition entries after the first hotel reopens.\"},\n{\"quotes\":[\"Either party may terminate this Agreement by giving one month's written notice.\",\"On termination the Company shall pay for all work carried out up to the date on which the notice expires, whether or not that work is complete.\",\"A party may terminate this Agreement immediately if the other commits a serious breach and does not put it right within 14 days of being asked to do so.\"],\"definitions\":[],\"claim\":\"Either side can end the contract with one month's written notice, and the company must pay for all work done up to the end of the notice. Either side can end it immediately for a serious breach not put right within 14 days of being asked.\"},\n{\"quotes\":[\"Nothing in this Agreement prevents the Designer from accepting work from any other person, including another hotel operator.\",\"The Designer shall not pass the creative work to another person without the Company's agreement, but may use printers and proofreaders of the Designer's choice.\"],\"definitions\":[],\"claim\":\"You are free to take work from other clients, including other hotel operators, but you cannot hand this creative work to someone else without the company's agreement, though you may choose your own printers and proofreaders.\"},\n{\"quotes\":[\"Each party shall keep secret any information about the other's business which is marked confidential or which is obviously confidential.\",\"The Designer shall not tell anyone the new name of the hotels before the Company announces it.\",\"This clause 7 shall cease to apply three years after the end of the Project Period.\"],\"definitions\":[\"\\\"Project Period\\\" means the period from 16 February 2026 to 29 May 2026.\"],\"claim\":\"You and the company both keep each other's confidential business information secret, and you must not reveal the hotels' new name before the company announces it. This lasts three years after the project ends on 29 May 2026.\"},\n{\"quotes\":[\"The Designer shall be liable for all losses which the Company suffers in connection with the Brand Package, howsoever those losses arise, and no financial limit shall apply to that liability.\",\"The Company's liability to the Designer shall not exceed the Fee, apart from its duty to pay the Fee itself and any interest.\"],\"definitions\":[\"\\\"Fee\\\" means the sum of £11,400, excluding VAT.\"],\"claim\":\"You must cover all losses the company suffers in connection with the brand work, with no financial limit on what you may owe. The company's liability to you is capped at the fee of £11,400 excluding VAT, apart from paying the fee itself and interest.\"},\n{\"quotes\":[\"The Designer shall attend up to four meetings at the hotels, and the Company shall pay standard class rail fares and reasonable overnight accommodation for each of them.\",\"The Company shall supply final wording for signs and menus no later than 13 March 2026.\",\"If the Company is late in supplying anything, the Designer shall be given a fair extension of time.\"],\"definitions\":[],\"claim\":\"You attend up to four meetings at the hotels, with the company paying standard class rail fares and reasonable overnight accommodation. The company must supply final sign and menu wording by 13 March 2026, and if it is late you get a fair extension of time.\"}\n]}"
+    },
+    {
+      "asked": "counter_offers",
+      "seconds": 2.531,
+      "cost": 0.000234585,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 3047,
+        "outputTokens": 270,
+        "reasoningTokens": 0,
+        "cost": 0.000234585
+      },
+      "reply": "{\"offers\":[{\"flag\":1,\"wording\":\"The Designer keeps all rights in the Designer Materials. The Company shall have a licence to use the parts of the Designer Materials that are included in the Brand Package, to use and maintain the Brand Package, once the Company has paid the Fee in full. The Designer may keep copies of the Designer Materials.\"},{\"flag\":2,\"wording\":\"The Designer shall be liable for losses which the Company suffers as a direct result of the Designer's breach of this Agreement, and the Designer's total liability under this Agreement shall not exceed the Fee.\"},{\"flag\":3,\"wording\":\"The Company shall pay each undisputed invoice within 30 days of the date on which the invoice was received.\"},{\"flag\":4,\"wording\":\"The Company's liability to the Designer shall not exceed the Fee, apart from its duty to pay the Fee itself and any interest. The Designer's liability to the Company shall be limited in the same way.\"},{\"flag\":5,\"wording\":\"The Designer may show the finished Brand Package in a portfolio and in competition entries at any time.\"},{\"flag\":6,\"wording\":\"The Designer warrants that the Brand Package will be original, apart from items disclosed under clause 6.5 and apart from anything the Company supplied or asked the Designer to use.\"}]}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "analysis": {
+      "summary": {
+        "points": [
+          {
+            "claim": "You will create the logo, colour palette, signage designs, menu templates and brand guidelines for the hotel company between 16 February 2026 and 29 May 2026.",
+            "sources": [
+              {
+                "start": 1117,
+                "end": 1205,
+                "text": "The Company appoints the Designer to create the Brand Package during the Project Period."
+              },
+              {
+                "start": 548,
+                "end": 672,
+                "text": "\"Brand Package\" means the logo, colour palette, signage designs, menu templates and brand guidelines listed in the Schedule."
+              },
+              {
+                "start": 941,
+                "end": 1012,
+                "text": "\"Project Period\" means the period from 16 February 2026 to 29 May 2026."
+              }
+            ]
+          },
+          {
+            "claim": "The company pays you £11,400 excluding VAT, which covers the chosen design direction and two sets of changes; further changes cost £55 per hour once you have given an estimate they approve.",
+            "sources": [
+              {
+                "start": 894,
+                "end": 940,
+                "text": "\"Fee\" means the sum of £11,400, excluding VAT."
+              },
+              {
+                "start": 2123,
+                "end": 2211,
+                "text": "The Fee covers the development of the chosen direction and two sets of amendments to it."
+              },
+              {
+                "start": 2216,
+                "end": 2335,
+                "text": "Amendments beyond those two sets shall be charged at £55 per hour, provided the Company has approved an estimate first."
+              },
+              {
+                "start": 894,
+                "end": 940,
+                "text": "\"Fee\" means the sum of £11,400, excluding VAT."
+              }
+            ]
+          },
+          {
+            "claim": "You can invoice a third of the fee on signature, a third when they choose a direction, and the rest on delivery. Each undisputed invoice is paid in the monthly payment run after 60 days from receipt, with interest at 4% a year above the Bank of England base rate on late sums.",
+            "sources": [
+              {
+                "start": 2465,
+                "end": 2630,
+                "text": "The Designer may invoice one third of the Fee on signature, one third when the Company chooses a direction and the balance on delivery of the complete Brand Package."
+              },
+              {
+                "start": 2749,
+                "end": 2979,
+                "text": "The Company's payment run takes place on the final working day of the month, and each undisputed invoice shall be included in the payment run that next follows the expiry of 60 days from the date on which the invoice was received."
+              },
+              {
+                "start": 2984,
+                "end": 3074,
+                "text": "Interest shall accrue on any overdue sum at 4% a year above the Bank of England base rate."
+              },
+              {
+                "start": 894,
+                "end": 940,
+                "text": "\"Fee\" means the sum of £11,400, excluding VAT."
+              }
+            ]
+          },
+          {
+            "claim": "The company pays back your printing and proofing costs if you show receipts, but only for items over £50 that they approved in advance.",
+            "sources": [
+              {
+                "start": 3079,
+                "end": 3219,
+                "text": "The Company shall reimburse printing and proofing costs on production of receipts, provided that each item over £50 was approved beforehand."
+              }
+            ]
+          },
+          {
+            "claim": "The company owns the finished brand work and your working files once it has paid the fee in full, and you must delete any copies you still hold. You may show the finished work in your portfolio and in competition entries after the first hotel reopens.",
+            "sources": [
+              {
+                "start": 3366,
+                "end": 3486,
+                "text": "Copyright and all other rights in the Brand Package shall pass to the Company when the Company has paid the Fee in full."
+              },
+              {
+                "start": 3491,
+                "end": 3643,
+                "text": "At the same time the rights in the Designer Materials shall pass to the Company, and the Designer shall delete any copies that the Designer still holds."
+              },
+              {
+                "start": 3648,
+                "end": 3774,
+                "text": "The Designer may show the finished Brand Package in a portfolio and in competition entries after the first hotel has reopened."
+              },
+              {
+                "start": 894,
+                "end": 940,
+                "text": "\"Fee\" means the sum of £11,400, excluding VAT."
+              },
+              {
+                "start": 673,
+                "end": 893,
+                "text": "\"Designer Materials\" means all typefaces, icon sets, grids, templates, sketches and working files which the Designer uses in producing the Brand Package, whether they were made before or after the date of this Agreement."
+              }
+            ]
+          },
+          {
+            "claim": "Either side can end the contract with one month's written notice, and the company must pay for all work done up to the end of the notice. Either side can end it immediately for a serious breach not put right within 14 days of being asked.",
+            "sources": [
+              {
+                "start": 4993,
+                "end": 5072,
+                "text": "Either party may terminate this Agreement by giving one month's written notice."
+              },
+              {
+                "start": 5077,
+                "end": 5220,
+                "text": "On termination the Company shall pay for all work carried out up to the date on which the notice expires, whether or not that work is complete."
+              },
+              {
+                "start": 5225,
+                "end": 5377,
+                "text": "A party may terminate this Agreement immediately if the other commits a serious breach and does not put it right within 14 days of being asked to do so."
+              }
+            ]
+          },
+          {
+            "claim": "You are free to take work from other clients, including other hotel operators, but you cannot hand this creative work to someone else without the company's agreement, though you may choose your own printers and proofreaders.",
+            "sources": [
+              {
+                "start": 1336,
+                "end": 1460,
+                "text": "Nothing in this Agreement prevents the Designer from accepting work from any other person, including another hotel operator."
+              },
+              {
+                "start": 5629,
+                "end": 5789,
+                "text": "The Designer shall not pass the creative work to another person without the Company's agreement, but may use printers and proofreaders of the Designer's choice."
+              }
+            ]
+          },
+          {
+            "claim": "You and the company both keep each other's confidential business information secret, and you must not reveal the hotels' new name before the company announces it. This lasts three years after the project ends on 29 May 2026.",
+            "sources": [
+              {
+                "start": 3972,
+                "end": 4108,
+                "text": "Each party shall keep secret any information about the other's business which is marked confidential or which is obviously confidential."
+              },
+              {
+                "start": 4113,
+                "end": 4207,
+                "text": "The Designer shall not tell anyone the new name of the hotels before the Company announces it."
+              },
+              {
+                "start": 4212,
+                "end": 4295,
+                "text": "This clause 7 shall cease to apply three years after the end of the Project Period."
+              },
+              {
+                "start": 941,
+                "end": 1012,
+                "text": "\"Project Period\" means the period from 16 February 2026 to 29 May 2026."
+              }
+            ]
+          },
+          {
+            "claim": "You must cover all losses the company suffers in connection with the brand work, with no financial limit on what you may owe. The company's liability to you is capped at the fee of £11,400 excluding VAT, apart from paying the fee itself and interest.",
+            "sources": [
+              {
+                "start": 4650,
+                "end": 4841,
+                "text": "The Designer shall be liable for all losses which the Company suffers in connection with the Brand Package, howsoever those losses arise, and no financial limit shall apply to that liability."
+              },
+              {
+                "start": 4846,
+                "end": 4971,
+                "text": "The Company's liability to the Designer shall not exceed the Fee, apart from its duty to pay the Fee itself and any interest."
+              },
+              {
+                "start": 894,
+                "end": 940,
+                "text": "\"Fee\" means the sum of £11,400, excluding VAT."
+              }
+            ]
+          },
+          {
+            "claim": "You attend up to four meetings at the hotels, with the company paying standard class rail fares and reasonable overnight accommodation. The company must supply final sign and menu wording by 13 March 2026, and if it is late you get a fair extension of time.",
+            "sources": [
+              {
+                "start": 1465,
+                "end": 1634,
+                "text": "The Designer shall attend up to four meetings at the hotels, and the Company shall pay standard class rail fares and reasonable overnight accommodation for each of them."
+              },
+              {
+                "start": 1814,
+                "end": 1901,
+                "text": "The Company shall supply final wording for signs and menus no later than 13 March 2026."
+              },
+              {
+                "start": 1906,
+                "end": 2005,
+                "text": "If the Company is late in supplying anything, the Designer shall be given a fair extension of time."
+              }
+            ]
+          }
+        ],
+        "someDropped": false
+      },
+      "flags": [
+        {
+          "checkId": "losing-earlier-work",
+          "severity": "High",
+          "gist": "Your earlier work becomes theirs",
+          "claim": "All your Designer Materials, including sketches, templates and working files you made before this job, become the company's property and you must delete any copies you still hold.",
+          "notCovered": "This sentence doesn't mention payment for the materials you made earlier.",
+          "dependsOn": "This matters more if you reuse your own templates, grids and icon sets across clients.",
+          "sources": [
+            {
+              "start": 3491,
+              "end": 3643,
+              "text": "At the same time the rights in the Designer Materials shall pass to the Company, and the Designer shall delete any copies that the Designer still holds."
+            }
+          ],
+          "counterOffer": "The Designer keeps all rights in the Designer Materials. The Company shall have a licence to use the parts of the Designer Materials that are included in the Brand Package, to use and maintain the Brand Package, once the Company has paid the Fee in full. The Designer may keep copies of the Designer Materials."
+        },
+        {
+          "checkId": "unlimited-liability",
+          "severity": "High",
+          "gist": "No cap on what you owe",
+          "claim": "You must cover all losses the company suffers in connection with the Brand Package, however they arise, and there is no limit on what you could owe.",
+          "notCovered": "This sentence doesn't mention a cap on what you may owe.",
+          "dependsOn": "This matters more if the project is large or the brand is central to the company's business.",
+          "sources": [
+            {
+              "start": 4650,
+              "end": 4841,
+              "text": "The Designer shall be liable for all losses which the Company suffers in connection with the Brand Package, howsoever those losses arise, and no financial limit shall apply to that liability."
+            }
+          ],
+          "counterOffer": "The Designer shall be liable for losses which the Company suffers as a direct result of the Designer's breach of this Agreement, and the Designer's total liability under this Agreement shall not exceed the Fee."
+        },
+        {
+          "checkId": "late-payment",
+          "severity": "Medium",
+          "gist": "Paid up to 60 days later",
+          "claim": "Each invoice is paid at least 60 days after the company receives it, and only in its monthly payment run.",
+          "notCovered": "This sentence doesn't mention a deposit or earlier milestone payment.",
+          "dependsOn": "This matters more if you rely on steady cash flow.",
+          "sources": [
+            {
+              "start": 2749,
+              "end": 2979,
+              "text": "The Company's payment run takes place on the final working day of the month, and each undisputed invoice shall be included in the payment run that next follows the expiry of 60 days from the date on which the invoice was received."
+            }
+          ],
+          "counterOffer": "The Company shall pay each undisputed invoice within 30 days of the date on which the invoice was received."
+        },
+        {
+          "checkId": "other",
+          "severity": "Medium",
+          "gist": "One-sided liability cap",
+          "claim": "The company's own liability to you is capped at the fee, while your liability to it has no cap in clause 8.4.",
+          "notCovered": "This sentence doesn't mention a matching cap on your liability.",
+          "dependsOn": "This matters more if you would face a large claim.",
+          "sources": [
+            {
+              "start": 4846,
+              "end": 4971,
+              "text": "The Company's liability to the Designer shall not exceed the Fee, apart from its duty to pay the Fee itself and any interest."
+            }
+          ],
+          "counterOffer": "The Company's liability to the Designer shall not exceed the Fee, apart from its duty to pay the Fee itself and any interest. The Designer's liability to the Company shall be limited in the same way."
+        },
+        {
+          "checkId": "other",
+          "severity": "Low",
+          "gist": "Portfolio use delayed",
+          "claim": "You can only show the finished Brand Package in your portfolio or in competition entries after the first hotel has reopened.",
+          "notCovered": "This sentence doesn't mention a date for the first hotel reopening.",
+          "dependsOn": "This matters more if you rely on your portfolio to win new work.",
+          "sources": [
+            {
+              "start": 3648,
+              "end": 3774,
+              "text": "The Designer may show the finished Brand Package in a portfolio and in competition entries after the first hotel has reopened."
+            }
+          ],
+          "counterOffer": "The Designer may show the finished Brand Package in a portfolio and in competition entries at any time."
+        },
+        {
+          "checkId": "other",
+          "severity": "Low",
+          "gist": "You warrant originality",
+          "claim": "You promise the Brand Package will be original, apart from anything you disclose under clause 6.5.",
+          "notCovered": "This sentence doesn't mention a limit on what an originality breach could cost you.",
+          "dependsOn": "This matters more if your research or inspiration overlaps with existing designs.",
+          "sources": [
+            {
+              "start": 4330,
+              "end": 4437,
+              "text": "The Designer warrants that the Brand Package will be original, apart from items disclosed under clause 6.5."
+            }
+          ],
+          "counterOffer": "The Designer warrants that the Brand Package will be original, apart from items disclosed under clause 6.5 and apart from anything the Company supplied or asked the Designer to use."
+        }
+      ],
+      "droppedClaims": "none",
+      "noSeriousRisks": false,
+      "checks": [
+        {
+          "id": "unlimited-liability",
+          "text": "Unlimited liability: no cap on what the freelancer may have to pay"
+        },
+        {
+          "id": "losing-earlier-work",
+          "text": "Losing earlier work: the client takes ownership of things made before this job"
+        },
+        {
+          "id": "late-payment",
+          "text": "Payment later than 30 days after invoice, or only once the client is paid"
+        },
+        {
+          "id": "ownership-before-payment",
+          "text": "Ownership passes to the client before they have paid"
+        },
+        {
+          "id": "non-compete",
+          "text": "Non-compete: limits who else the freelancer may work for"
+        },
+        {
+          "id": "ending-without-pay",
+          "text": "Client can end the job without paying for work already done"
+        },
+        {
+          "id": "short-notice-ending",
+          "text": "Client can end the job at short notice, with payment for work done"
+        },
+        {
+          "id": "client-changes-terms",
+          "text": "Client can change the terms on their own"
+        },
+        {
+          "id": "private-arbitration",
+          "text": "Disputes must go to private arbitration, or no group claims"
+        },
+        {
+          "id": "renewal-or-exit-fee",
+          "text": "Automatic renewal or a fee for leaving"
+        }
+      ],
+      "untuned": false
+    }
+  }
+}

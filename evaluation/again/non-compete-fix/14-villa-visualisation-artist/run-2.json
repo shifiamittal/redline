@@ -1,0 +1,345 @@
+{
+  "kind": "analysis",
+  "run": 2,
+  "agreement": "14-villa-visualisation-artist",
+  "startedAt": "2026-12-17T09:10:36.961Z",
+  "seconds": 11.794,
+  "calls": [
+    {
+      "asked": "contract_risks",
+      "seconds": 6.252,
+      "cost": 0.000365035,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 3195,
+        "outputTokens": 901,
+        "reasoningTokens": 91,
+        "cost": 0.000365035
+      },
+      "reply": "{\"flags\": [\n{\"quotes\": [\"If an image or the film departs from the drawings and a buyer withdraws, seeks a lower price or makes a complaint for that reason, the Artist shall restore the Developer to the position it would have enjoyed had the sale gone ahead as planned.\", \"That duty extends to the value of every villa affected, and the price of this Contract shall not be taken as a measure of what the Artist owes.\"], \"reading\": \"The Artist pays the Developer for every villa sale lost or reduced because of a departure from the drawings, with no cap, and the Developer gains.\", \"costsPerson\": true, \"checkId\": \"unlimited-liability\", \"paidOnlyAfterClientIsPaid\": false, \"barsOtherWork\": false, \"severity\": \"High\", \"claim\": \"If any image or the film strays from the drawings and a buyer pulls out or complains, you must make up the Developer's loss on every villa affected, with no limit tied to your AED 74,000 fee.\", \"notCovered\": \"a cap on what you may owe\", \"dependsOn\": \"the drawings are inaccurate or change often\", \"gist\": \"No cap on what you owe\"},\n{\"quotes\": [\"Every model, texture, material and lighting arrangement found in the scene files is included in what the Developer acquires, and it makes no difference that the Artist may have prepared it for an earlier purpose or an earlier customer.\", \"The Artist shall not reproduce any of them in work for others.\"], \"reading\": \"The Artist hands over scene files including assets made earlier for other customers and may not reuse them in any other work, and the Developer gains.\", \"costsPerson\": true, \"checkId\": \"losing-earlier-work\", \"paidOnlyAfterClientIsPaid\": false, \"barsOtherWork\": true, \"severity\": \"High\", \"claim\": \"Everything in the scene files, including models and textures you made earlier for other customers, becomes the Developer's, and you may never reproduce any of it in work for others.\", \"notCovered\": \"a limit on how long the ban lasts\", \"dependsOn\": \"you reuse your own asset library across projects\", \"gist\": \"You lose your earlier work and can't reuse it\"},\n{\"quotes\": [\"Each part shall fall due sixty (60) days after the Developer's finance department has stamped the Artist's invoice as received.\"], \"reading\": \"The Artist is paid sixty days after the Developer stamps the invoice as received, and the Developer gains by holding the money.\", \"costsPerson\": true, \"checkId\": \"late-payment\", \"paidOnlyAfterClientIsPaid\": false, \"barsOtherWork\": false, \"severity\": \"Medium\", \"claim\": \"Each payment is due sixty days after the Developer's finance department stamps your invoice as received, which is later than 30 days after invoicing.\", \"notCovered\": \"a deadline for stamping the invoice\", \"dependsOn\": \"you need steady cash flow\", \"gist\": \"Paid 60 days after invoice stamping\"},\n{\"quotes\": [\"The Developer grants the Artist permission to show the images and the film in a portfolio once the villas have been advertised to the public.\"], \"reading\": \"The Artist may show the work in her portfolio only after the Developer advertises the villas publicly, and the Developer controls when that happens.\", \"costsPerson\": true, \"checkId\": \"other\", \"paidOnlyAfterClientIsPaid\": false, \"barsOtherWork\": false, \"severity\": \"Low\", \"claim\": \"You may show this work in your portfolio only once the Developer has advertised the villas to the public, which it controls.\", \"notCovered\": \"a deadline for the public advertising\", \"dependsOn\": \"you rely on portfolio work to win new clients\", \"gist\": \"Portfolio use waits on Developer's advertising\"}\n]}"
+    },
+    {
+      "asked": "contract_summary",
+      "seconds": 6.589,
+      "cost": 0.0003879,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2476,
+        "outputTokens": 1116,
+        "reasoningTokens": 0,
+        "cost": 0.0003879
+      },
+      "reply": "{\"points\": [\n{\"quotes\": [\"The Artist shall produce the following from the drawings supplied by the Developer: (a) twelve exterior images of the villas in daylight and at dusk; (b) eight interior images; and (c) one film of ninety seconds showing a journey through the community.\"], \"definitions\": [], \"claim\": \"You will make twelve exterior images, eight interior images and a ninety-second film from the developer's drawings.\"},\n{\"quotes\": [\"Work starts on 25 May 2026 and ends on 24 August 2026.\", \"If the Developer changes the drawings after work has started, the Artist is entitled to additional time that reflects the extent of the change.\"], \"definitions\": [], \"claim\": \"Your work runs from 25 May 2026 to 24 August 2026, with extra time if the developer changes the drawings.\"},\n{\"quotes\": [\"The total price is AED 74,000.\", \"The Developer shall pay AED 14,800 within seven days of signature, and this sum is not refundable if the Developer cancels.\", \"The remainder is payable in two equal parts, the first after approval of the still images and the second after approval of the film.\", \"Each part shall fall due sixty (60) days after the Developer's finance department has stamped the Artist's invoice as received.\", \"Value added tax shall be added if it applies.\"], \"definitions\": [], \"claim\": \"The total price is AED 74,000: AED 14,800 within seven days of signing (not refundable if the developer cancels), then two equal parts due 60 days after the developer stamps your invoice, plus VAT if it applies.\"},\n{\"quotes\": [\"The Artist shall submit a grey draft of each image before adding colour and light.\", \"The Developer may request alterations twice for each image and twice for the film.\", \"Further alterations, and alterations caused by changed drawings, are charged at AED 310 per hour.\", \"The Developer shall reply to each submission within seven working days.\"], \"definitions\": [], \"claim\": \"You send a grey draft of each image first; the developer may ask for changes twice per image and twice for the film, and further changes cost AED 310 per hour. The developer must reply within seven working days.\"},\n{\"quotes\": [\"When the corresponding part of the price has been paid, the images and the film become the property of the Developer.\", \"The Artist shall at that time deliver the images as high-resolution files and shall deliver the complete scene files from which they were made.\", \"The Artist shall not reproduce any of them in work for others.\", \"The Developer grants the Artist permission to show the images and the film in a portfolio once the villas have been advertised to the public.\"], \"definitions\": [], \"claim\": \"Once paid, the developer owns the images, film and all the scene files, and you may not reuse anything in them for others. You may show the work in your portfolio once the villas are advertised publicly.\"},\n{\"quotes\": [\"The Artist shall follow the drawings, and shall ask the Developer if any dimension is missing.\", \"The Developer is responsible for the accuracy of the drawings and for obtaining any permit required for its advertising.\", \"If an image or the film departs from the drawings and a buyer withdraws, seeks a lower price or makes a complaint for that reason, the Artist shall restore the Developer to the position it would have enjoyed had the sale gone ahead as planned.\", \"That duty extends to the value of every villa affected, and the price of this Contract shall not be taken as a measure of what the Artist owes.\"], \"definitions\": [], \"claim\": \"You follow the drawings and the developer is responsible for their accuracy and for advertising permits. If your work departs from the drawings and a buyer pulls out, you could owe the value of every affected villa, not just the contract price.\"},\n{\"quotes\": [\"The Artist shall not disclose the selling prices of the villas or the names of buyers.\", \"This obligation ends when the last villa has been sold.\"], \"definitions\": [], \"claim\": \"You must keep the villas' selling prices and buyers' names private until the last villa is sold.\"},\n{\"quotes\": [\"The Artist may accept work from other developers during and after this Contract.\"], \"definitions\": [], \"claim\": \"You are free to work for other developers during and after this contract.\"},\n{\"quotes\": [\"Either party may cancel this Contract by giving thirty days' notice in writing.\", \"If the Developer cancels, it shall pay for each image and each part of the film in proportion to its state of completion on the last day of the notice, in addition to the sum paid under Article 4.2.\"], \"definitions\": [], \"claim\": \"Either side can end the contract with thirty days' written notice. If the developer cancels, it pays for work completed as well as the AED 14,800 already paid.\"},\n{\"quotes\": [\"A party that is prevented from performing by an event that it could neither foresee nor avoid is excused for as long as the event continues.\", \"The Artist is an independent professional and is responsible for her own licence to practise and for her own residence permit.\"], \"definitions\": [], \"claim\": \"Both sides are excused for events they could not foresee or avoid. You work for yourself and are responsible for your own licence and residence permit.\"}\n]}"
+    },
+    {
+      "asked": "counter_offers",
+      "seconds": 5.193,
+      "cost": 0.000205035,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2653,
+        "outputTokens": 270,
+        "reasoningTokens": 0,
+        "cost": 0.000205035
+      },
+      "reply": "{\"offers\":[{\"flag\":1,\"wording\":\"The Developer acquires the images and the film as delivered, together with the scene files. Models, textures, materials and lighting arrangements that the Artist prepared before this Contract remain the Artist's property, and the Developer receives a licence to use them as part of the scene files. The Artist may reuse her own models, textures, materials and lighting arrangements in work for others, provided she does not reproduce the images or the film delivered under this Contract.\"},{\"flag\":2,\"wording\":\"If an image or the film departs from the drawings because of a fault by the Artist, and the Developer shows that a buyer withdrew, sought a lower price or complained for that reason, the Artist shall compensate the Developer for that loss. The Artist's total liability under this Contract, however arising, shall not exceed the total price paid under Article 4.\"},{\"flag\":3,\"wording\":\"Each part shall fall due thirty (30) days after the Developer receives the Artist's invoice.\"},{\"flag\":4,\"wording\":\"The Artist may show the images and the film in her portfolio from the date of delivery, and the Developer may ask her in writing to delay showing a work until the villas have been advertised to the public, but for no longer than ninety days from delivery.\"}]}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "analysis": {
+      "summary": {
+        "points": [
+          {
+            "claim": "Your work runs from 25 May 2026 to 24 August 2026, with extra time if the developer changes the drawings.",
+            "sources": [
+              {
+                "start": 921,
+                "end": 975,
+                "text": "Work starts on 25 May 2026 and ends on 24 August 2026."
+              },
+              {
+                "start": 976,
+                "end": 1119,
+                "text": "If the Developer changes the drawings after work has started, the Artist is entitled to additional time that reflects the extent of the change."
+              }
+            ]
+          },
+          {
+            "claim": "The total price is AED 74,000: AED 14,800 within seven days of signing (not refundable if the developer cancels), then two equal parts due 60 days after the developer stamps your invoice, plus VAT if it applies.",
+            "sources": [
+              {
+                "start": 1143,
+                "end": 1173,
+                "text": "The total price is AED 74,000."
+              },
+              {
+                "start": 1178,
+                "end": 1301,
+                "text": "The Developer shall pay AED 14,800 within seven days of signature, and this sum is not refundable if the Developer cancels."
+              },
+              {
+                "start": 1306,
+                "end": 1438,
+                "text": "The remainder is payable in two equal parts, the first after approval of the still images and the second after approval of the film."
+              },
+              {
+                "start": 1443,
+                "end": 1570,
+                "text": "Each part shall fall due sixty (60) days after the Developer's finance department has stamped the Artist's invoice as received."
+              },
+              {
+                "start": 1575,
+                "end": 1620,
+                "text": "Value added tax shall be added if it applies."
+              }
+            ]
+          },
+          {
+            "claim": "You send a grey draft of each image first; the developer may ask for changes twice per image and twice for the film, and further changes cost AED 310 per hour. The developer must reply within seven working days.",
+            "sources": [
+              {
+                "start": 1664,
+                "end": 1746,
+                "text": "The Artist shall submit a grey draft of each image before adding colour and light."
+              },
+              {
+                "start": 1751,
+                "end": 1833,
+                "text": "The Developer may request alterations twice for each image and twice for the film."
+              },
+              {
+                "start": 1838,
+                "end": 1935,
+                "text": "Further alterations, and alterations caused by changed drawings, are charged at AED 310 per hour."
+              },
+              {
+                "start": 1940,
+                "end": 2011,
+                "text": "The Developer shall reply to each submission within seven working days."
+              }
+            ]
+          },
+          {
+            "claim": "Once paid, the developer owns the images, film and all the scene files, and you may not reuse anything in them for others. You may show the work in your portfolio once the villas are advertised publicly.",
+            "sources": [
+              {
+                "start": 2049,
+                "end": 2166,
+                "text": "When the corresponding part of the price has been paid, the images and the film become the property of the Developer."
+              },
+              {
+                "start": 2171,
+                "end": 2314,
+                "text": "The Artist shall at that time deliver the images as high-resolution files and shall deliver the complete scene files from which they were made."
+              },
+              {
+                "start": 2555,
+                "end": 2617,
+                "text": "The Artist shall not reproduce any of them in work for others."
+              },
+              {
+                "start": 2622,
+                "end": 2763,
+                "text": "The Developer grants the Artist permission to show the images and the film in a portfolio once the villas have been advertised to the public."
+              }
+            ]
+          },
+          {
+            "claim": "You follow the drawings and the developer is responsible for their accuracy and for advertising permits. If your work departs from the drawings and a buyer pulls out, you could owe the value of every affected villa, not just the contract price.",
+            "sources": [
+              {
+                "start": 2790,
+                "end": 2884,
+                "text": "The Artist shall follow the drawings, and shall ask the Developer if any dimension is missing."
+              },
+              {
+                "start": 2889,
+                "end": 3009,
+                "text": "The Developer is responsible for the accuracy of the drawings and for obtaining any permit required for its advertising."
+              },
+              {
+                "start": 3014,
+                "end": 3257,
+                "text": "If an image or the film departs from the drawings and a buyer withdraws, seeks a lower price or makes a complaint for that reason, the Artist shall restore the Developer to the position it would have enjoyed had the sale gone ahead as planned."
+              },
+              {
+                "start": 3258,
+                "end": 3401,
+                "text": "That duty extends to the value of every villa affected, and the price of this Contract shall not be taken as a measure of what the Artist owes."
+              }
+            ]
+          },
+          {
+            "claim": "You must keep the villas' selling prices and buyers' names private until the last villa is sold.",
+            "sources": [
+              {
+                "start": 3431,
+                "end": 3517,
+                "text": "The Artist shall not disclose the selling prices of the villas or the names of buyers."
+              },
+              {
+                "start": 3518,
+                "end": 3573,
+                "text": "This obligation ends when the last villa has been sold."
+              }
+            ]
+          },
+          {
+            "claim": "You are free to work for other developers during and after this contract.",
+            "sources": [
+              {
+                "start": 3598,
+                "end": 3678,
+                "text": "The Artist may accept work from other developers during and after this Contract."
+              }
+            ]
+          },
+          {
+            "claim": "Both sides are excused for events they could not foresee or avoid. You work for yourself and are responsible for your own licence and residence permit.",
+            "sources": [
+              {
+                "start": 4042,
+                "end": 4182,
+                "text": "A party that is prevented from performing by an event that it could neither foresee nor avoid is excused for as long as the event continues."
+              },
+              {
+                "start": 4295,
+                "end": 4421,
+                "text": "The Artist is an independent professional and is responsible for her own licence to practise and for her own residence permit."
+              }
+            ]
+          }
+        ],
+        "someDropped": true
+      },
+      "flags": [
+        {
+          "checkId": "losing-earlier-work",
+          "severity": "High",
+          "gist": "You lose your earlier work and can't reuse it",
+          "claim": "Everything in the scene files, including models and textures you made earlier for other customers, becomes the Developer's, and you may never reproduce any of it in work for others.",
+          "notCovered": "These sentences don't mention a limit on how long the ban lasts.",
+          "dependsOn": "This matters more if you reuse your own asset library across projects.",
+          "sources": [
+            {
+              "start": 2319,
+              "end": 2554,
+              "text": "Every model, texture, material and lighting arrangement found in the scene files is included in what the Developer acquires, and it makes no difference that the Artist may have prepared it for an earlier purpose or an earlier customer."
+            },
+            {
+              "start": 2555,
+              "end": 2617,
+              "text": "The Artist shall not reproduce any of them in work for others."
+            }
+          ],
+          "counterOffer": "The Developer acquires the images and the film as delivered, together with the scene files. Models, textures, materials and lighting arrangements that the Artist prepared before this Contract remain the Artist's property, and the Developer receives a licence to use them as part of the scene files. The Artist may reuse her own models, textures, materials and lighting arrangements in work for others, provided she does not reproduce the images or the film delivered under this Contract."
+        },
+        {
+          "checkId": "unlimited-liability",
+          "severity": "High",
+          "gist": "No cap on what you owe",
+          "claim": "If any image or the film strays from the drawings and a buyer pulls out or complains, you must make up the Developer's loss on every villa affected, with no limit tied to your AED 74,000 fee.",
+          "notCovered": "These sentences don't mention a cap on what you may owe.",
+          "dependsOn": "This matters more if the drawings are inaccurate or change often.",
+          "sources": [
+            {
+              "start": 3014,
+              "end": 3257,
+              "text": "If an image or the film departs from the drawings and a buyer withdraws, seeks a lower price or makes a complaint for that reason, the Artist shall restore the Developer to the position it would have enjoyed had the sale gone ahead as planned."
+            },
+            {
+              "start": 3258,
+              "end": 3401,
+              "text": "That duty extends to the value of every villa affected, and the price of this Contract shall not be taken as a measure of what the Artist owes."
+            }
+          ],
+          "counterOffer": "If an image or the film departs from the drawings because of a fault by the Artist, and the Developer shows that a buyer withdrew, sought a lower price or complained for that reason, the Artist shall compensate the Developer for that loss. The Artist's total liability under this Contract, however arising, shall not exceed the total price paid under Article 4."
+        },
+        {
+          "checkId": "late-payment",
+          "severity": "Medium",
+          "gist": "Paid 60 days after invoice stamping",
+          "claim": "Each payment is due sixty days after the Developer's finance department stamps your invoice as received, which is later than 30 days after invoicing.",
+          "notCovered": "This sentence doesn't mention a deadline for stamping the invoice.",
+          "dependsOn": "This matters more if you need steady cash flow.",
+          "sources": [
+            {
+              "start": 1443,
+              "end": 1570,
+              "text": "Each part shall fall due sixty (60) days after the Developer's finance department has stamped the Artist's invoice as received."
+            }
+          ],
+          "counterOffer": "Each part shall fall due thirty (30) days after the Developer receives the Artist's invoice."
+        },
+        {
+          "checkId": "other",
+          "severity": "Low",
+          "gist": "Portfolio use waits on Developer's advertising",
+          "claim": "You may show this work in your portfolio only once the Developer has advertised the villas to the public, which it controls.",
+          "notCovered": "This sentence doesn't mention a deadline for the public advertising.",
+          "dependsOn": "This matters more if you rely on portfolio work to win new clients.",
+          "sources": [
+            {
+              "start": 2622,
+              "end": 2763,
+              "text": "The Developer grants the Artist permission to show the images and the film in a portfolio once the villas have been advertised to the public."
+            }
+          ],
+          "counterOffer": "The Artist may show the images and the film in her portfolio from the date of delivery, and the Developer may ask her in writing to delay showing a work until the villas have been advertised to the public, but for no longer than ninety days from delivery."
+        }
+      ],
+      "droppedClaims": "none",
+      "noSeriousRisks": false,
+      "checks": [
+        {
+          "id": "unlimited-liability",
+          "text": "Unlimited liability: no cap on what the freelancer may have to pay"
+        },
+        {
+          "id": "losing-earlier-work",
+          "text": "Losing earlier work: the client takes ownership of things made before this job"
+        },
+        {
+          "id": "late-payment",
+          "text": "Payment later than 30 days after invoice, or only once the client is paid"
+        },
+        {
+          "id": "ownership-before-payment",
+          "text": "Ownership passes to the client before they have paid"
+        },
+        {
+          "id": "non-compete",
+          "text": "Non-compete: limits who else the freelancer may work for"
+        },
+        {
+          "id": "ending-without-pay",
+          "text": "Client can end the job without paying for work already done"
+        },
+        {
+          "id": "short-notice-ending",
+          "text": "Client can end the job at short notice, with payment for work done"
+        },
+        {
+          "id": "client-changes-terms",
+          "text": "Client can change the terms on their own"
+        },
+        {
+          "id": "private-arbitration",
+          "text": "Disputes must go to private arbitration, or no group claims"
+        },
+        {
+          "id": "renewal-or-exit-fee",
+          "text": "Automatic renewal or a fee for leaving"
+        }
+      ],
+      "untuned": false
+    }
+  }
+}

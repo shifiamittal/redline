@@ -43,6 +43,11 @@ document, so it can be caught by a program as well as by a person.
   verbatim in the stored text before showing the flag.
 - **Build:** the stored text must be exactly what was parsed, with no later
   cleanup that changes characters, or valid quotes will fail the check.
+- **Build:** a quote that is only a piece of a sentence is refused, and so is the
+  claim made from it. Where the piece can be placed in one sentence, the model is
+  given that whole sentence and writes a new claim from it. If it can't, the risk is
+  reported as left out. (Added 17 December 2026, after a real ban on other work was
+  hidden in every run of one evaluation agreement.)
 - **Testing:** tests assert on the check, not on wording. A flag with a
   missing or non-matching quote must never reach the screen.
 - **Ruled out:** scanned documents and OCR. A quote is worthless if the text

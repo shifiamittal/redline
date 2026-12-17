@@ -1,0 +1,329 @@
+{
+  "kind": "analysis",
+  "run": 1,
+  "agreement": "03-oat-company-copywriter",
+  "startedAt": "2026-12-17T09:08:37.426Z",
+  "seconds": 10.255,
+  "calls": [
+    {
+      "asked": "contract_risks",
+      "seconds": 7.397,
+      "cost": 0.00026406,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2872,
+        "outputTokens": 594,
+        "reasoningTokens": 39,
+        "cost": 0.00026406
+      },
+      "reply": "{\"flags\":[{\"quotes\":[\"If a claim in one of your pieces lands us in trouble with the food safety people, a customer or a competitor, you'd be the one to make it good.\",\"That means covering the fines, the lawyers, the cost of pulling stock off shelves and whatever else it comes to, however big the bill.\"],\"reading\":\"Fionnuala pays the company's fines, legal costs, recall costs and anything else, with no limit, and the company gains.\",\"costsPerson\":true,\"checkId\":\"unlimited-liability\",\"paidOnlyAfterClientIsPaid\":false,\"barsOtherWork\":false,\"severity\":\"High\",\"claim\":\"If a claim in your writing gets the company into trouble, you must cover the fines, lawyers, stock recalls and everything else, however big the bill.\",\"notCovered\":\"a cap on the amount you could owe\",\"dependsOn\":\"you write about health claims\",\"gist\":\"No cap on what you owe\"},{\"quotes\":[\"We plan more than we publish, so if a piece doesn't make the cut we won't owe you anything for it, even when you've finished it and done the changes we asked for.\",\"In that case the piece is yours and you're welcome to sell it to somebody else.\"],\"reading\":\"Fionnuala does finished work and gets nothing for it if the company chooses not to publish, and the company gains free choice over this.\",\"costsPerson\":true,\"checkId\":\"ending-without-pay\",\"paidOnlyAfterClientIsPaid\":false,\"barsOtherWork\":false,\"severity\":\"Medium\",\"claim\":\"The company can decide not to publish a piece you have finished and revised, and then owes you nothing for it. The piece stays yours to sell elsewhere.\",\"notCovered\":\"a limit on how many pieces can go unpaid\",\"dependsOn\":\"you rely on this income\",\"gist\":\"Unpublished work goes unpaid\"},{\"quotes\":[\"You can invoice us for a piece from the day it appears on our website or goes out to customers.\",\"Our accounts people settle invoices on a 45-day cycle, counted from the day yours reaches them.\"],\"reading\":\"Fionnuala waits until publication to invoice and then up to 45 days more for payment, and the company gains the use of the money.\",\"costsPerson\":true,\"checkId\":\"late-payment\",\"paidOnlyAfterClientIsPaid\":false,\"barsOtherWork\":false,\"severity\":\"Medium\",\"claim\":\"You can only invoice once a piece is published, and the company then pays on a 45-day cycle from when your invoice arrives.\",\"notCovered\":\"interest or a charge for late payment\",\"dependsOn\":\"you need steady cash flow\",\"gist\":\"Paid up to 45 days after invoicing\"}]}"
+    },
+    {
+      "asked": "contract_summary",
+      "seconds": 7.473,
+      "cost": 0.00032915,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2156,
+        "outputTokens": 977,
+        "reasoningTokens": 0,
+        "cost": 0.00032915
+      },
+      "reply": "{\"points\": [\n{\"quotes\": [\"Each month we'll ask you for roughly four blog articles of 800 to 1,000 words and the wording for one email to customers.\", \"You'll have two weeks to write each piece, and if you need longer, just let Aoibhe know before it's due.\"], \"definitions\": [], \"claim\": \"Each month you write about four blog articles of 800 to 1,000 words and the wording for one customer email, with two weeks to write each piece if you tell Aoibhe before it's due.\"}, {\"quotes\": [\"It's €180 for each article and €90 for each email.\", \"Those figures don't include VAT, so add that if you're registered.\"], \"definitions\": [], \"claim\": \"You are paid €180 for each article and €90 for each email, not including sales tax (VAT), which you add if you are registered.\"}, {\"quotes\": [\"You can invoice us for a piece from the day it appears on our website or goes out to customers.\", \"Our accounts people settle invoices on a 45-day cycle, counted from the day yours reaches them.\"], \"definitions\": [], \"claim\": \"You can invoice the company for a piece from the day it is published or sent out, and they pay invoices within 45 days of receiving them.\"}, {\"quotes\": [\"We plan more than we publish, so if a piece doesn't make the cut we won't owe you anything for it, even when you've finished it and done the changes we asked for.\", \"In that case the piece is yours and you're welcome to sell it to somebody else.\"], \"definitions\": [], \"claim\": \"If the company decides not to publish a piece, they pay you nothing for it, even after your changes, and the piece stays yours to sell elsewhere.\"}, {\"quotes\": [\"Two rounds of changes are part of the price.\", \"If we're still not happy after that, we'll either pay you €35 for each extra round or call it a day on that piece.\"], \"definitions\": [], \"claim\": \"Two rounds of changes are included in the price; after that the company either pays you €35 for each extra round or drops the piece.\"}, {\"quotes\": [\"Until we've paid for a piece, it belongs to you.\", \"Once your invoice for it is settled, the copyright moves over to us and we can edit the piece, shorten it or use it on our packaging.\", \"Anything you wrote before you met us, and anything you write for other people, has nothing to do with us.\"], \"definitions\": [], \"claim\": \"Each piece belongs to you until your invoice for it is paid; then the copyright passes to the company, who can edit it or use it on packaging. Your earlier and other work stays yours.\"}, {\"quotes\": [\"We don't put writers' names on the blog, but you can tell people you write for us and show them the published pieces.\"], \"definitions\": [], \"claim\": \"The company does not put writers' names on the blog, but you may tell people you write for them and show the published pieces.\"}, {\"quotes\": [\"Please check any health claim against the approved list that Aoibhe will give you, and if something isn't on the list, leave it out.\"], \"definitions\": [], \"claim\": \"You must check every health claim against Aoibhe's approved list and leave out anything not on it.\"}, {\"quotes\": [\"If a claim in one of your pieces lands us in trouble with the food safety people, a customer or a competitor, you'd be the one to make it good.\", \"That means covering the fines, the lawyers, the cost of pulling stock off shelves and whatever else it comes to, however big the bill.\"], \"definitions\": [], \"claim\": \"If a claim in your piece gets the company into trouble, you must cover the fines, lawyers, stock recalls and all other costs, however big the bill.\"}, {\"quotes\": [\"Just don't pass on our recipes or our launch dates until they're public.\"], \"definitions\": [], \"claim\": \"You must not share the company's recipes or launch dates until they are public.\"}, {\"quotes\": [\"This runs until the end of December 2026.\", \"If it isn't working out for either of us, a month's notice by letter or email will do, and we'll publish or release whatever is in progress in that month.\"], \"definitions\": [], \"claim\": \"The contract runs until the end of December 2026, and either side can end it with a month's notice by letter or email; work in progress is published or released in that month.\"}\n]}"
+    },
+    {
+      "asked": "counter_offers",
+      "seconds": 2.754,
+      "cost": 0.000159835,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2247,
+        "outputTokens": 211,
+        "reasoningTokens": 0,
+        "cost": 0.000159835
+      },
+      "reply": "{\"offers\":[{\"flag\":1,\"wording\":\"If a claim in one of your pieces lands us in trouble with the food safety people, a customer or a competitor, and the claim was not on the approved list Aoibhe gave you or you did not check it against that list, you'd be the one to make it good. That means covering the fines, the lawyers and the cost of pulling stock off shelves, up to a total of [amount].\"},{\"flag\":2,\"wording\":\"We plan more than we publish, so if a piece doesn't make the cut we'll pay you for it in full, including any changes we asked for. In that case the piece is yours and you're welcome to sell it to somebody else.\"},{\"flag\":3,\"wording\":\"You can invoice us for a piece once you have delivered it to us, whether or not it has appeared on our website or gone out to customers. Our accounts people settle invoices within 30 days, counted from the day yours reaches them.\"}]}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "analysis": {
+      "summary": {
+        "points": [
+          {
+            "claim": "Each month you write about four blog articles of 800 to 1,000 words and the wording for one customer email, with two weeks to write each piece if you tell Aoibhe before it's due.",
+            "sources": [
+              {
+                "start": 309,
+                "end": 430,
+                "text": "Each month we'll ask you for roughly four blog articles of 800 to 1,000 words and the wording for one email to customers."
+              },
+              {
+                "start": 524,
+                "end": 628,
+                "text": "You'll have two weeks to write each piece, and if you need longer, just let Aoibhe know before it's due."
+              }
+            ]
+          },
+          {
+            "claim": "You are paid €180 for each article and €90 for each email, not including sales tax (VAT), which you add if you are registered.",
+            "sources": [
+              {
+                "start": 646,
+                "end": 696,
+                "text": "It's €180 for each article and €90 for each email."
+              },
+              {
+                "start": 697,
+                "end": 763,
+                "text": "Those figures don't include VAT, so add that if you're registered."
+              }
+            ]
+          },
+          {
+            "claim": "You can invoice the company for a piece from the day it is published or sent out, and they pay invoices within 45 days of receiving them.",
+            "sources": [
+              {
+                "start": 808,
+                "end": 903,
+                "text": "You can invoice us for a piece from the day it appears on our website or goes out to customers."
+              },
+              {
+                "start": 904,
+                "end": 999,
+                "text": "Our accounts people settle invoices on a 45-day cycle, counted from the day yours reaches them."
+              }
+            ]
+          },
+          {
+            "claim": "If the company decides not to publish a piece, they pay you nothing for it, even after your changes, and the piece stays yours to sell elsewhere.",
+            "sources": [
+              {
+                "start": 1001,
+                "end": 1163,
+                "text": "We plan more than we publish, so if a piece doesn't make the cut we won't owe you anything for it, even when you've finished it and done the changes we asked for."
+              },
+              {
+                "start": 1164,
+                "end": 1243,
+                "text": "In that case the piece is yours and you're welcome to sell it to somebody else."
+              }
+            ]
+          },
+          {
+            "claim": "Two rounds of changes are included in the price; after that the company either pays you €35 for each extra round or drops the piece.",
+            "sources": [
+              {
+                "start": 1254,
+                "end": 1298,
+                "text": "Two rounds of changes are part of the price."
+              },
+              {
+                "start": 1299,
+                "end": 1413,
+                "text": "If we're still not happy after that, we'll either pay you €35 for each extra round or call it a day on that piece."
+              }
+            ]
+          },
+          {
+            "claim": "Each piece belongs to you until your invoice for it is paid; then the copyright passes to the company, who can edit it or use it on packaging. Your earlier and other work stays yours.",
+            "sources": [
+              {
+                "start": 1435,
+                "end": 1483,
+                "text": "Until we've paid for a piece, it belongs to you."
+              },
+              {
+                "start": 1484,
+                "end": 1617,
+                "text": "Once your invoice for it is settled, the copyright moves over to us and we can edit the piece, shorten it or use it on our packaging."
+              },
+              {
+                "start": 1618,
+                "end": 1723,
+                "text": "Anything you wrote before you met us, and anything you write for other people, has nothing to do with us."
+              }
+            ]
+          },
+          {
+            "claim": "The company does not put writers' names on the blog, but you may tell people you write for them and show the published pieces.",
+            "sources": [
+              {
+                "start": 1725,
+                "end": 1842,
+                "text": "We don't put writers' names on the blog, but you can tell people you write for us and show them the published pieces."
+              }
+            ]
+          },
+          {
+            "claim": "You must check every health claim against Aoibhe's approved list and leave out anything not on it.",
+            "sources": [
+              {
+                "start": 1940,
+                "end": 2072,
+                "text": "Please check any health claim against the approved list that Aoibhe will give you, and if something isn't on the list, leave it out."
+              }
+            ]
+          },
+          {
+            "claim": "If a claim in your piece gets the company into trouble, you must cover the fines, lawyers, stock recalls and all other costs, however big the bill.",
+            "sources": [
+              {
+                "start": 2117,
+                "end": 2260,
+                "text": "If a claim in one of your pieces lands us in trouble with the food safety people, a customer or a competitor, you'd be the one to make it good."
+              },
+              {
+                "start": 2261,
+                "end": 2395,
+                "text": "That means covering the fines, the lawyers, the cost of pulling stock off shelves and whatever else it comes to, however big the bill."
+              }
+            ]
+          },
+          {
+            "claim": "You must not share the company's recipes or launch dates until they are public.",
+            "sources": [
+              {
+                "start": 2487,
+                "end": 2559,
+                "text": "Just don't pass on our recipes or our launch dates until they're public."
+              }
+            ]
+          },
+          {
+            "claim": "The contract runs until the end of December 2026, and either side can end it with a month's notice by letter or email; work in progress is published or released in that month.",
+            "sources": [
+              {
+                "start": 2571,
+                "end": 2612,
+                "text": "This runs until the end of December 2026."
+              },
+              {
+                "start": 2613,
+                "end": 2767,
+                "text": "If it isn't working out for either of us, a month's notice by letter or email will do, and we'll publish or release whatever is in progress in that month."
+              }
+            ]
+          }
+        ],
+        "someDropped": false
+      },
+      "flags": [
+        {
+          "checkId": "unlimited-liability",
+          "severity": "High",
+          "gist": "No cap on what you owe",
+          "claim": "If a claim in your writing gets the company into trouble, you must cover the fines, lawyers, stock recalls and everything else, however big the bill.",
+          "notCovered": "These sentences don't mention a cap on the amount you could owe.",
+          "dependsOn": "This matters more if you write about health claims.",
+          "sources": [
+            {
+              "start": 2117,
+              "end": 2260,
+              "text": "If a claim in one of your pieces lands us in trouble with the food safety people, a customer or a competitor, you'd be the one to make it good."
+            },
+            {
+              "start": 2261,
+              "end": 2395,
+              "text": "That means covering the fines, the lawyers, the cost of pulling stock off shelves and whatever else it comes to, however big the bill."
+            }
+          ],
+          "counterOffer": "If a claim in one of your pieces lands us in trouble with the food safety people, a customer or a competitor, and the claim was not on the approved list Aoibhe gave you or you did not check it against that list, you'd be the one to make it good. That means covering the fines, the lawyers and the cost of pulling stock off shelves, up to a total of [amount]."
+        },
+        {
+          "checkId": "ending-without-pay",
+          "severity": "High",
+          "gist": "Unpublished work goes unpaid",
+          "claim": "The company can decide not to publish a piece you have finished and revised, and then owes you nothing for it. The piece stays yours to sell elsewhere.",
+          "notCovered": "These sentences don't mention a limit on how many pieces can go unpaid.",
+          "dependsOn": "This matters more if you rely on this income.",
+          "sources": [
+            {
+              "start": 1001,
+              "end": 1163,
+              "text": "We plan more than we publish, so if a piece doesn't make the cut we won't owe you anything for it, even when you've finished it and done the changes we asked for."
+            },
+            {
+              "start": 1164,
+              "end": 1243,
+              "text": "In that case the piece is yours and you're welcome to sell it to somebody else."
+            }
+          ],
+          "counterOffer": "We plan more than we publish, so if a piece doesn't make the cut we'll pay you for it in full, including any changes we asked for. In that case the piece is yours and you're welcome to sell it to somebody else."
+        },
+        {
+          "checkId": "late-payment",
+          "severity": "Medium",
+          "gist": "Paid up to 45 days after invoicing",
+          "claim": "You can only invoice once a piece is published, and the company then pays on a 45-day cycle from when your invoice arrives.",
+          "notCovered": "These sentences don't mention interest or a charge for late payment.",
+          "dependsOn": "This matters more if you need steady cash flow.",
+          "sources": [
+            {
+              "start": 808,
+              "end": 903,
+              "text": "You can invoice us for a piece from the day it appears on our website or goes out to customers."
+            },
+            {
+              "start": 904,
+              "end": 999,
+              "text": "Our accounts people settle invoices on a 45-day cycle, counted from the day yours reaches them."
+            }
+          ],
+          "counterOffer": "You can invoice us for a piece once you have delivered it to us, whether or not it has appeared on our website or gone out to customers. Our accounts people settle invoices within 30 days, counted from the day yours reaches them."
+        }
+      ],
+      "droppedClaims": "none",
+      "noSeriousRisks": false,
+      "checks": [
+        {
+          "id": "unlimited-liability",
+          "text": "Unlimited liability: no cap on what the freelancer may have to pay"
+        },
+        {
+          "id": "losing-earlier-work",
+          "text": "Losing earlier work: the client takes ownership of things made before this job"
+        },
+        {
+          "id": "late-payment",
+          "text": "Payment later than 30 days after invoice, or only once the client is paid"
+        },
+        {
+          "id": "ownership-before-payment",
+          "text": "Ownership passes to the client before they have paid"
+        },
+        {
+          "id": "non-compete",
+          "text": "Non-compete: limits who else the freelancer may work for"
+        },
+        {
+          "id": "ending-without-pay",
+          "text": "Client can end the job without paying for work already done"
+        },
+        {
+          "id": "short-notice-ending",
+          "text": "Client can end the job at short notice, with payment for work done"
+        },
+        {
+          "id": "client-changes-terms",
+          "text": "Client can change the terms on their own"
+        },
+        {
+          "id": "private-arbitration",
+          "text": "Disputes must go to private arbitration, or no group claims"
+        },
+        {
+          "id": "renewal-or-exit-fee",
+          "text": "Automatic renewal or a fee for leaving"
+        }
+      ],
+      "untuned": false
+    }
+  }
+}

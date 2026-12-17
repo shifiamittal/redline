@@ -1,0 +1,351 @@
+{
+  "kind": "analysis",
+  "run": 1,
+  "agreement": "20-forklift-course-designer",
+  "startedAt": "2026-12-17T09:09:49.637Z",
+  "seconds": 12.975,
+  "calls": [
+    {
+      "asked": "contract_summary",
+      "seconds": 7.064,
+      "cost": 0.000485375,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 3689,
+        "outputTokens": 1142,
+        "reasoningTokens": 0,
+        "cost": 0.000485375
+      },
+      "reply": "{\"points\": [\n{\"quotes\": [\"The Designer will design and write the Course Materials.\"], \"definitions\": [\"In this Contract, \\\"Course Materials\\\" means the workbook, the trainer's guide, the online lessons and the assessment questions described in Part 3.\"], \"claim\": \"You will design and write the course materials for a lift truck safety course: a workbook, a trainer's guide, ten online lessons and 120 assessment questions.\"}, {\"quotes\": [\"Fee: £24,600 in total, divided as shown in Part 4\", \"Stage 1: course outline and two sample lessons, 22 May 2026, £4,200\", \"Stage 2: draft workbook and trainer's guide, 31 July 2026, £6,800\", \"Stage 3: pilot version of the online lessons, 25 September 2026, £7,400\", \"Stage 4: final versions of all Course Materials, 30 November 2026, £6,200\"], \"definitions\": [], \"claim\": \"You will be paid £24,600 in total, split into four stage payments: £4,200, £6,800, £7,400 and £6,200, with stage dates from 22 May 2026 to 30 November 2026. VAT is payable in addition to the Fee.\"}, {\"quotes\": [\"The Designer may invoice for a stage when it has been accepted.\", \"The Trust will pay each valid invoice within 30 days of receiving it.\"], \"definitions\": [], \"claim\": \"You can invoice for each stage once the charity accepts it, and the charity will pay each valid invoice within 30 days of receiving it.\"}, {\"quotes\": [\"The Designer will transfer the copyright in the Course Materials for each stage to the Trust with effect from the date on which the Trust pays the invoice for that stage.\", \"The Background Materials are not transferred, whether or not they are used in the Course Materials.\"], \"definitions\": [\"\\\"Background Materials\\\" means lesson templates, question banks, interactive components, images and methods that the Designer owned before the start date or creates for other purposes.\"], \"claim\": \"You transfer the copyright in each stage's materials to the charity when it pays that stage's invoice. Your own background materials, such as templates and question banks, stay yours.\"}, {\"quotes\": [\"Either party may end this Contract by giving at least six weeks' notice in writing.\", \"If the grant provider withdraws its support, the Trust may end this Contract by giving three weeks' notice in writing.\", \"This Contract ends when the last stage has been paid for, and it is not renewed automatically.\"], \"definitions\": [], \"claim\": \"Either side can end the contract with at least six weeks' written notice, or the charity with three weeks' notice if its grant provider withdraws. The contract ends when the last stage is paid for and does not renew automatically.\"}, {\"quotes\": [\"If this Contract ends under clause 12.1 or 12.2, the Trust will pay for every accepted stage, and will pay for any stage in progress according to the proportion of the work that has been done.\"], \"definitions\": [], \"claim\": \"If the contract ends, the charity still pays for every accepted stage and pays for a stage in progress according to how much of the work has been done.\"}, {\"quotes\": [\"The Fee includes one full revision of each stage and the correction of errors.\", \"If the Trust has neither accepted nor commented on a stage within 25 Working Days, the stage is accepted.\"], \"definitions\": [\"\\\"Working Day\\\" means a day from Monday to Friday, excluding bank holidays in Scotland and the period from 24 December to 3 January.\"], \"claim\": \"Your fee includes one full revision of each stage and correcting errors. If the charity neither accepts nor comments on a stage within 25 working days, that stage counts as accepted.\"}, {\"quotes\": [\"Each party will keep confidential any information that the other identifies as confidential.\", \"The Designer will not disclose any accident report that the Trust provides as background, at any time during or after this Contract, unless it has been made public or the law requires disclosure.\"], \"definitions\": [], \"claim\": \"You and the charity both keep each other's confidential information private. You must never disclose any accident report the charity gives you, unless it becomes public or the law requires it.\"}, {\"quotes\": [\"The Designer will tell the Trust before accepting work on another lift truck course that is to be delivered before 30 November 2026. The purpose of telling the Trust is to allow the parties to discuss timetables, and the Trust has no right to prevent the Designer from accepting the work.\"], \"definitions\": [], \"claim\": \"You must tell the charity before accepting work on another lift truck course to be delivered before 30 November 2026, but it cannot stop you taking that work.\"}, {\"quotes\": [\"The total liability of the Designer to the Trust under or in connection with this Contract, including under clause 10.2 and including liability for negligence, is limited to £24,600.\", \"The Designer will hold professional indemnity insurance with a limit of at least £250,000 until six months after the planned completion date.\"], \"definitions\": [], \"claim\": \"What you may have to pay the charity is limited to £24,600, and you must hold professional indemnity insurance of at least £250,000 until six months after the planned completion date.\"}]}"
+    },
+    {
+      "asked": "contract_risks",
+      "seconds": 7.318,
+      "cost": 0.000480085,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 4399,
+        "outputTokens": 1000,
+        "reasoningTokens": 170,
+        "cost": 0.000480085
+      },
+      "reply": "{\"flags\":[{\"quotes\":[\"If the grant provider withdraws its support, the Trust may end this Contract by giving three weeks' notice in writing.\",\"If this Contract ends under clause 12.1 or 12.2, the Trust will pay for every accepted stage, and will pay for any stage in progress according to the proportion of the work that has been done.\"],\"reading\":\"The Trust can end the job on three weeks' notice if its grant stops, and pays only for accepted and partly done stages.\",\"costsPerson\":true,\"checkId\":\"short-notice-ending\",\"paidOnlyAfterClientIsPaid\":false,\"barsOtherWork\":false,\"severity\":\"Medium\",\"claim\":\"If the Trust's grant is withdrawn, it can end this job with only three weeks' notice. You would be paid for accepted stages and for the proportion of any stage in progress.\",\"notCovered\":\"a deadline for when that payment must be made\",\"dependsOn\":\"you rely on the full fee and have planned around it\",\"gist\":\"Trust can end on 3 weeks' notice\"},{\"quotes\":[\"The Designer will hold professional indemnity insurance with a limit of at least £250,000 until six months after the planned completion date.\"],\"reading\":\"The Designer must buy and keep professional indemnity insurance of at least £250,000 until six months after the planned completion date, which costs the Designer money.\",\"costsPerson\":true,\"checkId\":\"other\",\"paidOnlyAfterClientIsPaid\":false,\"barsOtherWork\":false,\"severity\":\"Medium\",\"claim\":\"You must hold professional indemnity insurance of at least £250,000 and keep it until six months after the planned completion date. That cover is at your own cost.\",\"notCovered\":\"who pays the insurance premiums\",\"dependsOn\":\"you do not already hold cover at that level\",\"gist\":\"Must carry £250k insurance\"},{\"quotes\":[\"The Trust may hold back payment of any part of an invoice that it disputes in good faith, but only if it explains the dispute within ten Working Days and pays the rest on time.\"],\"reading\":\"The Trust may withhold part of an invoice it disputes, provided it explains the dispute within ten Working Days and pays the undisputed rest on time.\",\"costsPerson\":true,\"checkId\":\"other\",\"paidOnlyAfterClientIsPaid\":false,\"barsOtherWork\":false,\"severity\":\"Low\",\"claim\":\"The Trust can hold back part of any invoice it says it disputes in good faith, as long as it explains the dispute within ten working days and pays the rest on time.\",\"notCovered\":\"a deadline for resolving the dispute and paying the held-back part\",\"dependsOn\":\"your cash flow is tight\",\"gist\":\"Trust can hold back disputed sums\"},{\"quotes\":[\"The Designer will not disclose any accident report that the Trust provides as background, at any time during or after this Contract, unless it has been made public or the law requires disclosure.\"],\"reading\":\"The Designer must keep any accident report the Trust provides confidential indefinitely, with only public-domain and legal exceptions.\",\"costsPerson\":true,\"checkId\":\"other\",\"paidOnlyAfterClientIsPaid\":false,\"barsOtherWork\":false,\"severity\":\"Low\",\"claim\":\"You must keep any accident report the Trust gives you confidential for all time, even after the contract ends, unless it becomes public or the law requires disclosure.\",\"notCovered\":\"an end date for this duty\",\"dependsOn\":null,\"gist\":\"Accident reports secret forever\"},{\"quotes\":[\"The Designer will remain responsible for the quality of their work.\"],\"reading\":\"The Designer remains responsible for the quality of subcontractors' work, so any subcontractor failure is the Designer's problem.\",\"costsPerson\":true,\"checkId\":\"other\",\"paidOnlyAfterClientIsPaid\":false,\"barsOtherWork\":false,\"severity\":\"Low\",\"claim\":\"If you use subcontractors for voice recording, illustration or proofreading, you remain responsible for the quality of their work.\",\"notCovered\":\"a limit on what you owe for their failures\",\"dependsOn\":\"you use subcontractors\",\"gist\":\"Answerable for subcontractors\"}]}"
+    },
+    {
+      "asked": "counter_offers",
+      "seconds": 5.641,
+      "cost": 0.000408685,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 3895,
+        "outputTokens": 712,
+        "reasoningTokens": 431,
+        "cost": 0.000408685
+      },
+      "reply": "{\"offers\": [{\"flag\": 1, \"wording\": \"The Designer will hold professional indemnity insurance with a limit of at least £24,600 until the planned completion date.\"}, {\"flag\": 2, \"wording\": \"The Designer will take reasonable care in choosing and managing subcontractors, but each subcontractor is responsible for the quality of its own work.\"}, {\"flag\": 3, \"wording\": \"The Trust may hold back payment of a part of an invoice that it disputes in good faith, but only the specific sum it disputes, which it must identify in the explanation it gives within ten Working Days, and it will pay the rest of the invoice on time.\"}, {\"flag\": 4, \"wording\": \"The Designer will not disclose any accident report that the Trust provides as background during this Contract or in the two years after the planned completion date, unless it has been made public or the law requires disclosure.\"}, {\"flag\": 5, \"wording\": \"If the grant provider withdraws its support, the Trust may end this Contract by giving at least six weeks' notice in writing. If this Contract ends under clause 12.1 or 12.2, the Trust will pay for every accepted stage, and will pay for any stage in progress according to the proportion of the work that has been done.\"}]}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "analysis": {
+      "summary": {
+        "points": [
+          {
+            "claim": "You will be paid £24,600 in total, split into four stage payments: £4,200, £6,800, £7,400 and £6,200, with stage dates from 22 May 2026 to 30 November 2026. VAT is payable in addition to the Fee.",
+            "sources": [
+              {
+                "start": 379,
+                "end": 428,
+                "text": "Fee: £24,600 in total, divided as shown in Part 4"
+              },
+              {
+                "start": 9751,
+                "end": 9818,
+                "text": "Stage 1: course outline and two sample lessons, 22 May 2026, £4,200"
+              },
+              {
+                "start": 9819,
+                "end": 9884,
+                "text": "Stage 2: draft workbook and trainer's guide, 31 July 2026, £6,800"
+              },
+              {
+                "start": 9885,
+                "end": 9956,
+                "text": "Stage 3: pilot version of the online lessons, 25 September 2026, £7,400"
+              },
+              {
+                "start": 9957,
+                "end": 10030,
+                "text": "Stage 4: final versions of all Course Materials, 30 November 2026, £6,200"
+              }
+            ]
+          },
+          {
+            "claim": "You can invoice for each stage once the charity accepts it, and the charity will pay each valid invoice within 30 days of receiving it.",
+            "sources": [
+              {
+                "start": 3610,
+                "end": 3673,
+                "text": "The Designer may invoice for a stage when it has been accepted."
+              },
+              {
+                "start": 3678,
+                "end": 3747,
+                "text": "The Trust will pay each valid invoice within 30 days of receiving it."
+              }
+            ]
+          },
+          {
+            "claim": "You transfer the copyright in each stage's materials to the charity when it pays that stage's invoice. Your own background materials, such as templates and question banks, stay yours.",
+            "sources": [
+              {
+                "start": 4293,
+                "end": 4463,
+                "text": "The Designer will transfer the copyright in the Course Materials for each stage to the Trust with effect from the date on which the Trust pays the invoice for that stage."
+              },
+              {
+                "start": 4468,
+                "end": 4567,
+                "text": "The Background Materials are not transferred, whether or not they are used in the Course Materials."
+              },
+              {
+                "start": 823,
+                "end": 1005,
+                "text": "\"Background Materials\" means lesson templates, question banks, interactive components, images and methods that the Designer owned before the start date or creates for other purposes."
+              }
+            ]
+          },
+          {
+            "claim": "Either side can end the contract with at least six weeks' written notice, or the charity with three weeks' notice if its grant provider withdraws. The contract ends when the last stage is paid for and does not renew automatically.",
+            "sources": [
+              {
+                "start": 7381,
+                "end": 7464,
+                "text": "Either party may end this Contract by giving at least six weeks' notice in writing."
+              },
+              {
+                "start": 7470,
+                "end": 7588,
+                "text": "If the grant provider withdraws its support, the Trust may end this Contract by giving three weeks' notice in writing."
+              },
+              {
+                "start": 8132,
+                "end": 8226,
+                "text": "This Contract ends when the last stage has been paid for, and it is not renewed automatically."
+              }
+            ]
+          },
+          {
+            "claim": "If the contract ends, the charity still pays for every accepted stage and pays for a stage in progress according to how much of the work has been done.",
+            "sources": [
+              {
+                "start": 7594,
+                "end": 7786,
+                "text": "If this Contract ends under clause 12.1 or 12.2, the Trust will pay for every accepted stage, and will pay for any stage in progress according to the proportion of the work that has been done."
+              }
+            ]
+          },
+          {
+            "claim": "Your fee includes one full revision of each stage and correcting errors. If the charity neither accepts nor comments on a stage within 25 working days, that stage counts as accepted.",
+            "sources": [
+              {
+                "start": 3302,
+                "end": 3380,
+                "text": "The Fee includes one full revision of each stage and the correction of errors."
+              },
+              {
+                "start": 3487,
+                "end": 3592,
+                "text": "If the Trust has neither accepted nor commented on a stage within 25 Working Days, the stage is accepted."
+              },
+              {
+                "start": 1010,
+                "end": 1140,
+                "text": "\"Working Day\" means a day from Monday to Friday, excluding bank holidays in Scotland and the period from 24 December to 3 January."
+              }
+            ]
+          },
+          {
+            "claim": "You and the charity both keep each other's confidential information private. You must never disclose any accident report the charity gives you, unless it becomes public or the law requires it.",
+            "sources": [
+              {
+                "start": 5444,
+                "end": 5536,
+                "text": "Each party will keep confidential any information that the other identifies as confidential."
+              },
+              {
+                "start": 5630,
+                "end": 5825,
+                "text": "The Designer will not disclose any accident report that the Trust provides as background, at any time during or after this Contract, unless it has been made public or the law requires disclosure."
+              }
+            ]
+          },
+          {
+            "claim": "You must tell the charity before accepting work on another lift truck course to be delivered before 30 November 2026, but it cannot stop you taking that work.",
+            "sources": [
+              {
+                "start": 5948,
+                "end": 6236,
+                "text": "The Designer will tell the Trust before accepting work on another lift truck course that is to be delivered before 30 November 2026. The purpose of telling the Trust is to allow the parties to discuss timetables, and the Trust has no right to prevent the Designer from accepting the work."
+              }
+            ]
+          },
+          {
+            "claim": "What you may have to pay the charity is limited to £24,600, and you must hold professional indemnity insurance of at least £250,000 until six months after the planned completion date.",
+            "sources": [
+              {
+                "start": 6560,
+                "end": 6742,
+                "text": "The total liability of the Designer to the Trust under or in connection with this Contract, including under clause 10.2 and including liability for negligence, is limited to £24,600."
+              },
+              {
+                "start": 7129,
+                "end": 7270,
+                "text": "The Designer will hold professional indemnity insurance with a limit of at least £250,000 until six months after the planned completion date."
+              }
+            ]
+          }
+        ],
+        "someDropped": true
+      },
+      "flags": [
+        {
+          "checkId": "other",
+          "severity": "Medium",
+          "gist": "Must carry £250k insurance",
+          "claim": "You must hold professional indemnity insurance of at least £250,000 and keep it until six months after the planned completion date. That cover is at your own cost.",
+          "notCovered": "This sentence doesn't mention who pays the insurance premiums.",
+          "dependsOn": "This matters more if you do not already hold cover at that level.",
+          "sources": [
+            {
+              "start": 7129,
+              "end": 7270,
+              "text": "The Designer will hold professional indemnity insurance with a limit of at least £250,000 until six months after the planned completion date."
+            }
+          ],
+          "counterOffer": "The Designer will hold professional indemnity insurance with a limit of at least £24,600 until the planned completion date."
+        },
+        {
+          "checkId": "other",
+          "severity": "Low",
+          "gist": "Answerable for subcontractors",
+          "claim": "If you use subcontractors for voice recording, illustration or proofreading, you remain responsible for the quality of their work.",
+          "notCovered": "This sentence doesn't mention a limit on what you owe for their failures.",
+          "dependsOn": "This matters more if you use subcontractors.",
+          "sources": [
+            {
+              "start": 1805,
+              "end": 1872,
+              "text": "The Designer will remain responsible for the quality of their work."
+            }
+          ],
+          "counterOffer": "The Designer will take reasonable care in choosing and managing subcontractors, but each subcontractor is responsible for the quality of its own work."
+        },
+        {
+          "checkId": "other",
+          "severity": "Low",
+          "gist": "Trust can hold back disputed sums",
+          "claim": "The Trust can hold back part of any invoice it says it disputes in good faith, as long as it explains the dispute within ten working days and pays the rest on time.",
+          "notCovered": "This sentence doesn't mention a deadline for resolving the dispute and paying the held-back part.",
+          "dependsOn": "This matters more if your cash flow is tight.",
+          "sources": [
+            {
+              "start": 3866,
+              "end": 4042,
+              "text": "The Trust may hold back payment of any part of an invoice that it disputes in good faith, but only if it explains the dispute within ten Working Days and pays the rest on time."
+            }
+          ],
+          "counterOffer": "The Trust may hold back payment of a part of an invoice that it disputes in good faith, but only the specific sum it disputes, which it must identify in the explanation it gives within ten Working Days, and it will pay the rest of the invoice on time."
+        },
+        {
+          "checkId": "other",
+          "severity": "Low",
+          "gist": "Accident reports secret forever",
+          "claim": "You must keep any accident report the Trust gives you confidential for all time, even after the contract ends, unless it becomes public or the law requires disclosure.",
+          "notCovered": "This sentence doesn't mention an end date for this duty.",
+          "dependsOn": null,
+          "sources": [
+            {
+              "start": 5630,
+              "end": 5825,
+              "text": "The Designer will not disclose any accident report that the Trust provides as background, at any time during or after this Contract, unless it has been made public or the law requires disclosure."
+            }
+          ],
+          "counterOffer": "The Designer will not disclose any accident report that the Trust provides as background during this Contract or in the two years after the planned completion date, unless it has been made public or the law requires disclosure."
+        },
+        {
+          "checkId": "short-notice-ending",
+          "severity": "Low",
+          "gist": "Trust can end on 3 weeks' notice",
+          "claim": "If the Trust's grant is withdrawn, it can end this job with only three weeks' notice. You would be paid for accepted stages and for the proportion of any stage in progress.",
+          "notCovered": "These sentences don't mention a deadline for when that payment must be made.",
+          "dependsOn": "This matters more if you rely on the full fee and have planned around it.",
+          "sources": [
+            {
+              "start": 7470,
+              "end": 7588,
+              "text": "If the grant provider withdraws its support, the Trust may end this Contract by giving three weeks' notice in writing."
+            },
+            {
+              "start": 7594,
+              "end": 7786,
+              "text": "If this Contract ends under clause 12.1 or 12.2, the Trust will pay for every accepted stage, and will pay for any stage in progress according to the proportion of the work that has been done."
+            }
+          ],
+          "counterOffer": "If the grant provider withdraws its support, the Trust may end this Contract by giving at least six weeks' notice in writing. If this Contract ends under clause 12.1 or 12.2, the Trust will pay for every accepted stage, and will pay for any stage in progress according to the proportion of the work that has been done."
+        }
+      ],
+      "droppedClaims": "none",
+      "noSeriousRisks": false,
+      "checks": [
+        {
+          "id": "unlimited-liability",
+          "text": "Unlimited liability: no cap on what the freelancer may have to pay"
+        },
+        {
+          "id": "losing-earlier-work",
+          "text": "Losing earlier work: the client takes ownership of things made before this job"
+        },
+        {
+          "id": "late-payment",
+          "text": "Payment later than 30 days after invoice, or only once the client is paid"
+        },
+        {
+          "id": "ownership-before-payment",
+          "text": "Ownership passes to the client before they have paid"
+        },
+        {
+          "id": "non-compete",
+          "text": "Non-compete: limits who else the freelancer may work for"
+        },
+        {
+          "id": "ending-without-pay",
+          "text": "Client can end the job without paying for work already done"
+        },
+        {
+          "id": "short-notice-ending",
+          "text": "Client can end the job at short notice, with payment for work done"
+        },
+        {
+          "id": "client-changes-terms",
+          "text": "Client can change the terms on their own"
+        },
+        {
+          "id": "private-arbitration",
+          "text": "Disputes must go to private arbitration, or no group claims"
+        },
+        {
+          "id": "renewal-or-exit-fee",
+          "text": "Automatic renewal or a fee for leaving"
+        }
+      ],
+      "untuned": false
+    }
+  }
+}

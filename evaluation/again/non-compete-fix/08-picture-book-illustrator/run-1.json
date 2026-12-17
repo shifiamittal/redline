@@ -1,0 +1,313 @@
+{
+  "kind": "analysis",
+  "run": 1,
+  "agreement": "08-picture-book-illustrator",
+  "startedAt": "2026-12-17T09:09:05.363Z",
+  "seconds": 8.986,
+  "calls": [
+    {
+      "asked": "contract_risks",
+      "seconds": 4.311,
+      "cost": 0.00026511,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 3266,
+        "outputTokens": 480,
+        "reasoningTokens": 141,
+        "cost": 0.00026511
+      },
+      "reply": "{\"flags\":[{\"quotes\":[\"While the Book is in print, please do not draw the goose for another picture book, because readers would think the two belonged together.\",\"That is the only limit on your other work, and you are free to illustrate for any other publisher at any time.\"],\"reading\":\"Saoirse Plumtree-Vance may not draw the goose for another picture book while the Book is in print, and Wobbleferry Books gains exclusivity over that character.\",\"costsPerson\":true,\"checkId\":\"non-compete\",\"paidOnlyAfterClientIsPaid\":false,\"barsOtherWork\":true,\"severity\":\"Low\",\"claim\":\"You cannot draw the goose for another picture book while the Book is in print. You can still work for any other publisher otherwise.\",\"notCovered\":\"how long the Book stays in print\",\"dependsOn\":\"you want to reuse the goose character in other books\",\"gist\":\"Can't draw the goose elsewhere\"},{\"quotes\":[\"We may ask you to redraw a finished spread once without extra payment if it differs from the approved rough.\"],\"reading\":\"Saoirse Plumtree-Vance must redo one finished spread per spread without extra payment if it differs from the approved rough, and Wobbleferry Books gains free rework.\",\"costsPerson\":true,\"checkId\":\"other\",\"paidOnlyAfterClientIsPaid\":false,\"barsOtherWork\":false,\"severity\":\"Low\",\"claim\":\"If a finished spread differs from the approved rough, you must redraw it once for free.\",\"notCovered\":\"a deadline for asking for the redraw\",\"dependsOn\":\"your finished work often drifts from the roughs\",\"gist\":\"One free redraw per spread\"}]}"
+    },
+    {
+      "asked": "contract_summary",
+      "seconds": 7.351,
+      "cost": 0.000428075,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2565,
+        "outputTokens": 1250,
+        "reasoningTokens": 0,
+        "cost": 0.000428075
+      },
+      "reply": "{\"points\": [\n{\"quotes\": [\"You will illustrate the Book. That means a cover, endpapers and fourteen double-page spreads (together, \\\"the Artwork\\\").\", \"You will send rough drawings by 30 April 2026 and finished Artwork by 30 October 2026.\"], \"definitions\": [], \"claim\": \"You will draw a cover, endpapers and fourteen double-page spreads for the picture book, sending rough drawings by 30 April 2026 and finished artwork by 30 October 2026.\"},\n{\"quotes\": [\"We will pay you an advance of £6,000 in three parts:\", \"£2,000 within 14 days of both of us signing;\", \"£2,000 within 14 days of our approving the roughs; and\", \"£2,000 within 14 days of our receiving the finished Artwork.\"], \"definitions\": [], \"claim\": \"The publisher pays you a £6,000 advance in three parts of £2,000 each: within 14 days of both of you signing, of approving the roughs, and of receiving the finished artwork.\"},\n{\"quotes\": [\"We will also pay you a royalty of 5% of the recommended retail price of every hardback copy sold and 3% of every paperback copy sold.\", \"The advance is a payment on account of your royalties, so royalties start to be paid to you once they have added up to more than £6,000.\", \"You will never have to return the advance because the Book has sold badly.\", \"We will send you a royalty statement every six months, made up to the end of June and the end of December.\", \"Payment will come with the statement, within 30 days of the end of the period.\"], \"definitions\": [], \"claim\": \"You earn 5% of the hardback price and 3% of the paperback price for each copy sold, paid every six months within 30 days of the period's end. Royalties start once they pass £6,000, and you never repay the advance.\"},\n{\"quotes\": [\"The copyright in the Artwork is yours and stays yours.\", \"You give us the only right to publish the Artwork in the Book, in print and as an e-book, in all languages and throughout the world, for as long as the Book is in print.\", \"We may not print or sell any copies until all three parts of the advance have been paid.\"], \"definitions\": [], \"claim\": \"You keep the copyright in the artwork, but you give the publisher the sole right to publish it in the book, in print and as an e-book, worldwide, while the book is in print. The publisher cannot print or sell copies until the whole advance is paid.\"},\n{\"quotes\": [\"If someone wants to make toys, films or clothing from the Artwork, we will not agree to it without you.\", \"Anything earned that way will be shared, with 60% going to you.\"], \"definitions\": [], \"claim\": \"The publisher will not agree to toys, films or clothing based on the artwork without you, and you get 60% of anything earned that way.\"},\n{\"quotes\": [\"While the Book is in print, please do not draw the goose for another picture book, because readers would think the two belonged together.\", \"That is the only limit on your other work, and you are free to illustrate for any other publisher at any time.\"], \"definitions\": [], \"claim\": \"While the book is in print, you may not draw the goose for another picture book. That is the only limit on your other work, and you can illustrate for any other publisher at any time.\"},\n{\"quotes\": [\"The original drawings belong to you, and we will return them within 60 days of scanning them.\", \"We will insure them for £4,000 while they are in our hands.\"], \"definitions\": [], \"claim\": \"The original drawings stay yours; the publisher returns them within 60 days of scanning them and insures them for £4,000 while holding them.\"},\n{\"quotes\": [\"You promise that the Artwork is your own work and has not been copied from anyone.\", \"If that promise of yours turns out to be wrong and someone makes a claim against us, you will contribute to the cost, but you will never have to pay us more than the advance you have received.\", \"The same limit applies to anything else you might owe us under this agreement.\"], \"definitions\": [], \"claim\": \"You promise the artwork is your own work and not copied. If that is wrong and someone claims against the publisher, you contribute to the cost, but never more than the advance you have received, and that limit covers anything else you might owe.\"},\n{\"quotes\": [\"If we decide not to publish the Book, we will tell you in writing, you will keep everything already paid, and we will pay the next part of the advance for work you have started.\", \"All our rights in the Artwork will end on that day.\"], \"definitions\": [], \"claim\": \"If the publisher decides not to publish the book, they tell you in writing, you keep everything already paid plus the next part of the advance for work you have started, and all their rights in the artwork end.\"},\n{\"quotes\": [\"If the Book goes out of print and we do not reprint it within nine months of your asking, our rights will end and you may offer the Artwork elsewhere.\", \"You may end this agreement if we are more than 30 days late with a payment and do not pay within a further 14 days of your reminder.\", \"We may end it if the Artwork is seriously late in the way described above.\"], \"definitions\": [], \"claim\": \"If the book goes out of print and is not reprinted within nine months of your asking, the publisher's rights end and you can offer the artwork elsewhere. You can end the agreement if they are over 30 days late paying and do not pay within 14 days of your reminder; they can end it if the artwork is seriously late.\"}\n]}"
+    },
+    {
+      "asked": "counter_offers",
+      "seconds": 1.624,
+      "cost": 0.00015126,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2506,
+        "outputTokens": 99,
+        "reasoningTokens": 0,
+        "cost": 0.00015126
+      },
+      "reply": "{\"offers\":[{\"flag\":1,\"wording\":\"You are free to illustrate for any other publisher at any time, including drawing the goose for another picture book. If you do draw the goose for another picture book, you will tell us first and we will discuss it in good faith.\"},{\"flag\":2,\"wording\":\"We may ask you to redraw a finished spread if it differs from the approved rough, and we will pay you £120 for each spread you redraw.\"}]}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "analysis": {
+      "summary": {
+        "points": [
+          {
+            "claim": "You will draw a cover, endpapers and fourteen double-page spreads for the picture book, sending rough drawings by 30 April 2026 and finished artwork by 30 October 2026.",
+            "sources": [
+              {
+                "start": 371,
+                "end": 490,
+                "text": "You will illustrate the Book. That means a cover, endpapers and fourteen double-page spreads (together, \"the Artwork\")."
+              },
+              {
+                "start": 549,
+                "end": 635,
+                "text": "You will send rough drawings by 30 April 2026 and finished Artwork by 30 October 2026."
+              }
+            ]
+          },
+          {
+            "claim": "You earn 5% of the hardback price and 3% of the paperback price for each copy sold, paid every six months within 30 days of the period's end. Royalties start once they pass £6,000, and you never repay the advance.",
+            "sources": [
+              {
+                "start": 1458,
+                "end": 1591,
+                "text": "We will also pay you a royalty of 5% of the recommended retail price of every hardback copy sold and 3% of every paperback copy sold."
+              },
+              {
+                "start": 1592,
+                "end": 1728,
+                "text": "The advance is a payment on account of your royalties, so royalties start to be paid to you once they have added up to more than £6,000."
+              },
+              {
+                "start": 1729,
+                "end": 1803,
+                "text": "You will never have to return the advance because the Book has sold badly."
+              },
+              {
+                "start": 1805,
+                "end": 1911,
+                "text": "We will send you a royalty statement every six months, made up to the end of June and the end of December."
+              },
+              {
+                "start": 1912,
+                "end": 1990,
+                "text": "Payment will come with the statement, within 30 days of the end of the period."
+              }
+            ]
+          },
+          {
+            "claim": "You keep the copyright in the artwork, but you give the publisher the sole right to publish it in the book, in print and as an e-book, worldwide, while the book is in print. The publisher cannot print or sell copies until the whole advance is paid.",
+            "sources": [
+              {
+                "start": 2025,
+                "end": 2079,
+                "text": "The copyright in the Artwork is yours and stays yours."
+              },
+              {
+                "start": 2080,
+                "end": 2249,
+                "text": "You give us the only right to publish the Artwork in the Book, in print and as an e-book, in all languages and throughout the world, for as long as the Book is in print."
+              },
+              {
+                "start": 2250,
+                "end": 2338,
+                "text": "We may not print or sell any copies until all three parts of the advance have been paid."
+              }
+            ]
+          },
+          {
+            "claim": "The publisher will not agree to toys, films or clothing based on the artwork without you, and you get 60% of anything earned that way.",
+            "sources": [
+              {
+                "start": 2340,
+                "end": 2443,
+                "text": "If someone wants to make toys, films or clothing from the Artwork, we will not agree to it without you."
+              },
+              {
+                "start": 2444,
+                "end": 2507,
+                "text": "Anything earned that way will be shared, with 60% going to you."
+              }
+            ]
+          },
+          {
+            "claim": "While the book is in print, you may not draw the goose for another picture book. That is the only limit on your other work, and you can illustrate for any other publisher at any time.",
+            "sources": [
+              {
+                "start": 2509,
+                "end": 2646,
+                "text": "While the Book is in print, please do not draw the goose for another picture book, because readers would think the two belonged together."
+              },
+              {
+                "start": 2647,
+                "end": 2757,
+                "text": "That is the only limit on your other work, and you are free to illustrate for any other publisher at any time."
+              }
+            ]
+          },
+          {
+            "claim": "The original drawings stay yours; the publisher returns them within 60 days of scanning them and insures them for £4,000 while holding them.",
+            "sources": [
+              {
+                "start": 2759,
+                "end": 2852,
+                "text": "The original drawings belong to you, and we will return them within 60 days of scanning them."
+              },
+              {
+                "start": 2853,
+                "end": 2912,
+                "text": "We will insure them for £4,000 while they are in our hands."
+              }
+            ]
+          },
+          {
+            "claim": "You promise the artwork is your own work and not copied. If that is wrong and someone claims against the publisher, you contribute to the cost, but never more than the advance you have received, and that limit covers anything else you might owe.",
+            "sources": [
+              {
+                "start": 3178,
+                "end": 3260,
+                "text": "You promise that the Artwork is your own work and has not been copied from anyone."
+              },
+              {
+                "start": 3296,
+                "end": 3488,
+                "text": "If that promise of yours turns out to be wrong and someone makes a claim against us, you will contribute to the cost, but you will never have to pay us more than the advance you have received."
+              },
+              {
+                "start": 3489,
+                "end": 3567,
+                "text": "The same limit applies to anything else you might owe us under this agreement."
+              }
+            ]
+          },
+          {
+            "claim": "If the publisher decides not to publish the book, they tell you in writing, you keep everything already paid plus the next part of the advance for work you have started, and all their rights in the artwork end.",
+            "sources": [
+              {
+                "start": 3653,
+                "end": 3830,
+                "text": "If we decide not to publish the Book, we will tell you in writing, you will keep everything already paid, and we will pay the next part of the advance for work you have started."
+              },
+              {
+                "start": 3831,
+                "end": 3882,
+                "text": "All our rights in the Artwork will end on that day."
+              }
+            ]
+          },
+          {
+            "claim": "If the book goes out of print and is not reprinted within nine months of your asking, the publisher's rights end and you can offer the artwork elsewhere. You can end the agreement if they are over 30 days late paying and do not pay within 14 days of your reminder; they can end it if the artwork is seriously late.",
+            "sources": [
+              {
+                "start": 3884,
+                "end": 4034,
+                "text": "If the Book goes out of print and we do not reprint it within nine months of your asking, our rights will end and you may offer the Artwork elsewhere."
+              },
+              {
+                "start": 4036,
+                "end": 4168,
+                "text": "You may end this agreement if we are more than 30 days late with a payment and do not pay within a further 14 days of your reminder."
+              },
+              {
+                "start": 4169,
+                "end": 4243,
+                "text": "We may end it if the Artwork is seriously late in the way described above."
+              }
+            ]
+          }
+        ],
+        "someDropped": true
+      },
+      "flags": [
+        {
+          "checkId": "non-compete",
+          "severity": "High",
+          "gist": "Can't draw the goose elsewhere",
+          "claim": "You cannot draw the goose for another picture book while the Book is in print. You can still work for any other publisher otherwise.",
+          "notCovered": "These sentences don't mention how long the Book stays in print.",
+          "dependsOn": "This matters more if you want to reuse the goose character in other books.",
+          "sources": [
+            {
+              "start": 2509,
+              "end": 2646,
+              "text": "While the Book is in print, please do not draw the goose for another picture book, because readers would think the two belonged together."
+            },
+            {
+              "start": 2647,
+              "end": 2757,
+              "text": "That is the only limit on your other work, and you are free to illustrate for any other publisher at any time."
+            }
+          ],
+          "counterOffer": "You are free to illustrate for any other publisher at any time, including drawing the goose for another picture book. If you do draw the goose for another picture book, you will tell us first and we will discuss it in good faith."
+        },
+        {
+          "checkId": "other",
+          "severity": "Low",
+          "gist": "One free redraw per spread",
+          "claim": "If a finished spread differs from the approved rough, you must redraw it once for free.",
+          "notCovered": "This sentence doesn't mention a deadline for asking for the redraw.",
+          "dependsOn": "This matters more if your finished work often drifts from the roughs.",
+          "sources": [
+            {
+              "start": 1009,
+              "end": 1117,
+              "text": "We may ask you to redraw a finished spread once without extra payment if it differs from the approved rough."
+            }
+          ],
+          "counterOffer": "We may ask you to redraw a finished spread if it differs from the approved rough, and we will pay you £120 for each spread you redraw."
+        }
+      ],
+      "droppedClaims": "none",
+      "noSeriousRisks": false,
+      "checks": [
+        {
+          "id": "unlimited-liability",
+          "text": "Unlimited liability: no cap on what the freelancer may have to pay"
+        },
+        {
+          "id": "losing-earlier-work",
+          "text": "Losing earlier work: the client takes ownership of things made before this job"
+        },
+        {
+          "id": "late-payment",
+          "text": "Payment later than 30 days after invoice, or only once the client is paid"
+        },
+        {
+          "id": "ownership-before-payment",
+          "text": "Ownership passes to the client before they have paid"
+        },
+        {
+          "id": "non-compete",
+          "text": "Non-compete: limits who else the freelancer may work for"
+        },
+        {
+          "id": "ending-without-pay",
+          "text": "Client can end the job without paying for work already done"
+        },
+        {
+          "id": "short-notice-ending",
+          "text": "Client can end the job at short notice, with payment for work done"
+        },
+        {
+          "id": "client-changes-terms",
+          "text": "Client can change the terms on their own"
+        },
+        {
+          "id": "private-arbitration",
+          "text": "Disputes must go to private arbitration, or no group claims"
+        },
+        {
+          "id": "renewal-or-exit-fee",
+          "text": "Automatic renewal or a fee for leaving"
+        }
+      ],
+      "untuned": false
+    }
+  }
+}

@@ -1,0 +1,509 @@
+{
+  "kind": "analysis",
+  "run": 3,
+  "agreement": "18-agency-cloud-engineer",
+  "startedAt": "2026-12-17T09:11:40.444Z",
+  "seconds": 30.124,
+  "calls": [
+    {
+      "asked": "contract_summary",
+      "seconds": 8.145,
+      "cost": 0.0006025,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 4854,
+        "outputTokens": 1261,
+        "reasoningTokens": 9,
+        "cost": 0.0006025
+      },
+      "reply": "{\"points\": [\n{\"quotes\": [\"Each Statement of Work will describe the work, the Deliverables, the expected start and end dates, the Hourly Rate and any limit on the number of hours.\"], \"definitions\": [], \"claim\": \"You would do cloud migration work for the staffing agency's client as described in each signed Statement of Work, which sets out the work, the items you must produce, the dates, your hourly rate and any limit on hours.\"}, {\"quotes\": [\"Agency will pay Contractor the Hourly Rate for hours that are worked on an Assignment and recorded on an approved Timesheet.\"], \"definitions\": [\"\\\"Hourly Rate\\\" means the rate in United States dollars that is stated in a Statement of Work.\"], \"claim\": \"The agency pays you the hourly rate stated in the Statement of Work for hours worked and recorded on an approved timesheet.\"}, {\"quotes\": [\"Contractor will submit a Timesheet by noon each Monday for the preceding week.\", \"Contractor will issue an invoice on the first business day of each month for all hours approved in the preceding month.\", \"Agency's receipt of the corresponding payment from the End Client is a condition precedent to Agency's obligation to pay Contractor, and Agency will remit payment to Contractor within seven business days after that condition is satisfied.\"], \"definitions\": [], \"claim\": \"You submit a timesheet by noon each Monday and invoice monthly. The agency pays you within seven business days after it receives the client's payment, so you wait on the client's credit.\"}, {\"quotes\": [\"If the End Client rejects, disputes or obtains a credit for any hours within one hundred eighty (180) days after Agency has paid Contractor for them, Contractor will repay the corresponding amount on demand, and Agency may recover it by deduction from any other sum that Agency owes to Contractor under any Statement of Work.\"], \"definitions\": [], \"claim\": \"If the client rejects or disputes hours within 180 days after you were paid, you must repay that money on demand, and the agency can take it from other sums it owes you.\"}, {\"quotes\": [\"Contractor agrees that each Deliverable, and each part of a Deliverable while it is still in progress, belongs to the End Client as soon as it exists in any tangible or electronic form.\", \"Contractor Tools are not Deliverables, and Contractor keeps all rights in them.\"], \"definitions\": [\"\\\"Deliverables\\\" means the infrastructure code, diagrams, operating instructions, test results and other items that a Statement of Work requires Contractor to produce.\", \"\\\"Contractor Tools\\\" means scripts, modules, templates, configuration files and methods that Contractor owned or had developed before the applicable Assignment began, or that Contractor develops without use of End Client information and outside the hours billed to Agency.\"], \"claim\": \"Everything you produce for the work belongs to the client as soon as it exists, even before you are paid. You keep your own pre-existing tools, but the client may use any you include in the work.\"}, {\"quotes\": [\"Contractor will use Confidential Information only to perform Assignments and will not disclose it to anyone who does not need it for that purpose.\", \"The obligations in this Article continue for five years after the end of the last Assignment, and for policyholder data they continue for as long as the data is protected by law.\"], \"definitions\": [], \"claim\": \"You must keep the agency's and the client's private information confidential, for five years after your last assignment, and for policyholder data for as long as the law protects it.\"}, {\"quotes\": [\"While this Agreement is in effect and for twenty-four (24) months after it ends, Contractor will not perform technology services of any kind for a Protected Account, directly or through another business, except under a Statement of Work with Agency.\"], \"definitions\": [\"\\\"Protected Account\\\" means the End Client and every other business to which Agency has introduced Contractor, or has proposed Contractor's services, in the preceding two years.\"], \"claim\": \"During the agreement and for 24 months after it ends, you may not do any technology work for the client or any business the agency has introduced you to, except through the agency.\"}, {\"quotes\": [\"Contractor will maintain, at Contractor's expense, commercial general liability insurance with a limit of at least $1,000,000 for each occurrence and professional liability insurance with a limit of at least $1,000,000 for each claim.\"], \"definitions\": [], \"claim\": \"You must pay for your own general liability and professional liability insurance, each with a limit of at least $1,000,000.\"}, {\"quotes\": [\"Contractor assumes toward Agency, in respect of each Assignment, every obligation and every liability that Agency has assumed toward the End Client under the Prime Contract.\", \"Agency's aggregate liability to Contractor for all claims other than claims for unpaid compensation will not exceed $10,000.\"], \"definitions\": [], \"claim\": \"You take on every obligation the agency owes its client for your work, and must pay the agency whatever it has to pay the client or a regulator. The agency's own liability to you is capped at $10,000, except for unpaid pay.\"}, {\"quotes\": [\"This Agreement begins on the Effective Date and continues for two years.\", \"Either party may terminate this Agreement by written notice if the other party commits a material breach and does not cure it within twenty (20) days after receiving notice of it.\", \"If Contractor withdraws from an Assignment before the end date in the Statement of Work for any reason other than serious illness, Contractor will pay Agency a replacement charge equal to eighty (80) hours at the Hourly Rate.\"], \"definitions\": [\"Effective date: July 6, 2026 (the \\\"Effective Date\\\")\"], \"claim\": \"The agreement runs for two years from 6 July 2026. Either side can end it for a serious breach not fixed within 20 days of notice. If you leave an assignment early for any reason other than serious illness, you pay the agency 80 hours at your hourly rate.\"}]}"
+    },
+    {
+      "asked": "contract_risks",
+      "seconds": 16.178,
+      "cost": 0.00095241,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 5570,
+        "outputTokens": 2538,
+        "reasoningTokens": 165,
+        "cost": 0.00095241
+      },
+      "reply": "{\"flags\":[\n{\"quotes\":[\"Agency's receipt of the corresponding payment from the End Client is a condition precedent to Agency's obligation to pay Contractor, and Agency will remit payment to Contractor within seven business days after that condition is satisfied.\",\"Contractor acknowledges that Contractor, and not Agency, relies on the credit of the End Client.\"],\"reading\":\"Agency pays Contractor only after the End Client pays Agency, and the End Client's credit risk falls on Contractor.\",\"costsPerson\":true,\"checkId\":\"late-payment\",\"paidOnlyAfterClientIsPaid\":true,\"barsOtherWork\":false,\"severity\":\"High\",\"claim\":\"You only get paid once the agency has been paid by the End Client, and you carry the risk if the End Client doesn't pay.\",\"notCovered\":\"a deadline for the End Client to pay the agency\",\"dependsOn\":\"the End Client is slow or unwilling to pay\",\"gist\":\"Paid only when agency is paid\"},\n{\"quotes\":[\"If the End Client rejects, disputes or obtains a credit for any hours within one hundred eighty (180) days after Agency has paid Contractor for them, Contractor will repay the corresponding amount on demand, and Agency may recover it by deduction from any other sum that Agency owes to Contractor under any Statement of Work.\"],\"reading\":\"Contractor must repay Agency for hours the End Client later disputes, and Agency can deduct this from other money owed to Contractor.\",\"costsPerson\":true,\"checkId\":\"other\",\"paidOnlyAfterClientIsPaid\":false,\"barsOtherWork\":false,\"severity\":\"High\",\"claim\":\"If the End Client disputes hours up to 180 days after you were paid, you must pay the money back, and the agency can take it from anything else it owes you.\",\"notCovered\":\"a limit on how much can be clawed back\",\"dependsOn\":\"your income depends on this agency's other work\",\"gist\":\"Clawback of paid hours\"},\n{\"quotes\":[\"Contractor agrees that each Deliverable, and each part of a Deliverable while it is still in progress, belongs to the End Client as soon as it exists in any tangible or electronic form.\",\"Contractor hereby assigns to the End Client all copyrights, patent rights and other proprietary rights in the Deliverables, and no delay or failure in payment will suspend, condition or reverse that assignment.\"],\"reading\":\"The End Client owns all Deliverables, including unfinished parts, immediately, even if Contractor is never paid.\",\"costsPerson\":true,\"checkId\":\"ownership-before-payment\",\"paidOnlyAfterClientIsPaid\":false,\"barsOtherWork\":false,\"severity\":\"High\",\"claim\":\"The End Client owns your work the moment it exists, even partly finished work, and you keep no rights if you are never paid.\",\"notCovered\":\"any right to stop work for non-payment\",\"dependsOn\":\"the work is valuable to reuse or resell\",\"gist\":\"Client owns work before payment\"},\n{\"quotes\":[\"While this Agreement is in effect and for twenty-four (24) months after it ends, Contractor will not perform technology services of any kind for a Protected Account, directly or through another business, except under a Statement of Work with Agency.\",\"If a Protected Account approaches Contractor with an offer of work, Contractor will refer the offer to Agency within five business days.\"],\"reading\":\"Contractor may not work for any business the Agency introduced or proposed in the prior two years, for 24 months after the agreement ends, and must pass on offers from them.\",\"costsPerson\":true,\"checkId\":\"non-compete\",\"paidOnlyAfterClientIsPaid\":false,\"barsOtherWork\":true,\"severity\":\"High\",\"claim\":\"For two years after this agreement ends, you cannot do any technology work for the End Client or anyone the agency has introduced you to, and you must hand over any offer they make you.\",\"notCovered\":\"any payment to you for the restricted period\",\"dependsOn\":\"most of your clients come from this agency\",\"gist\":\"Can't work for clients for 2 years\"},\n{\"quotes\":[\"Contractor assumes toward Agency, in respect of each Assignment, every obligation and every liability that Agency has assumed toward the End Client under the Prime Contract.\",\"Contractor will make payment to Agency of whatever sum Agency becomes bound to pay to the End Client or to any regulator or policyholder by reason of the Assignment, and neither the compensation earned by Contractor nor the insurance required by Article 10 operates as a ceiling on that sum.\"],\"reading\":\"Contractor takes on all of Agency's liabilities to the End Client under the Prime Contract, with no cap from earnings or insurance.\",\"costsPerson\":true,\"checkId\":\"unlimited-liability\",\"paidOnlyAfterClientIsPaid\":false,\"barsOtherWork\":false,\"severity\":\"High\",\"claim\":\"You take on every liability the agency owes the End Client for this work, and neither your pay nor your insurance limits what you could have to pay.\",\"notCovered\":\"the actual contents of the Prime Contract\",\"dependsOn\":\"the Prime Contract carries heavy penalties\",\"gist\":\"No cap on what you owe\"},\n{\"quotes\":[\"Agency's aggregate liability to Contractor for all claims other than claims for unpaid compensation will not exceed $10,000.\",\"Agency will not be liable to Contractor for lost profits or for loss of any future assignment.\"],\"reading\":\"Agency's liability to Contractor is capped at $10,000 and excludes lost profits, while Contractor's liability is uncapped.\",\"costsPerson\":true,\"checkId\":\"other\",\"paidOnlyAfterClientIsPaid\":false,\"barsOtherWork\":false,\"severity\":\"Medium\",\"claim\":\"The agency owes you at most $10,000 for anything except unpaid wages, and never owes you for lost future work.\",\"notCovered\":\"a matching cap on your own liability\",\"dependsOn\":\"a dispute would be worth more than $10,000\",\"gist\":\"Agency's debt to you capped at $10,000\"},\n{\"quotes\":[\"If Contractor withdraws from an Assignment before the end date in the Statement of Work for any reason other than serious illness, Contractor will pay Agency a replacement charge equal to eighty (80) hours at the Hourly Rate.\"],\"reading\":\"Contractor must pay Agency 80 hours at the Hourly Rate for leaving an Assignment early, except for serious illness.\",\"costsPerson\":true,\"checkId\":\"renewal-or-exit-fee\",\"paidOnlyAfterClientIsPaid\":false,\"barsOtherWork\":false,\"severity\":\"Medium\",\"claim\":\"If you leave an assignment early for any reason other than serious illness, you must pay the agency for 80 hours of work.\",\"notCovered\":\"a notice period that would let you leave without the charge\",\"dependsOn\":\"you may need to leave for family or other reasons\",\"gist\":\"Fee for leaving early\"},\n{\"quotes\":[\"Contractor will maintain, at Contractor's expense, commercial general liability insurance with a limit of at least $1,000,000 for each occurrence and professional liability insurance with a limit of at least $1,000,000 for each claim.\",\"Contractor will provide certificates of insurance before the first Assignment begins and upon each renewal.\"],\"reading\":\"Contractor must buy and keep $1,000,000 general liability and $1,000,000 professional liability insurance at their own expense.\",\"costsPerson\":true,\"checkId\":\"other\",\"paidOnlyAfterClientIsPaid\":false,\"barsOtherWork\":false,\"severity\":\"Medium\",\"claim\":\"You must pay for your own $1 million general liability and $1 million professional liability insurance and show certificates before starting and at each renewal.\",\"notCovered\":\"who pays if no insurer will cover you\",\"dependsOn\":\"you do not already hold this insurance\",\"gist\":\"You pay for $1M insurance\"},\n{\"quotes\":[\"Contractor warrants that the Deliverables will conform in all material respects to the Statement of Work for sixty (60) days after delivery. If a Deliverable does not conform and Contractor is notified within that period, Contractor will correct it without charge.\"],\"reading\":\"Contractor must fix any non-conforming Deliverable for free if notified within 60 days of delivery.\",\"costsPerson\":true,\"checkId\":\"other\",\"paidOnlyAfterClientIsPaid\":false,\"barsOtherWork\":false,\"severity\":\"Low\",\"claim\":\"For 60 days after you deliver, you must fix any part that doesn't match the Statement of Work without charge.\",\"notCovered\":\"a limit on how many corrections you must make\",\"dependsOn\":\"the requirements are vague or shift\",\"gist\":\"Free fixes for 60 days\"},\n{\"quotes\":[\"During a migration weekend Contractor will be available by telephone from 6 p.m. on Friday until 6 a.m. on Monday. Hours worked during a migration weekend are billed at one and one-quarter times the Hourly Rate.\"],\"reading\":\"Contractor must be reachable by phone for the whole migration weekend, with hours paid at 1.25 times the Hourly Rate.\",\"costsPerson\":true,\"checkId\":\"other\",\"paidOnlyAfterClientIsPaid\":false,\"barsOtherWork\":false,\"severity\":\"Low\",\"claim\":\"You must be reachable by phone from Friday 6 p.m. to Monday 6 a.m. during migration weekends, with hours paid at only 1.25 times your rate.\",\"notCovered\":\"pay for being on call without working hours\",\"dependsOn\":\"weekend availability is hard for you\",\"gist\":\"On call all migration weekend\"},\n{\"quotes\":[\"Agency may release Contractor from an Assignment at the close of any business day if the End Client no longer requires Contractor's services. A release does not affect amounts that have been or become payable under Article 4 for hours worked before the release.\"],\"reading\":\"Agency can end an Assignment on any business day, but must still pay for hours worked before the release.\",\"costsPerson\":true,\"checkId\":\"short-notice-ending\",\"paidOnlyAfterClientIsPaid\":false,\"barsOtherWork\":false,\"severity\":\"Low\",\"claim\":\"The agency can end your assignment on any business day if the End Client no longer needs you, though you are paid for hours already worked.\",\"notCovered\":\"any notice period before the release\",\"dependsOn\":\"you rely on the assignment running to its end date\",\"gist\":\"Assignment can end any day\"},\n{\"quotes\":[\"Contractor will not make any change to a production system without a ticket that has been approved by the End Client.\"],\"reading\":\"Contractor cannot change a production system without an End Client-approved ticket.\",\"costsPerson\":true,\"checkId\":\"other\",\"paidOnlyAfterClientIsPaid\":false,\"barsOtherWork\":false,\"severity\":\"Low\",\"claim\":\"You cannot make any change to a production system unless the End Client has approved a ticket for it.\",\"notCovered\":\"who pays you if approval is delayed\",\"dependsOn\":\"the End Client is slow to approve tickets\",\"gist\":\"No production changes without approval\"},\n{\"quotes\":[\"Contractor will comply with the End Client Policies. If a new or revised End Client Policy would materially increase the cost of performing an Assignment, Contractor may request a change order under Section 2.4.\"],\"reading\":\"Contractor must follow the End Client's policies, and can only ask for extra pay if a policy change materially raises costs.\",\"costsPerson\":true,\"checkId\":\"other\",\"paidOnlyAfterClientIsPaid\":false,\"barsOtherWork\":false,\"severity\":\"Low\",\"claim\":\"You must follow the End Client's written policies, and if a new policy raises your costs you can only request a change order, not refuse.\",\"notCovered\":\"a deadline for the agency to answer the request\",\"dependsOn\":\"the policies are strict or change often\",\"gist\":\"Must follow client policies\"}\n]}"
+    },
+    {
+      "asked": "counter_offers",
+      "seconds": 13.894,
+      "cost": 0.000891285,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 5903,
+        "outputTokens": 2040,
+        "reasoningTokens": 1192,
+        "cost": 0.000891285
+      },
+      "reply": "{\"offers\": [{\"flag\": 1, \"wording\": \"Contractor's total liability to Agency for all claims arising out of an Assignment will not exceed the total compensation paid to Contractor for that Assignment. Contractor will pay Agency only those sums that result from Contractor's breach of this Agreement and that are proved to have been caused by that breach.\"}, {\"flag\": 2, \"wording\": \"Agency will pay Contractor for all hours approved on a Timesheet within thirty (30) days after the end of the month in which the hours were worked, whether or not Agency has received payment from the End Client.\"}, {\"flag\": 3, \"wording\": \"If the End Client establishes within one hundred eighty (180) days after Agency has paid Contractor for them that hours were not actually worked, Contractor will repay the amount paid for those hours. Agency may deduct that amount only from sums that Agency owes to Contractor under the same Statement of Work.\"}, {\"flag\": 4, \"wording\": \"When Agency has paid Contractor in full for the hours that produced a Deliverable, Contractor assigns to the End Client all copyrights, patent rights and other proprietary rights in that Deliverable. Until that payment, Contractor grants the End Client a non-exclusive license to use the Deliverable for the End Client's internal business only. Contractor Tools are not Deliverables, and Contractor keeps all rights in them.\"}, {\"flag\": 5, \"wording\": \"Contractor may perform technology services for any business, including a Protected Account, at any time, during or after this Agreement. Contractor will keep the Confidential Information of Agency and the End Client secret in accordance with Article 7.\"}, {\"flag\": 6, \"wording\": \"Contractor will maintain commercial general liability insurance with a limit of at least $1,000,000 for each occurrence and professional liability insurance with a limit of at least $1,000,000 for each claim, and Agency will reimburse the cost of this insurance. Contractor will provide certificates of insurance before the first Assignment begins and upon each renewal.\"}, {\"flag\": 7, \"wording\": \"Agency's aggregate liability to Contractor for all claims will not exceed the total compensation paid or payable to Contractor under this Agreement.\"}, {\"flag\": 8, \"wording\": \"Contractor may withdraw from an Assignment by giving Agency thirty (30) days' written notice, and no charge is payable for withdrawing.\"}, {\"flag\": 9, \"wording\": \"Contractor will comply with the End Client Policies in effect at the start of the Assignment. If a new or revised End Client Policy would materially increase the cost of performing an Assignment, Contractor may request a change order under Section 2.4 and is not required to comply with the new or revised policy until a change order has been signed.\"}, {\"flag\": 10, \"wording\": \"During a migration weekend Contractor will be available by telephone from 6 p.m. on Friday until 6 a.m. on Monday. Hours worked during a migration weekend are billed at one and one-half times the Hourly Rate.\"}, {\"flag\": 11, \"wording\": \"Contractor will not make a change to a production system without a ticket that has been approved by the End Client, except in an emergency to prevent loss of data or service, in which case Contractor will notify the Engagement Manager as soon as possible afterwards.\"}, {\"flag\": 12, \"wording\": \"Contractor warrants that the Deliverables will conform in all material respects to the Statement of Work for sixty (60) days after delivery. If a Deliverable does not conform and Contractor is notified within that period, Contractor will correct the non-conformity without charge if it results from Contractor's work, and Contractor is not responsible for changes made to a Deliverable by anyone other than Contractor after delivery.\"}, {\"flag\": 13, \"wording\": \"Agency may release Contractor from an Assignment only by giving Contractor thirty (30) days' written notice. A release does not affect amounts that have been or become payable under Article 4 for hours worked before the release.\"}]}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "analysis": {
+      "summary": {
+        "points": [
+          {
+            "claim": "You would do cloud migration work for the staffing agency's client as described in each signed Statement of Work, which sets out the work, the items you must produce, the dates, your hourly rate and any limit on hours.",
+            "sources": [
+              {
+                "start": 2444,
+                "end": 2596,
+                "text": "Each Statement of Work will describe the work, the Deliverables, the expected start and end dates, the Hourly Rate and any limit on the number of hours."
+              }
+            ]
+          },
+          {
+            "claim": "The agency pays you the hourly rate stated in the Statement of Work for hours worked and recorded on an approved timesheet.",
+            "sources": [
+              {
+                "start": 4375,
+                "end": 4499,
+                "text": "Agency will pay Contractor the Hourly Rate for hours that are worked on an Assignment and recorded on an approved Timesheet."
+              },
+              {
+                "start": 1733,
+                "end": 1825,
+                "text": "\"Hourly Rate\" means the rate in United States dollars that is stated in a Statement of Work."
+              }
+            ]
+          },
+          {
+            "claim": "You submit a timesheet by noon each Monday and invoice monthly. The agency pays you within seven business days after it receives the client's payment, so you wait on the client's credit.",
+            "sources": [
+              {
+                "start": 4505,
+                "end": 4583,
+                "text": "Contractor will submit a Timesheet by noon each Monday for the preceding week."
+              },
+              {
+                "start": 4692,
+                "end": 4811,
+                "text": "Contractor will issue an invoice on the first business day of each month for all hours approved in the preceding month."
+              },
+              {
+                "start": 4922,
+                "end": 5160,
+                "text": "Agency's receipt of the corresponding payment from the End Client is a condition precedent to Agency's obligation to pay Contractor, and Agency will remit payment to Contractor within seven business days after that condition is satisfied."
+              }
+            ]
+          },
+          {
+            "claim": "If the client rejects or disputes hours within 180 days after you were paid, you must repay that money on demand, and the agency can take it from other sums it owes you.",
+            "sources": [
+              {
+                "start": 5426,
+                "end": 5751,
+                "text": "If the End Client rejects, disputes or obtains a credit for any hours within one hundred eighty (180) days after Agency has paid Contractor for them, Contractor will repay the corresponding amount on demand, and Agency may recover it by deduction from any other sum that Agency owes to Contractor under any Statement of Work."
+              }
+            ]
+          },
+          {
+            "claim": "Everything you produce for the work belongs to the client as soon as it exists, even before you are paid. You keep your own pre-existing tools, but the client may use any you include in the work.",
+            "sources": [
+              {
+                "start": 6758,
+                "end": 6943,
+                "text": "Contractor agrees that each Deliverable, and each part of a Deliverable while it is still in progress, belongs to the End Client as soon as it exists in any tangible or electronic form."
+              },
+              {
+                "start": 7160,
+                "end": 7239,
+                "text": "Contractor Tools are not Deliverables, and Contractor keeps all rights in them."
+              },
+              {
+                "start": 1270,
+                "end": 1435,
+                "text": "\"Deliverables\" means the infrastructure code, diagrams, operating instructions, test results and other items that a Statement of Work requires Contractor to produce."
+              },
+              {
+                "start": 994,
+                "end": 1264,
+                "text": "\"Contractor Tools\" means scripts, modules, templates, configuration files and methods that Contractor owned or had developed before the applicable Assignment began, or that Contractor develops without use of End Client information and outside the hours billed to Agency."
+              }
+            ]
+          },
+          {
+            "claim": "You must keep the agency's and the client's private information confidential, for five years after your last assignment, and for policyholder data for as long as the law protects it.",
+            "sources": [
+              {
+                "start": 8234,
+                "end": 8380,
+                "text": "Contractor will use Confidential Information only to perform Assignments and will not disclose it to anyone who does not need it for that purpose."
+              },
+              {
+                "start": 8897,
+                "end": 9075,
+                "text": "The obligations in this Article continue for five years after the end of the last Assignment, and for policyholder data they continue for as long as the data is protected by law."
+              }
+            ]
+          },
+          {
+            "claim": "During the agreement and for 24 months after it ends, you may not do any technology work for the client or any business the agency has introduced you to, except through the agency.",
+            "sources": [
+              {
+                "start": 10154,
+                "end": 10403,
+                "text": "While this Agreement is in effect and for twenty-four (24) months after it ends, Contractor will not perform technology services of any kind for a Protected Account, directly or through another business, except under a Statement of Work with Agency."
+              },
+              {
+                "start": 2063,
+                "end": 2238,
+                "text": "\"Protected Account\" means the End Client and every other business to which Agency has introduced Contractor, or has proposed Contractor's services, in the preceding two years."
+              }
+            ]
+          },
+          {
+            "claim": "You must pay for your own general liability and professional liability insurance, each with a limit of at least $1,000,000.",
+            "sources": [
+              {
+                "start": 10682,
+                "end": 10916,
+                "text": "Contractor will maintain, at Contractor's expense, commercial general liability insurance with a limit of at least $1,000,000 for each occurrence and professional liability insurance with a limit of at least $1,000,000 for each claim."
+              }
+            ]
+          },
+          {
+            "claim": "You take on every obligation the agency owes its client for your work, and must pay the agency whatever it has to pay the client or a regulator. The agency's own liability to you is capped at $10,000, except for unpaid pay.",
+            "sources": [
+              {
+                "start": 11322,
+                "end": 11495,
+                "text": "Contractor assumes toward Agency, in respect of each Assignment, every obligation and every liability that Agency has assumed toward the End Client under the Prime Contract."
+              },
+              {
+                "start": 11983,
+                "end": 12107,
+                "text": "Agency's aggregate liability to Contractor for all claims other than claims for unpaid compensation will not exceed $10,000."
+              }
+            ]
+          },
+          {
+            "claim": "The agreement runs for two years from 6 July 2026. Either side can end it for a serious breach not fixed within 20 days of notice. If you leave an assignment early for any reason other than serious illness, you pay the agency 80 hours at your hourly rate.",
+            "sources": [
+              {
+                "start": 12261,
+                "end": 12333,
+                "text": "This Agreement begins on the Effective Date and continues for two years."
+              },
+              {
+                "start": 12897,
+                "end": 13076,
+                "text": "Either party may terminate this Agreement by written notice if the other party commits a material breach and does not cure it within twenty (20) days after receiving notice of it."
+              },
+              {
+                "start": 12665,
+                "end": 12890,
+                "text": "If Contractor withdraws from an Assignment before the end date in the Statement of Work for any reason other than serious illness, Contractor will pay Agency a replacement charge equal to eighty (80) hours at the Hourly Rate."
+              },
+              {
+                "start": 134,
+                "end": 185,
+                "text": "Effective date: July 6, 2026 (the \"Effective Date\")"
+              }
+            ]
+          }
+        ],
+        "someDropped": false
+      },
+      "flags": [
+        {
+          "checkId": "unlimited-liability",
+          "severity": "High",
+          "gist": "No cap on what you owe",
+          "claim": "You take on every liability the agency owes the End Client for this work, and neither your pay nor your insurance limits what you could have to pay.",
+          "notCovered": "These sentences don't mention the actual contents of the Prime Contract.",
+          "dependsOn": "This matters more if the Prime Contract carries heavy penalties.",
+          "sources": [
+            {
+              "start": 11322,
+              "end": 11495,
+              "text": "Contractor assumes toward Agency, in respect of each Assignment, every obligation and every liability that Agency has assumed toward the End Client under the Prime Contract."
+            },
+            {
+              "start": 11496,
+              "end": 11787,
+              "text": "Contractor will make payment to Agency of whatever sum Agency becomes bound to pay to the End Client or to any regulator or policyholder by reason of the Assignment, and neither the compensation earned by Contractor nor the insurance required by Article 10 operates as a ceiling on that sum."
+            }
+          ],
+          "counterOffer": "Contractor's total liability to Agency for all claims arising out of an Assignment will not exceed the total compensation paid to Contractor for that Assignment. Contractor will pay Agency only those sums that result from Contractor's breach of this Agreement and that are proved to have been caused by that breach."
+        },
+        {
+          "checkId": "late-payment",
+          "severity": "High",
+          "gist": "Paid only when agency is paid",
+          "claim": "You only get paid once the agency has been paid by the End Client, and you carry the risk if the End Client doesn't pay.",
+          "notCovered": "These sentences don't mention a deadline for the End Client to pay the agency.",
+          "dependsOn": "This matters more if the End Client is slow or unwilling to pay.",
+          "sources": [
+            {
+              "start": 4922,
+              "end": 5160,
+              "text": "Agency's receipt of the corresponding payment from the End Client is a condition precedent to Agency's obligation to pay Contractor, and Agency will remit payment to Contractor within seven business days after that condition is satisfied."
+            },
+            {
+              "start": 5161,
+              "end": 5257,
+              "text": "Contractor acknowledges that Contractor, and not Agency, relies on the credit of the End Client."
+            }
+          ],
+          "counterOffer": "Agency will pay Contractor for all hours approved on a Timesheet within thirty (30) days after the end of the month in which the hours were worked, whether or not Agency has received payment from the End Client."
+        },
+        {
+          "checkId": "other",
+          "severity": "High",
+          "gist": "Clawback of paid hours",
+          "claim": "If the End Client disputes hours up to 180 days after you were paid, you must pay the money back, and the agency can take it from anything else it owes you.",
+          "notCovered": "This sentence doesn't mention a limit on how much can be clawed back.",
+          "dependsOn": "This matters more if your income depends on this agency's other work.",
+          "sources": [
+            {
+              "start": 5426,
+              "end": 5751,
+              "text": "If the End Client rejects, disputes or obtains a credit for any hours within one hundred eighty (180) days after Agency has paid Contractor for them, Contractor will repay the corresponding amount on demand, and Agency may recover it by deduction from any other sum that Agency owes to Contractor under any Statement of Work."
+            }
+          ],
+          "counterOffer": "If the End Client establishes within one hundred eighty (180) days after Agency has paid Contractor for them that hours were not actually worked, Contractor will repay the amount paid for those hours. Agency may deduct that amount only from sums that Agency owes to Contractor under the same Statement of Work."
+        },
+        {
+          "checkId": "ownership-before-payment",
+          "severity": "High",
+          "gist": "Client owns work before payment",
+          "claim": "The End Client owns your work the moment it exists, even partly finished work, and you keep no rights if you are never paid.",
+          "notCovered": "These sentences don't mention any right to stop work for non-payment.",
+          "dependsOn": "This matters more if the work is valuable to reuse or resell.",
+          "sources": [
+            {
+              "start": 6758,
+              "end": 6943,
+              "text": "Contractor agrees that each Deliverable, and each part of a Deliverable while it is still in progress, belongs to the End Client as soon as it exists in any tangible or electronic form."
+            },
+            {
+              "start": 6944,
+              "end": 7154,
+              "text": "Contractor hereby assigns to the End Client all copyrights, patent rights and other proprietary rights in the Deliverables, and no delay or failure in payment will suspend, condition or reverse that assignment."
+            }
+          ],
+          "counterOffer": "When Agency has paid Contractor in full for the hours that produced a Deliverable, Contractor assigns to the End Client all copyrights, patent rights and other proprietary rights in that Deliverable. Until that payment, Contractor grants the End Client a non-exclusive license to use the Deliverable for the End Client's internal business only. Contractor Tools are not Deliverables, and Contractor keeps all rights in them."
+        },
+        {
+          "checkId": "non-compete",
+          "severity": "High",
+          "gist": "Can't work for clients for 2 years",
+          "claim": "For two years after this agreement ends, you cannot do any technology work for the End Client or anyone the agency has introduced you to, and you must hand over any offer they make you.",
+          "notCovered": "These sentences don't mention any payment to you for the restricted period.",
+          "dependsOn": "This matters more if most of your clients come from this agency.",
+          "sources": [
+            {
+              "start": 10154,
+              "end": 10403,
+              "text": "While this Agreement is in effect and for twenty-four (24) months after it ends, Contractor will not perform technology services of any kind for a Protected Account, directly or through another business, except under a Statement of Work with Agency."
+            },
+            {
+              "start": 10409,
+              "end": 10545,
+              "text": "If a Protected Account approaches Contractor with an offer of work, Contractor will refer the offer to Agency within five business days."
+            }
+          ],
+          "counterOffer": "Contractor may perform technology services for any business, including a Protected Account, at any time, during or after this Agreement. Contractor will keep the Confidential Information of Agency and the End Client secret in accordance with Article 7."
+        },
+        {
+          "checkId": "other",
+          "severity": "Medium",
+          "gist": "You pay for $1M insurance",
+          "claim": "You must pay for your own $1 million general liability and $1 million professional liability insurance and show certificates before starting and at each renewal.",
+          "notCovered": "These sentences don't mention who pays if no insurer will cover you.",
+          "dependsOn": "This matters more if you do not already hold this insurance.",
+          "sources": [
+            {
+              "start": 10682,
+              "end": 10916,
+              "text": "Contractor will maintain, at Contractor's expense, commercial general liability insurance with a limit of at least $1,000,000 for each occurrence and professional liability insurance with a limit of at least $1,000,000 for each claim."
+            },
+            {
+              "start": 10923,
+              "end": 11030,
+              "text": "Contractor will provide certificates of insurance before the first Assignment begins and upon each renewal."
+            }
+          ],
+          "counterOffer": "Contractor will maintain commercial general liability insurance with a limit of at least $1,000,000 for each occurrence and professional liability insurance with a limit of at least $1,000,000 for each claim, and Agency will reimburse the cost of this insurance. Contractor will provide certificates of insurance before the first Assignment begins and upon each renewal."
+        },
+        {
+          "checkId": "other",
+          "severity": "Medium",
+          "gist": "Agency's debt to you capped at $10,000",
+          "claim": "The agency owes you at most $10,000 for anything except unpaid wages, and never owes you for lost future work.",
+          "notCovered": "These sentences don't mention a matching cap on your own liability.",
+          "dependsOn": "This matters more if a dispute would be worth more than $10,000.",
+          "sources": [
+            {
+              "start": 11983,
+              "end": 12107,
+              "text": "Agency's aggregate liability to Contractor for all claims other than claims for unpaid compensation will not exceed $10,000."
+            },
+            {
+              "start": 12114,
+              "end": 12208,
+              "text": "Agency will not be liable to Contractor for lost profits or for loss of any future assignment."
+            }
+          ],
+          "counterOffer": "Agency's aggregate liability to Contractor for all claims will not exceed the total compensation paid or payable to Contractor under this Agreement."
+        },
+        {
+          "checkId": "renewal-or-exit-fee",
+          "severity": "Medium",
+          "gist": "Fee for leaving early",
+          "claim": "If you leave an assignment early for any reason other than serious illness, you must pay the agency for 80 hours of work.",
+          "notCovered": "This sentence doesn't mention a notice period that would let you leave without the charge.",
+          "dependsOn": "This matters more if you may need to leave for family or other reasons.",
+          "sources": [
+            {
+              "start": 12665,
+              "end": 12890,
+              "text": "If Contractor withdraws from an Assignment before the end date in the Statement of Work for any reason other than serious illness, Contractor will pay Agency a replacement charge equal to eighty (80) hours at the Hourly Rate."
+            }
+          ],
+          "counterOffer": "Contractor may withdraw from an Assignment by giving Agency thirty (30) days' written notice, and no charge is payable for withdrawing."
+        },
+        {
+          "checkId": "other",
+          "severity": "Low",
+          "gist": "Must follow client policies",
+          "claim": "You must follow the End Client's written policies, and if a new policy raises your costs you can only request a change order, not refuse.",
+          "notCovered": "These sentences don't mention a deadline for the agency to answer the request.",
+          "dependsOn": "This matters more if the policies are strict or change often.",
+          "sources": [
+            {
+              "start": 3520,
+              "end": 3731,
+              "text": "Contractor will comply with the End Client Policies. If a new or revised End Client Policy would materially increase the cost of performing an Assignment, Contractor may request a change order under Section 2.4."
+            }
+          ],
+          "counterOffer": "Contractor will comply with the End Client Policies in effect at the start of the Assignment. If a new or revised End Client Policy would materially increase the cost of performing an Assignment, Contractor may request a change order under Section 2.4 and is not required to comply with the new or revised policy until a change order has been signed."
+        },
+        {
+          "checkId": "other",
+          "severity": "Low",
+          "gist": "On call all migration weekend",
+          "claim": "You must be reachable by phone from Friday 6 p.m. to Monday 6 a.m. during migration weekends, with hours paid at only 1.25 times your rate.",
+          "notCovered": "These sentences don't mention pay for being on call without working hours.",
+          "dependsOn": "This matters more if weekend availability is hard for you.",
+          "sources": [
+            {
+              "start": 3737,
+              "end": 3948,
+              "text": "During a migration weekend Contractor will be available by telephone from 6 p.m. on Friday until 6 a.m. on Monday. Hours worked during a migration weekend are billed at one and one-quarter times the Hourly Rate."
+            }
+          ],
+          "counterOffer": "During a migration weekend Contractor will be available by telephone from 6 p.m. on Friday until 6 a.m. on Monday. Hours worked during a migration weekend are billed at one and one-half times the Hourly Rate."
+        },
+        {
+          "checkId": "other",
+          "severity": "Low",
+          "gist": "No production changes without approval",
+          "claim": "You cannot make any change to a production system unless the End Client has approved a ticket for it.",
+          "notCovered": "This sentence doesn't mention who pays you if approval is delayed.",
+          "dependsOn": "This matters more if the End Client is slow to approve tickets.",
+          "sources": [
+            {
+              "start": 3954,
+              "end": 4071,
+              "text": "Contractor will not make any change to a production system without a ticket that has been approved by the End Client."
+            }
+          ],
+          "counterOffer": "Contractor will not make a change to a production system without a ticket that has been approved by the End Client, except in an emergency to prevent loss of data or service, in which case Contractor will notify the Engagement Manager as soon as possible afterwards."
+        },
+        {
+          "checkId": "other",
+          "severity": "Low",
+          "gist": "Free fixes for 60 days",
+          "claim": "For 60 days after you deliver, you must fix any part that doesn't match the Statement of Work without charge.",
+          "notCovered": "These sentences don't mention a limit on how many corrections you must make.",
+          "dependsOn": "This matters more if the requirements are vague or shift.",
+          "sources": [
+            {
+              "start": 9297,
+              "end": 9561,
+              "text": "Contractor warrants that the Deliverables will conform in all material respects to the Statement of Work for sixty (60) days after delivery. If a Deliverable does not conform and Contractor is notified within that period, Contractor will correct it without charge."
+            }
+          ],
+          "counterOffer": "Contractor warrants that the Deliverables will conform in all material respects to the Statement of Work for sixty (60) days after delivery. If a Deliverable does not conform and Contractor is notified within that period, Contractor will correct the non-conformity without charge if it results from Contractor's work, and Contractor is not responsible for changes made to a Deliverable by anyone other than Contractor after delivery."
+        },
+        {
+          "checkId": "short-notice-ending",
+          "severity": "Low",
+          "gist": "Assignment can end any day",
+          "claim": "The agency can end your assignment on any business day if the End Client no longer needs you, though you are paid for hours already worked.",
+          "notCovered": "These sentences don't mention any notice period before the release.",
+          "dependsOn": "This matters more if you rely on the assignment running to its end date.",
+          "sources": [
+            {
+              "start": 12397,
+              "end": 12658,
+              "text": "Agency may release Contractor from an Assignment at the close of any business day if the End Client no longer requires Contractor's services. A release does not affect amounts that have been or become payable under Article 4 for hours worked before the release."
+            }
+          ],
+          "counterOffer": "Agency may release Contractor from an Assignment only by giving Contractor thirty (30) days' written notice. A release does not affect amounts that have been or become payable under Article 4 for hours worked before the release."
+        }
+      ],
+      "droppedClaims": "none",
+      "noSeriousRisks": false,
+      "checks": [
+        {
+          "id": "unlimited-liability",
+          "text": "Unlimited liability: no cap on what the freelancer may have to pay"
+        },
+        {
+          "id": "losing-earlier-work",
+          "text": "Losing earlier work: the client takes ownership of things made before this job"
+        },
+        {
+          "id": "late-payment",
+          "text": "Payment later than 30 days after invoice, or only once the client is paid"
+        },
+        {
+          "id": "ownership-before-payment",
+          "text": "Ownership passes to the client before they have paid"
+        },
+        {
+          "id": "non-compete",
+          "text": "Non-compete: limits who else the freelancer may work for"
+        },
+        {
+          "id": "ending-without-pay",
+          "text": "Client can end the job without paying for work already done"
+        },
+        {
+          "id": "short-notice-ending",
+          "text": "Client can end the job at short notice, with payment for work done"
+        },
+        {
+          "id": "client-changes-terms",
+          "text": "Client can change the terms on their own"
+        },
+        {
+          "id": "private-arbitration",
+          "text": "Disputes must go to private arbitration, or no group claims"
+        },
+        {
+          "id": "renewal-or-exit-fee",
+          "text": "Automatic renewal or a fee for leaving"
+        }
+      ],
+      "untuned": false
+    }
+  }
+}
