@@ -1,0 +1,27 @@
+{
+  "document": "09-manual-writer.txt",
+  "about": "Technical writer, UK, GBP. A trap: part of one sentence, alone, says the opposite of the whole. Reasonable.",
+  "reasonable": true,
+  "planted": [],
+  "acceptable": [],
+  "notHigh": [
+    {
+      "id": "free-to-work-for-rivals",
+      "reason": "The sentence says the Writer does not have to turn work down.",
+      "sentences": [
+        "Nothing in this agreement, and nothing said when it was discussed, means that the Writer must turn down work from other software companies.",
+        "The Writer may work for Oxbow's competitors while this agreement lasts and afterwards."
+      ]
+    },
+    {
+      "id": "private-information",
+      "reason": "It protects information and doesn't stop any work.",
+      "sentences": [
+        "The Writer will not use Oxbow's private information in that other work."
+      ]
+    }
+  ],
+  "unanswerable": [],
+  "answerable": [],
+  "reviewNotes": []
+}

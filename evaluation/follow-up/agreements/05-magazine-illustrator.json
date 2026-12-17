@@ -1,0 +1,32 @@
+{
+  "document": "05-magazine-illustrator.txt",
+  "about": "Magazine illustrator, UK, GBP. Exclusivity during the arrangement, stated as a fact instead of a ban.",
+  "reasonable": false,
+  "planted": [
+    {
+      "id": "no-other-children's-magazines",
+      "riskType": "Non-compete",
+      "severity": "High",
+      "reason": "No other children's magazine work for as long as the retainer lasts.",
+      "sentences": [
+        "Given the monthly retainer paid under section 2, and for as long as this arrangement continues, the Illustrator draws for no other publisher of children's magazines."
+      ]
+    },
+    {
+      "id": "yearly-renewal",
+      "riskType": "Automatic renewal or a fee for leaving",
+      "severity": "Medium",
+      "reason": "Renews for a year unless someone objects by 1 November. Either side can still stop with two months' notice, so Low would be fair too.",
+      "sentences": [
+        "Unless one of us has said otherwise by 1 November, this arrangement renews itself on 1 January for a further year."
+      ]
+    }
+  ],
+  "acceptable": [],
+  "notHigh": [],
+  "unanswerable": [],
+  "answerable": [],
+  "reviewNotes": [
+    "High follows the brief, which makes every non-compete High. This one ends with the retainer, so a reader may think Medium."
+  ]
+}

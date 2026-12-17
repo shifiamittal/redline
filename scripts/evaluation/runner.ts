@@ -13,19 +13,20 @@ export type Job =
   | { kind: "analysis"; agreement: Agreement; run: number }
   | { kind: "answerable" | "unanswerable"; agreement: Agreement; number: number; question: string };
 
-/** Agreements with a planted fixed check are analysed this many times, the rest once. */
-const RUNS_OF_FIXED = 3;
+/** How many times an agreement that is repeated is analysed. The rest are analysed once. */
+const RUNS_OF_REPEATED = 3;
+const hasFixedCheck = ({ key }: Agreement) => key.planted.some(({ riskType }) => isFixedCheck(checkFor(riskType)));
 
 /**
  * Every job, most useful first in case the money runs out: each agreement once,
  * then each question once, then the repeats.
  */
-export function plan(agreements: Agreement[]): Job[] {
+export function plan(agreements: Agreement[], isRepeated = hasFixedCheck): Job[] {
   const first = agreements.map((agreement): Job => ({ kind: "analysis", agreement, run: 1 }));
   const questions = agreements.flatMap((agreement) => (["unanswerable", "answerable"] as const).flatMap((kind) =>
     agreement.key[kind].map(({ question }, i): Job => ({ kind, agreement, number: i + 1, question }))));
-  const repeated = agreements.filter(({ key }) => key.planted.some(({ riskType }) => isFixedCheck(checkFor(riskType))));
-  const repeats = Array.from({ length: RUNS_OF_FIXED - 1 }, (_, i) => i + 2)
+  const repeated = agreements.filter(isRepeated);
+  const repeats = Array.from({ length: RUNS_OF_REPEATED - 1 }, (_, i) => i + 2)
     .flatMap((run) => repeated.map((agreement): Job => ({ kind: "analysis", agreement, run })));
   return [...first, ...questions, ...repeats];
 }

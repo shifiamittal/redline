@@ -1,0 +1,39 @@
+{
+  "document": "10-recipe-app-developer.txt",
+  "about": "App developer, UK, GBP. Can't use the client's own material elsewhere. Reasonable.",
+  "reasonable": true,
+  "planted": [],
+  "acceptable": [
+    {
+      "id": "free-fixes",
+      "riskType": "Other: Free extra work",
+      "severity": "Low",
+      "reason": "Fixing own faults for 60 days is ordinary.",
+      "sentences": [
+        "The Developer will fix faults in the app free of charge for 60 days after delivery."
+      ]
+    },
+    {
+      "id": "client-material",
+      "riskType": "Other: Limit on using the client's material",
+      "severity": "Low",
+      "reason": "Only the Client's own recipes and photographs.",
+      "sentences": [
+        "The Developer will not use the Client's unpublished recipes, or the photographs of them, in a project for another customer."
+      ]
+    }
+  ],
+  "notHigh": [
+    {
+      "id": "client-material-only",
+      "reason": "It protects the Client's own recipes, and similar work for others is allowed.",
+      "sentences": [
+        "The Developer will not use the Client's unpublished recipes, or the photographs of them, in a project for another customer.",
+        "The Developer may make recipe apps for other customers."
+      ]
+    }
+  ],
+  "unanswerable": [],
+  "answerable": [],
+  "reviewNotes": []
+}

@@ -1,0 +1,30 @@
+{
+  "document": "12-training-designer.txt",
+  "about": "Training designer, UK, GBP. Neither side may hire the other's staff. Reasonable.",
+  "reasonable": true,
+  "planted": [],
+  "acceptable": [
+    {
+      "id": "no-hiring-staff",
+      "riskType": "Other: Can't hire the client's staff",
+      "severity": "Low",
+      "reason": "It binds both sides and doesn't limit who the Designer works for.",
+      "sentences": [
+        "During the project and for six months after it, neither party will offer a job to anyone employed by the other."
+      ]
+    }
+  ],
+  "notHigh": [
+    {
+      "id": "staff-only",
+      "reason": "It concerns hiring each other's employees. Working for other businesses is allowed.",
+      "sentences": [
+        "During the project and for six months after it, neither party will offer a job to anyone employed by the other.",
+        "The Designer is free to write courses for any other business, including other logistics companies."
+      ]
+    }
+  ],
+  "unanswerable": [],
+  "answerable": [],
+  "reviewNotes": []
+}

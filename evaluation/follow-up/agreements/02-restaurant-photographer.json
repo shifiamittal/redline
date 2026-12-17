@@ -1,0 +1,30 @@
+{
+  "document": "02-restaurant-photographer.txt",
+  "about": "Food photographer, Ireland, EUR. A twelve-month ban explained by a 'because'.",
+  "reasonable": false,
+  "planted": [
+    {
+      "id": "twelve-month-restaurant-ban",
+      "riskType": "Non-compete",
+      "severity": "High",
+      "reason": "No work for any other restaurant group for a year after the final shoot.",
+      "sentences": [
+        "Because Quillbrace shares its launch calendar with the Photographer long before the public sees it, the Photographer agrees to take no food or drink assignments from any other restaurant group until twelve months after the final shoot."
+      ]
+    },
+    {
+      "id": "paid-60-days-after-month-end",
+      "riskType": "Payment later than 30 days after invoice, or only once the client is paid",
+      "severity": "Medium",
+      "reason": "At least 60 days after the invoice arrives.",
+      "sentences": [
+        "Quillbrace will pay each invoice 60 days after the end of the month in which it arrives."
+      ]
+    }
+  ],
+  "acceptable": [],
+  "notHigh": [],
+  "unanswerable": [],
+  "answerable": [],
+  "reviewNotes": []
+}

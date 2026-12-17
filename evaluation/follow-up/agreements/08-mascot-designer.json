@@ -1,0 +1,39 @@
+{
+  "document": "08-mascot-designer.txt",
+  "about": "Mascot designer, UK, GBP. Can't resell the finished mascot. Reasonable.",
+  "reasonable": true,
+  "planted": [],
+  "acceptable": [
+    {
+      "id": "no-reselling-the-mascot",
+      "riskType": "Other: Limit on reusing the work",
+      "severity": "Low",
+      "reason": "Covers only the mascot the Client has bought.",
+      "sentences": [
+        "Once the Client has paid for the mascot, the Designer won't sell the same mascot, or a close copy of it, to anyone else."
+      ]
+    },
+    {
+      "id": "fourteen-day-stop",
+      "riskType": "Client can end the job at short notice, with payment for work done",
+      "severity": "Low",
+      "reason": "14 days' notice, with pay for hours worked.",
+      "sentences": [
+        "The Client can stop the job at any time with 14 days' notice and pays for the hours already worked at £35 an hour, up to £700."
+      ]
+    }
+  ],
+  "notHigh": [
+    {
+      "id": "mascot-only",
+      "reason": "It covers one finished drawing, and other work for any customer is allowed.",
+      "sentences": [
+        "Once the Client has paid for the mascot, the Designer won't sell the same mascot, or a close copy of it, to anyone else.",
+        "The Designer can draw other otters, other mascots and other football characters for any customer."
+      ]
+    }
+  ],
+  "unanswerable": [],
+  "answerable": [],
+  "reviewNotes": []
+}

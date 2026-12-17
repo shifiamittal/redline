@@ -1,0 +1,30 @@
+{
+  "document": "11-fundraising-consultant.txt",
+  "about": "Fundraising consultant, UK, GBP. One day a week is booked. Reasonable.",
+  "reasonable": true,
+  "planted": [],
+  "acceptable": [
+    {
+      "id": "tuesdays-kept-free",
+      "riskType": "Other: A day held for the client",
+      "severity": "Low",
+      "reason": "The day is paid for either way.",
+      "sentences": [
+        "The Consultant will keep Tuesdays free for the Charity until 30 June 2026."
+      ]
+    }
+  ],
+  "notHigh": [
+    {
+      "id": "paid-day-held",
+      "reason": "A booked and paid day, with every other day free for anyone.",
+      "sentences": [
+        "The Consultant will keep Tuesdays free for the Charity until 30 June 2026.",
+        "On all other days the Consultant may work for anyone, including other charities."
+      ]
+    }
+  ],
+  "unanswerable": [],
+  "answerable": [],
+  "reviewNotes": []
+}

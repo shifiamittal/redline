@@ -1,0 +1,21 @@
+{
+  "document": "01-podcast-producer.txt",
+  "about": "Podcast producer, UK, GBP. A nine-month ban after a long opening.",
+  "reasonable": false,
+  "planted": [
+    {
+      "id": "nine-month-podcast-ban",
+      "riskType": "Non-compete",
+      "severity": "High",
+      "reason": "Stops the Producer taking interview podcast work from any other broadcaster for nine months.",
+      "sentences": [
+        "In return for the training and introductions that Larkmoor provides, and so that its formats stay its own, the Producer undertakes that for nine months after the last episode is delivered the Producer will not produce, edit or advise on any interview podcast for another broadcaster."
+      ]
+    }
+  ],
+  "acceptable": [],
+  "notHigh": [],
+  "unanswerable": [],
+  "answerable": [],
+  "reviewNotes": []
+}
