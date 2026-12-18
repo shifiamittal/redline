@@ -70,6 +70,8 @@ Nothing in the code ties this to the `<b>` tags. The missing flag for 6.1 is a s
 
 ## 5. A flag's title says the freelancer can't work for rivals, but the sentence says they need permission
 
+**Fixed** on 18 December 2026. The AI's instructions gave "Can't work for rivals" as the title for any non-compete, and it copied that. They now say never to write "can't" about something the sentence allows with the other side's agreement (`FIELD_RULES` in `lib/analysis/analyse.ts`). With two invented permission clauses, one of them the one below, all 8 titles were wrong before. Afterwards all 8 said "Need permission to work for rivals", and a true ban still said "Can't". There is no automated test, because the AI writes the titles and the tests use scripted replies. To check by hand, follow the steps below and read the flag's title. The rest of this entry describes the problem as it was found.
+
 **Steps**
 1. Open https://redline-cf3j.vercel.app, go to "New check", tick the consent box and choose "Yes".
 2. Paste a freelance contract containing `3.1 For twelve months after this Agreement ends, the Freelancer will ask the Client for written permission before working for any business that sells outdoor clothing.`
