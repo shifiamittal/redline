@@ -40,6 +40,8 @@ Nothing in the code ties this to the `<b>` tags. The missing flag for 6.1 is a s
 
 ## 3. A short-notice clause is flagged Medium when the user's list says Low
 
+**Fixed** on 18 December 2026 by the fix for finding 1. An unrelated red line of the user's own was raising the severity. In four runs after the fix, the first answer still tied one to the 3 days' notice clause, and the flag stayed Low. The test is "isn't shown as flagged, and doesn't raise the severity" in `tests/ranking.test.ts`. The rest of this entry describes the problem as it was found.
+
 **Steps**
 1. Open https://redline-cf3j.vercel.app and go to "My red lines". "Client can end the job at short notice, with payment for work done" is marked Low.
 2. Go to "New check", tick the consent box, choose "Yes" and paste a freelance contract containing `7.1 The Client may end this Agreement with 3 days' notice and will pay for all work done up to that date.`
