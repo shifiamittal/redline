@@ -93,6 +93,42 @@ test("a claim about something the contract does rule out isn't taken for one abo
   }
 });
 
+describe("a half answer that also says what the contract leaves out", () => {
+  const part = (...claims: Partial<ModelPoint>[]): ModelAnswer => ({ coverage: "part", unanswered: ["holiday"], claims });
+  const HALF: Answer = { outcome: "answered", claims: [{ claim: PAID.claim, sources: [at(PAY)] }], partial: true };
+
+  test("keeps the half the contract answers, without the rest", async () => {
+    for (const silence of [
+      "The contract does not give a phone number for them.", "The contract doesn’t say what happens if you are late.",
+      "This agreement doesn't mention holiday.", "The contract says nothing about holiday.",
+    ]) {
+      assert.deepEqual(await answerTo(part({ ...PAID, claim: `${PAID.claim} ${silence}` })), HALF, silence);
+      assert.deepEqual(await answerTo(part(PAID, { claim: silence, quotes: [] })), HALF, silence);
+    }
+  });
+
+  test("is still withheld when that sentence says anything more, since cutting it could hide a condition", async () => {
+    for (const more of [
+      "The contract doesn't say what happens if you are late, only that you can ask for longer.",
+      "The contract doesn't mention payment unless the client approves the work.",
+      "The contract does not require the client to pay for holiday.",
+      "The contract does not give you a fee for late work.",
+      "You must tell the client, and the contract says nothing about holiday.",
+    ]) assert.deepEqual(await answerTo(part({ ...PAID, claim: `${PAID.claim} ${more}` })), UNBACKED, more);
+  });
+
+  test("is still withheld when what is left can't be backed, or nothing is", async () => {
+    const silence = "The contract does not mention holiday.";
+    assert.deepEqual(await answerTo(part({ claim: `${PAID.claim} ${silence}`, quotes: [INVENTED] })), UNBACKED);
+    assert.deepEqual(await answerTo(part({ claim: silence, quotes: [PAY] })), UNBACKED);
+  });
+
+  test("is still withheld when the reply doesn't say what is missing", async () => {
+    const claims = [{ ...PAID, claim: `${PAID.claim} The contract does not mention holiday.` }];
+    for (const answer of [{ coverage: "part", claims }, { coverage: "all", claims }]) assert.deepEqual(await answerTo(answer), UNBACKED);
+  });
+});
+
 describe("a reply that contradicts itself is neither shown nor taken as a silent document", () => {
   const cases: Record<string, ModelAnswer> = {
     "not answered, with a claim": { coverage: "none", claims: [PAID] },

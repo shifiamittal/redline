@@ -83,6 +83,8 @@ Nothing in the code ties this to the `<b>` tags. The missing flag for 6.1 is a s
 
 ## 6. A question with one answerable half gets no answer at all
 
+**Fixed** on 18 December 2026. The AI often added to a correct half that the contract doesn't give the other half. No quote can back that, so the whole answer was withheld. When the AI has listed what is missing, Redline now cuts a sentence that says only that, and checks the rest as before (`cutSilence` in `lib/analysis/answer.ts`). Over 60 two-part questions about the invented agreements in `evaluation/agreements`, withheld answers fell from 17 to 5. Those that remain had a quote that didn't match a whole sentence, such as a client's name in a title block, or said the silence in the same sentence as the answer. The rest of this entry describes the problem as it was found.
+
 **Steps**
 1. Open https://redline-cf3j.vercel.app, tick the consent box, paste a contract that names the client and gives a due date but has no phone number and no lateness clause. Choose "Yes", press "Check this contract".
 2. In "Ask about your contract", ask "Who is the client & what is their phone number?"
