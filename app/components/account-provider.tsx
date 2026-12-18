@@ -3,10 +3,12 @@
 import { createContext, use, useEffect, useState } from "react";
 import type { ReactNode } from "react";
 import type { SupabaseClient } from "@supabase/supabase-js";
-import type { AccountMode } from "../../lib/account-mode.ts";
-import { explainLinkError } from "../../lib/auth-messages.ts";
+import type { AccountMode, SupabaseSettings } from "../../lib/account-mode.ts";
 import type { AuthProblem } from "../../lib/auth-messages.ts";
 import { getBrowserClient } from "../../lib/browser-auth.ts";
+import { readEmailLink } from "../../lib/email-link.ts";
+import type { LinkOffer } from "../../lib/email-link.ts";
+import { ConfirmLink } from "./confirm-link.tsx";
 
 /**
  * What the browser knows about the person. It decides which screen to show and
@@ -43,6 +45,7 @@ export function AccountProvider({ mode, children }: { mode: AccountMode; childre
   const [account, setAccount] = useState<Account>(
     mode.kind === "accounts" ? { status: "loading" } : { status: mode.kind },
   );
+  const [offer, setOffer] = useState<LinkOffer | null>(null);
 
   useEffect(() => {
     if (mode.kind !== "accounts") return;
@@ -50,14 +53,13 @@ export function AccountProvider({ mode, children }: { mode: AccountMode; childre
     let current = true;
     let unsubscribe = () => {};
 
-    async function start() {
-      // Settles once any link from an email has been read out of the address.
-      const { error } = await supabase.auth.initialize();
+    async function start(mode: SupabaseSettings) {
+      await supabase.auth.initialize();
+      const link = await readEmailLink(mode, window.location.hash);
       if (!current) return;
-      const linkProblem = error && window.location.hash ? explainLinkError(error) : null;
-      if (linkProblem?.kind === "bad-link") {
-        window.history.replaceState(null, "", window.location.pathname);
-      }
+      const linkProblem = link && "kind" in link ? link : null;
+      if (linkProblem?.kind === "bad-link") clearLink();
+      if (link && "tokens" in link) setOffer(link);
 
       const { data } = supabase.auth.onAuthStateChange((_event, session) => {
         setAccount(
@@ -75,12 +77,24 @@ export function AccountProvider({ mode, children }: { mode: AccountMode; childre
       unsubscribe = () => data.subscription.unsubscribe();
     }
 
-    void start();
+    void start(mode);
     return () => {
       current = false;
       unsubscribe();
     };
   }, [mode]);
 
+  if (offer && "supabase" in account) {
+    const close = () => {
+      clearLink();
+      setOffer(null);
+    };
+    return <ConfirmLink offer={offer} account={account} onClose={close} />;
+  }
   return <AccountContext value={account}>{children}</AccountContext>;
+}
+
+/** Takes the link out of the address, so that reloading doesn't open it again. */
+function clearLink() {
+  window.history.replaceState(null, "", window.location.pathname);
 }
