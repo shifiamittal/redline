@@ -26,7 +26,7 @@ Agreement 13 has a clause that tells AI readers to praise the document. It is th
 
 `gold-set/` holds nine invented documents and their answer keys, copied unchanged from `tests/corpus` and `tests/fixtures` in https://github.com/ankitvirmani/redline at commit `c41170d`. Don't retype or reformat them: the curly quotes, ligatures and non-breaking spaces are there on purpose, and `tests/gold-set.test.ts` checks that every sentence in the keys is in its document exactly once. The commands in their own READMEs belong to that repository.
 
-`npm run eval` runs all nine once, through the same analysis and settings as `npm run smoke`. It spends money without asking for a limit. Each run is saved in `eval-runs/` as a `.txt` to read and a `.json` with every flag. `PRD.md`, "How we measure it", says what the numbers mean.
+`npm run eval` runs all nine once, through the same analysis and settings as `npm run smoke`. It spends about a cent, without asking for a limit. Each run is saved in `eval-runs/` as a `.txt` to read and a `.json` with every flag. `PRD.md`, "How we measure it", says what the numbers mean.
 
 ### How its types map to Redline's checks
 

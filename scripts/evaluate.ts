@@ -14,7 +14,7 @@
  * Either way --report prints a summary and writes nothing.
  *
  * --gold, which is what npm run eval passes, runs the gold set once instead and
- * saves it in eval-runs/. It needs no limit: it costs a few cents.
+ * saves it in eval-runs/. It needs no limit: it costs about a cent.
  *
  * Every result is saved as it arrives. Running it again does only what is left,
  * and the limit counts what earlier runs cost.
