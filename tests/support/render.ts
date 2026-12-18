@@ -9,6 +9,8 @@ import { fileURLToPath } from "node:url";
 import ts from "typescript";
 
 registerHooks({
+  // Next.js finds "next/link" by itself, and Node needs the whole file name.
+  resolve: (specifier, context, nextResolve) => nextResolve(/^next\/\w+$/.test(specifier) ? `${specifier}.js` : specifier, context),
   load(url, context, nextLoad) {
     if (url.endsWith(".module.css")) {
       return { format: "module", shortCircuit: true, source: "export default new Proxy({}, { get: (_, name) => name });" };
@@ -25,6 +27,7 @@ const { createElement } = await import("react");
 const { renderToStaticMarkup } = await import("react-dom/server");
 const { AnalysisResult } = await import("../../app/components/analysis-result.tsx");
 const { ResultHead } = await import("../../app/components/result-parts.tsx");
+const { ConfirmLink } = await import("../../app/components/confirm-link.tsx");
 const { SampleFlags } = await import("../../app/(landing)/sample-flags.tsx");
 const { SampleSheet } = await import("../../app/(landing)/sample-sheet.tsx");
 const { AnswerTo } = await import("../../app/components/question-box.tsx");
@@ -41,6 +44,10 @@ export function renderResultHead(props: Parameters<typeof ResultHead>[0]): strin
 
 export function renderAnswer(props: Parameters<typeof AnswerTo>[0]): string {
   return renderToStaticMarkup(createElement(AnswerTo, props));
+}
+
+export function renderConfirmLink(props: Parameters<typeof ConfirmLink>[0]): string {
+  return renderToStaticMarkup(createElement(ConfirmLink, props));
 }
 
 /** The sheet and the list of flags on the landing page. */
