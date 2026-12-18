@@ -30,7 +30,17 @@ export function ResultHead({ analysis, name, detail, children }: { analysis: Ana
   );
 }
 
-function resultTitle({ flags, noSeriousRisks }: Analysis): string {
+/**
+ * Nothing was flagged, summed up or dropped, so there may have been no contract
+ * to check. "No serious risks" would then clear a text that has no terms in it.
+ */
+export function foundNoTerms({ flags, summary, droppedClaims }: Analysis): boolean {
+  return flags.length === 0 && droppedClaims === "none" && summary.points.length === 0 && !summary.someDropped;
+}
+
+function resultTitle(analysis: Analysis): string {
+  const { flags, noSeriousRisks } = analysis;
+  if (foundNoTerms(analysis)) return "No contract terms found";
   if (flags.length === 0) return noSeriousRisks ? "Nothing flagged" : "No flags to show";
   const kind = noSeriousRisks ? "minor flag" : "flag";
   return `${flags.length} ${kind}${flags.length === 1 ? "" : "s"} to read`;

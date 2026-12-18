@@ -24,6 +24,7 @@ registerHooks({
 const { createElement } = await import("react");
 const { renderToStaticMarkup } = await import("react-dom/server");
 const { AnalysisResult } = await import("../../app/components/analysis-result.tsx");
+const { ResultHead } = await import("../../app/components/result-parts.tsx");
 const { SampleFlags } = await import("../../app/(landing)/sample-flags.tsx");
 const { SampleSheet } = await import("../../app/(landing)/sample-sheet.tsx");
 const { AnswerTo } = await import("../../app/components/question-box.tsx");
@@ -32,6 +33,10 @@ type ResultProps = Parameters<typeof AnalysisResult>[0];
 
 export function renderResult(props: ResultProps): string {
   return renderToStaticMarkup(createElement(AnalysisResult, props));
+}
+
+export function renderResultHead(props: Parameters<typeof ResultHead>[0]): string {
+  return renderToStaticMarkup(createElement(ResultHead, props));
 }
 
 export function renderAnswer(props: Parameters<typeof AnswerTo>[0]): string {

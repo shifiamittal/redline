@@ -6,6 +6,7 @@ import { ContractSheet, firstTab } from "./contract-sheet.tsx";
 import type { OpenTab } from "./contract-sheet.tsx";
 import { ContractSummary } from "./contract-summary.tsx";
 import { QuestionBox } from "./question-box.tsx";
+import { foundNoTerms } from "./result-parts.tsx";
 import styles from "./analysis-result.module.css";
 
 /**
@@ -14,6 +15,7 @@ import styles from "./analysis-result.module.css";
  */
 export function AnalysisResult({ text, analysis }: { text: string; analysis: Analysis }) {
   const { summary, flags, droppedClaims, noSeriousRisks, untuned } = analysis;
+  const noTerms = foundNoTerms(analysis);
   // The worst flag starts open, so that nothing depends on finding the tabs.
   const [open, setOpen] = useState<OpenTab | null>(() => (flags.length > 0 ? firstTab(text, flags, 0) : null));
   const jumpTo = (flag: number) => setOpen({ ...firstTab(text, flags, flag), arrived: "jump" });
@@ -40,7 +42,12 @@ export function AnalysisResult({ text, analysis }: { text: string; analysis: Ana
 
       <section className={styles.overview} aria-label="Result">
         <div className={styles.found}>
-          {noSeriousRisks && <p className={styles.verdict}>We found no serious risks in what we checked.</p>}
+          {noTerms && (
+            <p className={styles.lead}>
+              Redline found no contract terms in this text, so it can&rsquo;t tell you whether there are risks. Make sure you added the whole contract.
+            </p>
+          )}
+          {noSeriousRisks && !noTerms && <p className={styles.verdict}>We found no serious risks in what we checked.</p>}
           {flags.length > 0 ? (
             <>
               <p className={styles.lead}>
@@ -81,7 +88,8 @@ export function AnalysisResult({ text, analysis }: { text: string; analysis: Ana
  * may have changed since. When there was nothing serious they are in one list,
  * because that result only means something beside all of them.
  */
-function Checks({ analysis: { checks, flags, noSeriousRisks, droppedClaims } }: { analysis: Analysis }) {
+function Checks({ analysis }: { analysis: Analysis }) {
+  const { checks, flags, noSeriousRisks, droppedClaims } = analysis;
   const flagged = new Set(flags.flatMap((flag) => [flag.checkId, ...flag.alsoUnder ?? []]));
   const withFlag = noSeriousRisks ? [] : checks.filter((check) => flagged.has(check.id));
   const rest = noSeriousRisks ? checks : checks.filter((check) => !flagged.has(check.id));
@@ -97,7 +105,7 @@ function Checks({ analysis: { checks, flags, noSeriousRisks, droppedClaims } }: 
       )}
       {rest.length > 0 && (
         <>
-          <h2>{noSeriousRisks ? "What we checked" : complete ? "Also checked, nothing flagged" : "Also checked, with no flag to show"}</h2>
+          <h2>{foundNoTerms(analysis) ? "What Redline looked for" : noSeriousRisks ? "What we checked" : complete ? "Also checked, nothing flagged" : "Also checked, with no flag to show"}</h2>
           <ul>
             {rest.map(({ id, text }) => (
               <li key={id}>{text}{flagged.has(id) && " (flagged as Low)"}</li>
