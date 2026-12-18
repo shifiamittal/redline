@@ -7,7 +7,7 @@ import type { RedLine } from "../lib/analysis/red-lines.ts";
 import type { DocumentInput } from "../lib/analysis/types.ts";
 import { readFixture } from "./support/fixtures.ts";
 import type { ModelFlag } from "./support/model-flag.ts";
-import { asksForSummary, scriptedModel } from "./support/scripted-model.ts";
+import { asksForMatches, asksForSummary, matchesAskedAbout, scriptedModel } from "./support/scripted-model.ts";
 
 const contract = readFixture("adhesion-contract");
 const sentence = (id: string) => contract.planted.find((risk) => risk.id === id)!.sentences[0]!;
@@ -134,6 +134,54 @@ describe("a clause that fits a red line in the person's own words and another ch
         { text: contract.text, freelanceAgreement: "yes", redLines },
         scriptedModel({ flags: [{ quotes: [LIABILITY], ownRedLines: [id] }] }),
       );
+      assert.deepEqual(outcome, { ok: false, reason: "malformed" });
+    }
+  });
+});
+
+describe("a red line the model ties to a clause that has nothing to do with it", () => {
+  const PHOTO = "The client can use my name or photo in its advertising";
+  const redLines: RedLine[] = [...STARTER_RED_LINES, { id: "mine-1", text: PHOTO, severity: "Medium" }, { id: "mine-2", text: "Weekend work", severity: "Medium" }];
+  const read = async (flags: Partial<ModelFlag>[], script: Parameters<typeof scriptedModel>[0] = { unfit: [PHOTO] }) => {
+    const asked: ModelRequest[] = [];
+    const model = scriptedModel({ flags, ...script });
+    const outcome = await analyse({ text: contract.text, freelanceAgreement: "yes", redLines }, (request) => {
+      if (asksForMatches(request)) asked.push(request);
+      return model(request);
+    });
+    return { outcome, asked };
+  };
+  const flagsOf = async (flags: Partial<ModelFlag>[]) => {
+    const { outcome } = await read(flags);
+    assert.ok(outcome.ok);
+    return outcome.analysis.flags.map(({ checkId, alsoUnder, severity }) => [checkId, alsoUnder, severity]);
+  };
+
+  test("isn't shown as flagged, and doesn't raise the severity", async () => {
+    assert.deepEqual(await flagsOf([
+      { quotes: [LIABILITY], checkId: "unlimited-liability", ownRedLines: ["mine-1"] },
+      { quotes: [SHORT_NOTICE], checkId: "short-notice-ending", ownRedLines: ["mine-1"] },
+    ]), [["unlimited-liability", undefined, "High"], ["short-notice-ending", undefined, "Low"]]);
+  });
+
+  test("leaves the clause flagged as an ordinary risk when it was the only thing it came under", async () => {
+    assert.deepEqual(await flagsOf([{ quotes: [LIABILITY], checkId: "mine-1", severity: "Low" }]), [["other", undefined, "Low"]]);
+  });
+
+  test("doesn't take another red line that does fit with it", async () => {
+    assert.deepEqual(await flagsOf([{ quotes: [SHORT_NOTICE], checkId: "mine-1", ownRedLines: ["mine-1", "mine-2"], severity: "Low" }]), [["other", ["mine-2"], "Medium"]]);
+  });
+
+  test("is asked about once, with the contract's own sentences, and only when there is one", async () => {
+    const { asked } = await read([{ quotes: [LIABILITY], checkId: "mine-1", ownRedLines: ["mine-1"] }, { quotes: [SHORT_NOTICE], checkId: "short-notice-ending" }]);
+    assert.deepEqual(asked.map(matchesAskedAbout), [[{ pair: 1, redLine: PHOTO, sentences: [LIABILITY] }]]);
+    assert.equal((await read([{ quotes: [LIABILITY], checkId: "unlimited-liability" }])).asked.length, 0);
+  });
+
+  test("is an error when the second opinion can't be used, since neither keeping it nor dropping it would be true", async () => {
+    const flags = [{ quotes: [LIABILITY], ownRedLines: ["mine-1"] }];
+    for (const matches of [[], [{ pair: 2, reading: "", fits: true }], [{ pair: 1, reading: "", fits: "yes" }]]) {
+      const { outcome } = await read(flags, { matchesReply: { text: JSON.stringify({ matches }) } });
       assert.deepEqual(outcome, { ok: false, reason: "malformed" });
     }
   });

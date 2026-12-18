@@ -2,6 +2,7 @@ import { askModel, delimited, DOCUMENT_IS_DATA, documentMessage, isListOfText, i
 import type { AnalysisFailure, ModelAnswer } from "./ask-model.ts";
 import { askForCounterOffers } from "./counter-offer.ts";
 import type { Model } from "./model.ts";
+import { askWhichFit } from "./red-line-match.ts";
 import { checkItFits, checksInForce, FIXED_CHECKS, isFixedCheck, isOwn, OTHER, SEVERITIES, severityUnder } from "./red-lines.ts";
 import type { RedLine, Severity } from "./red-lines.ts";
 import { createSourceCheck, createWholeSentenceFinder } from "./source-check.ts";
@@ -160,7 +161,7 @@ export async function analyse(
 
   const findSentence = createSourceCheck(text);
   const findWhole = createWholeSentenceFinder(text);
-  const found: Omit<Flag, "counterOffer">[] = [];
+  const backed: Backed[] = [];
   const dropped: Severity[] = [];
   const pieces: { severity: Severity; sources: SourceSentence[] }[] = [];
   for (const { quotes, ...said } of risks.value) {
@@ -172,7 +173,7 @@ export async function analyse(
     const exact = quotes.map(findSentence);
     const whole = quotes.map((quote, i) => exact[i] ?? findWhole(quote));
     if (quotes.length === 0 || !areAllFound(whole)) dropped.push(severity);
-    else if (areAllFound(exact)) found.push(toFlag(said, exact, checks));
+    else if (areAllFound(exact)) backed.push({ said, sources: exact });
     else pieces.push({ severity, sources: whole.filter(({ start }, i) => whole.findIndex((other) => other.start === start) === i) });
   }
 
@@ -182,12 +183,14 @@ export async function analyse(
     const again = await reread(pieces.map(({ sources }) => sources), redLines, ids, model, stopped);
     for (const [i, { severity, sources }] of pieces.entries()) {
       const said = again.ok ? again.value[i]! : null;
-      if (said?.costsPerson) found.push(toFlag(said, sources, checks));
+      if (said?.costsPerson) backed.push({ said, sources });
       else dropped.push(severity);
     }
   }
 
-  found.sort(worstFirst);
+  const fitting = await keepFittingRedLines(backed, checks, model, stopped);
+  if (!fitting.ok) return fitting;
+  const found = fitting.value.map(({ said, sources }) => toFlag(said, sources, checks)).sort(worstFirst);
   const offers = await askForCounterOffers(text, found, model, stopped);
   if (!offers.ok) return offers;
   const flags = found.map((flag, i): Flag => ({ ...flag, counterOffer: offers.value[i]! }));
@@ -208,6 +211,35 @@ export async function analyse(
 
 /** What the model said of some sentences, apart from which they are. */
 type Said = Omit<ModelFlag, "quotes">;
+/** The same, with sentences that are in the document. */
+type Backed = { said: Said; sources: SourceSentence[] };
+
+/**
+ * Takes away each of the person's own red lines that doesn't fit the sentences
+ * it was tied to, so it can't be shown as found or raise a severity. The risk
+ * itself stays, under whatever else it came under.
+ */
+async function keepFittingRedLines(backed: Backed[], checks: Map<string, RedLine>, model: Model, signal: AbortSignal): Promise<ModelAnswer<Backed[]>> {
+  const pairs = backed.flatMap(({ said, sources }) =>
+    [...new Set([said.checkId, ...said.ownRedLines ?? []])].filter((id) => id !== OTHER && isOwn({ id })).map((id) => ({ said, id, sources })));
+  const fit = await askWhichFit(
+    pairs.map(({ id, sources }) => ({ redLine: checks.get(id)!.text, sentences: sources.map(({ text }) => text) })), model, signal);
+  if (!fit.ok) return fit;
+  return {
+    ok: true,
+    value: backed.map(({ said, sources }) => {
+      const wrong = new Set(pairs.filter((pair, i) => pair.said === said && !fit.value[i]).map(({ id }) => id));
+      return {
+        said: {
+          ...said,
+          checkId: wrong.has(said.checkId) ? OTHER : said.checkId,
+          ownRedLines: (said.ownRedLines ?? []).filter((id) => !wrong.has(id)),
+        },
+        sources,
+      };
+    }),
+  };
+}
 
 /** Asks what some whole sentences say, set by set, in the order given. */
 function reread(sets: SourceSentence[][], redLines: readonly RedLine[], ids: Ids, model: Model, signal: AbortSignal): Promise<ModelAnswer<Said[]>> {

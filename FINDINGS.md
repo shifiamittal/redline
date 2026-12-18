@@ -4,6 +4,8 @@ Tested 18 December 2026 on https://redline-cf3j.vercel.app, signed in, in Chrome
 
 ## 1. Red lines get attached to unrelated flags
 
+**Fixed** on 18 December 2026. After the flags are found, Redline asks the AI again about each of the user's own red lines and the sentences it was tied to, and drops a red line that doesn't fit (`lib/analysis/red-line-match.ts`). In four runs on an invented contract like the one below, the first answer tied the red line to five or six flags, and only the flag on clause 6.1 kept it. The second answer is also the AI's, so a wrong match is still possible. The rest of this entry describes the problem as it was found.
+
 **Steps**
 1. Open https://redline-cf3j.vercel.app, go to "My red lines" and add "The client can use my name or photo in its advertising".
 2. Go to "New check". Tick the consent box, choose "Yes" and paste a freelance contract with several risky clauses, plus this one: `6.1 The Client may use the Freelancer's name and photograph in its advertising <b>without asking first</b> and without further payment.`
