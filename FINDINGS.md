@@ -118,3 +118,25 @@ Nothing in the code ties this to the `<b>` tags. The missing flag for 6.1 is a s
 - Ranking of findings 1 to 5 is my judgement; all five mislead a reader.
 
 Left behind: one saved document in the library, named "QA test A ...", which shows finding 1. My test red lines were removed and the list is back to the original eight.
+
+## Security review
+
+Reviewed 18 December 2026, at commit `6f23508`, by reading the code and not through the browser. It covered the migrations, the server routes, the sign-in and sign-out code, every place an environment variable is read, the rest of the application code and the scripts. Tests, fixtures, lock files and `node_modules` were skipped. The method and the rules for leaving things out are Anthropic's, from `anthropics/claude-code-security-review`: only problems that someone could really exploit, with more than 80% confidence. One problem met that bar.
+
+## 7. A link can sign a reader into someone else's account without telling them
+
+**Where:** `lib/browser-auth.ts:13`, where the browser's Supabase client is created with `flowType: "implicit"`. `app/components/account-provider.tsx:55` runs it on every page.
+
+**Steps** (how someone would use it)
+1. The attacker creates their own Redline account, signs in and copies the session tokens their browser was given.
+2. They put those tokens after the `#` in a link to the real Redline site, in the same form as the links in Redline's own emails, and send it to a freelancer with a message such as "check your contract here".
+3. The freelancer opens the link. Redline signs them in as the attacker. If they were already signed in to their own account, that session is replaced.
+4. The freelancer checks a contract and presses "Save to library". The attacker opens their own library and reads the whole contract and its result.
+
+**What PRD.md promises** ("What the first version does", item 1): "Each user's red lines and saved documents are theirs alone, enforced in the database." The save panel also tells the reader "Nobody else who uses Redline can open them."
+
+**What happened instead:** the app takes any valid session it finds in the address. Nothing checks that this browser asked for the link, and nothing asks the reader to confirm. I ran the app's own client code offline, with a made-up browser, made-up tokens and a stand-in for Supabase. A browser signed in as one person was signed in as the other after opening the link, with no error. The steps were not tried on the live site. The only lasting sign is the email address on the Account screen; "New check" and the save panel don't show whose account is in use. The database rules work as written here, because the document really is saved under the attacker's account.
+
+**How serious:** medium. It can expose a whole contract, but the reader has to open the link and then save. It doesn't let an attacker read documents already in the reader's own library.
+
+**What would fix it:** stop accepting sessions from the address. Either use Supabase's PKCE flow, which only accepts a link in the browser that asked for it, or send email links to a page that names the account and waits for the reader to press a button. The current flow was chosen so that a link asked for on a laptop works on a phone. PKCE would lose that and the confirmation page would keep it. Showing the account's email beside "Save to library" would help, but isn't enough alone.
