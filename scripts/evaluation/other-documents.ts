@@ -9,12 +9,13 @@ import { createSourceCheck, createWholeSentenceFinder } from "../../lib/analysis
 import type { SourceSentence } from "../../lib/analysis/types.ts";
 
 /*
- * The gold set: nine documents written outside this project, with their planted
- * clauses. What is counted, and why, is in PRD.md under "How we measure it" and
+ * Nine documents written outside this project that aren't freelance agreements,
+ * with their planted clauses. A side check: the freelance agreements decide whether
+ * Redline is good enough. What is counted, and why, is in PRD.md under "How we measure it" and
  * in evaluation/README.md.
  */
 
-/** The check that each of the gold set's types should come under, or null for a type PRD.md doesn't name. */
+/** The check that each of these documents' types should come under, or null for a type PRD.md doesn't name. */
 export const CHECK_FOR_TYPE: Record<string, string | null> = {
   "arbitration-and-class-action-waiver": "private-arbitration",
   "unilateral-modification": "client-changes-terms",
@@ -35,12 +36,12 @@ export const CHARACTER_CLASSES: Record<string, RegExp> = {
 };
 
 export type Planted = { id: string; clauseType: string; sourceSentence: string };
-export type GoldDocument = { id: string; text: string; benign: boolean; planted: Planted[]; harmless: string[] };
+export type OtherDocument = { id: string; text: string; benign: boolean; planted: Planted[]; harmless: string[] };
 
 type Manifest = { documents: { id: string; document: string; sidecar: string; benign: boolean; unusualButHarmless: string[] }[] };
 
 /** `folder` is the one that holds manifest.json. The paths in it are relative to there. */
-export function readGoldSet(folder: string): GoldDocument[] {
+export function readOtherDocuments(folder: string): OtherDocument[] {
   const read = (path: string) => readFileSync(join(folder, path), "utf8");
   return (JSON.parse(read("manifest.json")) as Manifest).documents.map(({ id, document, sidecar, benign, unusualButHarmless }) => {
     const planted = (JSON.parse(read(sidecar)) as { plantedClauses: Planted[] }).plantedClauses;
@@ -67,7 +68,7 @@ type Place = { start: number; end: number };
 const overlap = (a: Place, b: Place) => a.start < b.end && b.start < a.end;
 
 /** `reply` is the model's own list of risks, as text. */
-export function scoreDocument({ id, text, benign, planted }: GoldDocument, outcome: AnalysisOutcome & { ok: true }, reply: string): Scored {
+export function scoreDocument({ id, text, benign, planted }: OtherDocument, outcome: AnalysisOutcome & { ok: true }, reply: string): Scored {
   const places = planted.map(({ id: clause, sourceSentence }) => {
     const start = text.indexOf(sourceSentence);
     if (start < 0) throw new Error(`${id} ${clause} isn't in its document.`);
@@ -104,14 +105,14 @@ export function scoreDocument({ id, text, benign, planted }: GoldDocument, outco
   };
 }
 
-export type GoldRun = { startedAt: string; commit: string; model: string; cost: number | null; scored: Scored[]; leftOut: LeftOut[] };
+export type OtherDocumentsRun = { startedAt: string; commit: string; model: string; cost: number | null; scored: Scored[]; leftOut: LeftOut[] };
 
 /**
  * Puts each document through the analysis the way scripts/smoke.ts does, one at
  * a time and with no second try. A document with no result is left out, never
  * counted as a miss.
  */
-export async function runGold(documents: GoldDocument[], model: Model, say: (line: string) => void = () => {}): Promise<Pick<GoldRun, "scored" | "leftOut" | "cost">> {
+export async function runOtherDocuments(documents: OtherDocument[], model: Model, say: (line: string) => void = () => {}): Promise<Pick<OtherDocumentsRun, "scored" | "leftOut" | "cost">> {
   const scored: Scored[] = [];
   const leftOut: LeftOut[] = [];
   let cost: number | null = 0;
@@ -151,7 +152,7 @@ export function rate(count: number, of: number): string {
 
 const countOf = <T>(list: T[], test: (item: T) => boolean) => rate(list.filter(test).length, list.length);
 
-export function describeGold({ startedAt, commit, model, cost, scored, leftOut }: GoldRun): string {
+export function describeRun({ startedAt, commit, model, cost, scored, leftOut }: OtherDocumentsRun): string {
   const planted = scored.flatMap((document) => document.planted);
   const inScope = planted.filter((clause) => clause.inScope);
   const shown = scored.flatMap((document) => document.shown);
@@ -163,14 +164,14 @@ export function describeGold({ startedAt, commit, model, cost, scored, leftOut }
   const quoted = (quotes: string[]) => quotes.map((quote) => `    | ${quote}`);
 
   return [
-    `Gold set run, started ${startedAt}`,
+    `Other documents run, started ${startedAt}`,
     `Model ${model}, commit ${commit}`,
     cost === null ? "Cost: not known, because some requests didn't report one" : `Cost: $${cost.toFixed(4)}`,
     "",
     `Documents: ${scored.length} scored, ${leftOut.length} left out of every count because the analysis gave no result`,
     ...leftOut.map(({ document, because }) => `  ${document}: ${because}`),
     "",
-    "A model wrote the gold set, so these numbers are an upper bound and never a promise to a reader.",
+    "A side check: these aren't freelance agreements. A model wrote them, so these numbers are an upper bound and never a promise to a reader.",
     "",
     "RECALL (planted clauses of the types PRD.md says Redline flags)",
     `Found: ${countOf(inScope, isFound)}`,
@@ -215,10 +216,10 @@ export function describeGold({ startedAt, commit, model, cost, scored, leftOut }
 }
 
 /** Saves a run as NAME.txt and NAME.json, named for when it started, and never over another run. */
-export function saveGold(folder: string, run: GoldRun): string {
+export function saveRun(folder: string, run: OtherDocumentsRun): string {
   mkdirSync(folder, { recursive: true });
   const path = join(folder, run.startedAt.replace(/:/g, "-").replace(/\.\d+Z$/, "Z"));
   writeFileSync(`${path}.json`, `${JSON.stringify(run, null, 2)}\n`, { flag: "wx" });
-  writeFileSync(`${path}.txt`, describeGold(run), { flag: "wx" });
+  writeFileSync(`${path}.txt`, describeRun(run), { flag: "wx" });
   return path;
 }

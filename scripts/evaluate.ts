@@ -13,8 +13,8 @@
  * set's analyses, without its questions, to see whether a change made them worse.
  * Either way --report prints a summary and writes nothing.
  *
- * --gold, which is what npm run eval passes, runs the gold set once instead and
- * saves it in eval-runs/. It needs no limit: it costs about a cent.
+ * --other-documents, which is what npm run eval passes, runs the documents that
+ * aren't freelance agreements once instead, and saves the run in eval-runs/. It needs no limit: it costs about a cent.
  *
  * Every result is saved as it arrives. Running it again does only what is left,
  * and the limit counts what earlier runs cost.
@@ -25,7 +25,7 @@ import { parseArgs } from "node:util";
 import { connectModel } from "../lib/analysis/model.ts";
 import { MAX_REPLY_TOKENS } from "../lib/analysis/open-router.ts";
 import { STARTER_RED_LINES } from "../lib/analysis/red-lines.ts";
-import { describeGold, readGoldSet, runGold, saveGold } from "./evaluation/gold.ts";
+import { describeRun, readOtherDocuments, runOtherDocuments, saveRun } from "./evaluation/other-documents.ts";
 import { describeRuns } from "./evaluation/summary.ts";
 import { writeReport } from "./evaluation/report.ts";
 import { callsIn, idOf, readRecord, readResults, totalCost } from "./evaluation/results.ts";
@@ -33,9 +33,9 @@ import { jobId, plan, run } from "./evaluation/runner.ts";
 import { fingerprint, readAgreements } from "./evaluation/set.ts";
 
 const root = fileURLToPath(new URL("..", import.meta.url));
-const { values } = parseArgs({ options: { spend: { type: "string" }, only: { type: "string" }, report: { type: "boolean" }, "follow-up": { type: "string" }, again: { type: "string" }, gold: { type: "boolean" } } });
-if (values.gold) {
-  await gold();
+const { values } = parseArgs({ options: { spend: { type: "string" }, only: { type: "string" }, report: { type: "boolean" }, "follow-up": { type: "string" }, again: { type: "string" }, "other-documents": { type: "boolean" } } });
+if (values["other-documents"]) {
+  await otherDocuments();
   process.exit();
 }
 const followUp = values["follow-up"];
@@ -80,14 +80,14 @@ if (values.report && name) {
   if (stoppedBy) console.log(`Stopped early: ${stoppedBy}`);
 }
 
-async function gold(): Promise<void> {
+async function otherDocuments(): Promise<void> {
   const model = connectModel() ?? stop("Set OPENROUTER_API_KEY and OPENROUTER_MODEL in .env.local first.");
   const startedAt = new Date().toISOString();
-  const changed = git("status", "--porcelain", "--", "lib/analysis", "evaluation/gold-set") ? ", with changes that aren't committed" : "";
+  const changed = git("status", "--porcelain", "--", "lib/analysis", "evaluation/other-documents") ? ", with changes that aren't committed" : "";
   const made = { startedAt, commit: git("rev-parse", "HEAD") + changed, model: process.env.OPENROUTER_MODEL!.trim() };
-  const done = { ...made, ...await runGold(readGoldSet(`${root}evaluation/gold-set/corpus`), model, console.log) };
-  const path = saveGold(`${root}eval-runs`, done);
-  console.log(`\n${describeGold(done)}\nSaved as ${path}.txt and .json`);
+  const done = { ...made, ...await runOtherDocuments(readOtherDocuments(`${root}evaluation/other-documents/corpus`), model, console.log) };
+  const path = saveRun(`${root}eval-runs`, done);
+  console.log(`\n${describeRun(done)}\nSaved as ${path}.txt and .json`);
 }
 
 function git(...args: string[]): string {

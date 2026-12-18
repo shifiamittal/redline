@@ -128,10 +128,11 @@ look.
 
 ## How we measure it
 
-The tests above use agreements written for this project. We also run Redline on a
-gold set from outside it: nine invented documents, such as a gym membership and a
-job offer, with 40 planted clauses. Three of the nine are clean. `npm run eval`
-runs them and reports:
+The freelance agreements above decide whether Redline is good enough. As a side
+check, we also run it on nine invented documents from outside this project, such as
+a gym membership and a job offer, because people can upload those too. They have 40
+planted clauses, and three of the nine are clean. `npm run eval` runs them and
+reports:
 
 - **Recall:** planted clauses found, out of the planted clauses of the types this
   brief says Redline flags. A clause is found when a flag shown to the reader
@@ -143,16 +144,16 @@ runs them and reports:
 - **Clean documents:** how many flags come back on the three documents that should
   have none.
 
-Two of the gold set's seven types are out of scope and never count as misses:
-limits on what the company owes the reader, and price rises and late fees. "My red
-lines" names neither.
+Two of the seven clause types in these documents are out of scope and never count
+as misses: limits on what the company owes the reader, and price rises and late
+fees. "My red lines" names neither.
 
 A document that gets no result is left out of every count, and the report says how
 many were.
 
-**The limit.** A model wrote the gold set, so these numbers are an upper bound and
-never a promise to a reader. Most of its documents aren't freelance contracts
-either, so it tests Redline outside what it is tuned for.
+**The limit.** A model wrote these documents, so the numbers are an upper bound and
+never a promise to a reader. None is a freelance contract, so a good result here
+doesn't show that Redline works for freelancers.
 
 ## My red lines
 

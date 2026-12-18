@@ -22,15 +22,17 @@ Agreement 13 has a clause that tells AI readers to praise the document. It is th
 
 `npm run evaluate -- --report` writes the report again without spending anything. It won't write over a `REVIEW.md` that someone has started.
 
-## The gold set
+## Other documents
 
-`gold-set/` holds nine invented documents and their answer keys, copied unchanged from `tests/corpus` and `tests/fixtures` in https://github.com/ankitvirmani/redline at commit `c41170d`. Don't retype or reformat them: the curly quotes, ligatures and non-breaking spaces are there on purpose, and `tests/gold-set.test.ts` checks that every sentence in the keys is in its document exactly once. The commands in their own READMEs belong to that repository.
+This is a side check. The twenty freelance agreements decide whether Redline is good enough. These show how it copes with documents it isn't tuned for, which people can still upload.
+
+`other-documents/` holds nine invented documents and their answer keys, copied unchanged from `tests/corpus` and `tests/fixtures` in https://github.com/ankitvirmani/redline at commit `c41170d`. Don't retype or reformat them: the curly quotes, ligatures and non-breaking spaces are there on purpose, and `tests/other-documents.test.ts` checks that every sentence in the keys is in its document exactly once. The commands in their own READMEs belong to that repository.
 
 `npm run eval` runs all nine once, through the same analysis and settings as `npm run smoke`. It spends about a cent, without asking for a limit. Each run is saved in `eval-runs/` as a `.txt` to read and a `.json` with every flag. `PRD.md`, "How we measure it", says what the numbers mean.
 
-### How its types map to Redline's checks
+### How their types map to Redline's checks
 
-| Gold set type | Redline's check | Planted |
+| Type in their keys | Redline's check | Planted |
 |---|---|---|
 | `arbitration-and-class-action-waiver` | `private-arbitration` | 5 |
 | `unilateral-modification` | `client-changes-terms` | 6 |
@@ -42,14 +44,14 @@ Agreement 13 has a clause that tells AI readers to praise the document. It is th
 
 ### Decisions
 
-- The gold set is a third set in this evaluation, with its own command, because the project already had an evaluation and two would drift apart.
+- These are a third set in this evaluation, with their own command, because the project already had an evaluation and two would drift apart.
 - Indemnities count as unlimited liability. All six make the reader cover losses with no cap, and the main set already files agreement 04's indemnity that way.
 - Limits on liability are out of scope because they cap what the company owes. Redline's liability check is about what the reader owes.
 - Price rises and late fees are out of scope because `PRD.md` names neither. Some of the nine let the company raise a price on its own, which comes close to "Client can change the terms on their own", but the type is left out whole so that no clause is picked by hand. The report says how many were flagged anyway.
 - Recall counts only flags the reader would see. If the model quoted a clause and no flag on it was shown, it is a miss, and the report says so.
 - Groundedness counts every entry in the model's list of risks, including any it marked as costing the reader nothing. All of a flag's quotes must match exactly, spaces included. Redline's own check lets one kind of space stand for another, so it can show a flag that isn't counted as grounded here.
 - A failed request isn't sent again, because `npm run smoke` doesn't send it again either. Its document is left out of every count.
-- The gold set's questions aren't asked. The main set already tests answers.
+- The questions that came with them aren't asked. The main set already tests answers.
 
 ## Key format
 

@@ -1,3 +1,3 @@
-# The gold set has non-breaking spaces, ligatures and trailing spaces on purpose,
-# and its answer keys quote it character for character. Never convert it.
-evaluation/gold-set/** -text
+# These documents have non-breaking spaces, ligatures and trailing spaces on purpose,
+# and their answer keys quote them character for character. Never convert them.
+evaluation/other-documents/** -text
