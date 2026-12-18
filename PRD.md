@@ -126,6 +126,34 @@ Also count the flags a reader judges harmless. There is no pass mark, because we
 chose to flag when in doubt, but if most are harmless that choice needs another
 look.
 
+## How we measure it
+
+The tests above use agreements written for this project. We also run Redline on a
+gold set from outside it: nine invented documents, such as a gym membership and a
+job offer, with 40 planted clauses. Three of the nine are clean. `npm run eval`
+runs them and reports:
+
+- **Recall:** planted clauses found, out of the planted clauses of the types this
+  brief says Redline flags. A clause is found when a flag shown to the reader
+  quotes a sentence that overlaps it. Whether that flag named the right type is
+  counted separately.
+- **Groundedness:** flags whose quoted sentences appear in the document character
+  for character, out of all the flags the model returned. This is counted before
+  Redline drops the ones it can't back.
+- **Clean documents:** how many flags come back on the three documents that should
+  have none.
+
+Two of the gold set's seven types are out of scope and never count as misses:
+limits on what the company owes the reader, and price rises and late fees. "My red
+lines" names neither.
+
+A document that gets no result is left out of every count, and the report says how
+many were.
+
+**The limit.** A model wrote the gold set, so these numbers are an upper bound and
+never a promise to a reader. Most of its documents aren't freelance contracts
+either, so it tests Redline outside what it is tuned for.
+
 ## My red lines
 
 **The test for flagging:** could this clause cost the freelancer money, work or

@@ -1,0 +1,3 @@
+# The gold set has non-breaking spaces, ligatures and trailing spaces on purpose,
+# and its answer keys quote it character for character. Never convert it.
+evaluation/gold-set/** -text
