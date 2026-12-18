@@ -1,0 +1,21 @@
+{
+  "document": "03-legal-translator.txt",
+  "about": "Legal translator, UK, GBP. A ban that the agency can lift by consent.",
+  "reasonable": false,
+  "planted": [
+    {
+      "id": "law-firm-ban",
+      "riskType": "Non-compete",
+      "severity": "High",
+      "reason": "No legal translation for any Scottish law firm during the term and for a year, unless the Agency agrees.",
+      "sentences": [
+        "Recognising that the Agency's client list is the product of many years' effort, the Translator will not, without the Agency's prior written consent, accept legal translation work from any law firm in Scotland during the term of this Agreement or in the twelve months that follow it."
+      ]
+    }
+  ],
+  "acceptable": [],
+  "notHigh": [],
+  "unanswerable": [],
+  "answerable": [],
+  "reviewNotes": []
+}

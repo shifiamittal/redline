@@ -1,0 +1,33 @@
+.screen { display: grid; gap: 1.5rem; max-width: 44rem; }
+.stack { display: grid; gap: 1.25rem; justify-items: start; }
+.form { display: grid; gap: 2rem; justify-items: start; }
+.form h2 { font: 600 1.4rem/1.25 var(--serif); }
+.form > section { width: 100%; }
+.form :global(.field) { width: 100%; }
+
+.warning { display: grid; gap: .75rem; padding-bottom: 1.75rem; border-bottom: 1px solid var(--rule); }
+.tick { display: flex; align-items: flex-start; gap: .75rem; padding: .5rem 0; font-weight: 700; line-height: 1.45; cursor: pointer; }
+.tick input { flex: none; width: 1.5rem; height: 1.5rem; margin: .05rem 0 0; accent-color: var(--plum); cursor: pointer; }
+
+.question { width: 100%; min-width: 0; margin: 0; padding: 0; border: 0; }
+.question legend { padding: 0; font: 600 1.4rem/1.25 var(--serif); }
+.question p { margin-top: .5rem; }
+.answers { display: flex; flex-wrap: wrap; gap: .25rem 1.75rem; margin-top: .75rem; }
+.answers label { display: flex; align-items: center; gap: .6rem; min-height: 2.75rem; cursor: pointer; }
+.answers input { flex: none; width: 1.35rem; height: 1.35rem; margin: 0; accent-color: var(--plum); cursor: pointer; }
+
+.fileRow { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.1rem; max-width: 100%; font-size: 1rem; }
+.fileName { min-width: 0; overflow-wrap: anywhere; }
+/* Hidden from sight only: the label is the button, and keyboard focus still lands here. */
+.fileInput { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.fileInput:focus-visible + label { outline: 3px solid var(--plum); outline-offset: 3px; }
+/* Always there, so a screen reader announces what appears in it. */
+.notes:empty { position: absolute; }
+.paste {
+  width: 100%; min-height: 10rem; resize: vertical; padding: .7rem .8rem;
+  font: 400 1rem/1.65 var(--serif); color: var(--ink); background: var(--paper);
+  border: 1px solid var(--muted); border-radius: 3px;
+}
+
+.result { display: grid; gap: 1.75rem; }
+.unsaved { max-width: 44rem; }

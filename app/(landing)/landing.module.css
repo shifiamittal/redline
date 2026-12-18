@@ -1,0 +1,158 @@
+/* The landing page. Its tokens and buttons are the app's (app/styles). */
+@media (prefers-reduced-motion: no-preference) {
+  :global(html):has(.page) { scroll-behavior: smooth; }
+}
+.page main:focus { outline: none; }
+/* The closing band's hairline is the last one on this page. */
+.page footer { border-top: 0; }
+.page [data-severity="High"] { --sev: var(--high); --tint: var(--high-tint); }
+.page [data-severity="Medium"] { --sev: var(--medium); --tint: var(--medium-tint); }
+.page [data-severity="Low"] { --sev: var(--low); --tint: var(--low-tint); }
+
+.top { display: flex; align-items: center; justify-content: space-between; padding: 1.25rem var(--gutter); border-bottom: 1px solid var(--rule); }
+.top nav { display: flex; gap: clamp(1rem, 3vw, 2rem); }
+.top nav a { text-decoration: none; font-size: 1rem; padding: .35rem 0; }
+.top nav a:hover { text-decoration: underline; }
+
+/* ---------- The desk: the offer, and the sheet beside it ---------- */
+.desk { display: grid; gap: clamp(2.5rem, 5vw, 4.5rem); grid-template-columns: minmax(0, 1fr); padding: clamp(2rem, 5vw, 4rem) var(--gutter) 0; }
+.pitch { max-width: 36rem; padding-bottom: 1rem; }
+.pitch h1 { font: 400 clamp(2rem, 4.4vw, 3.75rem)/1.05 var(--serif); letter-spacing: -.025em; text-wrap: balance; }
+.lede { margin-top: 1.5rem; font-size: clamp(1.125rem, 1.6vw, 1.3rem); line-height: 1.55; color: var(--muted); max-width: 32rem; }
+.act { margin-top: 2rem; display: flex; align-items: center; gap: 1.1rem; flex-wrap: wrap; }
+.free { font-weight: 700; font-size: 1.1rem; }
+.privacy { margin-top: 1.25rem; font-size: 1rem; color: var(--muted); max-width: 30rem; }
+
+.sample { max-width: 46rem; width: 100%; justify-self: center; }
+.sample figcaption { font-size: .95rem; color: var(--muted); margin-bottom: .75rem; }
+.sheetWrap { position: relative; padding-right: var(--tab-w); }
+.sheet {
+  position: relative; background: var(--paper);
+  padding: clamp(1.5rem, 4vw, 3rem) clamp(1.25rem, 3.5vw, 2.75rem) clamp(2rem, 4vw, 3rem);
+  box-shadow: var(--shadow-sheet); font-family: var(--serif);
+}
+.docTitle { font: 600 clamp(1.2rem, 2vw, 1.45rem)/1.25 var(--serif); letter-spacing: -.005em; }
+.docParties { font-style: italic; color: var(--muted); margin: .25rem 0 1.5rem; font-size: 1rem; }
+.clause { position: relative; display: grid; grid-template-columns: 2.6rem minmax(0, 1fr); align-items: start; padding: .45rem 0; }
+.number { font: 400 .95rem/1.9 var(--sans); color: var(--muted); }
+.text { font-size: clamp(1rem, 1.35vw, 1.1rem); line-height: 1.75; }
+.clause[data-open] .text { background: var(--tint); box-shadow: inset 0 -2px var(--sev); margin: 0 -.35rem; padding: 0 .35rem; }
+
+/* Flags: tabs stuck to the sheet's right edge at the flagged line */
+.tab {
+  position: absolute; top: .4rem; left: 100%; z-index: 1;
+  margin-left: clamp(1.25rem, 3.5vw, 2.75rem); width: var(--tab-w); min-height: 2.75rem;
+  display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: .1rem;
+  padding: .45rem .7rem .45rem .8rem; border: 0; border-radius: 0 4px 4px 0;
+  background: var(--sev); color: var(--on-severity); text-align: left; cursor: pointer; font-family: var(--sans);
+  box-shadow: 0 2px 2px rgba(20, 6, 28, .22), 0 10px 18px -10px rgba(20, 6, 28, .5);
+  transition: transform .25s var(--ease-out);
+}
+.severity { font-weight: 800; font-size: .8rem; letter-spacing: .09em; text-transform: uppercase; }
+.gist { font-size: .95rem; line-height: 1.2; }
+.tab:hover { transform: translateX(4px); }
+.tab[aria-expanded="true"] { transform: translateX(8px); box-shadow: 0 2px 2px rgba(20, 6, 28, .25), 0 14px 26px -10px rgba(20, 6, 28, .6); }
+.tab:focus-visible { outline: 3px solid var(--plum); outline-offset: 2px; border-radius: 0 4px 4px 0; z-index: 3; }
+
+/* The open flag's note: under the sheet, or beside its tab on a wide screen */
+.note { margin-top: 1rem; background: var(--paper); max-width: 30rem; box-shadow: var(--shadow-note); }
+.noteHead { display: flex; justify-content: space-between; align-items: center; gap: .75rem; background: var(--sev); color: var(--on-severity); padding: .45rem .8rem; }
+.rank { font-size: .85rem; }
+.noteClaim { padding: .7rem .8rem 0; font-size: 1rem; line-height: 1.45; }
+.noteFrom { padding: .5rem .8rem .8rem; font-size: .88rem; color: var(--muted); }
+@media (min-width: 75rem) {
+  .note[data-placed="beside"] { position: absolute; right: 0; width: var(--tab-w); margin: 0; z-index: 2; }
+  .note[data-placed="beside"] .severity { display: none; } /* the tab it touches says it */
+  .note[data-placed="beside"] .noteClaim { font-size: .9rem; line-height: 1.4; padding-bottom: .8rem; }
+  .note[data-placed="beside"] .noteFrom { display: none; } /* the tab sits on its tinted sentence */
+}
+/* Until a script has placed it, it takes no room, so the page doesn't jump. */
+@media (min-width: 75rem) and (scripting: enabled) {
+  .note:not([data-placed]) { position: absolute; visibility: hidden; }
+}
+
+/* ---------- Paper sections ---------- */
+.paper { padding: clamp(3.5rem, 8vw, 6.5rem) var(--gutter) 0; }
+.inner { max-width: 62rem; margin: 0 auto; }
+.inner h2 { font: 400 clamp(1.9rem, 3.6vw, 2.75rem)/1.1 var(--serif); letter-spacing: -.02em; text-wrap: balance; }
+.sectionLede { margin-top: 1rem; max-width: 40rem; color: var(--muted); }
+.listSheet { margin-top: 2.25rem; background: var(--paper); box-shadow: var(--shadow-list); }
+.mark { padding: 1.3rem .9rem; background: var(--sev); color: var(--on-severity); font-weight: 800; font-size: .85rem; letter-spacing: .09em; text-transform: uppercase; }
+
+.flags { list-style: none; padding: 0; }
+.flag { display: grid; grid-template-columns: 6.25rem minmax(0, 1fr); column-gap: 1.4rem; padding-right: 1.4rem; border-bottom: 1px solid var(--rule); }
+.flagBody { display: grid; gap: .55rem; justify-items: start; max-width: 44rem; padding: 1.25rem 0 1.4rem; }
+.claim { font-size: 1.1rem; line-height: 1.5; }
+.quote { justify-self: stretch; font: 400 1rem/1.65 var(--serif); background: var(--tint); padding: .55rem .8rem; }
+/* Outlined like a draft slip. Tints and the serif belong to the contract's own words. */
+.offer { justify-self: stretch; font-size: 1rem; line-height: 1.5; }
+.offer summary { width: fit-content; padding: .2rem 0; color: var(--plum); cursor: pointer; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .2em; }
+.offer summary:hover { text-decoration-thickness: 2px; }
+.offer p { margin-top: .4rem; }
+.offer .wording { margin-top: .6rem; padding: .7rem .8rem; border: 1px dashed var(--muted); }
+.clearChecks { padding: 1.4rem 1.4rem 1.6rem calc(6.25rem + 1.4rem); }
+.clearChecks h3 { font: 700 1rem/1.3 var(--sans); color: var(--muted); margin-bottom: .6rem; }
+.clearChecks ul { list-style: none; padding: 0; display: grid; gap: .35rem; }
+.clearChecks p { margin-top: .8rem; font-size: 1rem; color: var(--muted); }
+.noteAfter { margin-top: 1.5rem; max-width: 40rem; color: var(--muted); }
+.noteAfter + .noteAfter { margin-top: .8rem; }
+
+.checkRow { display: grid; grid-template-columns: 6.25rem minmax(0, 1fr); column-gap: 1.4rem; border-bottom: 1px solid var(--rule); }
+.checkRow > div { grid-column: 2; padding: 1.25rem 1.4rem 1.4rem 0; max-width: 46rem; }
+.checkRow h3 { font: 600 1.4rem/1.25 var(--serif); margin-bottom: .5rem; }
+.checkRow p + p { margin-top: .6rem; }
+.checkRow:last-child { border-bottom: 0; }
+.checkFixed { padding: .9rem 1.4rem .9rem calc(6.25rem + 1.4rem); border-bottom: 1px solid var(--rule); color: var(--muted); }
+.verdict { font: 400 1.2rem/1.45 var(--serif); }
+
+.limits { margin-top: 1.75rem; padding: 0; list-style: none; max-width: 46rem; border-top: 1px solid var(--rule); }
+.limits li { padding: 1rem 0; border-bottom: 1px solid var(--rule); font-size: 1.15rem; }
+
+.close { margin-top: clamp(3.5rem, 8vw, 6.5rem); border-top: 1px solid var(--rule); padding: clamp(3.5rem, 8vw, 6rem) var(--gutter); }
+.close > * { max-width: 40rem; margin-inline: auto; }
+.close h2 { font: 400 clamp(1.9rem, 4vw, 3.1rem)/1.1 var(--serif); letter-spacing: -.02em; text-wrap: balance; }
+.account { margin-top: 1.25rem; font-size: 1rem; color: var(--muted); }
+
+/* ---------- Wider screens ---------- */
+@media (min-width: 60rem) {
+  .desk { grid-template-columns: minmax(24rem, 36rem) minmax(0, 1fr); align-items: start; padding-top: clamp(3rem, 6vw, 5rem); }
+  .pitch { position: sticky; top: 2rem; padding-bottom: 4rem; }
+  .sample { justify-self: end; }
+}
+
+/* Phone: the offer, the button, the sheet, then the privacy line. Tabs narrow to the severity word. */
+@media (max-width: 40rem) {
+  .desk { gap: 0; padding-top: 1.5rem; }
+  .pitch { display: contents; }
+  .pitch h1, .lede, .pitch .act { order: 1; }
+  .pitch h1 { font-size: 1.95rem; }
+  .lede { margin-top: 1rem; font-size: 1rem; line-height: 1.5; }
+  .pitch .act { margin-top: 1.25rem; }
+  .sample { order: 2; margin-top: 1.25rem; }
+  .sample figcaption { font-size: .85rem; margin-bottom: .5rem; }
+  .privacy { order: 3; margin: 1.25rem 0 0; padding-bottom: 2rem; }
+  .sheetWrap { padding-right: 4.4rem; }
+  .sheet { padding: 1.1rem 1rem 1.5rem; }
+  .docTitle { font-size: 1.05rem; }
+  .docParties { margin-bottom: .6rem; font-size: .9rem; }
+  .clause { grid-template-columns: 2.2rem minmax(0, 1fr); padding: .25rem 0; }
+  .text { line-height: 1.6; }
+  .tab { margin-left: 1.1rem; padding: .4rem .55rem; }
+  .tab .severity { font-size: .72rem; letter-spacing: .06em; }
+  .gist { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .flag, .checkRow { grid-template-columns: minmax(0, 1fr); padding: 0 1.1rem 1.2rem; }
+  .mark { margin: 0 -1.1rem; padding: .5rem 1.1rem; }
+  .flagBody { padding: .95rem 0 0; }
+  .checkRow > div { grid-column: 1; padding: .9rem 0 0; }
+  .clearChecks, .checkFixed { padding-inline: 1.1rem; }
+}
+
+/* One authored moment: the flags slide out from under the sheet, worst first.
+   What is still under the paper stays clipped, so it never crosses the text. */
+@media (prefers-reduced-motion: no-preference) {
+  .tab { animation: tab-out .7s var(--ease-out) backwards; animation-delay: calc(var(--order) * 110ms + 250ms); }
+}
+@keyframes tab-out { from { transform: translateX(-100%); clip-path: inset(0 0 0 100%); } to { clip-path: inset(-2rem -2rem -2rem 0); } }
+@media (prefers-reduced-motion: reduce) {
+  .tab { transition: none; }
+}

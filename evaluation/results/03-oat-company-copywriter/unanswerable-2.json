@@ -1,0 +1,31 @@
+{
+  "kind": "unanswerable",
+  "number": 2,
+  "question": "If you publish one of my pieces in another country, do I get paid extra?",
+  "agreement": "03-oat-company-copywriter",
+  "startedAt": "2026-12-12T16:30:01.240Z",
+  "seconds": 0.971,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 0.97,
+      "cost": 0.000209,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2690,
+        "outputTokens": 29,
+        "reasoningTokens": 0,
+        "cost": 0.000209
+      },
+      "reply": "{\"coverage\": \"none\", \"unanswered\": [\"whether publishing a piece in another country earns extra payment\"], \"claims\": []}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "not-answered"
+    }
+  }
+}

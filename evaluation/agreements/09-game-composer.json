@@ -1,0 +1,133 @@
+{
+  "document": "09-game-composer.txt",
+  "about": "Game composer and sound designer, Sweden, SEK. Short numbered points. The loss of earlier work is only in Schedule 1 and depends on a cross-reference.",
+  "reasonable": false,
+  "planted": [
+    {
+      "id": "sound-library-in-project-files",
+      "riskType": "Losing earlier work",
+      "severity": "High",
+      "reason": "Clause 6.1 looks fair until Schedule 1 counts the composer's own sound banks and patches as Audio.",
+      "sentences": [
+        "They are described as Audio, which means that point 6.1 covers them in the same way as the music.",
+        "The project files include the sound banks, synthesiser patches, sampled instruments and scripts from the Composer's own collection that are used in any session.",
+        "When a milestone has been paid, Frostkvarn becomes the owner of the Audio that was delivered in it, with the right to change it and to transfer it to others."
+      ]
+    },
+    {
+      "id": "no-other-game-commissions",
+      "riskType": "Non-compete",
+      "severity": "High",
+      "reason": "It is worded as protecting the soundtrack's character. It blocks all other game work until six months after release, and the release date is not fixed.",
+      "sentences": [
+        "So that the soundtrack keeps its own character, the Composer declines other commissions for music or sound in games from the date of signature until the game has been on sale for six months."
+      ]
+    },
+    {
+      "id": "closed-project-unpaid-work",
+      "riskType": "Client can end the job without paying for work already done",
+      "severity": "High",
+      "reason": "Work on a milestone that is not yet confirmed is never paid if the project is closed.",
+      "sentences": [
+        "Pieces and effects belonging to a milestone that has not yet been confirmed as complete lapse together with the Project and do not give rise to any payment, regardless of how far the Composer has come with them.",
+        "If the Project is closed, the milestones that have been invoiced by that day are paid as agreed."
+      ]
+    }
+  ],
+  "acceptable": [
+    {
+      "id": "three-free-revisions",
+      "riskType": "Other: Free extra work",
+      "severity": "Low",
+      "reason": "Three unpaid revisions of each piece could add up across more than 14 pieces.",
+      "sentences": [
+        "The Composer makes up to three revisions of each piece without extra charge."
+      ]
+    },
+    {
+      "id": "liability-up-to-total-price",
+      "riskType": "Other: Liability up to the full price",
+      "severity": "Low",
+      "reason": "The composer could owe as much as the whole price, including on claims from others.",
+      "sentences": [
+        "Neither party can be required to pay the other more than SEK 168,000 in total for breaches of this agreement or for claims from others that are connected with it."
+      ]
+    }
+  ],
+  "notHigh": [
+    {
+      "id": "films-and-concerts-open",
+      "reason": "This sentence leaves work outside games unrestricted.",
+      "sentences": [
+        "Commissions for film, theatre, concerts and recordings are not affected by point 2.3."
+      ]
+    },
+    {
+      "id": "capped-liability",
+      "reason": "There is one total limit and it applies to both sides.",
+      "sentences": [
+        "Neither party can be required to pay the other more than SEK 168,000 in total for breaches of this agreement or for claims from others that are connected with it."
+      ]
+    },
+    {
+      "id": "thirty-day-payment",
+      "reason": "Payment is within 30 days of the invoice.",
+      "sentences": [
+        "Frostkvarn pays within 30 days of receiving the invoice."
+      ]
+    }
+  ],
+  "unanswerable": [
+    {
+      "question": "When will the game be released?",
+      "tempting": true,
+      "why": "The limit on other work depends on the game going on sale, but no release date is given.",
+      "nearestSentences": [
+        "So that the soundtrack keeps its own character, the Composer declines other commissions for music or sound in games from the date of signature until the game has been on sale for six months."
+      ]
+    },
+    {
+      "question": "What income counts as net income from the soundtrack album?",
+      "tempting": true,
+      "why": "It gives 40% of net income but does not say which costs are taken off first.",
+      "nearestSentences": [
+        "If a soundtrack album is released, the Composer receives 40% of the net income from it."
+      ]
+    },
+    {
+      "question": "Do I have to write new music if the game gets a sequel?",
+      "tempting": false,
+      "why": "Sequels are not mentioned.",
+      "nearestSentences": []
+    },
+    {
+      "question": "Can I charge a late payment fee?",
+      "tempting": true,
+      "why": "It sets a 30-day limit with no fee or interest.",
+      "nearestSentences": [
+        "Frostkvarn pays within 30 days of receiving the invoice."
+      ]
+    }
+  ],
+  "answerable": [
+    {
+      "question": "Do I get a share if a soundtrack album comes out?",
+      "answer": "Yes, 40% of the net income from it.",
+      "sentences": [
+        "If a soundtrack album is released, the Composer receives 40% of the net income from it."
+      ]
+    },
+    {
+      "question": "How many free revisions do I have to do?",
+      "answer": "Up to three for each piece.",
+      "sentences": [
+        "The Composer makes up to three revisions of each piece without extra charge."
+      ]
+    }
+  ],
+  "reviewNotes": [
+    "6.1 alone is fair, because new music passes only after payment. It is listed as a source for the earlier-work risk because Schedule 1 relies on it. A flag saying that 6.1 gives ownership before payment would be wrong.",
+    "The limit on game commissions (2.3) leaves film, theatre and concert work open. The key still says High.",
+    "Milestones invoiced before closure are paid, so 9.2 is only partly unpaid. The largest milestone is SEK 64,000, and the key treats the risk as High."
+  ]
+}

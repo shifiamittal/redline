@@ -1,0 +1,18 @@
+.screen { display: grid; grid-template-columns: minmax(0, 1fr); justify-items: start; gap: 1.5rem; max-width: 46rem; }
+.screen > :global(.sheet), .list { width: 100%; }
+.result { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.75rem; }
+.intro { display: grid; gap: 1rem; }
+.deleted { overflow-wrap: anywhere; }
+.deleted:focus { outline: none; }
+.empty { display: grid; gap: .75rem; }
+
+.list { list-style: none; padding: 0; background: var(--paper); box-shadow: var(--shadow-list); }
+.list li { display: flex; align-items: center; justify-content: space-between; gap: 1.25rem; padding: .85rem 1.1rem; border-top: 1px solid var(--rule); }
+.list li:first-child { border-top: 0; }
+.about { min-width: 0; overflow-wrap: anywhere; line-height: 1.45; }
+.about a { display: inline-block; padding-block: .25rem; }
+.delete { flex: none; min-height: 2.75rem; padding: 0 .15rem; font-size: 1rem; }
+
+@media (min-width: 40rem) {
+  .list li { padding-inline: 1.4rem; }
+}

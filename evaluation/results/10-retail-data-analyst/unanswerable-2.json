@@ -1,0 +1,31 @@
+{
+  "kind": "unanswerable",
+  "number": 2,
+  "question": "Will I be paid a higher fee for the days I spend at the Pune office?",
+  "agreement": "10-retail-data-analyst",
+  "startedAt": "2026-12-12T16:30:18.046Z",
+  "seconds": 1.198,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.198,
+      "cost": 0.00017721,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 3594,
+        "outputTokens": 30,
+        "reasoningTokens": 0,
+        "cost": 0.00017721
+      },
+      "reply": "{\"coverage\": \"none\", \"unanswered\": [\"whether office-visit days are paid at a higher fee\"], \"claims\": []}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "not-answered"
+    }
+  }
+}

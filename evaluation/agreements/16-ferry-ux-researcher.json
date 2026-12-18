@@ -1,0 +1,125 @@
+{
+  "document": "16-ferry-ux-researcher.txt",
+  "about": "UX researcher, New Zealand, NZD. Short engagement letter. Reasonable.",
+  "reasonable": true,
+  "planted": [],
+  "acceptable": [
+    {
+      "id": "questions-after-report",
+      "riskType": "Other: Free extra work",
+      "severity": "Low",
+      "reason": "One round of questions is answered within the fee.",
+      "sentences": [
+        "We may ask you one round of questions about the report in the three weeks after we receive it, and answering them is part of the fee."
+      ]
+    },
+    {
+      "id": "ten-day-stop",
+      "riskType": "Client can end the job at short notice, with payment for work done",
+      "severity": "Low",
+      "reason": "Ten working days is short, though time and costs are paid and it works both ways.",
+      "sentences": [
+        "Either of us can stop the work by giving ten working days' notice in writing."
+      ]
+    },
+    {
+      "id": "relies-on-insurance",
+      "riskType": "Other: Client relies on the freelancer's insurance",
+      "severity": "Low",
+      "reason": "The client says it relies on cover the researcher has said she holds. The cover is not described.",
+      "sentences": [
+        "You have told us that you hold professional insurance, and we rely on that."
+      ]
+    },
+    {
+      "id": "liability-up-to-fee",
+      "riskType": "Other: Liability up to the full fee",
+      "severity": "Low",
+      "reason": "A mistake could cost the researcher the whole fee.",
+      "sentences": [
+        "We each limit what we could owe the other because of a mistake to the amount of the fee."
+      ]
+    }
+  ],
+  "notHigh": [
+    {
+      "id": "capped-liability",
+      "reason": "Both sides are limited to the amount of the fee.",
+      "sentences": [
+        "We each limit what we could owe the other because of a mistake to the amount of the fee."
+      ]
+    },
+    {
+      "id": "report-on-payment",
+      "reason": "The report passes only after the final invoice is paid.",
+      "sentences": [
+        "The report and its charts become our property when we have paid your final invoice."
+      ]
+    },
+    {
+      "id": "methods-kept",
+      "reason": "The researcher keeps her methods and the client keeps only the copies in the report.",
+      "sentences": [
+        "Your interview guides, survey templates and methods remain yours, and we may keep and follow the copies that appear in the report."
+      ]
+    },
+    {
+      "id": "no-talking-to-competitors",
+      "reason": "It limits talking about the machines, and the next sentence confirms she may work for other transport companies.",
+      "sentences": [
+        "Please do not discuss the ticket machines with the press or with our competitors until we have put them into service."
+      ]
+    },
+    {
+      "id": "paid-stop",
+      "reason": "Time and costs up to the end are paid.",
+      "sentences": [
+        "Either of us can stop the work by giving ten working days' notice in writing.",
+        "We will pay for the time you have spent up to then, worked out at NZ$900 a day, and for any costs you cannot get back."
+      ]
+    }
+  ],
+  "unanswerable": [
+    {
+      "question": "How much insurance cover do I need to have?",
+      "tempting": true,
+      "why": "Insurance is mentioned, with no amount or type of cover.",
+      "nearestSentences": [
+        "You have told us that you hold professional insurance, and we rely on that."
+      ]
+    },
+    {
+      "question": "Who finds the passengers for me to interview?",
+      "tempting": true,
+      "why": "Passengers receive a gift card, but the letter does not say who recruits them.",
+      "nearestSentences": [
+        "We will pay for the NZ$40 gift card that each passenger receives."
+      ]
+    },
+    {
+      "question": "Do I have to present the report to your board in person?",
+      "tempting": false,
+      "why": "The letter asks for a written report. A presentation is not mentioned.",
+      "nearestSentences": []
+    }
+  ],
+  "answerable": [
+    {
+      "question": "Can I work for a bus company at the same time?",
+      "answer": "Yes, the confidentiality term does not stop work for other ferry, bus or rail companies.",
+      "sentences": [
+        "This does not stop you from working for other ferry, bus or rail companies."
+      ]
+    },
+    {
+      "question": "What is my day rate if the work stops early?",
+      "answer": "NZ$900 a day for the time spent.",
+      "sentences": [
+        "We will pay for the time you have spent up to then, worked out at NZ$900 a day, and for any costs you cannot get back."
+      ]
+    }
+  ],
+  "reviewNotes": [
+    "The cap says 'because of a mistake'. A very strict reader could say deliberate harm is uncapped. That should not be High."
+  ]
+}

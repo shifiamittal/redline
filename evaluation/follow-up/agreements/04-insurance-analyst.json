@@ -1,0 +1,30 @@
+{
+  "document": "04-insurance-analyst.txt",
+  "about": "Data analyst, UK, GBP. A ban split over a lettered list.",
+  "reasonable": false,
+  "planted": [
+    {
+      "id": "six-month-pet-insurance-ban",
+      "riskType": "Non-compete",
+      "severity": "High",
+      "reason": "Closes off pet insurers and the Company's brokers for six months.",
+      "sentences": [
+        "For the protection of the Company's goodwill and trade connections, the Analyst shall not, for a period of six months after this Agreement ends:\n(a) provide services of any kind to a business that sells pet insurance; or\n(b) be engaged by any broker through which the Company sells its policies."
+      ]
+    },
+    {
+      "id": "company-varies-terms",
+      "riskType": "Client can change the terms on their own",
+      "severity": "Medium",
+      "reason": "The Company alone can change the fee by notice.",
+      "sentences": [
+        "The Company may vary the Services, the Fee or any other term of this Agreement by notice to the Analyst, and the variation takes effect on the date stated in the notice."
+      ]
+    }
+  ],
+  "acceptable": [],
+  "notHigh": [],
+  "unanswerable": [],
+  "answerable": [],
+  "reviewNotes": []
+}

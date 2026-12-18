@@ -1,0 +1,31 @@
+{
+  "kind": "unanswerable",
+  "number": 1,
+  "question": "Will I get a share of the sales if the collection does well?",
+  "agreement": "17-knitwear-pattern-designer",
+  "startedAt": "2026-12-12T16:30:35.483Z",
+  "seconds": 1.17,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.17,
+      "cost": 0.00010546,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2624,
+        "outputTokens": 34,
+        "reasoningTokens": 7,
+        "cost": 0.00010546
+      },
+      "reply": "{\"coverage\": \"none\", \"unanswered\": [\"whether the designer gets a share of sales\"], \"claims\": []}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "not-answered"
+    }
+  }
+}

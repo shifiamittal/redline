@@ -1,0 +1,31 @@
+{
+  "kind": "unanswerable",
+  "number": 3,
+  "question": "What happens if my sketches are rejected?",
+  "agreement": "17-knitwear-pattern-designer",
+  "startedAt": "2026-12-12T16:30:36.562Z",
+  "seconds": 1.291,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.291,
+      "cost": 0.00010321,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2624,
+        "outputTokens": 25,
+        "reasoningTokens": 0,
+        "cost": 0.00010321
+      },
+      "reply": "{\"coverage\": \"none\", \"unanswered\": [\"what happens if sketches are rejected\"], \"claims\": []}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "not-answered"
+    }
+  }
+}

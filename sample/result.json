@@ -1,0 +1,202 @@
+{
+  "madeOn": "2026-12-12",
+  "text": "Freelance Design Agreement\n\nBetween the Client and the Designer\n\n1.1 The Designer will design a logo and a set of brand guidelines for the Client.\n\n2.1 The Client shall pay each invoice within 60 days of receiving it.\n\n3.1 All intellectual property created by the Designer, including any materials created before the Effective Date, vests in the Client.\n\n3.2 The Designer may show the work in a portfolio once the Client has made it public.\n\n4.1 The Designer shall indemnify the Client against all losses arising from the Services, without limit.\n\n5.1 The Designer will deliver the final files by 30 June.\n\n6.1 The Client may end this Agreement at any time by giving 14 days' written notice.\n\n7.1 Each party will keep the other party's confidential information private.",
+  "analysis": {
+    "summary": {
+      "points": [
+        {
+          "claim": "You will design a logo and a set of brand guidelines for the client.",
+          "sources": [
+            {
+              "start": 69,
+              "end": 146,
+              "text": "The Designer will design a logo and a set of brand guidelines for the Client."
+            }
+          ]
+        },
+        {
+          "claim": "The client pays each of your invoices within 60 days of receiving it.",
+          "sources": [
+            {
+              "start": 152,
+              "end": 217,
+              "text": "The Client shall pay each invoice within 60 days of receiving it."
+            }
+          ]
+        },
+        {
+          "claim": "You must deliver the final files by 30 June.",
+          "sources": [
+            {
+              "start": 552,
+              "end": 605,
+              "text": "The Designer will deliver the final files by 30 June."
+            }
+          ]
+        },
+        {
+          "claim": "Everything you create, including work made before the Effective Date, belongs to the client.",
+          "sources": [
+            {
+              "start": 223,
+              "end": 353,
+              "text": "All intellectual property created by the Designer, including any materials created before the Effective Date, vests in the Client."
+            }
+          ]
+        },
+        {
+          "claim": "You may show the work in your portfolio, but only after the client has made it public.",
+          "sources": [
+            {
+              "start": 359,
+              "end": 440,
+              "text": "The Designer may show the work in a portfolio once the Client has made it public."
+            }
+          ]
+        },
+        {
+          "claim": "The client can end the contract at any time by giving 14 days' written notice.",
+          "sources": [
+            {
+              "start": 611,
+              "end": 691,
+              "text": "The Client may end this Agreement at any time by giving 14 days' written notice."
+            }
+          ]
+        },
+        {
+          "claim": "You and the client both agree to keep each other's private information confidential.",
+          "sources": [
+            {
+              "start": 697,
+              "end": 769,
+              "text": "Each party will keep the other party's confidential information private."
+            }
+          ]
+        },
+        {
+          "claim": "You must pay the client for all losses arising from the work, with no limit on the amount.",
+          "sources": [
+            {
+              "start": 446,
+              "end": 546,
+              "text": "The Designer shall indemnify the Client against all losses arising from the Services, without limit."
+            }
+          ]
+        }
+      ],
+      "someDropped": false
+    },
+    "flags": [
+      {
+        "checkId": "losing-earlier-work",
+        "severity": "High",
+        "gist": "Client owns your earlier work too",
+        "claim": "Everything you create, including work you made before this contract started, belongs to the client.",
+        "notCovered": "This sentence doesn't mention any payment for the earlier work.",
+        "dependsOn": "This matters more if you have existing designs or materials.",
+        "sources": [
+          {
+            "start": 223,
+            "end": 353,
+            "text": "All intellectual property created by the Designer, including any materials created before the Effective Date, vests in the Client."
+          }
+        ],
+        "counterOffer": "All intellectual property created by the Designer under this Agreement vests in the Client once the Client has paid all invoices in full. The Designer keeps ownership of all materials created before the Effective Date, and grants the Client a licence to use any of those materials that are included in the deliverables."
+      },
+      {
+        "checkId": "unlimited-liability",
+        "severity": "High",
+        "gist": "No cap on what you owe",
+        "claim": "You must pay the client for all losses arising from the services, with no limit on the amount.",
+        "notCovered": "This sentence doesn't mention a cap on what you may owe.",
+        "dependsOn": "This matters more if the project is large or high-profile.",
+        "sources": [
+          {
+            "start": 446,
+            "end": 546,
+            "text": "The Designer shall indemnify the Client against all losses arising from the Services, without limit."
+          }
+        ],
+        "counterOffer": "The Designer shall indemnify the Client against losses arising from the Services, but the Designer's total payments under this indemnity shall not exceed the total fees paid by the Client under this Agreement."
+      },
+      {
+        "checkId": "late-payment",
+        "severity": "Medium",
+        "gist": "Paid up to 60 days later",
+        "claim": "The client can wait up to 60 days after receiving your invoice before paying you.",
+        "notCovered": "This sentence doesn't mention any interest or charge for late payment.",
+        "dependsOn": "This matters more if you need steady cash flow.",
+        "sources": [
+          {
+            "start": 152,
+            "end": 217,
+            "text": "The Client shall pay each invoice within 60 days of receiving it."
+          }
+        ],
+        "counterOffer": "The Client shall pay each invoice within 30 days of receiving it."
+      },
+      {
+        "checkId": "short-notice-ending",
+        "severity": "Low",
+        "gist": "Ends on 14 days' notice",
+        "claim": "The client can end this agreement at any time with only 14 days' written notice.",
+        "notCovered": "This sentence doesn't mention payment for work already done when it ends.",
+        "dependsOn": "This matters more if you turn down other work to fit this job in.",
+        "sources": [
+          {
+            "start": 611,
+            "end": 691,
+            "text": "The Client may end this Agreement at any time by giving 14 days' written notice."
+          }
+        ],
+        "counterOffer": "The Client may end this Agreement by giving 30 days' written notice. If the Client ends this Agreement, the Client shall pay the Designer for all work completed up to the end date."
+      }
+    ],
+    "droppedClaims": "none",
+    "noSeriousRisks": false,
+    "checks": [
+      {
+        "id": "unlimited-liability",
+        "text": "Unlimited liability: no cap on what the freelancer may have to pay"
+      },
+      {
+        "id": "losing-earlier-work",
+        "text": "Losing earlier work: the client takes ownership of things made before this job"
+      },
+      {
+        "id": "late-payment",
+        "text": "Payment later than 30 days after invoice, or only once the client is paid"
+      },
+      {
+        "id": "ownership-before-payment",
+        "text": "Ownership passes to the client before they have paid"
+      },
+      {
+        "id": "non-compete",
+        "text": "Non-compete: limits who else the freelancer may work for"
+      },
+      {
+        "id": "ending-without-pay",
+        "text": "Client can end the job without paying for work already done"
+      },
+      {
+        "id": "short-notice-ending",
+        "text": "Client can end the job at short notice, with payment for work done"
+      },
+      {
+        "id": "client-changes-terms",
+        "text": "Client can change the terms on their own"
+      },
+      {
+        "id": "private-arbitration",
+        "text": "Disputes must go to private arbitration, or no group claims"
+      },
+      {
+        "id": "renewal-or-exit-fee",
+        "text": "Automatic renewal or a fee for leaving"
+      }
+    ],
+    "untuned": false
+  }
+}

@@ -6,14 +6,18 @@ Flag wording follows ADR 0005: say firmly what the sentence says and what that s
 
 **Blocked by:** 02
 
-**Status:** ready-for-agent
+**Status:** done
 
-- [ ] Flags show severity and are ordered High, then Medium, then Low (story 20)
-- [ ] Slow payment is never ranked above loss of earlier work or unlimited liability
-- [ ] The two fixed checks run whatever the red-line list contains, including an empty one (stories 22, 23)
-- [ ] Starter red lines and their severities match the brief exactly (story 34)
-- [ ] The freelance-agreement question is asked at upload; any other answer adds the untuned note (stories 11, 12)
-- [ ] "No serious risks" appears only when analysis completed and no High or Medium flag was returned, including ones that failed the source check
-- [ ] If a serious flag fails the source check, the user is told Redline could not back a result with a sentence, not that the document is fine (story 26)
-- [ ] The word "safe" never describes a contract (story 27)
-- [ ] All of the above covered by scripted-model analysis tests
+- [x] Flags show severity and are ordered High, then Medium, then Low (story 20)
+- [x] Slow payment is never ranked above loss of earlier work or unlimited liability
+- [x] The two fixed checks run whatever the red-line list contains, including an empty one (stories 22, 23)
+- [x] Starter red lines and their severities match the brief exactly (story 34)
+- [x] The freelance-agreement question is asked at upload; any other answer adds the untuned note (stories 11, 12)
+- [x] "No serious risks" appears only when analysis completed and no High or Medium flag was returned, including ones that failed the source check
+- [x] If a serious flag fails the source check, the user is told Redline could not back a result with a sentence, not that the document is fine (story 26)
+- [x] The word "safe" never describes a contract (story 27)
+- [x] All of the above covered by scripted-model analysis tests
+
+## Comments
+
+On the two fixture contracts, three real runs each found 8 of 8 planted clauses with the right severity, and no High or Medium flag on the clean one. The prompt was tuned on those same fixtures, so ticket 12 is the independent check.

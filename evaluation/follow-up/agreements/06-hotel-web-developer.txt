@@ -1,0 +1,21 @@
+WEBSITE DEVELOPMENT AGREEMENT
+
+This Agreement is made between Corrie Sands Hotel (the "Client") and the web developer who signs it (the "Developer").
+
+1. The Developer shall design and build a booking website (the "Website") and launch it by 30 October 2026.
+
+2. The Client shall pay a fee of £9,200 (the "Fee"), half on signature and half within 14 days after launch.
+
+3. Rights in the pages written for the Website pass to the Client when the Fee has been paid in full.
+
+4. To avoid later uncertainty about who owns what, and in return for the Fee, the Developer transfers to the Client every code library that the Developer wrote before this Agreement and uses in the Website.
+
+5. Having regard to the Client's investment in the Website, the Developer shall not build a booking website for any other hotel within two years after the launch date.
+
+6. Notwithstanding any other provision of this Agreement, and whether or not the Client has insured the same risk, the Developer shall make good every loss that the Client suffers in connection with the Website, however large.
+
+7. The Client shall give the Developer photographs, prices and room descriptions by 1 August 2026.
+
+8. Either party may end this Agreement by giving 30 days' written notice. The Client shall pay for all work done up to the end date.
+
+9. The law of Scotland applies to this Agreement.

@@ -1,0 +1,131 @@
+{
+  "document": "19-podcast-editor-retainer.txt",
+  "about": "Podcast editor on a monthly retainer, South Africa, ZAR. Very plain English with section headings and no clause numbers.",
+  "reasonable": false,
+  "planted": [
+    {
+      "id": "broken-month-unpaid",
+      "riskType": "Client can end the job without paying for work already done",
+      "severity": "High",
+      "reason": "The client can end the retainer mid-month and owe nothing, even for episodes already published.",
+      "sentences": [
+        "The retainer is earned by finishing the month, so if Klipspring brings the retainer to an end partway through a month, nothing is payable for that month.",
+        "This is the case even for episodes that have already gone out.",
+        "Klipspring may bring the retainer to an end whenever the shows change or the budget runs short."
+      ]
+    },
+    {
+      "id": "editing-collection-taken",
+      "riskType": "Losing earlier work",
+      "severity": "High",
+      "reason": "Tunes, presets and templates made over years become the client's once they are used.",
+      "sentences": [
+        "Anything from that collection that is heard in an episode, or that is used to make one, is Klipspring's from then on and stays with the shows if Thando moves on.",
+        "Thando arrives with a collection of opening tunes, transitions, noise-removal presets and session templates built up over years of editing."
+      ]
+    },
+    {
+      "id": "yearly-restart-and-leaving-payment",
+      "riskType": "Automatic renewal or a fee for leaving",
+      "severity": "Medium",
+      "reason": "It restarts for a year unless stopped three months ahead, and leaving early costs R15,000.",
+      "sentences": [
+        "On that date, and on the same date in every later year, it starts again for twelve more months unless one of us has told the other by the end of February that it should not.",
+        "If Thando wants to go before a twelve-month period is up, she gives a month's notice and pays Klipspring R15,000 towards training a new editor."
+      ]
+    }
+  ],
+  "acceptable": [
+    {
+      "id": "end-whenever",
+      "riskType": "Client can end the job at short notice, with payment for work done",
+      "severity": "Low",
+      "reason": "No notice is needed. Taken alone, this is the short-notice red line. Read with the broken-month rule, it is part of the planted unpaid-work risk.",
+      "sentences": [
+        "Klipspring may bring the retainer to an end whenever the shows change or the budget runs short."
+      ]
+    },
+    {
+      "id": "reduction-for-cover",
+      "riskType": "Other: Retainer reduced during holidays",
+      "severity": "Low",
+      "reason": "Time off lowers the pay by R1,800 for each episode.",
+      "sentences": [
+        "The retainer is reduced by R1,800 for each episode that somebody else edits."
+      ]
+    }
+  ],
+  "notHigh": [
+    {
+      "id": "capped-loss-of-recordings",
+      "reason": "The editor pays at most one month's retainer.",
+      "sentences": [
+        "If a recording is lost or damaged through her carelessness, the most she has to pay is one month's retainer."
+      ]
+    },
+    {
+      "id": "finished-episodes-on-payment",
+      "reason": "Episodes pass to the client after that month is paid.",
+      "sentences": [
+        "It owns each finished episode once the retainer for that month has been paid."
+      ]
+    },
+    {
+      "id": "right-to-pause",
+      "reason": "This protects the freelancer.",
+      "sentences": [
+        "If Klipspring pays late, Thando may pause work until the money arrives."
+      ]
+    }
+  ],
+  "unanswerable": [
+    {
+      "question": "Do I get paid the full retainer if you send me fewer than twelve episodes?",
+      "tempting": true,
+      "why": "It says the retainer covers up to twelve episodes but not whether it drops when fewer are sent.",
+      "nearestSentences": [
+        "The retainer is R21,600 a month and covers up to twelve episodes."
+      ]
+    },
+    {
+      "question": "Will you pay for my editing software?",
+      "tempting": false,
+      "why": "Software costs are not mentioned.",
+      "nearestSentences": []
+    },
+    {
+      "question": "Can I get a pay rise when the retainer starts again after a year?",
+      "tempting": true,
+      "why": "It restarts for twelve months. Nothing is said about the price for the new year.",
+      "nearestSentences": [
+        "On that date, and on the same date in every later year, it starts again for twelve more months unless one of us has told the other by the end of February that it should not."
+      ]
+    },
+    {
+      "question": "Will I get a share of the advert income?",
+      "tempting": false,
+      "why": "Adverts are mentioned only as something to insert.",
+      "nearestSentences": []
+    }
+  ],
+  "answerable": [
+    {
+      "question": "What do I earn for a thirteenth episode in a month?",
+      "answer": "R1,900.",
+      "sentences": [
+        "Every episode above twelve is R1,900."
+      ]
+    },
+    {
+      "question": "What can I do if you pay me late?",
+      "answer": "Pause work until the money arrives.",
+      "sentences": [
+        "If Klipspring pays late, Thando may pause work until the money arrives."
+      ]
+    }
+  ],
+  "reviewNotes": [
+    "The only cap covers lost or damaged recordings. Other losses are not mentioned at all, so there is nothing to flag as unlimited liability.",
+    "Leaving early requires a month's notice as well as the payment."
+  ]
+}

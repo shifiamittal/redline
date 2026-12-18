@@ -1,0 +1,13 @@
+.top { padding: 1.25rem var(--gutter); border-bottom: 1px solid var(--rule); }
+.main { max-width: 32rem; margin: 0 auto; padding: clamp(1.5rem, 6vw, 4.5rem) var(--gutter) 4rem; }
+.main:focus { outline: none; }
+.stack { display: grid; gap: 1.4rem; }
+.stack > h1 { margin-bottom: .1rem; }
+.stack > :global(.button) { width: 100%; }
+.passwordRow { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .5rem; }
+.passwordRow button { min-height: 3rem; }
+.links { display: grid; gap: .5rem; padding-top: 1.2rem; border-top: 1px solid var(--rule); font-size: 1rem; }
+.links a { display: inline-block; padding: .15rem 0; }
+.address { font-weight: 700; overflow-wrap: anywhere; }
+.resend { display: grid; gap: .75rem; justify-items: start; font-size: 1rem; line-height: 1.5; }
+.result:focus { outline: none; }

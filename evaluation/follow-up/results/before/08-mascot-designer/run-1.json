@@ -1,0 +1,197 @@
+{
+  "kind": "analysis",
+  "run": 1,
+  "agreement": "08-mascot-designer",
+  "startedAt": "2026-12-17T09:03:51.322Z",
+  "seconds": 4.72,
+  "calls": [
+    {
+      "asked": "contract_risks",
+      "seconds": 2.865,
+      "cost": 0.00014286,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2316,
+        "outputTokens": 276,
+        "reasoningTokens": 105,
+        "cost": 0.00014286
+      },
+      "reply": "{\"flags\": [{\"quotes\": [\"Once the Client has paid for the mascot, the Designer won't sell the same mascot, or a close copy of it, to anyone else.\"], \"reading\": \"The Designer cannot sell the mascot or a close copy to anyone else once paid, and the Client gains exclusive use.\", \"costsPerson\": true, \"checkId\": \"non-compete\", \"paidOnlyAfterClientIsPaid\": false, \"severity\": \"Low\", \"claim\": \"Once the client has paid, you can't sell the mascot or a close copy of it to anyone else.\", \"notCovered\": \"any time limit on how long the restriction lasts\", \"dependsOn\": \"you want to sell similar mascot designs to other customers\", \"gist\": \"Can't resell the mascot or close copies\"}]}"
+    },
+    {
+      "asked": "contract_summary",
+      "seconds": 3.501,
+      "cost": 0.000160125,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 1669,
+        "outputTokens": 447,
+        "reasoningTokens": 0,
+        "cost": 0.000160125
+      },
+      "reply": "{\"points\": [\n{\"quotes\": [\"The Designer will design one mascot, an otter in football boots, and supply it as print and web files by 3 July 2026.\"], \"definitions\": [], \"claim\": \"You will design one mascot, an otter in football boots, and supply it as print and web files by 3 July 2026.\"},\n{\"quotes\": [\"The price is £700. The Client pays £200 at the start and £500 within 14 days of getting the files.\"], \"definitions\": [], \"claim\": \"The football club pays £700 in total: £200 at the start and £500 within 14 days of getting the files.\"},\n{\"quotes\": [\"The mascot belongs to the Client once the £700 has been paid. Until then it belongs to the Designer.\"], \"definitions\": [], \"claim\": \"The mascot belongs to the club once the £700 has been paid; until then it belongs to you.\"},\n{\"quotes\": [\"Once the Client has paid for the mascot, the Designer won't sell the same mascot, or a close copy of it, to anyone else. The Designer can draw other otters, other mascots and other football characters for any customer.\"], \"definitions\": [], \"claim\": \"After the club has paid, you won't sell the same mascot or a close copy to anyone else, but you can draw other otters, mascots and football characters for any customer.\"},\n{\"quotes\": [\"The Designer may show the mascot in a portfolio.\"], \"definitions\": [], \"claim\": \"You may show the mascot in your portfolio.\"},\n{\"quotes\": [\"The Client can stop the job at any time with 14 days' notice and pays for the hours already worked at £35 an hour, up to £700.\"], \"definitions\": [], \"claim\": \"The club can stop the job at any time with 14 days' notice, paying for hours already worked at £35 an hour, up to £700.\"},\n{\"quotes\": [\"Neither side can claim more than £700 from the other.\"], \"definitions\": [], \"claim\": \"Neither side can claim more than £700 from the other.\"}\n]}"
+    },
+    {
+      "asked": "counter_offers",
+      "seconds": 1.216,
+      "cost": 0.000066335,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 1537,
+        "outputTokens": 50,
+        "reasoningTokens": 16,
+        "cost": 0.000066335
+      },
+      "reply": "{\"offers\": [{\"flag\": 1, \"wording\": \"The Designer may sell the mascot, or copies of it, to other customers.\"}]}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "analysis": {
+      "summary": {
+        "points": [
+          {
+            "claim": "You will design one mascot, an otter in football boots, and supply it as print and web files by 3 July 2026.",
+            "sources": [
+              {
+                "start": 156,
+                "end": 273,
+                "text": "The Designer will design one mascot, an otter in football boots, and supply it as print and web files by 3 July 2026."
+              }
+            ]
+          },
+          {
+            "claim": "The football club pays £700 in total: £200 at the start and £500 within 14 days of getting the files.",
+            "sources": [
+              {
+                "start": 289,
+                "end": 387,
+                "text": "The price is £700. The Client pays £200 at the start and £500 within 14 days of getting the files."
+              }
+            ]
+          },
+          {
+            "claim": "The mascot belongs to the club once the £700 has been paid; until then it belongs to you.",
+            "sources": [
+              {
+                "start": 401,
+                "end": 501,
+                "text": "The mascot belongs to the Client once the £700 has been paid. Until then it belongs to the Designer."
+              }
+            ]
+          },
+          {
+            "claim": "After the club has paid, you won't sell the same mascot or a close copy to anyone else, but you can draw other otters, mascots and football characters for any customer.",
+            "sources": [
+              {
+                "start": 522,
+                "end": 740,
+                "text": "Once the Client has paid for the mascot, the Designer won't sell the same mascot, or a close copy of it, to anyone else. The Designer can draw other otters, other mascots and other football characters for any customer."
+              }
+            ]
+          },
+          {
+            "claim": "You may show the mascot in your portfolio.",
+            "sources": [
+              {
+                "start": 759,
+                "end": 807,
+                "text": "The Designer may show the mascot in a portfolio."
+              }
+            ]
+          },
+          {
+            "claim": "The club can stop the job at any time with 14 days' notice, paying for hours already worked at £35 an hour, up to £700.",
+            "sources": [
+              {
+                "start": 840,
+                "end": 966,
+                "text": "The Client can stop the job at any time with 14 days' notice and pays for the hours already worked at £35 an hour, up to £700."
+              }
+            ]
+          },
+          {
+            "claim": "Neither side can claim more than £700 from the other.",
+            "sources": [
+              {
+                "start": 975,
+                "end": 1028,
+                "text": "Neither side can claim more than £700 from the other."
+              }
+            ]
+          }
+        ],
+        "someDropped": false
+      },
+      "flags": [
+        {
+          "checkId": "non-compete",
+          "severity": "High",
+          "gist": "Can't resell the mascot or close copies",
+          "claim": "Once the client has paid, you can't sell the mascot or a close copy of it to anyone else.",
+          "notCovered": "This sentence doesn't mention any time limit on how long the restriction lasts.",
+          "dependsOn": "This matters more if you want to sell similar mascot designs to other customers.",
+          "sources": [
+            {
+              "start": 522,
+              "end": 642,
+              "text": "Once the Client has paid for the mascot, the Designer won't sell the same mascot, or a close copy of it, to anyone else."
+            }
+          ],
+          "counterOffer": "The Designer may sell the mascot, or copies of it, to other customers."
+        }
+      ],
+      "droppedClaims": "none",
+      "noSeriousRisks": false,
+      "checks": [
+        {
+          "id": "unlimited-liability",
+          "text": "Unlimited liability: no cap on what the freelancer may have to pay"
+        },
+        {
+          "id": "losing-earlier-work",
+          "text": "Losing earlier work: the client takes ownership of things made before this job"
+        },
+        {
+          "id": "late-payment",
+          "text": "Payment later than 30 days after invoice, or only once the client is paid"
+        },
+        {
+          "id": "ownership-before-payment",
+          "text": "Ownership passes to the client before they have paid"
+        },
+        {
+          "id": "non-compete",
+          "text": "Non-compete: limits who else the freelancer may work for"
+        },
+        {
+          "id": "ending-without-pay",
+          "text": "Client can end the job without paying for work already done"
+        },
+        {
+          "id": "short-notice-ending",
+          "text": "Client can end the job at short notice, with payment for work done"
+        },
+        {
+          "id": "client-changes-terms",
+          "text": "Client can change the terms on their own"
+        },
+        {
+          "id": "private-arbitration",
+          "text": "Disputes must go to private arbitration, or no group claims"
+        },
+        {
+          "id": "renewal-or-exit-fee",
+          "text": "Automatic renewal or a fee for leaving"
+        }
+      ],
+      "untuned": false
+    }
+  }
+}

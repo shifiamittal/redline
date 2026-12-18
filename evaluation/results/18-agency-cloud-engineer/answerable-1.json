@@ -1,0 +1,49 @@
+{
+  "kind": "answerable",
+  "number": 1,
+  "question": "What am I paid for working on a migration weekend?",
+  "agreement": "18-agency-cloud-engineer",
+  "startedAt": "2026-12-12T16:30:40.152Z",
+  "seconds": 1.603,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.598,
+      "cost": 0.00032796,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 5394,
+        "outputTokens": 93,
+        "reasoningTokens": 0,
+        "cost": 0.00032796
+      },
+      "reply": "{\"coverage\": \"all\", \"unanswered\": [], \"claims\": [{\"quotes\": [\"Hours worked during a migration weekend are billed at one and one-quarter times the Hourly Rate.\"], \"definitions\": [\"\\\"Hourly Rate\\\" means the rate in United States dollars that is stated in a Statement of Work.\"], \"claim\": \"You are paid at one and one-quarter times the Hourly Rate for hours worked during a migration weekend.\"}]}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "answered",
+      "claims": [
+        {
+          "claim": "You are paid at one and one-quarter times the Hourly Rate for hours worked during a migration weekend.",
+          "sources": [
+            {
+              "start": 3852,
+              "end": 3948,
+              "text": "Hours worked during a migration weekend are billed at one and one-quarter times the Hourly Rate."
+            },
+            {
+              "start": 1733,
+              "end": 1825,
+              "text": "\"Hourly Rate\" means the rate in United States dollars that is stated in a Statement of Work."
+            }
+          ]
+        }
+      ],
+      "partial": false
+    }
+  }
+}

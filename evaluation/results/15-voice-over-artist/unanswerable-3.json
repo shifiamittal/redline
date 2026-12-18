@@ -1,0 +1,31 @@
+{
+  "kind": "unanswerable",
+  "number": 3,
+  "question": "Is there a fee if a recording day runs past 5 pm?",
+  "agreement": "15-voice-over-artist",
+  "startedAt": "2026-12-12T16:30:31.413Z",
+  "seconds": 1.588,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.587,
+      "cost": 0.000116535,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2775,
+        "outputTokens": 33,
+        "reasoningTokens": 0,
+        "cost": 0.000116535
+      },
+      "reply": "{\"coverage\": \"none\", \"unanswered\": [\"whether there is a fee if a recording day runs past 5 pm\"], \"claims\": []}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "not-answered"
+    }
+  }
+}

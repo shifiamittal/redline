@@ -1,0 +1,212 @@
+{
+  "kind": "analysis",
+  "run": 2,
+  "agreement": "01-podcast-producer",
+  "startedAt": "2026-12-17T09:03:59.892Z",
+  "seconds": 5.712,
+  "calls": [
+    {
+      "asked": "contract_risks",
+      "seconds": 2.388,
+      "cost": 0.000139385,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2373,
+        "outputTokens": 245,
+        "reasoningTokens": 57,
+        "cost": 0.000139385
+      },
+      "reply": "{\"flags\":[{\"quotes\":[\"4.1 In return for the training and introductions that Larkmoor provides, and so that its formats stay its own, the Producer undertakes that for nine months after the last episode is delivered the Producer will not produce, edit or advise on any interview podcast for another broadcaster.\"],\"reading\":\"The Producer may not work on interview podcasts for any other broadcaster for nine months after delivery, and Larkmoor gains by keeping the Producer exclusive.\",\"costsPerson\":true,\"checkId\":\"non-compete\",\"paidOnlyAfterClientIsPaid\":false,\"severity\":\"High\",\"claim\":\"For nine months after you deliver the last episode, you can't produce, edit or advise on any interview podcast for another broadcaster.\",\"notCovered\":\"any payment to you for this restriction\",\"dependsOn\":\"interview podcasts are your main income\",\"gist\":\"Can't work for rivals for 9 months\"}]}"
+    },
+    {
+      "asked": "contract_summary",
+      "seconds": 4.165,
+      "cost": 0.000191825,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 1735,
+        "outputTokens": 554,
+        "reasoningTokens": 0,
+        "cost": 0.000191825
+      },
+      "reply": "{\"points\": [\n{\"quotes\": [\"The Producer will record, edit and deliver eight episodes of the series \\\"Night Ferries\\\" by 18 September 2026.\", \"Larkmoor will supply the theme music and the presenter.\"], \"definitions\": [], \"claim\": \"You will record, edit and deliver eight episodes of the series \\\"Night Ferries\\\" by 18 September 2026. Larkmoor supplies the theme music and the presenter.\"},\n{\"quotes\": [\"Larkmoor will pay the Producer £850 for each episode.\", \"The Producer may invoice on delivery of each episode, and Larkmoor will pay within 21 days of the invoice date.\"], \"definitions\": [], \"claim\": \"Larkmoor pays you £850 for each episode. You can invoice when you deliver each one, and Larkmoor pays within 21 days of the invoice date.\"},\n{\"quotes\": [\"Copyright in an episode passes to Larkmoor when Larkmoor has paid for that episode in full.\", \"The Producer keeps all sound effects, presets and templates that the Producer already owned.\"], \"definitions\": [], \"claim\": \"Larkmoor owns the copyright in an episode once it has paid for that episode in full. You keep sound effects, presets and templates you already owned.\"},\n{\"quotes\": [\"In return for the training and introductions that Larkmoor provides, and so that its formats stay its own, the Producer undertakes that for nine months after the last episode is delivered the Producer will not produce, edit or advise on any interview podcast for another broadcaster.\"], \"definitions\": [], \"claim\": \"For nine months after the last episode is delivered, you will not produce, edit or advise on any interview podcast for another broadcaster, in return for Larkmoor's training and introductions.\"},\n{\"quotes\": [\"Each party will keep the other's unpublished plans private.\"], \"definitions\": [], \"claim\": \"You and Larkmoor both keep each other's unpublished plans private.\"},\n{\"quotes\": [\"Either party may end this agreement with 30 days' written notice, and Larkmoor will pay for every episode finished or in progress at that date.\"], \"definitions\": [], \"claim\": \"Either you or Larkmoor can end the agreement with 30 days' written notice. Larkmoor will pay for every episode finished or in progress at that date.\"},\n{\"quotes\": [\"Neither party will owe the other more than the total fees payable under this agreement.\"], \"definitions\": [], \"claim\": \"If something goes wrong, neither you nor Larkmoor can owe the other more than the total fees under the agreement.\"}\n]}"
+    },
+    {
+      "asked": "counter_offers",
+      "seconds": 1.544,
+      "cost": 0.000085885,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 1651,
+        "outputTokens": 94,
+        "reasoningTokens": 23,
+        "cost": 0.000085885
+      },
+      "reply": "{\"offers\": [{\"flag\": 1, \"wording\": \"Larkmoor will provide the training and introductions described in this agreement. The Producer is free to produce, edit or advise on interview podcasts for other broadcasters, but will keep Larkmoor's unpublished plans private in line with clause 4.2.\"}]}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "analysis": {
+      "summary": {
+        "points": [
+          {
+            "claim": "You will record, edit and deliver eight episodes of the series \"Night Ferries\" by 18 September 2026. Larkmoor supplies the theme music and the presenter.",
+            "sources": [
+              {
+                "start": 122,
+                "end": 231,
+                "text": "The Producer will record, edit and deliver eight episodes of the series \"Night Ferries\" by 18 September 2026."
+              },
+              {
+                "start": 236,
+                "end": 291,
+                "text": "Larkmoor will supply the theme music and the presenter."
+              }
+            ]
+          },
+          {
+            "claim": "Larkmoor pays you £850 for each episode. You can invoice when you deliver each one, and Larkmoor pays within 21 days of the invoice date.",
+            "sources": [
+              {
+                "start": 306,
+                "end": 359,
+                "text": "Larkmoor will pay the Producer £850 for each episode."
+              },
+              {
+                "start": 364,
+                "end": 475,
+                "text": "The Producer may invoice on delivery of each episode, and Larkmoor will pay within 21 days of the invoice date."
+              }
+            ]
+          },
+          {
+            "claim": "Larkmoor owns the copyright in an episode once it has paid for that episode in full. You keep sound effects, presets and templates you already owned.",
+            "sources": [
+              {
+                "start": 491,
+                "end": 582,
+                "text": "Copyright in an episode passes to Larkmoor when Larkmoor has paid for that episode in full."
+              },
+              {
+                "start": 587,
+                "end": 679,
+                "text": "The Producer keeps all sound effects, presets and templates that the Producer already owned."
+              }
+            ]
+          },
+          {
+            "claim": "For nine months after the last episode is delivered, you will not produce, edit or advise on any interview podcast for another broadcaster, in return for Larkmoor's training and introductions.",
+            "sources": [
+              {
+                "start": 705,
+                "end": 988,
+                "text": "In return for the training and introductions that Larkmoor provides, and so that its formats stay its own, the Producer undertakes that for nine months after the last episode is delivered the Producer will not produce, edit or advise on any interview podcast for another broadcaster."
+              }
+            ]
+          },
+          {
+            "claim": "You and Larkmoor both keep each other's unpublished plans private.",
+            "sources": [
+              {
+                "start": 993,
+                "end": 1052,
+                "text": "Each party will keep the other's unpublished plans private."
+              }
+            ]
+          },
+          {
+            "claim": "Either you or Larkmoor can end the agreement with 30 days' written notice. Larkmoor will pay for every episode finished or in progress at that date.",
+            "sources": [
+              {
+                "start": 1068,
+                "end": 1211,
+                "text": "Either party may end this agreement with 30 days' written notice, and Larkmoor will pay for every episode finished or in progress at that date."
+              }
+            ]
+          },
+          {
+            "claim": "If something goes wrong, neither you nor Larkmoor can owe the other more than the total fees under the agreement.",
+            "sources": [
+              {
+                "start": 1235,
+                "end": 1322,
+                "text": "Neither party will owe the other more than the total fees payable under this agreement."
+              }
+            ]
+          }
+        ],
+        "someDropped": false
+      },
+      "flags": [
+        {
+          "checkId": "non-compete",
+          "severity": "High",
+          "gist": "Can't work for rivals for 9 months",
+          "claim": "For nine months after you deliver the last episode, you can't produce, edit or advise on any interview podcast for another broadcaster.",
+          "notCovered": "This sentence doesn't mention any payment to you for this restriction.",
+          "dependsOn": "This matters more if interview podcasts are your main income.",
+          "sources": [
+            {
+              "start": 701,
+              "end": 988,
+              "text": "4.1 In return for the training and introductions that Larkmoor provides, and so that its formats stay its own, the Producer undertakes that for nine months after the last episode is delivered the Producer will not produce, edit or advise on any interview podcast for another broadcaster."
+            }
+          ],
+          "counterOffer": "Larkmoor will provide the training and introductions described in this agreement. The Producer is free to produce, edit or advise on interview podcasts for other broadcasters, but will keep Larkmoor's unpublished plans private in line with clause 4.2."
+        }
+      ],
+      "droppedClaims": "none",
+      "noSeriousRisks": false,
+      "checks": [
+        {
+          "id": "unlimited-liability",
+          "text": "Unlimited liability: no cap on what the freelancer may have to pay"
+        },
+        {
+          "id": "losing-earlier-work",
+          "text": "Losing earlier work: the client takes ownership of things made before this job"
+        },
+        {
+          "id": "late-payment",
+          "text": "Payment later than 30 days after invoice, or only once the client is paid"
+        },
+        {
+          "id": "ownership-before-payment",
+          "text": "Ownership passes to the client before they have paid"
+        },
+        {
+          "id": "non-compete",
+          "text": "Non-compete: limits who else the freelancer may work for"
+        },
+        {
+          "id": "ending-without-pay",
+          "text": "Client can end the job without paying for work already done"
+        },
+        {
+          "id": "short-notice-ending",
+          "text": "Client can end the job at short notice, with payment for work done"
+        },
+        {
+          "id": "client-changes-terms",
+          "text": "Client can change the terms on their own"
+        },
+        {
+          "id": "private-arbitration",
+          "text": "Disputes must go to private arbitration, or no group claims"
+        },
+        {
+          "id": "renewal-or-exit-fee",
+          "text": "Automatic renewal or a fee for leaving"
+        }
+      ],
+      "untuned": false
+    }
+  }
+}

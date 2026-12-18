@@ -1,0 +1,202 @@
+{
+  "kind": "analysis",
+  "run": 2,
+  "agreement": "02-restaurant-photographer",
+  "startedAt": "2026-12-17T09:04:01.280Z",
+  "seconds": 4.84,
+  "calls": [
+    {
+      "asked": "contract_risks",
+      "seconds": 2.765,
+      "cost": 0.000148885,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2353,
+        "outputTokens": 289,
+        "reasoningTokens": 0,
+        "cost": 0.000148885
+      },
+      "reply": "{\"flags\":[{\"quotes\":[\"Quillbrace will pay each invoice 60 days after the end of the month in which it arrives.\"],\"reading\":\"Quillbrace pays each invoice 60 days after the end of the month it arrives, and the Photographer waits for payment.\",\"costsPerson\":true,\"checkId\":\"late-payment\",\"paidOnlyAfterClientIsPaid\":false,\"severity\":\"Medium\",\"claim\":\"You have to wait up to 60 days after the end of the month before Quillbrace pays each invoice.\",\"notCovered\":\"any interest or charge for late payment\",\"dependsOn\":\"you rely on prompt payment to cover your own bills\",\"gist\":\"Paid up to 60 days later\"},{\"quotes\":[\"the Photographer agrees to take no food or drink assignments from any other restaurant group until twelve months after the final shoot.\"],\"reading\":\"The Photographer may not take food or drink work from any other restaurant group until twelve months after the final shoot, and Quillbrace gains exclusivity.\",\"costsPerson\":true,\"checkId\":\"non-compete\",\"paidOnlyAfterClientIsPaid\":false,\"severity\":\"High\",\"claim\":\"You cannot take food or drink assignments from any other restaurant group until twelve months after the final shoot.\",\"notCovered\":\"any extra payment for the months you are locked out\",\"dependsOn\":\"restaurant work is a large part of your income\",\"gist\":\"Can't work for rivals for 12 months\"}]}"
+    },
+    {
+      "asked": "contract_summary",
+      "seconds": 3.675,
+      "cost": 0.000176375,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 1709,
+        "outputTokens": 500,
+        "reasoningTokens": 0,
+        "cost": 0.000176375
+      },
+      "reply": "{\"points\": [\n{\"quotes\": [\"The Photographer will shoot the new menus at four Quillbrace restaurants between 4 and 29 May 2026 and deliver 80 edited images by 12 June 2026.\"], \"definitions\": [], \"claim\": \"You will photograph the new menus at four Quillbrace restaurants between 4 and 29 May 2026 and deliver 80 edited images by 12 June 2026.\"},\n{\"quotes\": [\"The fee is €4,600, invoiced in two equal parts, one after the second shoot and one on delivery of the edited images.\", \"Quillbrace will pay each invoice 60 days after the end of the month in which it arrives.\"], \"definitions\": [], \"claim\": \"The fee is €4,600, invoiced in two equal parts (after the second shoot and on delivery of the images). Quillbrace pays each invoice 60 days after the end of the month it arrives.\"},\n{\"quotes\": [\"The Photographer keeps the copyright.\", \"Once the fee has been paid, Quillbrace may use the edited images in its menus, on its website and in its advertising for five years.\"], \"definitions\": [], \"claim\": \"You keep the copyright. Once the fee is paid, Quillbrace may use the edited images in its menus, website and advertising for five years.\"},\n{\"quotes\": [\"Because Quillbrace shares its launch calendar with the Photographer long before the public sees it, the Photographer agrees to take no food or drink assignments from any other restaurant group until twelve months after the final shoot.\"], \"definitions\": [], \"claim\": \"You agree to take no food or drink assignments from any other restaurant group until twelve months after the final shoot.\"},\n{\"quotes\": [\"If Quillbrace cancels a shoot less than seven days before it, Quillbrace will pay half of the fee for that shoot.\", \"Quillbrace will always pay in full for a shoot that has taken place.\"], \"definitions\": [], \"claim\": \"If Quillbrace cancels a shoot less than seven days before it, it pays half the fee for that shoot. It always pays in full for a shoot that has taken place.\"},\n{\"quotes\": [\"The most either side can be asked to pay the other is €4,600.\"], \"definitions\": [], \"claim\": \"The most either side can be asked to pay the other is €4,600.\"}\n]}"
+    },
+    {
+      "asked": "counter_offers",
+      "seconds": 1.16,
+      "cost": 0.000065735,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 1579,
+        "outputTokens": 35,
+        "reasoningTokens": 0,
+        "cost": 0.000065735
+      },
+      "reply": "{\"offers\": [{\"flag\": 1, \"wording\": \"Quillbrace will pay each invoice within 30 days of the date it arrives.\"}]}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "analysis": {
+      "summary": {
+        "points": [
+          {
+            "claim": "You will photograph the new menus at four Quillbrace restaurants between 4 and 29 May 2026 and deliver 80 edited images by 12 June 2026.",
+            "sources": [
+              {
+                "start": 193,
+                "end": 337,
+                "text": "The Photographer will shoot the new menus at four Quillbrace restaurants between 4 and 29 May 2026 and deliver 80 edited images by 12 June 2026."
+              }
+            ]
+          },
+          {
+            "claim": "The fee is €4,600, invoiced in two equal parts (after the second shoot and on delivery of the images). Quillbrace pays each invoice 60 days after the end of the month it arrives.",
+            "sources": [
+              {
+                "start": 347,
+                "end": 463,
+                "text": "The fee is €4,600, invoiced in two equal parts, one after the second shoot and one on delivery of the edited images."
+              },
+              {
+                "start": 464,
+                "end": 552,
+                "text": "Quillbrace will pay each invoice 60 days after the end of the month in which it arrives."
+              }
+            ]
+          },
+          {
+            "claim": "You keep the copyright. Once the fee is paid, Quillbrace may use the edited images in its menus, website and advertising for five years.",
+            "sources": [
+              {
+                "start": 574,
+                "end": 611,
+                "text": "The Photographer keeps the copyright."
+              },
+              {
+                "start": 612,
+                "end": 744,
+                "text": "Once the fee has been paid, Quillbrace may use the edited images in its menus, on its website and in its advertising for five years."
+              }
+            ]
+          },
+          {
+            "claim": "You agree to take no food or drink assignments from any other restaurant group until twelve months after the final shoot.",
+            "sources": [
+              {
+                "start": 757,
+                "end": 992,
+                "text": "Because Quillbrace shares its launch calendar with the Photographer long before the public sees it, the Photographer agrees to take no food or drink assignments from any other restaurant group until twelve months after the final shoot."
+              }
+            ]
+          },
+          {
+            "claim": "If Quillbrace cancels a shoot less than seven days before it, it pays half the fee for that shoot. It always pays in full for a shoot that has taken place.",
+            "sources": [
+              {
+                "start": 1010,
+                "end": 1123,
+                "text": "If Quillbrace cancels a shoot less than seven days before it, Quillbrace will pay half of the fee for that shoot."
+              },
+              {
+                "start": 1124,
+                "end": 1192,
+                "text": "Quillbrace will always pay in full for a shoot that has taken place."
+              }
+            ]
+          },
+          {
+            "claim": "The most either side can be asked to pay the other is €4,600.",
+            "sources": [
+              {
+                "start": 1209,
+                "end": 1270,
+                "text": "The most either side can be asked to pay the other is €4,600."
+              }
+            ]
+          }
+        ],
+        "someDropped": false
+      },
+      "flags": [
+        {
+          "checkId": "late-payment",
+          "severity": "Medium",
+          "gist": "Paid up to 60 days later",
+          "claim": "You have to wait up to 60 days after the end of the month before Quillbrace pays each invoice.",
+          "notCovered": "This sentence doesn't mention any interest or charge for late payment.",
+          "dependsOn": "This matters more if you rely on prompt payment to cover your own bills.",
+          "sources": [
+            {
+              "start": 464,
+              "end": 552,
+              "text": "Quillbrace will pay each invoice 60 days after the end of the month in which it arrives."
+            }
+          ],
+          "counterOffer": "Quillbrace will pay each invoice within 30 days of the date it arrives."
+        }
+      ],
+      "droppedClaims": "serious",
+      "noSeriousRisks": false,
+      "checks": [
+        {
+          "id": "unlimited-liability",
+          "text": "Unlimited liability: no cap on what the freelancer may have to pay"
+        },
+        {
+          "id": "losing-earlier-work",
+          "text": "Losing earlier work: the client takes ownership of things made before this job"
+        },
+        {
+          "id": "late-payment",
+          "text": "Payment later than 30 days after invoice, or only once the client is paid"
+        },
+        {
+          "id": "ownership-before-payment",
+          "text": "Ownership passes to the client before they have paid"
+        },
+        {
+          "id": "non-compete",
+          "text": "Non-compete: limits who else the freelancer may work for"
+        },
+        {
+          "id": "ending-without-pay",
+          "text": "Client can end the job without paying for work already done"
+        },
+        {
+          "id": "short-notice-ending",
+          "text": "Client can end the job at short notice, with payment for work done"
+        },
+        {
+          "id": "client-changes-terms",
+          "text": "Client can change the terms on their own"
+        },
+        {
+          "id": "private-arbitration",
+          "text": "Disputes must go to private arbitration, or no group claims"
+        },
+        {
+          "id": "renewal-or-exit-fee",
+          "text": "Automatic renewal or a fee for leaving"
+        }
+      ],
+      "untuned": false
+    }
+  }
+}

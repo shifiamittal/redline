@@ -1,0 +1,223 @@
+ANIMATION SERVICES AGREEMENT
+
+This ANIMATION SERVICES AGREEMENT (the "Agreement") is made as of March 16, 2026, by and between ORRINSHADE PICTURES LLC, a New York limited liability company (the "Producer"), and DELPHINE MARROWGATE, an individual doing business in Brooklyn, New York (the "Animator").
+
+RECITALS
+
+WHEREAS, the Producer is producing a six-episode documentary series about lighthouses with the working title "Keepers of the Lamp" (the "Series");
+
+WHEREAS, the Producer requires an animated main title sequence, six episode cards and a set of animated maps for the Series; and
+
+WHEREAS, the Animator is willing to create such animation on the terms set forth in this Agreement;
+
+NOW, THEREFORE, the parties agree as follows:
+
+1. CERTAIN DEFINITIONS
+
+1.1 "Animator Property" means all rigs, brushes, scripts, plug-ins, character designs, textures, project templates and other materials that were created or acquired by the Animator before the date of this Agreement or that are created or acquired by the Animator outside the scope of this Agreement, together with all improvements to any of them.
+
+1.2 "Business Day" means any day other than a Saturday, a Sunday or a day on which banks in New York City are authorized or required to close.
+
+1.3 "Commissioned Work" means the main title sequence, the episode cards and the animated maps described in Exhibit A, in the final form delivered to and accepted by the Producer, but excluding all Animator Property and all Unused Concepts.
+
+1.4 "Compensation" means the fixed fee of $38,500 set forth in Exhibit B, together with any additional fees that become payable under Section 4.4 or Section 5.3.
+
+1.5 "Losses" means damages, judgments, settlements and reasonable attorneys' fees that are actually paid to a third party or to counsel.
+
+1.6 "Unused Concepts" means all sketches, storyboards, style frames and proposals that are presented to the Producer but are not included in the final Commissioned Work.
+
+2. ENGAGEMENT AND SERVICES
+
+2.1 The Producer engages the Animator to create the Commissioned Work and to perform the related services described in Exhibit A (the "Services").
+
+2.2 The Animator shall perform the Services in a professional manner and in general conformity with the creative brief attached to Exhibit A.
+
+2.3 The Animator shall determine the means, methods, hours and place of performance of the Services, and shall furnish all equipment and software necessary for such performance.
+
+2.4 The Producer shall designate one individual (the "Producer Representative") who is authorized to give instructions and approvals on behalf of the Producer. The Animator may rely on any instruction or approval given by the Producer Representative.
+
+2.5 The Animator may engage assistants of the Animator's choosing, provided that each assistant signs a written acknowledgment consistent with Sections 6 and 7, and provided further that the Animator remains responsible for paying each assistant.
+
+3. SCHEDULE; DELIVERY; ACCEPTANCE
+
+3.1 The Animator shall use commercially reasonable efforts to deliver each item by the applicable date set forth in Exhibit A.
+
+3.2 The Producer shall deliver episode titles, narration, reference footage and map data by the dates set forth in Exhibit A. Each day of delay by the Producer shall extend the Animator's subsequent delivery dates by one day.
+
+3.3 The Producer shall accept or reject each item by written notice within eight (8) Business Days after its delivery. A rejection shall describe with reasonable specificity the manner in which the item fails to conform to the creative brief or to a previously approved stage.
+
+3.4 If the Producer fails to give notice within the period stated in Section 3.3, the item shall be deemed accepted.
+
+3.5 The Animator acknowledges that the first episode is scheduled for broadcast on October 4, 2026 and that timely delivery is important to the Producer. If the Animator delivers the main title sequence more than fifteen (15) Business Days late for reasons within the Animator's control, the Producer shall be entitled to a credit of $1,500 against the final installment of the fixed fee, which credit shall be the Producer's sole remedy for such delay.
+
+4. CHANGES
+
+4.1 The fixed fee includes the development of two alternative style directions, one of which shall be selected by the Producer.
+
+4.2 The fixed fee includes two rounds of revisions at the storyboard stage, two rounds at the animatic stage and one round at the final animation stage.
+
+4.3 A correction that is required because an item does not conform to an approved stage is not a round of revisions and shall be made at no charge.
+
+4.4 Any other change requested by the Producer shall be performed only pursuant to a written change order signed by both parties, which shall state the additional fee and any adjustment of the schedule. Unless the parties agree otherwise, additional work shall be charged at $110 per hour.
+
+5. COMPENSATION
+
+5.1 The Producer shall pay the fixed fee in the installments set forth in Exhibit B.
+
+5.2 Each installment shall be due twenty (20) days after the Producer receives the Animator's invoice for the applicable stage. The Producer's obligation to pay the Animator is not contingent upon the Producer's receipt of funds from any broadcaster, distributor, investor or other person.
+
+5.3 If the Series is renewed for a second season and the Producer elects to use the Commissioned Work, or any adaptation of it, in that season, the Producer shall pay the Animator a reuse fee of $9,000 before the first broadcast of that season.
+
+5.4 Any sum not paid when due shall bear interest at the rate of one percent (1%) per month or the highest rate permitted by law, whichever is lower.
+
+5.5 The Producer shall reimburse the Animator for stock map licenses and other third-party costs that have been approved in writing by the Producer Representative.
+
+5.6 The Animator shall be solely responsible for all taxes on the Compensation and shall furnish a completed Form W-9 before the first installment is paid.
+
+6. OWNERSHIP
+
+6.1 Subject to Section 6.2, the parties intend that the Commissioned Work shall be a work made for hire as a contribution to an audiovisual work, and, to the extent that it is not, the Animator hereby agrees to assign to the Producer all right, title and interest in the Commissioned Work throughout the world.
+
+6.2 Notwithstanding Section 6.1 or any other provision of this Agreement, no right, title or interest in any part of the Commissioned Work shall vest in or be transferred to the Producer until the Producer has paid in full the installment set forth in Exhibit B for the stage in which that part is accepted and every earlier installment, and until such payment the Producer shall have only a revocable permission to review the Commissioned Work internally.
+
+6.3 The Animator retains sole and exclusive ownership of the Animator Property. To the extent that any Animator Property is embodied in the Commissioned Work, the Animator grants to the Producer, effective upon payment as provided in Section 6.2, a perpetual, irrevocable, worldwide, non-exclusive and royalty-free license to reproduce, distribute and display such Animator Property solely as embodied in the Commissioned Work and in advertising for the Series.
+
+6.4 The license in Section 6.3 does not entitle the Producer to extract any item of Animator Property from the Commissioned Work or to use it separately.
+
+6.5 All rights in the Unused Concepts remain with the Animator, who may use them for any other purpose, provided that such use does not include the title of the Series or any confidential information of the Producer.
+
+6.6 The Animator shall, at the Producer's expense, sign any document reasonably required to confirm the transfer of rights described in this Section 6.
+
+7. CONFIDENTIALITY
+
+7.1 The Animator shall not disclose the content of any unaired episode, the identity of any interviewee or the Producer's budget, except to assistants who need such information in order to perform the Services.
+
+7.2 The Animator acknowledges that a breach of Section 7.1 could cause harm for which money would not be an adequate remedy, and agrees that the Producer may ask a court for an order to prevent or stop such a breach.
+
+7.3 Section 7.1 does not apply to information that is publicly available or that the Animator is required by law to disclose, and it ceases to apply to each episode when that episode has been broadcast.
+
+7.4 The Producer shall not disclose the Animator's pricing or working methods to any other animator or animation studio.
+
+8. CREDIT AND PROMOTION
+
+8.1 The Producer shall accord the Animator the credit "Titles and Maps by Delphine Marrowgate" on a separate card in the end titles of each episode.
+
+8.2 An inadvertent failure to accord such credit shall not be a breach of this Agreement if the Producer corrects the failure in all copies made after it receives notice.
+
+8.3 The Animator may include the Commissioned Work in a professional reel and on a personal website beginning on the date of the first broadcast of the Series.
+
+9. REPRESENTATIONS AND WARRANTIES
+
+9.1 The Animator represents and warrants that the Commissioned Work, excluding materials supplied by the Producer, will be original to the Animator or properly licensed.
+
+9.2 The Producer represents and warrants that it has the right to furnish to the Animator all titles, narration, footage and data that it supplies under this Agreement.
+
+9.3 Each party represents and warrants that it has full right and authority to enter into this Agreement.
+
+10. INDEMNIFICATION
+
+10.1 The Animator shall defend, indemnify and hold harmless the Producer and its members, officers and licensees from and against all Losses arising out of any third-party claim to the extent that such claim results from a breach of the Animator's warranty in Section 9.1, in each case subject to the limit set forth in Section 11.2.
+
+10.2 The Producer shall defend, indemnify and hold harmless the Animator from and against all Losses arising out of any third-party claim that relates to the Series, except to the extent that the Animator is responsible for such claim under Section 10.1.
+
+10.3 The party seeking indemnification shall give prompt notice of the claim and shall not settle it without the consent of the other party, which consent shall not be unreasonably withheld.
+
+11. LIMITATION OF LIABILITY
+
+11.1 IN NO EVENT SHALL EITHER PARTY BE LIABLE TO THE OTHER FOR LOST PROFITS OR FOR INDIRECT, SPECIAL OR CONSEQUENTIAL DAMAGES, EVEN IF IT HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+
+11.2 THE ANIMATOR'S TOTAL LIABILITY UNDER OR IN CONNECTION WITH THIS AGREEMENT, WHETHER IN CONTRACT, TORT, INDEMNITY OR OTHERWISE, SHALL NOT EXCEED THE COMPENSATION ACTUALLY RECEIVED BY THE ANIMATOR.
+
+11.3 The Producer's total liability under or in connection with this Agreement, other than its obligation to pay the Compensation and its obligations under Section 10.2, shall not exceed twice the fixed fee.
+
+12. INSURANCE
+
+12.1 The Producer shall name the Animator as an additional insured under the errors and omissions policy that it obtains for the Series, at no cost to the Animator.
+
+12.2 The Animator shall keep a current backup copy of all working files until sixty (60) days after final delivery.
+
+13. OTHER ACTIVITIES
+
+13.1 This Agreement is not exclusive, and the Animator may render services to others at any time, including in connection with other documentary programs.
+
+13.2 During the final two weeks before the delivery date of the main title sequence, the Animator shall give the Services reasonable priority over new assignments.
+
+13.3 For six (6) months after final delivery, neither party shall induce any employee of the other to leave that employment, it being understood that a general advertisement is not an inducement.
+
+14. TERM AND TERMINATION
+
+14.1 This Agreement shall commence on the date first written above and shall terminate when the Commissioned Work has been accepted and the Compensation has been paid.
+
+14.2 The Producer may terminate this Agreement for convenience upon twenty-one (21) days' written notice. In such event the Producer shall pay (a) all installments for stages that have been completed, (b) a pro rata share of the installment for any stage in progress, based upon the work performed, and (c) a cancellation fee equal to fifteen percent (15%) of the installments that have not then been earned.
+
+14.3 The Animator may terminate this Agreement upon twenty-one (21) days' written notice, in which event the Producer shall pay the amounts described in clauses (a) and (b) of Section 14.2.
+
+14.4 Either party may terminate this Agreement if the other party commits a material breach that remains uncured ten (10) Business Days after written notice. Termination for breach shall not relieve the Producer of its obligation to pay for work that conforms to this Agreement and was performed before termination.
+
+14.5 Sections 5, 6, 7, 10, 11 and 15 shall survive termination.
+
+15. GOVERNING LAW AND DISPUTES
+
+15.1 This Agreement shall be governed by the laws of the State of New York applicable to contracts made and performed entirely within that State.
+
+15.2 The parties shall attempt to resolve any dispute by direct negotiation between the Animator and a member of the Producer.
+
+15.3 If negotiation fails, the parties may by mutual written agreement, given after the dispute has arisen, submit the dispute to mediation or arbitration. In the absence of such agreement, either party may bring an action in any state or federal court sitting in New York County or Kings County, including the small claims part of any such court.
+
+15.4 The prevailing party in any action to collect unpaid Compensation shall be entitled to recover its reasonable attorneys' fees.
+
+16. GENERAL PROVISIONS
+
+16.1 The Animator is an independent contractor, and nothing in this Agreement shall be construed to create an employment, partnership, joint venture or agency relationship.
+
+16.2 This Agreement, including its Exhibits, contains the entire understanding of the parties and supersedes all prior discussions concerning its subject matter.
+
+16.3 No amendment, modification or waiver of any provision of this Agreement shall be effective unless it is in writing and signed by the party against which it is to be enforced.
+
+16.4 The Producer may assign this Agreement to a company that acquires the Series, provided that the Producer remains liable for the payment of the Compensation. The Animator may not assign this Agreement without the Producer's written consent, except for the right to receive money.
+
+16.5 Neither party shall be in default by reason of any failure or delay caused by fire, storm, labor dispute, illness, interruption of utilities or other cause beyond its reasonable control.
+
+16.6 If any provision of this Agreement is held to be invalid, that provision shall be enforced to the maximum extent permissible and the other provisions shall remain in effect.
+
+16.7 Notices shall be in writing and shall be effective upon receipt. A notice of termination or breach shall also be sent by a delivery service that provides proof of delivery.
+
+16.8 This Agreement may be signed in counterparts and by electronic means.
+
+IN WITNESS WHEREOF, the parties have signed this Agreement as of the date first written above.
+
+ORRINSHADE PICTURES LLC
+By: Montgomery Vesterhulm, Managing Member
+
+ANIMATOR
+Delphine Marrowgate
+
+EXHIBIT A: SERVICES AND SCHEDULE
+
+Commissioned Work
+One main title sequence of 45 to 60 seconds
+Six episode cards of 5 seconds each
+Eighteen animated maps of 8 to 15 seconds each
+
+Materials from the Producer
+Episode titles, map data and reference footage: April 3, 2026
+Final narration for all episodes: June 5, 2026
+
+Delivery dates
+Style directions: April 24, 2026
+Storyboards: May 15, 2026
+Animatics: June 26, 2026
+Final main title sequence: August 14, 2026
+Final episode cards and maps: September 4, 2026
+
+Creative brief
+The sequence should feel hand-made and should use a limited palette of blue, cream and rust. The maps should be clear to a viewer with no knowledge of navigation. Lettering must remain legible on a small screen.
+
+EXHIBIT B: PAYMENT SCHEDULE
+
+Signing: $7,700
+Acceptance of storyboards: $7,700
+Acceptance of animatics: $9,600
+Acceptance of final main title sequence: $7,700
+Acceptance of final episode cards and maps: $5,800
+Total fixed fee: $38,500

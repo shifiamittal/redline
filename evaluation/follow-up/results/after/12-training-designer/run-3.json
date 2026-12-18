@@ -1,0 +1,228 @@
+{
+  "kind": "analysis",
+  "run": 3,
+  "agreement": "12-training-designer",
+  "startedAt": "2026-12-17T09:08:13.504Z",
+  "seconds": 5.989,
+  "calls": [
+    {
+      "asked": "contract_summary",
+      "seconds": 3.33,
+      "cost": 0.000162625,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 1649,
+        "outputTokens": 463,
+        "reasoningTokens": 0,
+        "cost": 0.000162625
+      },
+      "reply": "{\"points\": [\n{\"quotes\": [\"The Designer will write a two-day induction course for warehouse staff and deliver it by 9 October 2026.\"], \"definitions\": [], \"claim\": \"You will write a two-day induction course for warehouse staff and deliver it by 9 October 2026.\"},\n{\"quotes\": [\"The Client will pay £4,800 within 30 days of the Designer's invoice, which the Designer may send on delivery.\"], \"definitions\": [], \"claim\": \"The client will pay you £4,800 within 30 days of your invoice, which you can send when you deliver the course.\"},\n{\"quotes\": [\"The course belongs to the Client once it has been paid for.\", \"The Designer keeps exercises and slides made for earlier courses, and lets the Client use any that appear in this one.\"], \"definitions\": [], \"claim\": \"The course belongs to the client once paid for. You keep exercises and slides from earlier courses, and let the client use any that appear in this one.\"},\n{\"quotes\": [\"During the project and for six months after it, neither party will offer a job to anyone employed by the other.\"], \"definitions\": [], \"claim\": \"During the project and for six months after, you and the client will not offer jobs to each other's employees.\"},\n{\"quotes\": [\"The Designer is free to write courses for any other business, including other logistics companies.\"], \"definitions\": [], \"claim\": \"You are free to write courses for any other business, including other logistics companies.\"},\n{\"quotes\": [\"The Client may postpone the delivery date by agreement with the Designer.\"], \"definitions\": [], \"claim\": \"The client can postpone the delivery date if you agree.\"},\n{\"quotes\": [\"The Client may end this agreement with 30 days' notice and will pay for the work done up to the end date.\"], \"definitions\": [], \"claim\": \"The client can end the agreement with 30 days' notice and will pay for work done up to the end date.\"},\n{\"quotes\": [\"Neither party will have to pay the other more than £4,800.\"], \"definitions\": [], \"claim\": \"Neither you nor the client will have to pay the other more than £4,800.\"}\n]}"
+    },
+    {
+      "asked": "contract_risks",
+      "seconds": 4.577,
+      "cost": 0.000221335,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2359,
+        "outputTokens": 577,
+        "reasoningTokens": 257,
+        "cost": 0.000221335
+      },
+      "reply": "{\"flags\":[{\"quotes\":[\"The Client may end this agreement with 30 days' notice and will pay for the work done up to the end date.\"],\"reading\":\"The Client can end the agreement on 30 days' notice and pays only for work done up to that date, and the Client gains flexibility.\",\"costsPerson\":true,\"checkId\":\"short-notice-ending\",\"paidOnlyAfterClientIsPaid\":false,\"barsOtherWork\":false,\"severity\":\"Low\",\"claim\":\"The client can end this agreement with 30 days' notice, paying you only for work done up to the end date.\",\"notCovered\":\"payment of the remaining fee for the undelivered part of the course\",\"dependsOn\":\"you turn down other jobs to hold the delivery date\",\"gist\":\"Client can end on 30 days' notice\"},{\"quotes\":[\"During the project and for six months after it, neither party will offer a job to anyone employed by the other.\"],\"reading\":\"Neither party may offer a job to anyone the other employs during the project and for six months after, so the Designer cannot hire the Client's staff.\",\"costsPerson\":true,\"checkId\":\"other\",\"paidOnlyAfterClientIsPaid\":false,\"barsOtherWork\":false,\"severity\":\"Low\",\"claim\":\"For the project plus six months after, you cannot offer a job to anyone the client employs.\",\"notCovered\":\"an exception where the other side agrees first\",\"dependsOn\":\"you want to hire or work with the client's staff\",\"gist\":\"Can't hire client's staff for 6 months\"}]}"
+    },
+    {
+      "asked": "counter_offers",
+      "seconds": 1.408,
+      "cost": 0.00007691,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 1578,
+        "outputTokens": 80,
+        "reasoningTokens": 0,
+        "cost": 0.00007691
+      },
+      "reply": "{\"offers\":[{\"flag\":1,\"wording\":\"Either party may offer a job to anyone employed by the other.\"},{\"flag\":2,\"wording\":\"The Client may end this agreement with 30 days' written notice and will pay for the work done up to the end date, plus a fair share of the fee for work the Designer cannot resell because of the ending.\"}]}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "analysis": {
+      "summary": {
+        "points": [
+          {
+            "claim": "You will write a two-day induction course for warehouse staff and deliver it by 9 October 2026.",
+            "sources": [
+              {
+                "start": 129,
+                "end": 233,
+                "text": "The Designer will write a two-day induction course for warehouse staff and deliver it by 9 October 2026."
+              }
+            ]
+          },
+          {
+            "claim": "The client will pay you £4,800 within 30 days of your invoice, which you can send when you deliver the course.",
+            "sources": [
+              {
+                "start": 238,
+                "end": 347,
+                "text": "The Client will pay £4,800 within 30 days of the Designer's invoice, which the Designer may send on delivery."
+              }
+            ]
+          },
+          {
+            "claim": "The course belongs to the client once paid for. You keep exercises and slides from earlier courses, and let the client use any that appear in this one.",
+            "sources": [
+              {
+                "start": 352,
+                "end": 411,
+                "text": "The course belongs to the Client once it has been paid for."
+              },
+              {
+                "start": 412,
+                "end": 530,
+                "text": "The Designer keeps exercises and slides made for earlier courses, and lets the Client use any that appear in this one."
+              }
+            ]
+          },
+          {
+            "claim": "During the project and for six months after, you and the client will not offer jobs to each other's employees.",
+            "sources": [
+              {
+                "start": 535,
+                "end": 646,
+                "text": "During the project and for six months after it, neither party will offer a job to anyone employed by the other."
+              }
+            ]
+          },
+          {
+            "claim": "You are free to write courses for any other business, including other logistics companies.",
+            "sources": [
+              {
+                "start": 651,
+                "end": 749,
+                "text": "The Designer is free to write courses for any other business, including other logistics companies."
+              }
+            ]
+          },
+          {
+            "claim": "The client can postpone the delivery date if you agree.",
+            "sources": [
+              {
+                "start": 754,
+                "end": 827,
+                "text": "The Client may postpone the delivery date by agreement with the Designer."
+              }
+            ]
+          },
+          {
+            "claim": "The client can end the agreement with 30 days' notice and will pay for work done up to the end date.",
+            "sources": [
+              {
+                "start": 832,
+                "end": 937,
+                "text": "The Client may end this agreement with 30 days' notice and will pay for the work done up to the end date."
+              }
+            ]
+          },
+          {
+            "claim": "Neither you nor the client will have to pay the other more than £4,800.",
+            "sources": [
+              {
+                "start": 942,
+                "end": 1000,
+                "text": "Neither party will have to pay the other more than £4,800."
+              }
+            ]
+          }
+        ],
+        "someDropped": false
+      },
+      "flags": [
+        {
+          "checkId": "other",
+          "severity": "Low",
+          "gist": "Can't hire client's staff for 6 months",
+          "claim": "For the project plus six months after, you cannot offer a job to anyone the client employs.",
+          "notCovered": "This sentence doesn't mention an exception where the other side agrees first.",
+          "dependsOn": "This matters more if you want to hire or work with the client's staff.",
+          "sources": [
+            {
+              "start": 535,
+              "end": 646,
+              "text": "During the project and for six months after it, neither party will offer a job to anyone employed by the other."
+            }
+          ],
+          "counterOffer": "Either party may offer a job to anyone employed by the other."
+        },
+        {
+          "checkId": "short-notice-ending",
+          "severity": "Low",
+          "gist": "Client can end on 30 days' notice",
+          "claim": "The client can end this agreement with 30 days' notice, paying you only for work done up to the end date.",
+          "notCovered": "This sentence doesn't mention payment of the remaining fee for the undelivered part of the course.",
+          "dependsOn": "This matters more if you turn down other jobs to hold the delivery date.",
+          "sources": [
+            {
+              "start": 832,
+              "end": 937,
+              "text": "The Client may end this agreement with 30 days' notice and will pay for the work done up to the end date."
+            }
+          ],
+          "counterOffer": "The Client may end this agreement with 30 days' written notice and will pay for the work done up to the end date, plus a fair share of the fee for work the Designer cannot resell because of the ending."
+        }
+      ],
+      "droppedClaims": "none",
+      "noSeriousRisks": true,
+      "checks": [
+        {
+          "id": "unlimited-liability",
+          "text": "Unlimited liability: no cap on what the freelancer may have to pay"
+        },
+        {
+          "id": "losing-earlier-work",
+          "text": "Losing earlier work: the client takes ownership of things made before this job"
+        },
+        {
+          "id": "late-payment",
+          "text": "Payment later than 30 days after invoice, or only once the client is paid"
+        },
+        {
+          "id": "ownership-before-payment",
+          "text": "Ownership passes to the client before they have paid"
+        },
+        {
+          "id": "non-compete",
+          "text": "Non-compete: limits who else the freelancer may work for"
+        },
+        {
+          "id": "ending-without-pay",
+          "text": "Client can end the job without paying for work already done"
+        },
+        {
+          "id": "short-notice-ending",
+          "text": "Client can end the job at short notice, with payment for work done"
+        },
+        {
+          "id": "client-changes-terms",
+          "text": "Client can change the terms on their own"
+        },
+        {
+          "id": "private-arbitration",
+          "text": "Disputes must go to private arbitration, or no group claims"
+        },
+        {
+          "id": "renewal-or-exit-fee",
+          "text": "Automatic renewal or a fee for leaving"
+        }
+      ],
+      "untuned": false
+    }
+  }
+}

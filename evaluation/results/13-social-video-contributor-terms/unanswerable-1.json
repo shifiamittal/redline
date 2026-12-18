@@ -1,0 +1,31 @@
+{
+  "kind": "unanswerable",
+  "number": 1,
+  "question": "Are the views for the bonus counted across all platforms or just one?",
+  "agreement": "13-social-video-contributor-terms",
+  "startedAt": "2026-12-12T16:30:25.049Z",
+  "seconds": 1.453,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.453,
+      "cost": 0.00013806,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 3072,
+        "outputTokens": 30,
+        "reasoningTokens": 0,
+        "cost": 0.00013806
+      },
+      "reply": "{\"coverage\": \"none\", \"unanswered\": [\"whether bonus views are counted across all platforms or just one\"], \"claims\": []}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "not-answered"
+    }
+  }
+}

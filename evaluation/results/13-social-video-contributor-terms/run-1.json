@@ -1,0 +1,367 @@
+{
+  "kind": "analysis",
+  "run": 1,
+  "agreement": "13-social-video-contributor-terms",
+  "startedAt": "2026-12-12T16:29:31.488Z",
+  "seconds": 7.913,
+  "calls": [
+    {
+      "asked": "contract_summary",
+      "seconds": 5.162,
+      "cost": 0.00040545,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2520,
+        "outputTokens": 1173,
+        "reasoningTokens": 81,
+        "cost": 0.00040545
+      },
+      "reply": "{\"points\": [\n{\"quotes\": [\"A \\\"Brief\\\" is a request for a short video, a set of captions or both. Each Brief shows the brand, the length, the deadline and the price.\"], \"definitions\": [], \"claim\": \"You accept requests (Briefs) from Loudfennel Media LLC to make short videos, captions or both, each showing the brand, length, deadline and price.\"},\n{\"quotes\": [\"You can accept any Brief that is marked open. When you accept it, it is reserved for you until the deadline.\", \"If you miss a deadline without telling the Brief manager, the Brief goes back on the Dashboard and no payment is due for it.\"], \"definitions\": [], \"claim\": \"You can accept any open Brief, which is reserved for you until the deadline. If you miss a deadline without telling the Brief manager, the Brief goes back on the dashboard and you are not paid for it.\"},\n{\"quotes\": [\"Upload the Content to the Dashboard before the deadline.\", \"The Brief manager can ask for changes as many times as the brand wishes until the brand is happy, and all of those changes are included in the price.\"], \"definitions\": [], \"claim\": \"You upload your work to the dashboard before the deadline, and the Brief manager can ask for changes as many times as the brand wants, with no extra pay for those changes.\"},\n{\"quotes\": [\"By uploading Content you transfer all of your rights in it to Loudfennel, with immediate effect, and Loudfennel may pass those rights on to the brand. This is so whether the Content is later approved, rejected or withdrawn.\"], \"definitions\": [], \"claim\": \"When you upload your work, you give Loudfennel all rights in it immediately, and Loudfennel can pass those rights to the brand, even if the work is later approved, rejected or withdrawn.\"},\n{\"quotes\": [\"You can post a link to published Content on your own profile after the brand has posted it.\"], \"definitions\": [], \"claim\": \"You may post a link to the published work on your own profile, but only after the brand has posted it.\"},\n{\"quotes\": [\"Prices are in US dollars. Payment for approved Content is sent to your chosen account within ten days of approval.\"], \"definitions\": [], \"claim\": \"You are paid in US dollars, and payment for approved work is sent to your chosen account within ten days of approval.\"},\n{\"quotes\": [\"A Brief can be withdrawn by the brand or by Loudfennel at any point before approval, and a withdrawn Brief is closed at a value of zero, whatever stage your Content has reached.\"], \"definitions\": [], \"claim\": \"The brand or Loudfennel can withdraw a Brief at any point before approval, and a withdrawn Brief pays you nothing, no matter how far you got with the work.\"},\n{\"quotes\": [\"If a video passes one million views within 60 days, Loudfennel adds a bonus of $150.\"], \"definitions\": [], \"claim\": \"If a video passes one million views within 60 days, Loudfennel adds a bonus of $150.\"},\n{\"quotes\": [\"You are responsible for your own taxes. Loudfennel will ask for a tax form before your first payment.\"], \"definitions\": [], \"claim\": \"You handle your own taxes, and Loudfennel will ask for a tax form before your first payment.\"},\n{\"quotes\": [\"Briefs are confidential until the brand publishes the campaign. Do not share a brand's unreleased products or prices with anyone.\"], \"definitions\": [], \"claim\": \"You must keep Briefs private until the brand publishes the campaign, and not share a brand's unreleased products or prices with anyone.\"},\n{\"quotes\": [\"Loudfennel may update these Terms, including the way prices are worked out, whenever it sees fit, and an update binds you from your next login to the Dashboard.\"], \"definitions\": [], \"claim\": \"Loudfennel can change these terms, including how prices are worked out, at any time, and the changes apply to you from your next login to the dashboard.\"},\n{\"quotes\": [\"If support cannot settle the matter, you and Loudfennel agree that it will be decided by a private arbitrator in Travis County, Texas, and not by a judge or a jury.\", \"You agree to raise only your own complaint, and you may not combine it with the complaints of other contributors.\", \"Loudfennel pays the arbitrator's fee, and you pay for your own lawyer if you choose to have one.\"], \"definitions\": [], \"claim\": \"Disagreements that support cannot settle go to a private arbitrator (not a judge or jury) in Travis County, Texas. You can raise only your own complaint, Loudfennel pays the arbitrator's fee, and you pay your own lawyer.\"},\n{\"quotes\": [\"You can leave the network at any time by closing your account on the Dashboard. There is no charge for leaving. Briefs that you have already accepted should be finished or handed back first.\"], \"definitions\": [], \"claim\": \"You can leave at any time by closing your account on the dashboard, with no charge, but you should finish or hand back any Briefs you have already accepted.\"}\n]}"
+    },
+    {
+      "asked": "contract_risks",
+      "seconds": 5.388,
+      "cost": 0.000506475,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 3173,
+        "outputTokens": 1074,
+        "reasoningTokens": 119,
+        "cost": 0.000506475
+      },
+      "reply": "{\"flags\":[{\"quotes\":[\"If you miss a deadline without telling the Brief manager, the Brief goes back on the Dashboard and no payment is due for it.\"],\"reading\":\"Tobiah loses all payment for a Brief if the deadline is missed without telling the Brief manager, and Loudfennel gains the Brief back.\",\"costsPerson\":true,\"checkId\":\"other\",\"paidOnlyAfterClientIsPaid\":false,\"severity\":\"Medium\",\"claim\":\"If you miss a deadline without telling the Brief manager, you get nothing for the work.\",\"notCovered\":\"any grace period or partial payment for work already done\",\"dependsOn\":\"deadlines are tight or you may be delayed\",\"gist\":\"Missed deadline means no pay\"},{\"quotes\":[\"The Brief manager can ask for changes as many times as the brand wishes until the brand is happy, and all of those changes are included in the price.\"],\"reading\":\"Tobiah must make unlimited changes for the same price, and Loudfennel and the brand gain.\",\"costsPerson\":true,\"checkId\":\"other\",\"paidOnlyAfterClientIsPaid\":false,\"severity\":\"Medium\",\"claim\":\"The brand can ask for as many changes as it wants, and you are not paid anything extra for them.\",\"notCovered\":\"a limit on the number of revision rounds\",\"dependsOn\":\"the brand is hard to please\",\"gist\":\"Unlimited unpaid revisions\"},{\"quotes\":[\"By uploading Content you transfer all of your rights in it to Loudfennel, with immediate effect, and Loudfennel may pass those rights on to the brand.\",\"This is so whether the Content is later approved, rejected or withdrawn.\"],\"reading\":\"Tobiah gives up all rights in the Content on upload, before any payment, and Loudfennel and the brand gain.\",\"costsPerson\":true,\"checkId\":\"ownership-before-payment\",\"paidOnlyAfterClientIsPaid\":false,\"severity\":\"High\",\"claim\":\"You hand over all rights in your content the moment you upload it, even if it is never approved or paid for.\",\"notCovered\":\"any refund of rights if the Brief is withdrawn or unpaid\",\"dependsOn\":\"you want to reuse or resell your work\",\"gist\":\"Rights transfer before payment\"},{\"quotes\":[\"A Brief can be withdrawn by the brand or by Loudfennel at any point before approval, and a withdrawn Brief is closed at a value of zero, whatever stage your Content has reached.\"],\"reading\":\"Loudfennel or the brand can cancel a Brief at any time and Tobiah is paid nothing for work already done.\",\"costsPerson\":true,\"checkId\":\"ending-without-pay\",\"paidOnlyAfterClientIsPaid\":false,\"severity\":\"High\",\"claim\":\"The brand or Loudfennel can cancel the Brief at any moment before approval, and you are paid zero no matter how much work you have done.\",\"notCovered\":\"any payment for work done before withdrawal\",\"dependsOn\":\"briefs take a long time to complete\",\"gist\":\"Cancelled briefs pay nothing\"},{\"quotes\":[\"Loudfennel may update these Terms, including the way prices are worked out, whenever it sees fit, and an update binds you from your next login to the Dashboard.\"],\"reading\":\"Loudfennel can change the Terms, including prices, on its own, and Tobiah is bound without agreeing.\",\"costsPerson\":true,\"checkId\":\"client-changes-terms\",\"paidOnlyAfterClientIsPaid\":false,\"severity\":\"High\",\"claim\":\"Loudfennel can change these terms, including how your pay is worked out, whenever it wants, and the change binds you from your next login.\",\"notCovered\":\"any notice period or your right to reject an update\",\"dependsOn\":\"you keep using the dashboard over time\",\"gist\":\"Client can change the terms alone\"},{\"quotes\":[\"If support cannot settle the matter, you and Loudfennel agree that it will be decided by a private arbitrator in Travis County, Texas, and not by a judge or a jury.\",\"You agree to raise only your own complaint, and you may not combine it with the complaints of other contributors.\"],\"reading\":\"Tobiah must take disputes to private arbitration in Texas and cannot join with other contributors, which limits his options.\",\"costsPerson\":true,\"checkId\":\"private-arbitration\",\"paidOnlyAfterClientIsPaid\":false,\"severity\":\"Medium\",\"claim\":\"Disputes go to a private arbitrator in Texas instead of a court, and you cannot join your complaint with other contributors' complaints.\",\"notCovered\":\"a time limit for raising a claim\",\"dependsOn\":\"you live far from Texas or your claim is small\",\"gist\":\"Private arbitration, no group claims\"}]}"
+    },
+    {
+      "asked": "counter_offers",
+      "seconds": 2.512,
+      "cost": 0.000294825,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2781,
+        "outputTokens": 345,
+        "reasoningTokens": 0,
+        "cost": 0.000294825
+      },
+      "reply": "{\"offers\":[{\"flag\":1,\"wording\":\"When the Brief manager approves Content, you transfer all of your rights in it to Loudfennel, and Loudfennel may pass those rights on to the brand. If the Content is not approved, you keep your rights in it.\"},{\"flag\":2,\"wording\":\"The brand or Loudfennel may withdraw a Brief before approval by giving you written notice through the Dashboard. If a Brief is withdrawn, Loudfennel will pay you for the work you have already done on it, worked out fairly for the stage it had reached, within ten days of the withdrawal.\"},{\"flag\":3,\"wording\":\"If you miss a deadline without telling the Brief manager, the Brief goes back on the Dashboard. Loudfennel will still pay you for the work you have already done on it, worked out fairly for the stage it had reached.\"},{\"flag\":4,\"wording\":\"The Brief manager can ask for up to two rounds of changes, and those changes are included in the price. Further rounds of changes are paid at a rate agreed with you in writing before you start them.\"},{\"flag\":5,\"wording\":\"Loudfennel may update these Terms only if you agree to the update in writing. Any update applies to Briefs you accept after the update, and not to Briefs you have already accepted.\"},{\"flag\":6,\"wording\":\"If support cannot settle the matter, you and Loudfennel agree that it will be decided by a private arbitrator in Travis County, Texas, and not by a judge or a jury. You may raise your complaint together with the complaints of other contributors.\"}]}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "analysis": {
+      "summary": {
+        "points": [
+          {
+            "claim": "You accept requests (Briefs) from Loudfennel Media LLC to make short videos, captions or both, each showing the brand, length, deadline and price.",
+            "sources": [
+              {
+                "start": 623,
+                "end": 759,
+                "text": "A \"Brief\" is a request for a short video, a set of captions or both. Each Brief shows the brand, the length, the deadline and the price."
+              }
+            ]
+          },
+          {
+            "claim": "You can accept any open Brief, which is reserved for you until the deadline. If you miss a deadline without telling the Brief manager, the Brief goes back on the dashboard and you are not paid for it.",
+            "sources": [
+              {
+                "start": 764,
+                "end": 872,
+                "text": "You can accept any Brief that is marked open. When you accept it, it is reserved for you until the deadline."
+              },
+              {
+                "start": 877,
+                "end": 1001,
+                "text": "If you miss a deadline without telling the Brief manager, the Brief goes back on the Dashboard and no payment is due for it."
+              }
+            ]
+          },
+          {
+            "claim": "You upload your work to the dashboard before the deadline, and the Brief manager can ask for changes as many times as the brand wants, with no extra pay for those changes.",
+            "sources": [
+              {
+                "start": 1586,
+                "end": 1642,
+                "text": "Upload the Content to the Dashboard before the deadline."
+              },
+              {
+                "start": 1708,
+                "end": 1857,
+                "text": "The Brief manager can ask for changes as many times as the brand wishes until the brand is happy, and all of those changes are included in the price."
+              }
+            ]
+          },
+          {
+            "claim": "When you upload your work, you give Loudfennel all rights in it immediately, and Loudfennel can pass those rights to the brand, even if the work is later approved, rejected or withdrawn.",
+            "sources": [
+              {
+                "start": 1862,
+                "end": 2085,
+                "text": "By uploading Content you transfer all of your rights in it to Loudfennel, with immediate effect, and Loudfennel may pass those rights on to the brand. This is so whether the Content is later approved, rejected or withdrawn."
+              }
+            ]
+          },
+          {
+            "claim": "You may post a link to the published work on your own profile, but only after the brand has posted it.",
+            "sources": [
+              {
+                "start": 2090,
+                "end": 2181,
+                "text": "You can post a link to published Content on your own profile after the brand has posted it."
+              }
+            ]
+          },
+          {
+            "claim": "You are paid in US dollars, and payment for approved work is sent to your chosen account within ten days of approval.",
+            "sources": [
+              {
+                "start": 2204,
+                "end": 2318,
+                "text": "Prices are in US dollars. Payment for approved Content is sent to your chosen account within ten days of approval."
+              }
+            ]
+          },
+          {
+            "claim": "The brand or Loudfennel can withdraw a Brief at any point before approval, and a withdrawn Brief pays you nothing, no matter how far you got with the work.",
+            "sources": [
+              {
+                "start": 2360,
+                "end": 2537,
+                "text": "A Brief can be withdrawn by the brand or by Loudfennel at any point before approval, and a withdrawn Brief is closed at a value of zero, whatever stage your Content has reached."
+              }
+            ]
+          },
+          {
+            "claim": "If a video passes one million views within 60 days, Loudfennel adds a bonus of $150.",
+            "sources": [
+              {
+                "start": 2542,
+                "end": 2626,
+                "text": "If a video passes one million views within 60 days, Loudfennel adds a bonus of $150."
+              }
+            ]
+          },
+          {
+            "claim": "You handle your own taxes, and Loudfennel will ask for a tax form before your first payment.",
+            "sources": [
+              {
+                "start": 2631,
+                "end": 2732,
+                "text": "You are responsible for your own taxes. Loudfennel will ask for a tax form before your first payment."
+              }
+            ]
+          },
+          {
+            "claim": "You must keep Briefs private until the brand publishes the campaign, and not share a brand's unreleased products or prices with anyone.",
+            "sources": [
+              {
+                "start": 3383,
+                "end": 3512,
+                "text": "Briefs are confidential until the brand publishes the campaign. Do not share a brand's unreleased products or prices with anyone."
+              }
+            ]
+          },
+          {
+            "claim": "Loudfennel can change these terms, including how prices are worked out, at any time, and the changes apply to you from your next login to the dashboard.",
+            "sources": [
+              {
+                "start": 3549,
+                "end": 3709,
+                "text": "Loudfennel may update these Terms, including the way prices are worked out, whenever it sees fit, and an update binds you from your next login to the Dashboard."
+              }
+            ]
+          },
+          {
+            "claim": "Disagreements that support cannot settle go to a private arbitrator (not a judge or jury) in Travis County, Texas. You can raise only your own complaint, Loudfennel pays the arbitrator's fee, and you pay your own lawyer.",
+            "sources": [
+              {
+                "start": 3886,
+                "end": 4050,
+                "text": "If support cannot settle the matter, you and Loudfennel agree that it will be decided by a private arbitrator in Travis County, Texas, and not by a judge or a jury."
+              },
+              {
+                "start": 4055,
+                "end": 4168,
+                "text": "You agree to raise only your own complaint, and you may not combine it with the complaints of other contributors."
+              },
+              {
+                "start": 4173,
+                "end": 4269,
+                "text": "Loudfennel pays the arbitrator's fee, and you pay for your own lawyer if you choose to have one."
+              }
+            ]
+          },
+          {
+            "claim": "You can leave at any time by closing your account on the dashboard, with no charge, but you should finish or hand back any Briefs you have already accepted.",
+            "sources": [
+              {
+                "start": 4322,
+                "end": 4512,
+                "text": "You can leave the network at any time by closing your account on the Dashboard. There is no charge for leaving. Briefs that you have already accepted should be finished or handed back first."
+              }
+            ]
+          }
+        ],
+        "someDropped": false
+      },
+      "flags": [
+        {
+          "checkId": "ownership-before-payment",
+          "severity": "High",
+          "gist": "Rights transfer before payment",
+          "claim": "You hand over all rights in your content the moment you upload it, even if it is never approved or paid for.",
+          "notCovered": "These sentences don't mention any refund of rights if the Brief is withdrawn or unpaid.",
+          "dependsOn": "This matters more if you want to reuse or resell your work.",
+          "sources": [
+            {
+              "start": 1862,
+              "end": 2012,
+              "text": "By uploading Content you transfer all of your rights in it to Loudfennel, with immediate effect, and Loudfennel may pass those rights on to the brand."
+            },
+            {
+              "start": 2013,
+              "end": 2085,
+              "text": "This is so whether the Content is later approved, rejected or withdrawn."
+            }
+          ],
+          "counterOffer": "When the Brief manager approves Content, you transfer all of your rights in it to Loudfennel, and Loudfennel may pass those rights on to the brand. If the Content is not approved, you keep your rights in it."
+        },
+        {
+          "checkId": "ending-without-pay",
+          "severity": "High",
+          "gist": "Cancelled briefs pay nothing",
+          "claim": "The brand or Loudfennel can cancel the Brief at any moment before approval, and you are paid zero no matter how much work you have done.",
+          "notCovered": "This sentence doesn't mention any payment for work done before withdrawal.",
+          "dependsOn": "This matters more if briefs take a long time to complete.",
+          "sources": [
+            {
+              "start": 2360,
+              "end": 2537,
+              "text": "A Brief can be withdrawn by the brand or by Loudfennel at any point before approval, and a withdrawn Brief is closed at a value of zero, whatever stage your Content has reached."
+            }
+          ],
+          "counterOffer": "The brand or Loudfennel may withdraw a Brief before approval by giving you written notice through the Dashboard. If a Brief is withdrawn, Loudfennel will pay you for the work you have already done on it, worked out fairly for the stage it had reached, within ten days of the withdrawal."
+        },
+        {
+          "checkId": "other",
+          "severity": "Medium",
+          "gist": "Missed deadline means no pay",
+          "claim": "If you miss a deadline without telling the Brief manager, you get nothing for the work.",
+          "notCovered": "This sentence doesn't mention any grace period or partial payment for work already done.",
+          "dependsOn": "This matters more if deadlines are tight or you may be delayed.",
+          "sources": [
+            {
+              "start": 877,
+              "end": 1001,
+              "text": "If you miss a deadline without telling the Brief manager, the Brief goes back on the Dashboard and no payment is due for it."
+            }
+          ],
+          "counterOffer": "If you miss a deadline without telling the Brief manager, the Brief goes back on the Dashboard. Loudfennel will still pay you for the work you have already done on it, worked out fairly for the stage it had reached."
+        },
+        {
+          "checkId": "other",
+          "severity": "Medium",
+          "gist": "Unlimited unpaid revisions",
+          "claim": "The brand can ask for as many changes as it wants, and you are not paid anything extra for them.",
+          "notCovered": "This sentence doesn't mention a limit on the number of revision rounds.",
+          "dependsOn": "This matters more if the brand is hard to please.",
+          "sources": [
+            {
+              "start": 1708,
+              "end": 1857,
+              "text": "The Brief manager can ask for changes as many times as the brand wishes until the brand is happy, and all of those changes are included in the price."
+            }
+          ],
+          "counterOffer": "The Brief manager can ask for up to two rounds of changes, and those changes are included in the price. Further rounds of changes are paid at a rate agreed with you in writing before you start them."
+        },
+        {
+          "checkId": "client-changes-terms",
+          "severity": "Medium",
+          "gist": "Client can change the terms alone",
+          "claim": "Loudfennel can change these terms, including how your pay is worked out, whenever it wants, and the change binds you from your next login.",
+          "notCovered": "This sentence doesn't mention any notice period or your right to reject an update.",
+          "dependsOn": "This matters more if you keep using the dashboard over time.",
+          "sources": [
+            {
+              "start": 3549,
+              "end": 3709,
+              "text": "Loudfennel may update these Terms, including the way prices are worked out, whenever it sees fit, and an update binds you from your next login to the Dashboard."
+            }
+          ],
+          "counterOffer": "Loudfennel may update these Terms only if you agree to the update in writing. Any update applies to Briefs you accept after the update, and not to Briefs you have already accepted."
+        },
+        {
+          "checkId": "private-arbitration",
+          "severity": "Low",
+          "gist": "Private arbitration, no group claims",
+          "claim": "Disputes go to a private arbitrator in Texas instead of a court, and you cannot join your complaint with other contributors' complaints.",
+          "notCovered": "These sentences don't mention a time limit for raising a claim.",
+          "dependsOn": "This matters more if you live far from Texas or your claim is small.",
+          "sources": [
+            {
+              "start": 3886,
+              "end": 4050,
+              "text": "If support cannot settle the matter, you and Loudfennel agree that it will be decided by a private arbitrator in Travis County, Texas, and not by a judge or a jury."
+            },
+            {
+              "start": 4055,
+              "end": 4168,
+              "text": "You agree to raise only your own complaint, and you may not combine it with the complaints of other contributors."
+            }
+          ],
+          "counterOffer": "If support cannot settle the matter, you and Loudfennel agree that it will be decided by a private arbitrator in Travis County, Texas, and not by a judge or a jury. You may raise your complaint together with the complaints of other contributors."
+        }
+      ],
+      "droppedClaims": "none",
+      "noSeriousRisks": false,
+      "checks": [
+        {
+          "id": "unlimited-liability",
+          "text": "Unlimited liability: no cap on what the freelancer may have to pay"
+        },
+        {
+          "id": "losing-earlier-work",
+          "text": "Losing earlier work: the client takes ownership of things made before this job"
+        },
+        {
+          "id": "late-payment",
+          "text": "Payment later than 30 days after invoice, or only once the client is paid"
+        },
+        {
+          "id": "ownership-before-payment",
+          "text": "Ownership passes to the client before they have paid"
+        },
+        {
+          "id": "non-compete",
+          "text": "Non-compete: limits who else the freelancer may work for"
+        },
+        {
+          "id": "ending-without-pay",
+          "text": "Client can end the job without paying for work already done"
+        },
+        {
+          "id": "short-notice-ending",
+          "text": "Client can end the job at short notice, with payment for work done"
+        },
+        {
+          "id": "client-changes-terms",
+          "text": "Client can change the terms on their own"
+        },
+        {
+          "id": "private-arbitration",
+          "text": "Disputes must go to private arbitration, or no group claims"
+        },
+        {
+          "id": "renewal-or-exit-fee",
+          "text": "Automatic renewal or a fee for leaving"
+        }
+      ],
+      "untuned": false
+    }
+  }
+}

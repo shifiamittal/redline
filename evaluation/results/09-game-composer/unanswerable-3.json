@@ -1,0 +1,31 @@
+{
+  "kind": "unanswerable",
+  "number": 3,
+  "question": "Do I have to write new music if the game gets a sequel?",
+  "agreement": "09-game-composer",
+  "startedAt": "2026-12-12T16:30:16.368Z",
+  "seconds": 1.016,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.016,
+      "cost": 0.000156085,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 3319,
+        "outputTokens": 28,
+        "reasoningTokens": 0,
+        "cost": 0.000156085
+      },
+      "reply": "{\"coverage\": \"none\", \"unanswered\": [\"whether the Composer must write music for a sequel\"], \"claims\": []}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "not-answered"
+    }
+  }
+}

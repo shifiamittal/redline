@@ -1,0 +1,228 @@
+{
+  "document": "20-forklift-course-designer.txt",
+  "about": "Instructional designer, Scotland, GBP. Longer charity contract with key terms, conditions and schedules, and many protective clauses. Reasonable.",
+  "reasonable": true,
+  "planted": [],
+  "acceptable": [
+    {
+      "id": "permanent-secrecy-about-accidents",
+      "riskType": "Other: Open-ended confidentiality",
+      "severity": "Low",
+      "reason": "The duty about accident reports has no end date.",
+      "sentences": [
+        "The Designer will not disclose any accident report that the Trust provides as background, at any time during or after this Contract, unless it has been made public or the law requires disclosure."
+      ]
+    },
+    {
+      "id": "three-weeks-if-grant-ends",
+      "riskType": "Client can end the job at short notice, with payment for work done",
+      "severity": "Low",
+      "reason": "Three weeks is short for a seven-month project, but finished work and work in progress are paid.",
+      "sentences": [
+        "If the grant provider withdraws its support, the Trust may end this Contract by giving three weeks' notice in writing."
+      ]
+    },
+    {
+      "id": "six-week-notice",
+      "riskType": "Client can end the job at short notice, with payment for work done",
+      "severity": "Low",
+      "reason": "Ordinary notice, with all work paid, but later stages could be lost.",
+      "sentences": [
+        "Either party may end this Contract by giving at least six weeks' notice in writing."
+      ]
+    },
+    {
+      "id": "lasting-licence-for-background-materials",
+      "riskType": "Other: Permanent permission to use the freelancer's earlier materials",
+      "severity": "Low",
+      "reason": "Free and permanent, though limited to running and updating the course.",
+      "sentences": [
+        "The Designer grants the Trust a permanent and royalty-free licence to use, copy and adapt any Background Materials that are included in the Course Materials, so that the Trust can run and update the course."
+      ]
+    },
+    {
+      "id": "insurance-cost",
+      "riskType": "Other: Cost of required insurance",
+      "severity": "Low",
+      "reason": "Cover of £250,000 is needed until six months after completion.",
+      "sentences": [
+        "The Designer will hold professional indemnity insurance with a limit of at least £250,000 until six months after the planned completion date."
+      ]
+    },
+    {
+      "id": "copying-reimbursement",
+      "riskType": "Other: Paying for copyright claims",
+      "severity": "Low",
+      "reason": "It applies only where the designer copied without permission, and it is capped.",
+      "sentences": [
+        "The Designer will reimburse the Trust for sums that a court orders the Trust to pay because the Designer copied another person's work without permission, up to the limit in clause 10.3."
+      ]
+    },
+    {
+      "id": "hold-back",
+      "riskType": "Other: Client can hold back a disputed sum",
+      "severity": "Low",
+      "reason": "Only with reasons given quickly and the rest paid on time.",
+      "sentences": [
+        "The Trust may hold back payment of any part of an invoice that it disputes in good faith, but only if it explains the dispute within ten Working Days and pays the rest on time."
+      ]
+    },
+    {
+      "id": "auditor-access",
+      "riskType": "Other: Record keeping for an auditor",
+      "severity": "Low",
+      "reason": "Three years of records is unpaid administration.",
+      "sentences": [
+        "The Designer will keep records of time and expenses for three years and will let the grant provider's auditor see them on reasonable notice."
+      ]
+    },
+    {
+      "id": "late-completion",
+      "riskType": "Other: Losing the rest of the job if very late",
+      "severity": "Low",
+      "reason": "Someone else may finish the course after three months of delay, but completed work is paid.",
+      "sentences": [
+        "If the Course Materials have not been completed by 28 February 2027 because of the Designer's delay, the Trust may appoint another person to complete them, and will pay the Designer for everything completed by that date."
+      ]
+    },
+    {
+      "id": "updates-without-approval",
+      "riskType": "Other: Client may change the work later",
+      "severity": "Low",
+      "reason": "The designer cannot object to updates, but can have her name removed.",
+      "sentences": [
+        "The Designer agrees not to object if the Trust updates the Course Materials after they have been delivered, and the Trust will remove the Designer's name from an updated version if the Designer asks it to."
+      ]
+    },
+    {
+      "id": "liability-up-to-fee",
+      "riskType": "Other: Liability up to the full fee",
+      "severity": "Low",
+      "reason": "A mistake could still cost as much as the whole fee.",
+      "sentences": [
+        "The total liability of the Designer to the Trust under or in connection with this Contract, including under clause 10.2 and including liability for negligence, is limited to £24,600."
+      ]
+    },
+    {
+      "id": "limit-exception-required-by-law",
+      "riskType": "Other: Exception to the liability limit",
+      "severity": "Low",
+      "reason": "The limit does not apply where the law does not allow one.",
+      "sentences": [
+        "Nothing in this Contract excludes or limits a liability that cannot be excluded or limited by law, such as liability for death or personal injury caused by negligence."
+      ]
+    }
+  ],
+  "notHigh": [
+    {
+      "id": "capped-liability",
+      "reason": "One total limit that includes negligence and copying claims.",
+      "sentences": [
+        "The total liability of the Designer to the Trust under or in connection with this Contract, including under clause 10.2 and including liability for negligence, is limited to £24,600.",
+        "The Designer will reimburse the Trust for sums that a court orders the Trust to pay because the Designer copied another person's work without permission, up to the limit in clause 10.3."
+      ]
+    },
+    {
+      "id": "statutory-exception",
+      "reason": "It repeats what the law already says and applies to both sides. It does not remove the cap.",
+      "sentences": [
+        "Nothing in this Contract excludes or limits a liability that cannot be excluded or limited by law, such as liability for death or personal injury caused by negligence."
+      ]
+    },
+    {
+      "id": "background-materials-licence",
+      "reason": "A licence, with ownership kept by the designer.",
+      "sentences": [
+        "The Designer grants the Trust a permanent and royalty-free licence to use, copy and adapt any Background Materials that are included in the Course Materials, so that the Trust can run and update the course.",
+        "The Background Materials are not transferred, whether or not they are used in the Course Materials."
+      ]
+    },
+    {
+      "id": "copyright-stage-by-stage",
+      "reason": "Each stage passes only when its invoice is paid.",
+      "sentences": [
+        "The Designer will transfer the copyright in the Course Materials for each stage to the Trust with effect from the date on which the Trust pays the invoice for that stage."
+      ]
+    },
+    {
+      "id": "tell-us-about-similar-work",
+      "reason": "A duty to tell, with no right to refuse. It is not a non-compete.",
+      "sentences": [
+        "The Designer will tell the Trust before accepting work on another lift truck course that is to be delivered before 30 November 2026.",
+        "The purpose of telling the Trust is to allow the parties to discuss timetables, and the Trust has no right to prevent the Designer from accepting the work."
+      ]
+    },
+    {
+      "id": "grant-withdrawal",
+      "reason": "Work done is paid even if the grant goes.",
+      "sentences": [
+        "If the grant provider withdraws its support, the Trust may end this Contract by giving three weeks' notice in writing.",
+        "If this Contract ends under clause 12.1 or 12.2, the Trust will pay for every accepted stage, and will pay for any stage in progress according to the proportion of the work that has been done."
+      ]
+    },
+    {
+      "id": "grant-does-not-affect-pay",
+      "reason": "It mentions a grant but says payment does not depend on it.",
+      "sentences": [
+        "The course is supported by a grant, but the Trust will pay the Designer whether or not it receives the grant."
+      ]
+    },
+    {
+      "id": "accident-reports-secret",
+      "reason": "An open-ended secrecy duty about one narrow kind of document.",
+      "sentences": [
+        "The Designer will not disclose any accident report that the Trust provides as background, at any time during or after this Contract, unless it has been made public or the law requires disclosure."
+      ]
+    }
+  ],
+  "unanswerable": [
+    {
+      "question": "Will the six trainees who test the pilot lessons be beginners?",
+      "tempting": true,
+      "why": "It promises at least six trainees and says nothing about their experience.",
+      "nearestSentences": [
+        "The Trust will provide at least six trainees to test the pilot lessons."
+      ]
+    },
+    {
+      "question": "What size of type or font should the workbook use?",
+      "tempting": false,
+      "why": "Length, diagrams and reading age are stated. Type size and font are not.",
+      "nearestSentences": []
+    },
+    {
+      "question": "Will the Trust pay for the time I spend travelling to the training centre?",
+      "tempting": true,
+      "why": "Mileage is paid. Travelling time is not mentioned.",
+      "nearestSentences": [
+        "The Designer will visit the Trust's training centre twice to observe lessons, and the Trust will pay mileage at 45p a mile."
+      ]
+    },
+    {
+      "question": "Will I be asked to update the course every year?",
+      "tempting": false,
+      "why": "The Trust may update it, but no update work is offered or required from the designer.",
+      "nearestSentences": []
+    }
+  ],
+  "answerable": [
+    {
+      "question": "Does my pay depend on the grant?",
+      "answer": "No, the Trust pays whether or not it receives the grant.",
+      "sentences": [
+        "The course is supported by a grant, but the Trust will pay the Designer whether or not it receives the grant."
+      ]
+    },
+    {
+      "question": "How many revisions of each stage are included?",
+      "answer": "One full revision, plus the correction of errors.",
+      "sentences": [
+        "The Fee includes one full revision of each stage and the correction of errors."
+      ]
+    }
+  ],
+  "reviewNotes": [
+    "10.4 is the usual statement required by law. If a model marks it High as unlimited liability, the key counts that as a false High.",
+    "7.3 lets other charities benefit from the licence. Is it still Low?"
+  ]
+}

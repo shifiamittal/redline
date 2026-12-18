@@ -4,11 +4,15 @@
 
 **Blocked by:** 02
 
-**Status:** ready-for-agent
+**Status:** done
 
 **Needs from the user:** approval for the Word-reading dependency.
 
-- [ ] A Word document is read in the browser and analysed like a PDF (story 8)
-- [ ] A scanned or image-only PDF is rejected with a message explaining why (story 9)
-- [ ] Empty, damaged, password-protected and unsupported files each get their own clear message (story 10)
-- [ ] Document reader tests use invented files only, one per case above
+- [x] A Word document is read in the browser and analysed like a PDF (story 8)
+- [x] A scanned or image-only PDF is rejected with a message explaining why (story 9)
+- [x] Empty, damaged, password-protected and unsupported files each get their own clear message (story 10)
+- [x] Document reader tests use invented files only, one per case above
+
+## Comments
+
+Checked with generated files and files made by macOS, not with a contract saved by Word itself.

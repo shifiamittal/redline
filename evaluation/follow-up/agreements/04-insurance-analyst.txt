@@ -1,0 +1,24 @@
+CONSULTANCY AGREEMENT
+
+Parties: Tailwarden Cover (the "Company") and the analyst named in Schedule 1 (the "Analyst")
+
+1. The Analyst shall build and maintain the claims dashboards listed in Schedule 1.
+
+2. The Company shall pay the Analyst £380 for each day worked, within 14 days of receiving the Analyst's invoice.
+
+3. The Company may vary the Services, the Fee or any other term of this Agreement by notice to the Analyst, and the variation takes effect on the date stated in the notice.
+
+4. The dashboards become the Company's property once the invoices for them have been paid. Scripts that the Analyst wrote before this Agreement stay the Analyst's property.
+
+5. For the protection of the Company's goodwill and trade connections, the Analyst shall not, for a period of six months after this Agreement ends:
+(a) provide services of any kind to a business that sells pet insurance; or
+(b) be engaged by any broker through which the Company sells its policies.
+
+6. Each party shall keep the other's confidential information secret.
+
+7. Neither party's liability to the other shall exceed £10,000.
+
+8. Either party may end this Agreement by giving the other four weeks' written notice. The Company shall pay for all days worked up to the end date.
+
+Schedule 1
+Dashboards: claims by breed, claims by region, time to settle.

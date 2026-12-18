@@ -4,13 +4,17 @@
 
 **Blocked by:** None (can start immediately)
 
-**Status:** ready-for-agent
+**Status:** ready-for-human
 
 **Needs from the user:** someone who knows contracts (a lawyer or very experienced freelancer) to check the answer keys. Without that, a pass only shows Redline agrees with us.
 
-- [ ] 20 agreements, all invented, no real names or companies (public repo)
-- [ ] 5 are reasonable and their keys expect no High flags
-- [ ] Each key lists expected flags, severity and exact source sentences
-- [ ] Each key includes questions the document does not answer
-- [ ] Keys are committed before any model run
+- [x] 20 agreements, all invented, no real names or companies (public repo)
+- [x] 5 are reasonable and their keys expect no High flags
+- [x] Each key lists expected flags, severity and exact source sentences
+- [x] Each key includes questions the document does not answer
+- [x] Keys are committed before any model run
 - [ ] An expert's review of the keys is recorded, or the ticket is left open saying it is missing
+
+## Comments
+
+All 20 agreements and keys are written and committed before any model run. Open: an expert's review of the keys, which is recorded as missing in evaluation/README.md.

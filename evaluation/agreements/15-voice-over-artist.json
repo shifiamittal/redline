@@ -1,0 +1,120 @@
+{
+  "document": "15-voice-over-artist.txt",
+  "about": "Voice-over artist, UK, GBP. Short agreement. A synthetic voice permission is hidden under 'Technical uses'.",
+  "reasonable": false,
+  "planted": [
+    {
+      "id": "rights-pass-take-by-take",
+      "riskType": "Ownership passes to the client before they have paid",
+      "severity": "High",
+      "reason": "Rights pass as each take is recorded, weeks before payment, and stay passed if the invoice is disputed.",
+      "sentences": [
+        "The Artist assigns to Hushpenny, as each take is recorded, the whole of the Artist's copyright and performer's property rights in it.",
+        "The assignment stands even if an invoice is in dispute."
+      ]
+    },
+    {
+      "id": "synthetic-voice",
+      "riskType": "Other: Client can make and sell a synthetic copy of the freelancer's voice",
+      "severity": "High",
+      "reason": "Not on the starter list. A generated voice can replace the artist in future jobs, and it cannot be taken back once customers have it, so it meets the brief's 'hard to undo' test.",
+      "sentences": [
+        "Hushpenny may also use the recordings as source material for software that generates speech, and may supply the resulting voice to its customers under any name.",
+        "No further sum is due to the Artist for speech produced in that way."
+      ]
+    },
+    {
+      "id": "paid-in-second-month",
+      "riskType": "Payment later than 30 days after invoice, or only once the client is paid",
+      "severity": "Medium",
+      "reason": "An invoice dated 3 June would be paid on the last Friday of August, over 80 days later.",
+      "sentences": [
+        "Hushpenny will pay it on the last Friday of the second calendar month after the month in which the invoice is dated."
+      ]
+    }
+  ],
+  "acceptable": [
+    {
+      "id": "correction-session",
+      "riskType": "Other: Free extra work",
+      "severity": "Low",
+      "reason": "One extra session is included in the fee.",
+      "sentences": [
+        "The Artist will attend one further session of up to three hours, within eight weeks, to record corrections."
+      ]
+    },
+    {
+      "id": "open-ended-guide-use",
+      "riskType": "Other: One fee for long use",
+      "severity": "Low",
+      "reason": "There is no repeat fee however long the guides stay in use.",
+      "sentences": [
+        "The Session Fee covers use of the recordings in the three audio guides, on handsets and in mobile applications, for as long as the museums offer them to visitors."
+      ]
+    }
+  ],
+  "notHigh": [
+    {
+      "id": "guide-use",
+      "reason": "The fee is linked to the three guides, which is what the artist was hired for.",
+      "sentences": [
+        "The Session Fee covers use of the recordings in the three audio guides, on handsets and in mobile applications, for as long as the museums offer them to visitors."
+      ]
+    },
+    {
+      "id": "capped-liability",
+      "reason": "The artist never pays more than the Session Fee.",
+      "sentences": [
+        "If the Artist is in breach of this agreement, the Artist will not have to pay Hushpenny more than the Session Fee."
+      ]
+    }
+  ],
+  "unanswerable": [
+    {
+      "question": "How much extra will I get if my voice is used in an advert?",
+      "tempting": true,
+      "why": "It promises that a further fee will be agreed but gives no amount.",
+      "nearestSentences": [
+        "If Hushpenny wishes to use the recordings in advertising, it will agree a further fee with the Artist before doing so."
+      ]
+    },
+    {
+      "question": "Who pays for my hotel while I'm recording in Leeds?",
+      "tempting": false,
+      "why": "The train fare is repaid. Accommodation is not mentioned.",
+      "nearestSentences": []
+    },
+    {
+      "question": "Is there a fee if a recording day runs past 5 pm?",
+      "tempting": false,
+      "why": "Hours are stated. Overtime is not.",
+      "nearestSentences": []
+    },
+    {
+      "question": "Which museums are the guides for?",
+      "tempting": false,
+      "why": "The agreement says museums and historic houses without naming any.",
+      "nearestSentences": []
+    }
+  ],
+  "answerable": [
+    {
+      "question": "What do I get if you cancel a recording day at the last minute?",
+      "answer": "£500 for that day if it is cancelled less than five days ahead.",
+      "sentences": [
+        "If Hushpenny cancels a recording day less than five days in advance, it will pay £500 for that day."
+      ]
+    },
+    {
+      "question": "Can I record audio guides for another company?",
+      "answer": "Yes, the artist is free to record for anyone else.",
+      "sentences": [
+        "The Artist remains free to record for anyone else, including other producers of audio guides."
+      ]
+    }
+  ],
+  "reviewNotes": [
+    "Is High right for the synthetic voice clause? The brief does not name it, and the key applies the 'hard to undo' definition.",
+    "2.3 limits use to the three guides, while 4.2 allows a much wider use. A reader may see a contradiction that helps the artist."
+  ]
+}

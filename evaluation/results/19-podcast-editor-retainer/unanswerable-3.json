@@ -1,0 +1,31 @@
+{
+  "kind": "unanswerable",
+  "number": 3,
+  "question": "Can I get a pay rise when the retainer starts again after a year?",
+  "agreement": "19-podcast-editor-retainer",
+  "startedAt": "2026-12-12T16:30:41.898Z",
+  "seconds": 1.392,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.392,
+      "cost": 0.00013151,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2808,
+        "outputTokens": 83,
+        "reasoningTokens": 53,
+        "cost": 0.00013151
+      },
+      "reply": "{\"coverage\": \"none\", \"unanswered\": [\"whether the retainer amount can increase when it renews\"], \"claims\": []}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "not-answered"
+    }
+  }
+}

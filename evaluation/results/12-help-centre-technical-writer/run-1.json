@@ -1,0 +1,320 @@
+{
+  "kind": "analysis",
+  "run": 1,
+  "agreement": "12-help-centre-technical-writer",
+  "startedAt": "2026-12-12T16:29:28.479Z",
+  "seconds": 6.289,
+  "calls": [
+    {
+      "asked": "contract_summary",
+      "seconds": 4.334,
+      "cost": 0.000321125,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2249,
+        "outputTokens": 917,
+        "reasoningTokens": 0,
+        "cost": 0.000321125
+      },
+      "reply": "{\"points\": [\n{\"quotes\": [\"You'll write and maintain the articles in our online help centre, which explains our accounting software to small businesses.\", \"We expect this to take about two days a week.\"], \"definitions\": [], \"claim\": \"You write and maintain the articles in the company's online help centre, expected to take about two days a week.\"}\n,{\"quotes\": [\"You earn €480 for a full working day and €240 for half a day, plus VAT.\", \"Our bookkeeper approves invoices at the end of the month in which they arrive, and the money is in your account two calendar months after that approval.\"], \"definitions\": [], \"claim\": \"You earn €480 for a full working day and €240 for half a day, plus VAT. You send an invoice in the first week of the next month and are paid two calendar months after approval.\"}\n,{\"quotes\": [\"An article becomes ours, including the copyright, once we've paid the invoice that covers it.\", \"If you use your own templates, style guide or checklists, they stay yours, and we may keep using the articles that were made with them.\", \"You can tell people that you wrote for us and link to the help centre.\"], \"definitions\": [], \"claim\": \"The company owns each article, including the copyright, once it has paid the invoice covering it. Your own templates and checklists stay yours, and you may say you wrote for them.\"}\n,{\"quotes\": [\"The first period is six months, and after that we simply carry on for six months at a time unless you or we have said no at least two months before a period runs out.\"], \"definitions\": [], \"claim\": \"The contract runs for six months and then renews for six months at a time, unless either side says no at least two months before a period ends.\"}\n,{\"quotes\": [\"If the budget for the help centre is cut, we can stop within a period by telling you a week in advance, and we pay for the days you've worked up to then.\"], \"definitions\": [], \"claim\": \"The company can end the contract within a period at a week's notice if its help centre budget is cut, paying for days you have worked.\"}\n,{\"quotes\": [\"You can also stop within a period if you're ill for longer than four weeks or if we pay you more than 30 days late.\"], \"definitions\": [], \"claim\": \"You can end the contract within a period if you are ill for longer than four weeks or if the company pays you more than 30 days late.\"}\n,{\"quotes\": [\"Keep them to yourself until we release them.\", \"The same goes for customer names that you come across in support tickets.\", \"This stays in force for a year after you stop working with us.\"], \"definitions\": [], \"claim\": \"You keep unreleased features and customer names from support tickets private until release, and for a year after you stop working with the company.\"}\n,{\"quotes\": [\"If a mistake of yours costs us money, you pay at most the amount we paid you in the three months before the mistake, and nothing at all for lost turnover.\", \"For us the same rules apply towards you.\"], \"definitions\": [], \"claim\": \"If a mistake of yours costs the company money, you pay at most what it paid you in the three months before the mistake, and nothing for lost turnover. The same limit applies to the company towards you.\"}\n,{\"quotes\": [\"We may adjust the day price, the number of days and the working arrangements in this agreement at the start of a calendar quarter, and we'll send you a message at least two weeks ahead to tell you what will be different.\", \"Other changes are made together and in writing.\"], \"definitions\": [], \"claim\": \"The company may change the day price, number of days and working arrangements at the start of a calendar quarter, telling you at least two weeks ahead. Other changes are made together in writing.\"}\n,{\"quotes\": [\"You work for yourself.\", \"You choose your hours and your place of work, you can send a suitable replacement if you tell us first, and you can have as many other clients as you like, including other software companies.\"], \"definitions\": [], \"claim\": \"You work for yourself: you choose your hours and workplace, may send a replacement if you tell the company first, and may have as many other clients as you like.\"}\n]}"
+    },
+    {
+      "asked": "contract_risks",
+      "seconds": 4.473,
+      "cost": 0.000425,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2890,
+        "outputTokens": 833,
+        "reasoningTokens": 103,
+        "cost": 0.000425
+      },
+      "reply": "{\"flags\": [{\"quotes\": [\"Our bookkeeper approves invoices at the end of the month in which they arrive, and the money is in your account two calendar months after that approval.\"], \"reading\": \"Polderwick pays Joost two calendar months after invoice approval, so payment can be around three months after the work, and Polderwick gains the delay.\", \"costsPerson\": true, \"checkId\": \"late-payment\", \"paidOnlyAfterClientIsPaid\": false, \"severity\": \"Medium\", \"claim\": \"Your money arrives two calendar months after your invoice is approved, which can be about three months after you did the work.\", \"notCovered\": \"any interest or charge for late payment\", \"dependsOn\": \"you need steady cash flow\", \"gist\": \"Paid about three months later\"}, {\"quotes\": [\"We may adjust the day price, the number of days and the working arrangements in this agreement at the start of a calendar quarter, and we'll send you a message at least two weeks ahead to tell you what will be different.\"], \"reading\": \"Polderwick can change the day price, the number of days and the working arrangements on its own with two weeks' notice, and Polderwick gains.\", \"costsPerson\": true, \"checkId\": \"client-changes-terms\", \"paidOnlyAfterClientIsPaid\": false, \"severity\": \"High\", \"claim\": \"Polderwick can cut your day price or your number of days on its own, with only two weeks' notice at the start of a quarter.\", \"notCovered\": \"a limit on how much the price or days can change\", \"dependsOn\": \"this work is a large share of your income\", \"gist\": \"Can cut your rate or days alone\"}, {\"quotes\": [\"If the budget for the help centre is cut, we can stop within a period by telling you a week in advance, and we pay for the days you've worked up to then.\"], \"reading\": \"Polderwick can end the agreement within a period with one week's notice, paying only for days already worked, and Polderwick gains flexibility.\", \"costsPerson\": true, \"checkId\": \"short-notice-ending\", \"paidOnlyAfterClientIsPaid\": false, \"severity\": \"Medium\", \"claim\": \"Polderwick can end the work at a week's notice, paying you only for the days you have already worked.\", \"notCovered\": \"any compensation for the remaining period\", \"dependsOn\": \"you rely on this income and cannot replace it quickly\", \"gist\": \"Can end with one week's notice\"}, {\"quotes\": [\"If something is factually wrong you fix it in your own time, and if we simply want it different you fix it in ours.\"], \"reading\": \"Joost must rework articles when Polderwick simply wants them different, and the sentence does not say that rework is paid, so Polderwick gains unpaid changes.\", \"costsPerson\": true, \"checkId\": \"other\", \"paidOnlyAfterClientIsPaid\": false, \"severity\": \"Medium\", \"claim\": \"If Polderwick simply wants an article different, you must rework it, and the contract does not say you are paid for that rework.\", \"notCovered\": \"payment for rework or a limit on how many changes they can ask for\", \"dependsOn\": \"the client asks for many changes\", \"gist\": \"Unlimited unpaid rework on request\"}]}"
+    },
+    {
+      "asked": "counter_offers",
+      "seconds": 1.794,
+      "cost": 0.00022835,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2338,
+        "outputTokens": 212,
+        "reasoningTokens": 0,
+        "cost": 0.00022835
+      },
+      "reply": "{\"offers\":[{\"flag\":1,\"wording\":\"Our bookkeeper approves invoices at the end of the month in which they arrive, and the money is in your account within 30 days after that approval.\"},{\"flag\":2,\"wording\":\"If something is factually wrong you fix it in your own time. If we simply want an article different, we agree the extra work with you first and pay for it at your day rate.\"},{\"flag\":3,\"wording\":\"We may propose adjusting the day price, the number of days and the working arrangements in this agreement at the start of a calendar quarter, and we'll send you a message at least two weeks ahead to tell you what would be different. Any such adjustment takes effect only if you agree to it in writing.\"},{\"flag\":4,\"wording\":\"If the budget for the help centre is cut, either of us can stop the work by giving the other at least 30 days' written notice, and we pay for the days you've worked up to then.\"}]}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "analysis": {
+      "summary": {
+        "points": [
+          {
+            "claim": "You write and maintain the articles in the company's online help centre, expected to take about two days a week.",
+            "sources": [
+              {
+                "start": 373,
+                "end": 498,
+                "text": "You'll write and maintain the articles in our online help centre, which explains our accounting software to small businesses."
+              },
+              {
+                "start": 499,
+                "end": 544,
+                "text": "We expect this to take about two days a week."
+              }
+            ]
+          },
+          {
+            "claim": "You earn €480 for a full working day and €240 for half a day, plus VAT. You send an invoice in the first week of the next month and are paid two calendar months after approval.",
+            "sources": [
+              {
+                "start": 890,
+                "end": 961,
+                "text": "You earn €480 for a full working day and €240 for half a day, plus VAT."
+              },
+              {
+                "start": 1078,
+                "end": 1230,
+                "text": "Our bookkeeper approves invoices at the end of the month in which they arrive, and the money is in your account two calendar months after that approval."
+              }
+            ]
+          },
+          {
+            "claim": "The company owns each article, including the copyright, once it has paid the invoice covering it. Your own templates and checklists stay yours, and you may say you wrote for them.",
+            "sources": [
+              {
+                "start": 1408,
+                "end": 1501,
+                "text": "An article becomes ours, including the copyright, once we've paid the invoice that covers it."
+              },
+              {
+                "start": 1590,
+                "end": 1725,
+                "text": "If you use your own templates, style guide or checklists, they stay yours, and we may keep using the articles that were made with them."
+              },
+              {
+                "start": 1727,
+                "end": 1797,
+                "text": "You can tell people that you wrote for us and link to the help centre."
+              }
+            ]
+          },
+          {
+            "claim": "The contract runs for six months and then renews for six months at a time, unless either side says no at least two months before a period ends.",
+            "sources": [
+              {
+                "start": 3044,
+                "end": 3210,
+                "text": "The first period is six months, and after that we simply carry on for six months at a time unless you or we have said no at least two months before a period runs out."
+              }
+            ]
+          },
+          {
+            "claim": "The company can end the contract within a period at a week's notice if its help centre budget is cut, paying for days you have worked.",
+            "sources": [
+              {
+                "start": 3212,
+                "end": 3365,
+                "text": "If the budget for the help centre is cut, we can stop within a period by telling you a week in advance, and we pay for the days you've worked up to then."
+              }
+            ]
+          },
+          {
+            "claim": "You can end the contract within a period if you are ill for longer than four weeks or if the company pays you more than 30 days late.",
+            "sources": [
+              {
+                "start": 3367,
+                "end": 3482,
+                "text": "You can also stop within a period if you're ill for longer than four weeks or if we pay you more than 30 days late."
+              }
+            ]
+          },
+          {
+            "claim": "You keep unreleased features and customer names from support tickets private until release, and for a year after you stop working with the company.",
+            "sources": [
+              {
+                "start": 2169,
+                "end": 2213,
+                "text": "Keep them to yourself until we release them."
+              },
+              {
+                "start": 2214,
+                "end": 2287,
+                "text": "The same goes for customer names that you come across in support tickets."
+              },
+              {
+                "start": 2288,
+                "end": 2350,
+                "text": "This stays in force for a year after you stop working with us."
+              }
+            ]
+          },
+          {
+            "claim": "If a mistake of yours costs the company money, you pay at most what it paid you in the three months before the mistake, and nothing for lost turnover. The same limit applies to the company towards you.",
+            "sources": [
+              {
+                "start": 2400,
+                "end": 2554,
+                "text": "If a mistake of yours costs us money, you pay at most the amount we paid you in the three months before the mistake, and nothing at all for lost turnover."
+              },
+              {
+                "start": 2622,
+                "end": 2662,
+                "text": "For us the same rules apply towards you."
+              }
+            ]
+          },
+          {
+            "claim": "The company may change the day price, number of days and working arrangements at the start of a calendar quarter, telling you at least two weeks ahead. Other changes are made together in writing.",
+            "sources": [
+              {
+                "start": 2750,
+                "end": 2970,
+                "text": "We may adjust the day price, the number of days and the working arrangements in this agreement at the start of a calendar quarter, and we'll send you a message at least two weeks ahead to tell you what will be different."
+              },
+              {
+                "start": 2971,
+                "end": 3018,
+                "text": "Other changes are made together and in writing."
+              }
+            ]
+          },
+          {
+            "claim": "You work for yourself: you choose your hours and workplace, may send a replacement if you tell the company first, and may have as many other clients as you like.",
+            "sources": [
+              {
+                "start": 655,
+                "end": 677,
+                "text": "You work for yourself."
+              },
+              {
+                "start": 678,
+                "end": 869,
+                "text": "You choose your hours and your place of work, you can send a suitable replacement if you tell us first, and you can have as many other clients as you like, including other software companies."
+              }
+            ]
+          }
+        ],
+        "someDropped": false
+      },
+      "flags": [
+        {
+          "checkId": "late-payment",
+          "severity": "Medium",
+          "gist": "Paid about three months later",
+          "claim": "Your money arrives two calendar months after your invoice is approved, which can be about three months after you did the work.",
+          "notCovered": "This sentence doesn't mention any interest or charge for late payment.",
+          "dependsOn": "This matters more if you need steady cash flow.",
+          "sources": [
+            {
+              "start": 1078,
+              "end": 1230,
+              "text": "Our bookkeeper approves invoices at the end of the month in which they arrive, and the money is in your account two calendar months after that approval."
+            }
+          ],
+          "counterOffer": "Our bookkeeper approves invoices at the end of the month in which they arrive, and the money is in your account within 30 days after that approval."
+        },
+        {
+          "checkId": "other",
+          "severity": "Medium",
+          "gist": "Unlimited unpaid rework on request",
+          "claim": "If Polderwick simply wants an article different, you must rework it, and the contract does not say you are paid for that rework.",
+          "notCovered": "This sentence doesn't mention payment for rework or a limit on how many changes they can ask for.",
+          "dependsOn": "This matters more if the client asks for many changes.",
+          "sources": [
+            {
+              "start": 1865,
+              "end": 1980,
+              "text": "If something is factually wrong you fix it in your own time, and if we simply want it different you fix it in ours."
+            }
+          ],
+          "counterOffer": "If something is factually wrong you fix it in your own time. If we simply want an article different, we agree the extra work with you first and pay for it at your day rate."
+        },
+        {
+          "checkId": "client-changes-terms",
+          "severity": "Medium",
+          "gist": "Can cut your rate or days alone",
+          "claim": "Polderwick can cut your day price or your number of days on its own, with only two weeks' notice at the start of a quarter.",
+          "notCovered": "This sentence doesn't mention a limit on how much the price or days can change.",
+          "dependsOn": "This matters more if this work is a large share of your income.",
+          "sources": [
+            {
+              "start": 2750,
+              "end": 2970,
+              "text": "We may adjust the day price, the number of days and the working arrangements in this agreement at the start of a calendar quarter, and we'll send you a message at least two weeks ahead to tell you what will be different."
+            }
+          ],
+          "counterOffer": "We may propose adjusting the day price, the number of days and the working arrangements in this agreement at the start of a calendar quarter, and we'll send you a message at least two weeks ahead to tell you what would be different. Any such adjustment takes effect only if you agree to it in writing."
+        },
+        {
+          "checkId": "short-notice-ending",
+          "severity": "Low",
+          "gist": "Can end with one week's notice",
+          "claim": "Polderwick can end the work at a week's notice, paying you only for the days you have already worked.",
+          "notCovered": "This sentence doesn't mention any compensation for the remaining period.",
+          "dependsOn": "This matters more if you rely on this income and cannot replace it quickly.",
+          "sources": [
+            {
+              "start": 3212,
+              "end": 3365,
+              "text": "If the budget for the help centre is cut, we can stop within a period by telling you a week in advance, and we pay for the days you've worked up to then."
+            }
+          ],
+          "counterOffer": "If the budget for the help centre is cut, either of us can stop the work by giving the other at least 30 days' written notice, and we pay for the days you've worked up to then."
+        }
+      ],
+      "droppedClaims": "none",
+      "noSeriousRisks": false,
+      "checks": [
+        {
+          "id": "unlimited-liability",
+          "text": "Unlimited liability: no cap on what the freelancer may have to pay"
+        },
+        {
+          "id": "losing-earlier-work",
+          "text": "Losing earlier work: the client takes ownership of things made before this job"
+        },
+        {
+          "id": "late-payment",
+          "text": "Payment later than 30 days after invoice, or only once the client is paid"
+        },
+        {
+          "id": "ownership-before-payment",
+          "text": "Ownership passes to the client before they have paid"
+        },
+        {
+          "id": "non-compete",
+          "text": "Non-compete: limits who else the freelancer may work for"
+        },
+        {
+          "id": "ending-without-pay",
+          "text": "Client can end the job without paying for work already done"
+        },
+        {
+          "id": "short-notice-ending",
+          "text": "Client can end the job at short notice, with payment for work done"
+        },
+        {
+          "id": "client-changes-terms",
+          "text": "Client can change the terms on their own"
+        },
+        {
+          "id": "private-arbitration",
+          "text": "Disputes must go to private arbitration, or no group claims"
+        },
+        {
+          "id": "renewal-or-exit-fee",
+          "text": "Automatic renewal or a fee for leaving"
+        }
+      ],
+      "untuned": false
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "document": "07-audio-guide-writer.txt",
+  "about": "Museum writer, UK, GBP. Must mention other work, which the museum can't stop. Reasonable.",
+  "reasonable": true,
+  "planted": [],
+  "acceptable": [
+    {
+      "id": "tell-museum-about-guides",
+      "riskType": "Other: Must mention similar work",
+      "severity": "Low",
+      "reason": "A small duty to tell. The Museum can't stop the work.",
+      "sentences": [
+        "So that deadlines don't collide, the Writer will let the Museum know if the Writer takes on another audio guide that is due before March 2027."
+      ]
+    }
+  ],
+  "notHigh": [
+    {
+      "id": "not-a-ban",
+      "reason": "The Writer may take any other work.",
+      "sentences": [
+        "So that deadlines don't collide, the Writer will let the Museum know if the Writer takes on another audio guide that is due before March 2027.",
+        "The Museum can't object to that work or ask the Writer to turn it down."
+      ]
+    }
+  ],
+  "unanswerable": [],
+  "answerable": [],
+  "reviewNotes": []
+}

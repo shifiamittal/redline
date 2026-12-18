@@ -1,0 +1,31 @@
+{
+  "kind": "unanswerable",
+  "number": 4,
+  "question": "Who will choose the music for the title sequence?",
+  "agreement": "11-title-sequence-animator",
+  "startedAt": "2026-12-12T16:30:21.599Z",
+  "seconds": 1.179,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.179,
+      "cost": 0.000314835,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 5439,
+        "outputTokens": 27,
+        "reasoningTokens": 0,
+        "cost": 0.000314835
+      },
+      "reply": "{\"coverage\": \"none\", \"unanswered\": [\"who chooses the music for the title sequence\"], \"claims\": []}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "not-answered"
+    }
+  }
+}

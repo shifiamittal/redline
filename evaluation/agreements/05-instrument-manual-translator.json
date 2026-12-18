@@ -1,0 +1,156 @@
+{
+  "document": "05-instrument-manual-translator.txt",
+  "about": "Translator, Germany, EUR. Plain English framework agreement. Reasonable.",
+  "reasonable": true,
+  "planted": [],
+  "acceptable": [
+    {
+      "id": "price-reduction",
+      "riskType": "Other: Fee reduced for uncorrected mistakes",
+      "severity": "Low",
+      "reason": "Up to half the price of a job can go, after two chances to correct it.",
+      "sentences": [
+        "If a serious mistake is still there after you have had two chances to correct it, we may reduce the price of that job by a fair amount, but not below half."
+      ]
+    },
+    {
+      "id": "four-week-notice",
+      "riskType": "Client can end the job at short notice, with payment for work done",
+      "severity": "Low",
+      "reason": "Either side can leave with four weeks' notice. Jobs already agreed are paid.",
+      "sentences": [
+        "Either of us may end it by giving four weeks' notice in writing, and no reason is needed."
+      ]
+    },
+    {
+      "id": "free-corrections",
+      "riskType": "Other: Free correction of mistakes",
+      "severity": "Low",
+      "reason": "Correcting your own mistakes is unpaid time, with no stated maximum.",
+      "sentences": [
+        "If we find mistakes, you correct them without charge within a reasonable time."
+      ]
+    },
+    {
+      "id": "cap-above-job-price",
+      "riskType": "Other: Liability above the fee for the job",
+      "severity": "Low",
+      "reason": "The cap is twice the price of a job, so a mistake can cost more than the job paid.",
+      "sentences": [
+        "If you cause us a loss by carelessness, the most you have to pay is twice the price of the job concerned, and never more than €5,000 for all jobs in one calendar year."
+      ]
+    },
+    {
+      "id": "liability-exception",
+      "riskType": "Other: Exception to the liability limit",
+      "severity": "Low",
+      "reason": "The limit does not cover deliberate harm or injury.",
+      "sentences": [
+        "This limit does not apply to loss that someone causes on purpose, or to injury to life or health for which the law does not allow a limit."
+      ]
+    },
+    {
+      "id": "remove-details-before-reuse",
+      "riskType": "Other: Work needed before reusing translation memories",
+      "severity": "Low",
+      "reason": "The translator keeps the memories but must strip confidential details first.",
+      "sentences": [
+        "Your own dictionaries, term collections, macros and translation memories stay yours, including entries that you add while working for us, but you remove our product names and confidential details before you use them for anyone else."
+      ]
+    }
+  ],
+  "notHigh": [
+    {
+      "id": "capped-liability",
+      "reason": "There is a cap for each job and for each year.",
+      "sentences": [
+        "If you cause us a loss by carelessness, the most you have to pay is twice the price of the job concerned, and never more than €5,000 for all jobs in one calendar year."
+      ]
+    },
+    {
+      "id": "cap-exception-for-deliberate-harm",
+      "reason": "It covers only deliberate harm and injury where the law forbids a limit, and it applies to both sides through 8.4.",
+      "sentences": [
+        "This limit does not apply to loss that someone causes on purpose, or to injury to life or health for which the law does not allow a limit."
+      ]
+    },
+    {
+      "id": "rights-after-payment",
+      "reason": "The client may use the translation only once it has paid.",
+      "sentences": [
+        "You give us the exclusive right to use a finished translation, everywhere and without a time limit, from the moment we have paid for it."
+      ]
+    },
+    {
+      "id": "use-of-embedded-material",
+      "reason": "A permission to keep using material inside a file. Ownership does not move.",
+      "sentences": [
+        "If a delivered file contains some of that material, we may keep using it as part of the file at no extra cost."
+      ]
+    },
+    {
+      "id": "conflict-notice",
+      "reason": "It asks for notice of a conflict and does not forbid the work.",
+      "sentences": [
+        "If another customer asks you to translate a text about a legal dispute with us, please tell us that you have a conflict, without giving us any details."
+      ]
+    },
+    {
+      "id": "no-public-machine-translation",
+      "reason": "A confidentiality rule about tools.",
+      "sentences": [
+        "You may not put our texts through a public machine translation website, because some of them describe products that have not been announced."
+      ]
+    }
+  ],
+  "unanswerable": [
+    {
+      "question": "Will my name be printed in the manuals?",
+      "tempting": false,
+      "why": "Credit is not mentioned.",
+      "nearestSentences": []
+    },
+    {
+      "question": "How much notice will you give me before a job's deadline?",
+      "tempting": true,
+      "why": "We propose a deadline and the translator may decline, but no minimum turnaround is promised.",
+      "nearestSentences": [
+        "You may accept or decline any job, and declining one has no effect on later jobs."
+      ]
+    },
+    {
+      "question": "Is there a minimum fee for a very small job?",
+      "tempting": true,
+      "why": "It gives a price per word and per hour, with no minimum charge.",
+      "nearestSentences": [
+        "The standard price is €0.14 for each word of the source text, and €52 an hour for editing."
+      ]
+    },
+    {
+      "question": "Who pays for the translation software licence?",
+      "tempting": false,
+      "why": "Translation memory software is allowed, but its cost is not mentioned.",
+      "nearestSentences": []
+    }
+  ],
+  "answerable": [
+    {
+      "question": "Can I work for other companies that make measuring instruments?",
+      "answer": "Yes, as long as confidential material is kept secret.",
+      "sentences": [
+        "You are free to translate for anyone else, including other makers of measuring instruments, as long as you respect section 6."
+      ]
+    },
+    {
+      "question": "What do I get if you cancel a job?",
+      "answer": "Payment for the words already translated and 25% of the price of the rest.",
+      "sentences": [
+        "If we cancel a job that has been agreed, we pay for the words already translated and 25% of the price of the rest."
+      ]
+    }
+  ],
+  "reviewNotes": [
+    "5.1 gives exclusive rights for an unlimited time. It takes effect only after payment and covers only the commissioned translation, so the key treats it as fair.",
+    "The price reduction in 4.3 is limited to half the job price after two chances to correct. A reader may flag it as Low."
+  ]
+}

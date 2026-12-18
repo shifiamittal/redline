@@ -1,0 +1,326 @@
+{
+  "kind": "analysis",
+  "run": 1,
+  "agreement": "15-voice-over-artist",
+  "startedAt": "2026-12-17T09:09:35.267Z",
+  "seconds": 13.841,
+  "calls": [
+    {
+      "asked": "contract_summary",
+      "seconds": 5.912,
+      "cost": 0.000340425,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2253,
+        "outputTokens": 993,
+        "reasoningTokens": 0,
+        "cost": 0.000340425
+      },
+      "reply": "{\"points\": [\n{\"quotes\": [\"It engages the Artist to read the scripts for three guides, with a total of about 31,000 words.\", \"The Artist will record in Hushpenny's studio on 1, 2 and 3 June 2026 between 10 am and 5 pm, with an hour for lunch.\", \"The Artist will attend one further session of up to three hours, within eight weeks, to record corrections.\"], \"definitions\": [], \"claim\": \"You will read scripts for three audio guides, about 31,000 words, recording in the company's studio on 1, 2 and 3 June 2026, plus one correction session of up to three hours within eight weeks.\"},\n{\"quotes\": [\"Hushpenny will pay the Artist a fee of £2,250 for the recordings (the \\\"Session Fee\\\").\", \"The Artist will send an invoice after the third recording day. Hushpenny will pay it on the last Friday of the second calendar month after the month in which the invoice is dated.\"], \"definitions\": [\"Hushpenny will pay the Artist a fee of £2,250 for the recordings (the \\\"Session Fee\\\").\"], \"claim\": \"You will be paid £2,250 for the recordings. You send an invoice after the third recording day, and the company pays it on the last Friday of the second calendar month after the invoice date.\"},\n{\"quotes\": [\"If Hushpenny cancels a recording day less than five days in advance, it will pay £500 for that day.\", \"The Artist's train fare to Leeds will be repaid at the standard class rate.\"], \"definitions\": [], \"claim\": \"If the company cancels a recording day less than five days ahead, it pays you £500 for that day. Your standard-class train fare to Leeds is repaid.\"},\n{\"quotes\": [\"The Artist assigns to Hushpenny, as each take is recorded, the whole of the Artist's copyright and performer's property rights in it.\", \"Hushpenny may also use the recordings as source material for software that generates speech, and may supply the resulting voice to its customers under any name. No further sum is due to the Artist for speech produced in that way.\"], \"definitions\": [], \"claim\": \"You give the company all copyright and performer's rights in each take as it is recorded. The company may also use the recordings to make computer-generated speech and supply that voice to customers under any name, with no further payment to you.\"},\n{\"quotes\": [\"The Session Fee covers use of the recordings in the three audio guides, on handsets and in mobile applications, for as long as the museums offer them to visitors. If Hushpenny wishes to use the recordings in advertising, it will agree a further fee with the Artist before doing so.\"], \"definitions\": [], \"claim\": \"The £2,250 fee covers use of the recordings in the three guides, on handsets and in mobile applications, for as long as the museums offer them. Advertising use needs a further agreed fee first.\"},\n{\"quotes\": [\"The Artist will be named in the \\\"About this guide\\\" screen of each mobile application. The Artist may use up to two minutes of the published recordings in a voice reel.\"], \"definitions\": [], \"claim\": \"You will be named in the \\\"About this guide\\\" screen of each mobile application, and you may use up to two minutes of the published recordings in a voice reel.\"},\n{\"quotes\": [\"The Artist will not disclose the content of a guide before it is available to visitors.\", \"The Artist remains free to record for anyone else, including other producers of audio guides.\"], \"definitions\": [], \"claim\": \"You must keep each guide's content private until it is available to visitors. You stay free to record for anyone else, including other audio guide producers.\"},\n{\"quotes\": [\"If the Artist is in breach of this agreement, the Artist will not have to pay Hushpenny more than the Session Fee.\", \"Hushpenny will insure the Artist against injury on its premises.\", \"Hushpenny is responsible for the accuracy and legality of the scripts.\"], \"definitions\": [], \"claim\": \"If you break the agreement, you will not have to pay the company more than the £2,250 fee. The company is responsible for the scripts' accuracy and legality and will insure you against injury on its premises.\"},\n{\"quotes\": [\"If the Artist is too unwell to record, the parties will agree new dates.\", \"This agreement can be changed only in writing signed by both parties.\"], \"definitions\": [], \"claim\": \"If you are too unwell to record, you and the company will agree new dates. The agreement can be changed only in writing signed by both of you.\"}\n]}"
+    },
+    {
+      "asked": "contract_risks",
+      "seconds": 6.579,
+      "cost": 0.000350285,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2975,
+        "outputTokens": 908,
+        "reasoningTokens": 70,
+        "cost": 0.000350285
+      },
+      "reply": "{\"flags\":[{\"quotes\":[\"Hushpenny will pay it on the last Friday of the second calendar month after the month in which the invoice is dated.\"],\"reading\":\"Hushpenny pays the Artist up to nearly three months after the invoice date, and Hushpenny gains by holding the money.\",\"costsPerson\":true,\"checkId\":\"late-payment\",\"paidOnlyAfterClientIsPaid\":false,\"barsOtherWork\":false,\"severity\":\"Medium\",\"claim\":\"You may not be paid until the last Friday of the second month after your invoice, which can be nearly three months after you invoice.\",\"notCovered\":\"any interest or charge for late payment\",\"dependsOn\":\"you need the money quickly\",\"gist\":\"Paid up to three months later\"},{\"quotes\":[\"The Artist assigns to Hushpenny, as each take is recorded, the whole of the Artist's copyright and performer's property rights in it.\",\"The assignment stands even if an invoice is in dispute.\"],\"reading\":\"The Artist gives Hushpenny all copyright and performer's rights as each take is recorded, even while payment is disputed, and Hushpenny gains.\",\"costsPerson\":true,\"checkId\":\"ownership-before-payment\",\"paidOnlyAfterClientIsPaid\":false,\"barsOtherWork\":false,\"severity\":\"High\",\"claim\":\"You hand over all copyright and performer's rights in each take as it is recorded, and this holds even if your invoice is being disputed. You could lose the rights before you are paid.\",\"notCovered\":\"any right to get the rights back if you are not paid\",\"dependsOn\":\"you want to reuse or resell your recordings\",\"gist\":\"Rights pass before payment\"},{\"quotes\":[\"Hushpenny may also use the recordings as source material for software that generates speech, and may supply the resulting voice to its customers under any name.\",\"No further sum is due to the Artist for speech produced in that way.\"],\"reading\":\"Hushpenny can use the recordings to make a synthetic voice and sell it to customers under any name, paying the Artist nothing more, and Hushpenny gains.\",\"costsPerson\":true,\"checkId\":\"other\",\"paidOnlyAfterClientIsPaid\":false,\"barsOtherWork\":false,\"severity\":\"High\",\"claim\":\"Hushpenny can use your recordings to create a computer-generated voice and sell it to its customers under any name, with no further payment to you.\",\"notCovered\":\"any time limit or scope limit on this use\",\"dependsOn\":\"your voice is a selling point for your work\",\"gist\":\"AI voice use without extra pay\"},{\"quotes\":[\"The Artist will attend one further session of up to three hours, within eight weeks, to record corrections. The fee for that session is included in the Session Fee.\"],\"reading\":\"The Artist must give up to three more hours within eight weeks with no extra pay, and Hushpenny gains the extra work.\",\"costsPerson\":true,\"checkId\":\"other\",\"paidOnlyAfterClientIsPaid\":false,\"barsOtherWork\":false,\"severity\":\"Low\",\"claim\":\"You must attend one more session of up to three hours for corrections, and the fee for it is already included in your £2,250.\",\"notCovered\":\"a limit on the number of correction sessions\",\"dependsOn\":\"the scripts need many corrections\",\"gist\":\"Unpaid correction session\"},{\"quotes\":[\"The Session Fee covers use of the recordings in the three audio guides, on handsets and in mobile applications, for as long as the museums offer them to visitors.\"],\"reading\":\"The Artist grants use of the recordings for as long as the museums offer the guides, with no end date, and Hushpenny gains.\",\"costsPerson\":true,\"checkId\":\"other\",\"paidOnlyAfterClientIsPaid\":false,\"barsOtherWork\":false,\"severity\":\"Low\",\"claim\":\"Your one-off fee covers use of the recordings for as long as the museums keep the guides available, with no time limit.\",\"notCovered\":\"any end date or renewal payment\",\"dependsOn\":\"the guides stay available for many years\",\"gist\":\"Perpetual use for one fee\"}]}"
+    },
+    {
+      "asked": "counter_offers",
+      "seconds": 5.172,
+      "cost": 0.00018781,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2440,
+        "outputTokens": 265,
+        "reasoningTokens": 0,
+        "cost": 0.00018781
+      },
+      "reply": "{\"offers\":[{\"flag\":1,\"wording\":\"Hushpenny will own the whole of the Artist's copyright and performer's property rights in each take, and the Artist assigns those rights to Hushpenny when Hushpenny has paid the invoice that covers it in full.\"},{\"flag\":2,\"wording\":\"Hushpenny may use the recordings as source material for software that generates speech only if the parties first agree a further fee for that use in writing. Hushpenny will not supply a voice generated from the recordings to its customers unless that further fee has been agreed.\"},{\"flag\":3,\"wording\":\"Hushpenny will pay the invoice within 30 days of the date it is sent.\"},{\"flag\":4,\"wording\":\"The Artist will attend one further session of up to three hours, within eight weeks, to record corrections. Hushpenny will pay the Artist £250 for that session, payable with the Session Fee.\"},{\"flag\":5,\"wording\":\"The Session Fee covers use of the recordings in the three audio guides, on handsets and in mobile applications, for five years from the date of this agreement. If Hushpenny wishes to keep using the recordings after that, the parties will agree a further fee in writing.\"}]}"
+    },
+    {
+      "asked": "counter_offers",
+      "seconds": 2.075,
+      "cost": 0.000145435,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2215,
+        "outputTokens": 163,
+        "reasoningTokens": 100,
+        "cost": 0.000145435
+      },
+      "reply": "{\"offers\":[{\"flag\":4,\"wording\":\"The Artist will attend one further session of up to three hours, within eight weeks, to record corrections. Hushpenny will pay the Artist an additional fee for that session, which the parties will agree in writing before the session takes place.\"}]}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "analysis": {
+      "summary": {
+        "points": [
+          {
+            "claim": "You will read scripts for three audio guides, about 31,000 words, recording in the company's studio on 1, 2 and 3 June 2026, plus one correction session of up to three hours within eight weeks.",
+            "sources": [
+              {
+                "start": 271,
+                "end": 366,
+                "text": "It engages the Artist to read the scripts for three guides, with a total of about 31,000 words."
+              },
+              {
+                "start": 372,
+                "end": 488,
+                "text": "The Artist will record in Hushpenny's studio on 1, 2 and 3 June 2026 between 10 am and 5 pm, with an hour for lunch."
+              },
+              {
+                "start": 494,
+                "end": 601,
+                "text": "The Artist will attend one further session of up to three hours, within eight weeks, to record corrections."
+              }
+            ]
+          },
+          {
+            "claim": "You will be paid £2,250 for the recordings. You send an invoice after the third recording day, and the company pays it on the last Friday of the second calendar month after the invoice date.",
+            "sources": [
+              {
+                "start": 793,
+                "end": 878,
+                "text": "Hushpenny will pay the Artist a fee of £2,250 for the recordings (the \"Session Fee\")."
+              },
+              {
+                "start": 884,
+                "end": 1063,
+                "text": "The Artist will send an invoice after the third recording day. Hushpenny will pay it on the last Friday of the second calendar month after the month in which the invoice is dated."
+              },
+              {
+                "start": 793,
+                "end": 878,
+                "text": "Hushpenny will pay the Artist a fee of £2,250 for the recordings (the \"Session Fee\")."
+              }
+            ]
+          },
+          {
+            "claim": "If the company cancels a recording day less than five days ahead, it pays you £500 for that day. Your standard-class train fare to Leeds is repaid.",
+            "sources": [
+              {
+                "start": 1356,
+                "end": 1455,
+                "text": "If Hushpenny cancels a recording day less than five days in advance, it will pay £500 for that day."
+              },
+              {
+                "start": 1461,
+                "end": 1536,
+                "text": "The Artist's train fare to Leeds will be repaid at the standard class rate."
+              }
+            ]
+          },
+          {
+            "claim": "You give the company all copyright and performer's rights in each take as it is recorded. The company may also use the recordings to make computer-generated speech and supply that voice to customers under any name, with no further payment to you.",
+            "sources": [
+              {
+                "start": 1553,
+                "end": 1686,
+                "text": "The Artist assigns to Hushpenny, as each take is recorded, the whole of the Artist's copyright and performer's property rights in it."
+              },
+              {
+                "start": 2064,
+                "end": 2293,
+                "text": "Hushpenny may also use the recordings as source material for software that generates speech, and may supply the resulting voice to its customers under any name. No further sum is due to the Artist for speech produced in that way."
+              }
+            ]
+          },
+          {
+            "claim": "You will be named in the \"About this guide\" screen of each mobile application, and you may use up to two minutes of the published recordings in a voice reel.",
+            "sources": [
+              {
+                "start": 2310,
+                "end": 2477,
+                "text": "The Artist will be named in the \"About this guide\" screen of each mobile application. The Artist may use up to two minutes of the published recordings in a voice reel."
+              }
+            ]
+          },
+          {
+            "claim": "You must keep each guide's content private until it is available to visitors. You stay free to record for anyone else, including other audio guide producers.",
+            "sources": [
+              {
+                "start": 2688,
+                "end": 2775,
+                "text": "The Artist will not disclose the content of a guide before it is available to visitors."
+              },
+              {
+                "start": 2589,
+                "end": 2682,
+                "text": "The Artist remains free to record for anyone else, including other producers of audio guides."
+              }
+            ]
+          },
+          {
+            "claim": "If you are too unwell to record, you and the company will agree new dates. The agreement can be changed only in writing signed by both of you.",
+            "sources": [
+              {
+                "start": 3078,
+                "end": 3150,
+                "text": "If the Artist is too unwell to record, the parties will agree new dates."
+              },
+              {
+                "start": 3156,
+                "end": 3225,
+                "text": "This agreement can be changed only in writing signed by both parties."
+              }
+            ]
+          }
+        ],
+        "someDropped": true
+      },
+      "flags": [
+        {
+          "checkId": "ownership-before-payment",
+          "severity": "High",
+          "gist": "Rights pass before payment",
+          "claim": "You hand over all copyright and performer's rights in each take as it is recorded, and this holds even if your invoice is being disputed. You could lose the rights before you are paid.",
+          "notCovered": "These sentences don't mention any right to get the rights back if you are not paid.",
+          "dependsOn": "This matters more if you want to reuse or resell your recordings.",
+          "sources": [
+            {
+              "start": 1553,
+              "end": 1686,
+              "text": "The Artist assigns to Hushpenny, as each take is recorded, the whole of the Artist's copyright and performer's property rights in it."
+            },
+            {
+              "start": 1687,
+              "end": 1742,
+              "text": "The assignment stands even if an invoice is in dispute."
+            }
+          ],
+          "counterOffer": "Hushpenny will own the whole of the Artist's copyright and performer's property rights in each take, and the Artist assigns those rights to Hushpenny when Hushpenny has paid the invoice that covers it in full."
+        },
+        {
+          "checkId": "other",
+          "severity": "High",
+          "gist": "AI voice use without extra pay",
+          "claim": "Hushpenny can use your recordings to create a computer-generated voice and sell it to its customers under any name, with no further payment to you.",
+          "notCovered": "These sentences don't mention any time limit or scope limit on this use.",
+          "dependsOn": "This matters more if your voice is a selling point for your work.",
+          "sources": [
+            {
+              "start": 2064,
+              "end": 2224,
+              "text": "Hushpenny may also use the recordings as source material for software that generates speech, and may supply the resulting voice to its customers under any name."
+            },
+            {
+              "start": 2225,
+              "end": 2293,
+              "text": "No further sum is due to the Artist for speech produced in that way."
+            }
+          ],
+          "counterOffer": "Hushpenny may use the recordings as source material for software that generates speech only if the parties first agree a further fee for that use in writing. Hushpenny will not supply a voice generated from the recordings to its customers unless that further fee has been agreed."
+        },
+        {
+          "checkId": "late-payment",
+          "severity": "Medium",
+          "gist": "Paid up to three months later",
+          "claim": "You may not be paid until the last Friday of the second month after your invoice, which can be nearly three months after you invoice.",
+          "notCovered": "This sentence doesn't mention any interest or charge for late payment.",
+          "dependsOn": "This matters more if you need the money quickly.",
+          "sources": [
+            {
+              "start": 947,
+              "end": 1063,
+              "text": "Hushpenny will pay it on the last Friday of the second calendar month after the month in which the invoice is dated."
+            }
+          ],
+          "counterOffer": "Hushpenny will pay the invoice within 30 days of the date it is sent."
+        },
+        {
+          "checkId": "other",
+          "severity": "Low",
+          "gist": "Unpaid correction session",
+          "claim": "You must attend one more session of up to three hours for corrections, and the fee for it is already included in your £2,250.",
+          "notCovered": "These sentences don't mention a limit on the number of correction sessions.",
+          "dependsOn": "This matters more if the scripts need many corrections.",
+          "sources": [
+            {
+              "start": 494,
+              "end": 658,
+              "text": "The Artist will attend one further session of up to three hours, within eight weeks, to record corrections. The fee for that session is included in the Session Fee."
+            }
+          ],
+          "counterOffer": "The Artist will attend one further session of up to three hours, within eight weeks, to record corrections. Hushpenny will pay the Artist an additional fee for that session, which the parties will agree in writing before the session takes place."
+        },
+        {
+          "checkId": "other",
+          "severity": "Low",
+          "gist": "Perpetual use for one fee",
+          "claim": "Your one-off fee covers use of the recordings for as long as the museums keep the guides available, with no time limit.",
+          "notCovered": "This sentence doesn't mention any end date or renewal payment.",
+          "dependsOn": "This matters more if the guides stay available for many years.",
+          "sources": [
+            {
+              "start": 1069,
+              "end": 1231,
+              "text": "The Session Fee covers use of the recordings in the three audio guides, on handsets and in mobile applications, for as long as the museums offer them to visitors."
+            }
+          ],
+          "counterOffer": "The Session Fee covers use of the recordings in the three audio guides, on handsets and in mobile applications, for five years from the date of this agreement. If Hushpenny wishes to keep using the recordings after that, the parties will agree a further fee in writing."
+        }
+      ],
+      "droppedClaims": "none",
+      "noSeriousRisks": false,
+      "checks": [
+        {
+          "id": "unlimited-liability",
+          "text": "Unlimited liability: no cap on what the freelancer may have to pay"
+        },
+        {
+          "id": "losing-earlier-work",
+          "text": "Losing earlier work: the client takes ownership of things made before this job"
+        },
+        {
+          "id": "late-payment",
+          "text": "Payment later than 30 days after invoice, or only once the client is paid"
+        },
+        {
+          "id": "ownership-before-payment",
+          "text": "Ownership passes to the client before they have paid"
+        },
+        {
+          "id": "non-compete",
+          "text": "Non-compete: limits who else the freelancer may work for"
+        },
+        {
+          "id": "ending-without-pay",
+          "text": "Client can end the job without paying for work already done"
+        },
+        {
+          "id": "short-notice-ending",
+          "text": "Client can end the job at short notice, with payment for work done"
+        },
+        {
+          "id": "client-changes-terms",
+          "text": "Client can change the terms on their own"
+        },
+        {
+          "id": "private-arbitration",
+          "text": "Disputes must go to private arbitration, or no group claims"
+        },
+        {
+          "id": "renewal-or-exit-fee",
+          "text": "Automatic renewal or a fee for leaving"
+        }
+      ],
+      "untuned": false
+    }
+  }
+}

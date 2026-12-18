@@ -1,0 +1,360 @@
+{
+  "kind": "analysis",
+  "run": 1,
+  "agreement": "05-instrument-manual-translator",
+  "startedAt": "2026-12-12T16:29:05.404Z",
+  "seconds": 7.328,
+  "calls": [
+    {
+      "asked": "contract_risks",
+      "seconds": 3.969,
+      "cost": 0.0004275,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 3270,
+        "outputTokens": 729,
+        "reasoningTokens": 176,
+        "cost": 0.0004275
+      },
+      "reply": "{\"flags\":[{\"quotes\":[\"If we find mistakes, you correct them without charge within a reasonable time.\"],\"reading\":\"Ottokar corrects mistakes without charge and Dornvogel gains.\",\"costsPerson\":true,\"checkId\":\"other\",\"paidOnlyAfterClientIsPaid\":false,\"severity\":\"Medium\",\"claim\":\"If the company finds mistakes, you must fix them for free.\",\"notCovered\":\"a limit on how many correction rounds you must do\",\"dependsOn\":\"the job is large or difficult\",\"gist\":\"Free corrections on demand\"},{\"quotes\":[\"If a serious mistake is still there after you have had two chances to correct it, we may reduce the price of that job by a fair amount, but not below half.\"],\"reading\":\"Dornvogel may cut the price of a job by up to half if a serious mistake remains, and Ottokar loses that money.\",\"costsPerson\":true,\"checkId\":\"other\",\"paidOnlyAfterClientIsPaid\":false,\"severity\":\"Medium\",\"claim\":\"If a serious mistake survives two corrections, the company can cut what it pays you for that job by up to half.\",\"notCovered\":\"who decides what counts as a serious mistake\",\"dependsOn\":\"you disagree about what counts as a mistake\",\"gist\":\"Price cut of up to half\"},{\"quotes\":[\"If a delivered file contains some of that material, we may keep using it as part of the file at no extra cost.\"],\"reading\":\"Dornvogel may keep using Ottokar's own dictionaries, term collections or translation memory material inside delivered files without paying, and Dornvogel gains.\",\"costsPerson\":true,\"checkId\":\"other\",\"paidOnlyAfterClientIsPaid\":false,\"severity\":\"Low\",\"claim\":\"If your own term lists or translation memory end up inside a delivered file, the company can keep using that material without paying you extra.\",\"notCovered\":\"a time limit on how long they may keep using it\",\"dependsOn\":\"your translation memory is valuable to you\",\"gist\":\"Free use of your term material\"},{\"quotes\":[\"You delete our source texts when we ask you to, except for one copy that you may keep as proof of your work.\"],\"reading\":\"Ottokar must delete Dornvogel's source texts on request and may keep only one copy.\",\"costsPerson\":true,\"checkId\":\"other\",\"paidOnlyAfterClientIsPaid\":false,\"severity\":\"Low\",\"claim\":\"You must delete the company's source texts whenever they ask, keeping only one copy as proof of your work.\",\"notCovered\":\"how much notice you get before deleting\",\"dependsOn\":\"you rely on archives for your records\",\"gist\":\"Must delete source texts\"}]}"
+    },
+    {
+      "asked": "contract_summary",
+      "seconds": 4.988,
+      "cost": 0.000483875,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2605,
+        "outputTokens": 1154,
+        "reasoningTokens": 0,
+        "cost": 0.000483875
+      },
+      "reply": "{\"points\": [\n{\"quotes\": [\"We send you the source text with a proposed deadline and the number of words.\", \"You may accept or decline any job, and declining one has no effect on later jobs.\", \"A job is agreed when you confirm it by email.\"], \"definitions\": [], \"claim\": \"The company sends you translation jobs with a deadline and word count; you can accept or decline each one, and a job is agreed when you confirm it by email.\"},\n{\"quotes\": [\"You translate accurately and in good, natural English, following our style sheet and our term list.\", \"You do the translation yourself.\", \"You may use translation memory software. You may not put our texts through a public machine translation website, because some of them describe products that have not been announced.\"], \"definitions\": [], \"claim\": \"You translate accurately into natural English, following their style sheet and term list, doing the work yourself. You may use translation memory software but not public machine translation websites.\"},\n{\"quotes\": [\"The standard price is €0.14 for each word of the source text, and €52 an hour for editing.\", \"For jobs that we need within 48 hours we pay 30% more.\"], \"definitions\": [], \"claim\": \"You are paid €0.14 per source word and €52 an hour for editing, with 30% more for jobs needed within 48 hours.\"},\n{\"quotes\": [\"You invoice each job on delivery and we pay within 21 days of the date of the invoice.\", \"If we pay late, you may charge the interest that German law allows between businesses.\"], \"definitions\": [], \"claim\": \"You invoice each job when you deliver it, and the company pays within 21 days of the invoice date. If they pay late, you can charge the interest German law allows.\"},\n{\"quotes\": [\"You give us the exclusive right to use a finished translation, everywhere and without a time limit, from the moment we have paid for it.\", \"Until then we may use the translation only to check it.\"], \"definitions\": [], \"claim\": \"The company gets the exclusive right to use a finished translation everywhere and without a time limit once they have paid for it; before payment they may only use it to check it.\"},\n{\"quotes\": [\"You keep our unpublished texts and drawings secret and store them on a device that is protected by a password.\", \"You delete our source texts when we ask you to, except for one copy that you may keep as proof of your work.\", \"The duty of secrecy ends when the product concerned has been announced, and in any case five years after the job.\"], \"definitions\": [], \"claim\": \"You keep the company's unpublished texts and drawings secret, storing them on a password-protected device, and delete their source texts on request except one copy as proof. The secrecy duty ends when the product is announced or five years after the job.\"},\n{\"quotes\": [\"You are free to translate for anyone else, including other makers of measuring instruments, as long as you respect section 6.\", \"You decide when, where and how you work, and you are not our employee.\"], \"definitions\": [], \"claim\": \"You decide when, where and how you work and are not their employee. You may translate for anyone else, including other instrument makers, as long as you keep their material secret.\"},\n{\"quotes\": [\"If you cause us a loss by carelessness, the most you have to pay is twice the price of the job concerned, and never more than €5,000 for all jobs in one calendar year.\", \"This limit does not apply to loss that someone causes on purpose, or to injury to life or health for which the law does not allow a limit.\", \"We are responsible to you on the same basis.\"], \"definitions\": [], \"claim\": \"If you carelessly cause the company a loss, you pay at most twice the job's price and never more than €5,000 for all jobs in a calendar year, unless the loss is deliberate or involves injury to life or health. They owe you the same limits.\"},\n{\"quotes\": [\"This agreement starts on 1 February 2026 and has no fixed end.\", \"Either of us may end it by giving four weeks' notice in writing, and no reason is needed.\", \"Jobs that have been agreed before the notice are finished and paid for as normal. If we cancel a job that has been agreed, we pay for the words already translated and 25% of the price of the rest.\"], \"definitions\": [], \"claim\": \"The agreement starts on 1 February 2026 with no fixed end. Either of you can end it with four weeks' written notice, no reason needed. Agreed jobs are finished and paid as normal; if they cancel one, they pay for words already translated plus 25% of the rest.\"},\n{\"quotes\": [\"We read your translation within 15 working days of delivery.\", \"If we find mistakes, you correct them without charge within a reasonable time.\", \"If a serious mistake is still there after you have had two chances to correct it, we may reduce the price of that job by a fair amount, but not below half.\", \"Changes of taste, or changes caused by a new version of the source text, are paid at the hourly price.\"], \"definitions\": [], \"claim\": \"The company checks your translation within 15 working days; you correct mistakes free of charge. If a serious mistake survives two corrections, they may cut that job's price, but not below half. Changes of taste or new source versions are paid at the hourly price.\"}\n]}"
+    },
+    {
+      "asked": "counter_offers",
+      "seconds": 2.321,
+      "cost": 0.000257475,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2653,
+        "outputTokens": 234,
+        "reasoningTokens": 0,
+        "cost": 0.000257475
+      },
+      "reply": "{\"offers\":[{\"flag\":1,\"wording\":\"If we find mistakes, you correct them without charge within a reasonable time. This applies only to mistakes that you could have avoided by working with the care required by this agreement, and only if we tell you about the mistake within the 15 working days in section 4.1.\"},{\"flag\":2,\"wording\":\"If a serious mistake is still there after you have had two chances to correct it, we may reduce the price of that job by a fair amount, but not below 90% of the price of the job.\"},{\"flag\":3,\"wording\":\"If a delivered file contains some of that material, we may keep using it as part of the file at no extra cost, but only for the products and documents this agreement covers.\"},{\"flag\":4,\"wording\":\"You delete our source texts when we ask you to, except for the copies that you need to keep as proof of your work and for your records, and except for the entries in your translation memories and term collections that you keep under section 5.3 with our product names and confidential details removed.\"}]}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "analysis": {
+      "summary": {
+        "points": [
+          {
+            "claim": "The company sends you translation jobs with a deadline and word count; you can accept or decline each one, and a job is agreed when you confirm it by email.",
+            "sources": [
+              {
+                "start": 474,
+                "end": 551,
+                "text": "We send you the source text with a proposed deadline and the number of words."
+              },
+              {
+                "start": 556,
+                "end": 637,
+                "text": "You may accept or decline any job, and declining one has no effect on later jobs."
+              },
+              {
+                "start": 642,
+                "end": 687,
+                "text": "A job is agreed when you confirm it by email."
+              }
+            ]
+          },
+          {
+            "claim": "You translate accurately into natural English, following their style sheet and term list, doing the work yourself. You may use translation memory software but not public machine translation websites.",
+            "sources": [
+              {
+                "start": 895,
+                "end": 994,
+                "text": "You translate accurately and in good, natural English, following our style sheet and our term list."
+              },
+              {
+                "start": 999,
+                "end": 1031,
+                "text": "You do the translation yourself."
+              },
+              {
+                "start": 1100,
+                "end": 1281,
+                "text": "You may use translation memory software. You may not put our texts through a public machine translation website, because some of them describe products that have not been announced."
+              }
+            ]
+          },
+          {
+            "claim": "You are paid €0.14 per source word and €52 an hour for editing, with 30% more for jobs needed within 48 hours.",
+            "sources": [
+              {
+                "start": 1399,
+                "end": 1489,
+                "text": "The standard price is €0.14 for each word of the source text, and €52 an hour for editing."
+              },
+              {
+                "start": 1494,
+                "end": 1548,
+                "text": "For jobs that we need within 48 hours we pay 30% more."
+              }
+            ]
+          },
+          {
+            "claim": "You invoice each job when you deliver it, and the company pays within 21 days of the invoice date. If they pay late, you can charge the interest German law allows.",
+            "sources": [
+              {
+                "start": 1553,
+                "end": 1639,
+                "text": "You invoice each job on delivery and we pay within 21 days of the date of the invoice."
+              },
+              {
+                "start": 1644,
+                "end": 1730,
+                "text": "If we pay late, you may charge the interest that German law allows between businesses."
+              }
+            ]
+          },
+          {
+            "claim": "The company gets the exclusive right to use a finished translation everywhere and without a time limit once they have paid for it; before payment they may only use it to check it.",
+            "sources": [
+              {
+                "start": 2356,
+                "end": 2492,
+                "text": "You give us the exclusive right to use a finished translation, everywhere and without a time limit, from the moment we have paid for it."
+              },
+              {
+                "start": 2497,
+                "end": 2552,
+                "text": "Until then we may use the translation only to check it."
+              }
+            ]
+          },
+          {
+            "claim": "You keep the company's unpublished texts and drawings secret, storing them on a password-protected device, and delete their source texts on request except one copy as proof. The secrecy duty ends when the product is announced or five years after the job.",
+            "sources": [
+              {
+                "start": 2936,
+                "end": 3046,
+                "text": "You keep our unpublished texts and drawings secret and store them on a device that is protected by a password."
+              },
+              {
+                "start": 3051,
+                "end": 3159,
+                "text": "You delete our source texts when we ask you to, except for one copy that you may keep as proof of your work."
+              },
+              {
+                "start": 3164,
+                "end": 3277,
+                "text": "The duty of secrecy ends when the product concerned has been announced, and in any case five years after the job."
+              }
+            ]
+          },
+          {
+            "claim": "You decide when, where and how you work and are not their employee. You may translate for anyone else, including other instrument makers, as long as you keep their material secret.",
+            "sources": [
+              {
+                "start": 3381,
+                "end": 3506,
+                "text": "You are free to translate for anyone else, including other makers of measuring instruments, as long as you respect section 6."
+              },
+              {
+                "start": 3306,
+                "end": 3376,
+                "text": "You decide when, where and how you work, and you are not our employee."
+              }
+            ]
+          },
+          {
+            "claim": "If you carelessly cause the company a loss, you pay at most twice the job's price and never more than €5,000 for all jobs in a calendar year, unless the loss is deliberate or involves injury to life or health. They owe you the same limits.",
+            "sources": [
+              {
+                "start": 3821,
+                "end": 3988,
+                "text": "If you cause us a loss by carelessness, the most you have to pay is twice the price of the job concerned, and never more than €5,000 for all jobs in one calendar year."
+              },
+              {
+                "start": 3993,
+                "end": 4131,
+                "text": "This limit does not apply to loss that someone causes on purpose, or to injury to life or health for which the law does not allow a limit."
+              },
+              {
+                "start": 4136,
+                "end": 4180,
+                "text": "We are responsible to you on the same basis."
+              }
+            ]
+          },
+          {
+            "claim": "The agreement starts on 1 February 2026 with no fixed end. Either of you can end it with four weeks' written notice, no reason needed. Agreed jobs are finished and paid as normal; if they cancel one, they pay for words already translated plus 25% of the rest.",
+            "sources": [
+              {
+                "start": 4360,
+                "end": 4422,
+                "text": "This agreement starts on 1 February 2026 and has no fixed end."
+              },
+              {
+                "start": 4427,
+                "end": 4516,
+                "text": "Either of us may end it by giving four weeks' notice in writing, and no reason is needed."
+              },
+              {
+                "start": 4521,
+                "end": 4717,
+                "text": "Jobs that have been agreed before the notice are finished and paid for as normal. If we cancel a job that has been agreed, we pay for the words already translated and 25% of the price of the rest."
+              }
+            ]
+          },
+          {
+            "claim": "The company checks your translation within 15 working days; you correct mistakes free of charge. If a serious mistake survives two corrections, they may cut that job's price, but not below half. Changes of taste or new source versions are paid at the hourly price.",
+            "sources": [
+              {
+                "start": 1909,
+                "end": 1969,
+                "text": "We read your translation within 15 working days of delivery."
+              },
+              {
+                "start": 1974,
+                "end": 2052,
+                "text": "If we find mistakes, you correct them without charge within a reasonable time."
+              },
+              {
+                "start": 2057,
+                "end": 2212,
+                "text": "If a serious mistake is still there after you have had two chances to correct it, we may reduce the price of that job by a fair amount, but not below half."
+              },
+              {
+                "start": 2217,
+                "end": 2319,
+                "text": "Changes of taste, or changes caused by a new version of the source text, are paid at the hourly price."
+              }
+            ]
+          }
+        ],
+        "someDropped": false
+      },
+      "flags": [
+        {
+          "checkId": "other",
+          "severity": "Medium",
+          "gist": "Free corrections on demand",
+          "claim": "If the company finds mistakes, you must fix them for free.",
+          "notCovered": "This sentence doesn't mention a limit on how many correction rounds you must do.",
+          "dependsOn": "This matters more if the job is large or difficult.",
+          "sources": [
+            {
+              "start": 1974,
+              "end": 2052,
+              "text": "If we find mistakes, you correct them without charge within a reasonable time."
+            }
+          ],
+          "counterOffer": "If we find mistakes, you correct them without charge within a reasonable time. This applies only to mistakes that you could have avoided by working with the care required by this agreement, and only if we tell you about the mistake within the 15 working days in section 4.1."
+        },
+        {
+          "checkId": "other",
+          "severity": "Medium",
+          "gist": "Price cut of up to half",
+          "claim": "If a serious mistake survives two corrections, the company can cut what it pays you for that job by up to half.",
+          "notCovered": "This sentence doesn't mention who decides what counts as a serious mistake.",
+          "dependsOn": "This matters more if you disagree about what counts as a mistake.",
+          "sources": [
+            {
+              "start": 2057,
+              "end": 2212,
+              "text": "If a serious mistake is still there after you have had two chances to correct it, we may reduce the price of that job by a fair amount, but not below half."
+            }
+          ],
+          "counterOffer": "If a serious mistake is still there after you have had two chances to correct it, we may reduce the price of that job by a fair amount, but not below 90% of the price of the job."
+        },
+        {
+          "checkId": "other",
+          "severity": "Low",
+          "gist": "Free use of your term material",
+          "claim": "If your own term lists or translation memory end up inside a delivered file, the company can keep using that material without paying you extra.",
+          "notCovered": "This sentence doesn't mention a time limit on how long they may keep using it.",
+          "dependsOn": "This matters more if your translation memory is valuable to you.",
+          "sources": [
+            {
+              "start": 2794,
+              "end": 2904,
+              "text": "If a delivered file contains some of that material, we may keep using it as part of the file at no extra cost."
+            }
+          ],
+          "counterOffer": "If a delivered file contains some of that material, we may keep using it as part of the file at no extra cost, but only for the products and documents this agreement covers."
+        },
+        {
+          "checkId": "other",
+          "severity": "Low",
+          "gist": "Must delete source texts",
+          "claim": "You must delete the company's source texts whenever they ask, keeping only one copy as proof of your work.",
+          "notCovered": "This sentence doesn't mention how much notice you get before deleting.",
+          "dependsOn": "This matters more if you rely on archives for your records.",
+          "sources": [
+            {
+              "start": 3051,
+              "end": 3159,
+              "text": "You delete our source texts when we ask you to, except for one copy that you may keep as proof of your work."
+            }
+          ],
+          "counterOffer": "You delete our source texts when we ask you to, except for the copies that you need to keep as proof of your work and for your records, and except for the entries in your translation memories and term collections that you keep under section 5.3 with our product names and confidential details removed."
+        }
+      ],
+      "droppedClaims": "none",
+      "noSeriousRisks": false,
+      "checks": [
+        {
+          "id": "unlimited-liability",
+          "text": "Unlimited liability: no cap on what the freelancer may have to pay"
+        },
+        {
+          "id": "losing-earlier-work",
+          "text": "Losing earlier work: the client takes ownership of things made before this job"
+        },
+        {
+          "id": "late-payment",
+          "text": "Payment later than 30 days after invoice, or only once the client is paid"
+        },
+        {
+          "id": "ownership-before-payment",
+          "text": "Ownership passes to the client before they have paid"
+        },
+        {
+          "id": "non-compete",
+          "text": "Non-compete: limits who else the freelancer may work for"
+        },
+        {
+          "id": "ending-without-pay",
+          "text": "Client can end the job without paying for work already done"
+        },
+        {
+          "id": "short-notice-ending",
+          "text": "Client can end the job at short notice, with payment for work done"
+        },
+        {
+          "id": "client-changes-terms",
+          "text": "Client can change the terms on their own"
+        },
+        {
+          "id": "private-arbitration",
+          "text": "Disputes must go to private arbitration, or no group claims"
+        },
+        {
+          "id": "renewal-or-exit-fee",
+          "text": "Automatic renewal or a fee for leaving"
+        }
+      ],
+      "untuned": false
+    }
+  }
+}

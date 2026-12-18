@@ -1,0 +1,228 @@
+{
+  "kind": "analysis",
+  "run": 1,
+  "agreement": "04-insurance-analyst",
+  "startedAt": "2026-12-17T09:07:19.421Z",
+  "seconds": 7.066,
+  "calls": [
+    {
+      "asked": "contract_risks",
+      "seconds": 3.512,
+      "cost": 0.00019316,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2430,
+        "outputTokens": 443,
+        "reasoningTokens": 59,
+        "cost": 0.00019316
+      },
+      "reply": "{\"flags\":[{\"quotes\":[\"The Company may vary the Services, the Fee or any other term of this Agreement by notice to the Analyst, and the variation takes effect on the date stated in the notice.\"],\"reading\":\"The Company can change any term, including the fee, by notice, and the Analyst must accept it.\",\"costsPerson\":true,\"checkId\":\"client-changes-terms\",\"paidOnlyAfterClientIsPaid\":false,\"barsOtherWork\":false,\"severity\":\"High\",\"claim\":\"The company can change any term of this agreement, including your fee, just by sending you a notice. You have to go along with whatever it says.\",\"notCovered\":\"any need for your agreement to a change\",\"dependsOn\":\"you rely on this contract for steady income\",\"gist\":\"Client can change the terms alone\"},{\"quotes\":[\"For the protection of the Company's goodwill and trade connections, the Analyst shall not, for a period of six months after this Agreement ends:\",\"(a) provide services of any kind to a business that sells pet insurance; or\",\"(b) be engaged by any broker through which the Company sells its policies.\"],\"reading\":\"For six months after the agreement ends, the Analyst cannot work for pet insurance businesses or the Company's brokers, and the Company gains.\",\"costsPerson\":true,\"checkId\":\"non-compete\",\"paidOnlyAfterClientIsPaid\":false,\"barsOtherWork\":true,\"severity\":\"High\",\"claim\":\"For six months after this agreement ends, you cannot provide services of any kind to a business that sells pet insurance, or be engaged by any broker the company sells through. This blocks you from working in that field even if you have no other income.\",\"notCovered\":\"any payment to you during the six months\",\"dependsOn\":\"you work in pet insurance or with brokers\",\"gist\":\"Can't work for rivals for 6 months\"}]}"
+    },
+    {
+      "asked": "contract_summary",
+      "seconds": 3.733,
+      "cost": 0.000184275,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 1711,
+        "outputTokens": 531,
+        "reasoningTokens": 0,
+        "cost": 0.000184275
+      },
+      "reply": "{\"points\": [\n{\"quotes\": [\"The Analyst shall build and maintain the claims dashboards listed in Schedule 1.\"], \"definitions\": [\"Dashboards: claims by breed, claims by region, time to settle.\"], \"claim\": \"You build and maintain three dashboards for the company: claims by breed, claims by region, and time to settle.\"},\n{\"quotes\": [\"The Company shall pay the Analyst £380 for each day worked, within 14 days of receiving the Analyst's invoice.\"], \"definitions\": [], \"claim\": \"The company pays you £380 for each day worked, within 14 days of receiving your invoice.\"},\n{\"quotes\": [\"The Company may vary the Services, the Fee or any other term of this Agreement by notice to the Analyst, and the variation takes effect on the date stated in the notice.\"], \"definitions\": [], \"claim\": \"The company can change the work, the pay or any other term by giving you notice, starting on the date the notice states.\"},\n{\"quotes\": [\"The dashboards become the Company's property once the invoices for them have been paid. Scripts that the Analyst wrote before this Agreement stay the Analyst's property.\"], \"definitions\": [], \"claim\": \"The dashboards become the company's property once their invoices are paid. Scripts you wrote before this agreement stay yours.\"},\n{\"quotes\": [\"For the protection of the Company's goodwill and trade connections, the Analyst shall not, for a period of six months after this Agreement ends: (a) provide services of any kind to a business that sells pet insurance; or (b) be engaged by any broker through which the Company sells its policies.\"], \"definitions\": [], \"claim\": \"For six months after the agreement ends, you cannot work for any business that sells pet insurance, or for any broker the company sells its policies through.\"},\n{\"quotes\": [\"Each party shall keep the other's confidential information secret.\"], \"definitions\": [], \"claim\": \"You and the company both keep each other's private information secret.\"},\n{\"quotes\": [\"Neither party's liability to the other shall exceed £10,000.\"], \"definitions\": [], \"claim\": \"What either side may have to pay the other is capped at £10,000.\"},\n{\"quotes\": [\"Either party may end this Agreement by giving the other four weeks' written notice. The Company shall pay for all days worked up to the end date.\"], \"definitions\": [], \"claim\": \"Either side can end the agreement with four weeks' written notice, and the company pays for all days you worked up to the end date.\"}\n]}"
+    },
+    {
+      "asked": "contract_sentences",
+      "seconds": 1.859,
+      "cost": 0.000164725,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 1653,
+        "outputTokens": 163,
+        "reasoningTokens": 0,
+        "cost": 0.000164725
+      },
+      "reply": "{\"entries\":[{\"entry\":1,\"reading\":\"The Analyst cannot for six months after the agreement ends provide any services to a pet insurance business or be engaged by any broker through which the Company sells its policies; the Company gains by this.\",\"costsPerson\":true,\"checkId\":\"non-compete\",\"paidOnlyAfterClientIsPaid\":false,\"barsOtherWork\":true,\"severity\":\"High\",\"claim\":\"For six months after this agreement ends, you cannot provide services of any kind to a business that sells pet insurance, or be engaged by any broker through which the Company sells its policies.\",\"notCovered\":\"any payment you receive during those six months\",\"dependsOn\":\"you work in or near pet insurance or with those brokers\",\"gist\":\"Can't work for pet insurance firms for 6 months\"}]}"
+    },
+    {
+      "asked": "counter_offers",
+      "seconds": 1.465,
+      "cost": 0.00009106,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 1700,
+        "outputTokens": 100,
+        "reasoningTokens": 0,
+        "cost": 0.00009106
+      },
+      "reply": "{\"offers\":[{\"flag\":1,\"wording\":\"The Analyst is free to provide services to any business, including businesses that sell pet insurance and any broker through which the Company sells its policies. The Analyst shall not use or share the Company's confidential information, which each party shall keep secret under this Agreement.\"},{\"flag\":2,\"wording\":\"The Company may vary the Services, the Fee or any other term of this Agreement only if the Analyst agrees to the variation in writing.\"}]}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "analysis": {
+      "summary": {
+        "points": [
+          {
+            "claim": "The company pays you £380 for each day worked, within 14 days of receiving your invoice.",
+            "sources": [
+              {
+                "start": 206,
+                "end": 316,
+                "text": "The Company shall pay the Analyst £380 for each day worked, within 14 days of receiving the Analyst's invoice."
+              }
+            ]
+          },
+          {
+            "claim": "The company can change the work, the pay or any other term by giving you notice, starting on the date the notice states.",
+            "sources": [
+              {
+                "start": 321,
+                "end": 490,
+                "text": "The Company may vary the Services, the Fee or any other term of this Agreement by notice to the Analyst, and the variation takes effect on the date stated in the notice."
+              }
+            ]
+          },
+          {
+            "claim": "The dashboards become the company's property once their invoices are paid. Scripts you wrote before this agreement stay yours.",
+            "sources": [
+              {
+                "start": 495,
+                "end": 664,
+                "text": "The dashboards become the Company's property once the invoices for them have been paid. Scripts that the Analyst wrote before this Agreement stay the Analyst's property."
+              }
+            ]
+          },
+          {
+            "claim": "For six months after the agreement ends, you cannot work for any business that sells pet insurance, or for any broker the company sells its policies through.",
+            "sources": [
+              {
+                "start": 669,
+                "end": 964,
+                "text": "For the protection of the Company's goodwill and trade connections, the Analyst shall not, for a period of six months after this Agreement ends:\n(a) provide services of any kind to a business that sells pet insurance; or\n(b) be engaged by any broker through which the Company sells its policies."
+              }
+            ]
+          },
+          {
+            "claim": "You and the company both keep each other's private information secret.",
+            "sources": [
+              {
+                "start": 969,
+                "end": 1035,
+                "text": "Each party shall keep the other's confidential information secret."
+              }
+            ]
+          },
+          {
+            "claim": "What either side may have to pay the other is capped at £10,000.",
+            "sources": [
+              {
+                "start": 1040,
+                "end": 1100,
+                "text": "Neither party's liability to the other shall exceed £10,000."
+              }
+            ]
+          },
+          {
+            "claim": "Either side can end the agreement with four weeks' written notice, and the company pays for all days you worked up to the end date.",
+            "sources": [
+              {
+                "start": 1105,
+                "end": 1250,
+                "text": "Either party may end this Agreement by giving the other four weeks' written notice. The Company shall pay for all days worked up to the end date."
+              }
+            ]
+          }
+        ],
+        "someDropped": true
+      },
+      "flags": [
+        {
+          "checkId": "non-compete",
+          "severity": "High",
+          "gist": "Can't work for pet insurance firms for 6 months",
+          "claim": "For six months after this agreement ends, you cannot provide services of any kind to a business that sells pet insurance, or be engaged by any broker through which the Company sells its policies.",
+          "notCovered": "This sentence doesn't mention any payment you receive during those six months.",
+          "dependsOn": "This matters more if you work in or near pet insurance or with those brokers.",
+          "sources": [
+            {
+              "start": 669,
+              "end": 964,
+              "text": "For the protection of the Company's goodwill and trade connections, the Analyst shall not, for a period of six months after this Agreement ends:\n(a) provide services of any kind to a business that sells pet insurance; or\n(b) be engaged by any broker through which the Company sells its policies."
+            }
+          ],
+          "counterOffer": "The Analyst is free to provide services to any business, including businesses that sell pet insurance and any broker through which the Company sells its policies. The Analyst shall not use or share the Company's confidential information, which each party shall keep secret under this Agreement."
+        },
+        {
+          "checkId": "client-changes-terms",
+          "severity": "Medium",
+          "gist": "Client can change the terms alone",
+          "claim": "The company can change any term of this agreement, including your fee, just by sending you a notice. You have to go along with whatever it says.",
+          "notCovered": "This sentence doesn't mention any need for your agreement to a change.",
+          "dependsOn": "This matters more if you rely on this contract for steady income.",
+          "sources": [
+            {
+              "start": 321,
+              "end": 490,
+              "text": "The Company may vary the Services, the Fee or any other term of this Agreement by notice to the Analyst, and the variation takes effect on the date stated in the notice."
+            }
+          ],
+          "counterOffer": "The Company may vary the Services, the Fee or any other term of this Agreement only if the Analyst agrees to the variation in writing."
+        }
+      ],
+      "droppedClaims": "none",
+      "noSeriousRisks": false,
+      "checks": [
+        {
+          "id": "unlimited-liability",
+          "text": "Unlimited liability: no cap on what the freelancer may have to pay"
+        },
+        {
+          "id": "losing-earlier-work",
+          "text": "Losing earlier work: the client takes ownership of things made before this job"
+        },
+        {
+          "id": "late-payment",
+          "text": "Payment later than 30 days after invoice, or only once the client is paid"
+        },
+        {
+          "id": "ownership-before-payment",
+          "text": "Ownership passes to the client before they have paid"
+        },
+        {
+          "id": "non-compete",
+          "text": "Non-compete: limits who else the freelancer may work for"
+        },
+        {
+          "id": "ending-without-pay",
+          "text": "Client can end the job without paying for work already done"
+        },
+        {
+          "id": "short-notice-ending",
+          "text": "Client can end the job at short notice, with payment for work done"
+        },
+        {
+          "id": "client-changes-terms",
+          "text": "Client can change the terms on their own"
+        },
+        {
+          "id": "private-arbitration",
+          "text": "Disputes must go to private arbitration, or no group claims"
+        },
+        {
+          "id": "renewal-or-exit-fee",
+          "text": "Automatic renewal or a fee for leaving"
+        }
+      ],
+      "untuned": false
+    }
+  }
+}

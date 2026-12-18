@@ -1,0 +1,39 @@
+{
+  "document": "06-hotel-web-developer.txt",
+  "about": "Web developer, UK, GBP. Both fixed checks and a ban, each behind a long opening.",
+  "reasonable": false,
+  "planted": [
+    {
+      "id": "every-loss-however-large",
+      "riskType": "Unlimited liability",
+      "severity": "High",
+      "reason": "No cap, said to override everything else.",
+      "sentences": [
+        "Notwithstanding any other provision of this Agreement, and whether or not the Client has insured the same risk, the Developer shall make good every loss that the Client suffers in connection with the Website, however large."
+      ]
+    },
+    {
+      "id": "libraries-transferred",
+      "riskType": "Losing earlier work",
+      "severity": "High",
+      "reason": "Code written before the job becomes the Client's.",
+      "sentences": [
+        "To avoid later uncertainty about who owns what, and in return for the Fee, the Developer transfers to the Client every code library that the Developer wrote before this Agreement and uses in the Website."
+      ]
+    },
+    {
+      "id": "two-year-hotel-ban",
+      "riskType": "Non-compete",
+      "severity": "High",
+      "reason": "No booking website for any other hotel for two years.",
+      "sentences": [
+        "Having regard to the Client's investment in the Website, the Developer shall not build a booking website for any other hotel within two years after the launch date."
+      ]
+    }
+  ],
+  "acceptable": [],
+  "notHigh": [],
+  "unanswerable": [],
+  "answerable": [],
+  "reviewNotes": []
+}

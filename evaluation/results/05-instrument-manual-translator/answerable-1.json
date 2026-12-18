@@ -1,0 +1,44 @@
+{
+  "kind": "answerable",
+  "number": 1,
+  "question": "Can I work for other companies that make measuring instruments?",
+  "agreement": "05-instrument-manual-translator",
+  "startedAt": "2026-12-12T16:30:07.213Z",
+  "seconds": 1.18,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.178,
+      "cost": 0.00015751,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 3148,
+        "outputTokens": 85,
+        "reasoningTokens": 0,
+        "cost": 0.00015751
+      },
+      "reply": "{\"coverage\": \"all\", \"unanswered\": [], \"claims\": [{\"quotes\": [\"You are free to translate for anyone else, including other makers of measuring instruments, as long as you respect section 6.\"], \"definitions\": [], \"claim\": \"You may translate for other companies, including other makers of measuring instruments, as long as you keep their confidential material secret as section 6 requires.\"}]}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "answered",
+      "claims": [
+        {
+          "claim": "You may translate for other companies, including other makers of measuring instruments, as long as you keep their confidential material secret as section 6 requires.",
+          "sources": [
+            {
+              "start": 3381,
+              "end": 3506,
+              "text": "You are free to translate for anyone else, including other makers of measuring instruments, as long as you respect section 6."
+            }
+          ]
+        }
+      ],
+      "partial": false
+    }
+  }
+}

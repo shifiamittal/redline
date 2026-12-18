@@ -1,0 +1,366 @@
+{
+  "kind": "analysis",
+  "run": 1,
+  "agreement": "17-knitwear-pattern-designer",
+  "startedAt": "2026-12-17T09:09:39.046Z",
+  "seconds": 10.591,
+  "calls": [
+    {
+      "asked": "contract_summary",
+      "seconds": 7.972,
+      "cost": 0.0003288,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2078,
+        "outputTokens": 999,
+        "reasoningTokens": 0,
+        "cost": 0.0003288
+      },
+      "reply": "{\"points\": [\n{\"quotes\": [\"Eight knitwear designs for the spring and summer 2027 collection: four pullovers, two cardigans and two dresses.\", \"For each design the Designer supplies a technical sheet, a stitch chart and a pattern graded from size 38 to size 48.\"], \"definitions\": [], \"claim\": \"You will create eight knitwear designs for the company's spring and summer 2027 collection: four pullovers, two cardigans and two dresses, each with a technical sheet, a stitch chart and a pattern graded from size 38 to size 48.\"},\n{\"quotes\": [\"Sketches by 30 June 2026.\", \"Technical sheets, charts and patterns by 11 September 2026.\", \"Samples are fitted at the Company's workroom in Biella on 24 and 25 September 2026, and the Designer attends on both days.\"], \"definitions\": [], \"claim\": \"You must deliver sketches by 30 June 2026 and the technical sheets, charts and patterns by 11 September 2026, and attend fittings at the company's workroom in Biella on 24 and 25 September 2026.\"},\n{\"quotes\": [\"€650 for each design, €5,200 in total, plus VAT.\", \"The price includes the two fitting days.\", \"The Company pays the Designer's train fare to Biella and one night in a hotel.\"], \"definitions\": [], \"claim\": \"You will be paid €650 per design, €5,200 in total plus VAT. This covers the two fitting days, but the company pays your train fare to Biella and one hotel night.\"},\n{\"quotes\": [\"The Company pays by bank transfer 120 days after the end of the month in which the invoice is dated.\", \"The Designer may invoice half of the price after the sketches and half after the patterns.\"], \"definitions\": [], \"claim\": \"The company pays each invoice by bank transfer 120 days after the end of the month it is dated. You may invoice half the price after the sketches and half after the patterns.\"},\n{\"quotes\": [\"The Designer corrects errors in charts and grading free of charge.\", \"New requests are quoted separately.\"], \"definitions\": [], \"claim\": \"You must correct your own errors in charts and grading for free, while new requests are quoted separately.\"},\n{\"quotes\": [\"The new designs become the property of the Company when they have been paid for in full.\", \"The Designer starts from the basic blocks and stitch library that she has built up in her own studio, and by accepting this order she makes these over to the Company for good.\", \"She keeps no copy and does not use them for any other label.\"], \"definitions\": [], \"claim\": \"The company owns the new designs once it has paid for them in full. You also hand over your own basic blocks and stitch library for good, keep no copy, and may not use them for any other label.\"},\n{\"quotes\": [\"The Designer does not supply knitwear designs to anyone else until the collection has finished its season in the shops, which the Company expects to be in September 2027.\"], \"definitions\": [], \"claim\": \"You may not supply knitwear designs to anyone else until the collection has finished its season in the shops, which the company expects to be in September 2027.\"},\n{\"quotes\": [\"Where a shop returns goods or claims money because of a fault in a chart or pattern, the Company passes the cost on to the Designer.\", \"It does so in full, whatever the number of garments and whatever the sum.\", \"The Company checks each pattern by knitting one sample before it starts production, and tells the Designer what it finds.\"], \"definitions\": [], \"claim\": \"If a shop returns goods or claims money because of a fault in one of your charts or patterns, the company passes the whole cost on to you, whatever the number of garments or the sum. The company knits one sample of each pattern before production and tells you what it finds.\"},\n{\"quotes\": [\"If the Company cancels the order, it pays for the designs already delivered and for the hours spent on those in progress, at €38 per hour.\", \"If the Designer cannot finish because of illness, the dates are moved by agreement.\"], \"definitions\": [], \"claim\": \"If the company cancels, it pays for designs already delivered and for hours spent on unfinished ones at €38 per hour. If you cannot finish because of illness, the dates are moved by agreement.\"},\n{\"quotes\": [\"The Designer's name does not appear on the label.\", \"She may mention the collection in her list of works once it is in the shops.\"], \"definitions\": [], \"claim\": \"Your name will not appear on the label, but you may mention the collection in your list of works once it is in the shops.\"}\n]}"
+    },
+    {
+      "asked": "contract_risks",
+      "seconds": 7.973,
+      "cost": 0.000340685,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2797,
+        "outputTokens": 923,
+        "reasoningTokens": 54,
+        "cost": 0.000340685
+      },
+      "reply": "{\"flags\": [\n{\"quotes\": [\"The Company pays by bank transfer 120 days after the end of the month in which the invoice is dated.\"], \"reading\": \"The Company pays up to 120 days after the month of the invoice, and the Designer waits for her money.\", \"costsPerson\": true, \"checkId\": \"late-payment\", \"paidOnlyAfterClientIsPaid\": false, \"barsOtherWork\": false, \"severity\": \"Medium\", \"claim\": \"You may wait up to 120 days after the end of the invoice month to be paid.\", \"notCovered\": \"any interest or charge for late payment\", \"dependsOn\": \"you need steady cash flow\", \"gist\": \"Paid up to 120 days later\"},\n{\"quotes\": [\"The Designer starts from the basic blocks and stitch library that she has built up in her own studio, and by accepting this order she makes these over to the Company for good.\", \"She keeps no copy and does not use them for any other label.\"], \"reading\": \"The Designer hands over her own studio blocks and stitch library to the Company for good, keeps no copy, and may not use them again; the Company gains.\", \"costsPerson\": true, \"checkId\": \"losing-earlier-work\", \"paidOnlyAfterClientIsPaid\": false, \"barsOtherWork\": true, \"severity\": \"High\", \"claim\": \"You hand over the basic blocks and stitch library from your own studio for good, keep no copy, and may not use them for any other label.\", \"notCovered\": \"any payment for the blocks and stitch library\", \"dependsOn\": \"your studio blocks are central to your work\", \"gist\": \"Your own blocks become the Company's\"},\n{\"quotes\": [\"The Designer does not supply knitwear designs to anyone else until the collection has finished its season in the shops, which the Company expects to be in September 2027.\"], \"reading\": \"The Designer may not supply knitwear designs to anyone else until about September 2027, and the Company gains.\", \"costsPerson\": true, \"checkId\": \"non-compete\", \"paidOnlyAfterClientIsPaid\": false, \"barsOtherWork\": true, \"severity\": \"High\", \"claim\": \"You cannot supply knitwear designs to anyone else until the collection finishes its season in the shops, expected September 2027.\", \"notCovered\": \"any payment for the months you cannot work for others\", \"dependsOn\": \"you rely on other knitwear clients\", \"gist\": \"Can't work for rivals until Sept 2027\"},\n{\"quotes\": [\"Where a shop returns goods or claims money because of a fault in a chart or pattern, the Company passes the cost on to the Designer.\", \"It does so in full, whatever the number of garments and whatever the sum.\"], \"reading\": \"The Designer pays the full cost of shop returns and claims for a fault in a chart or pattern, whatever the sum, and the Company gains.\", \"costsPerson\": true, \"checkId\": \"unlimited-liability\", \"paidOnlyAfterClientIsPaid\": false, \"barsOtherWork\": false, \"severity\": \"High\", \"claim\": \"If a shop returns goods or claims money over a fault in a chart or pattern, the Company passes the whole cost on to you, with no limit on the sum.\", \"notCovered\": \"a cap on what you may have to pay\", \"dependsOn\": \"the Company produces large quantities\", \"gist\": \"No cap on what you owe\"},\n{\"quotes\": [\"The Designer's name does not appear on the label.\"], \"reading\": \"The Designer's name does not appear on the label, and the Company gains the credit.\", \"costsPerson\": true, \"checkId\": \"other\", \"paidOnlyAfterClientIsPaid\": false, \"barsOtherWork\": false, \"severity\": \"Low\", \"claim\": \"Your name will not appear on the label.\", \"notCovered\": \"any extra payment for giving up the credit\", \"dependsOn\": \"label credit matters to your reputation\", \"gist\": \"No name on the label\"}\n]}"
+    },
+    {
+      "asked": "counter_offers",
+      "seconds": 2.608,
+      "cost": 0.000170435,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2225,
+        "outputTokens": 260,
+        "reasoningTokens": 0,
+        "cost": 0.000170435
+      },
+      "reply": "{\"offers\":[{\"flag\":1,\"wording\":\"The Designer starts from the basic blocks and stitch library that she has built up in her own studio. She keeps ownership of them and may keep using them for other work. The Company may use the blocks and stitch library only for the designs made under this order.\"},{\"flag\":2,\"wording\":\"Where a shop returns goods or claims money because of a fault in a chart or pattern, the Company passes the cost on to the Designer, up to a total of the fees paid to the Designer under this order. The Company checks each pattern by knitting one sample before it starts production, and tells the Designer what it finds.\"},{\"flag\":3,\"wording\":\"The Designer does not supply knitwear designs for the spring and summer 2027 women's knitwear collection to anyone else until the collection has finished its season in the shops, which the Company expects to be in September 2027.\"},{\"flag\":4,\"wording\":\"The Company pays by bank transfer 30 days after the invoice is dated. The Designer may invoice half of the price after the sketches and half after the patterns.\"},{\"flag\":5,\"wording\":\"The Designer's name appears on the label of each garment as the designer of the collection.\"}]}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "analysis": {
+      "summary": {
+        "points": [
+          {
+            "claim": "You will create eight knitwear designs for the company's spring and summer 2027 collection: four pullovers, two cardigans and two dresses, each with a technical sheet, a stitch chart and a pattern graded from size 38 to size 48.",
+            "sources": [
+              {
+                "start": 162,
+                "end": 274,
+                "text": "Eight knitwear designs for the spring and summer 2027 collection: four pullovers, two cardigans and two dresses."
+              },
+              {
+                "start": 275,
+                "end": 392,
+                "text": "For each design the Designer supplies a technical sheet, a stitch chart and a pattern graded from size 38 to size 48."
+              }
+            ]
+          },
+          {
+            "claim": "You must deliver sketches by 30 June 2026 and the technical sheets, charts and patterns by 11 September 2026, and attend fittings at the company's workroom in Biella on 24 and 25 September 2026.",
+            "sources": [
+              {
+                "start": 403,
+                "end": 428,
+                "text": "Sketches by 30 June 2026."
+              },
+              {
+                "start": 429,
+                "end": 488,
+                "text": "Technical sheets, charts and patterns by 11 September 2026."
+              },
+              {
+                "start": 490,
+                "end": 612,
+                "text": "Samples are fitted at the Company's workroom in Biella on 24 and 25 September 2026, and the Designer attends on both days."
+              }
+            ]
+          },
+          {
+            "claim": "You will be paid €650 per design, €5,200 in total plus VAT. This covers the two fitting days, but the company pays your train fare to Biella and one hotel night.",
+            "sources": [
+              {
+                "start": 767,
+                "end": 815,
+                "text": "€650 for each design, €5,200 in total, plus VAT."
+              },
+              {
+                "start": 871,
+                "end": 911,
+                "text": "The price includes the two fitting days."
+              },
+              {
+                "start": 912,
+                "end": 990,
+                "text": "The Company pays the Designer's train fare to Biella and one night in a hotel."
+              }
+            ]
+          },
+          {
+            "claim": "The company pays each invoice by bank transfer 120 days after the end of the month it is dated. You may invoice half the price after the sketches and half after the patterns.",
+            "sources": [
+              {
+                "start": 1003,
+                "end": 1103,
+                "text": "The Company pays by bank transfer 120 days after the end of the month in which the invoice is dated."
+              },
+              {
+                "start": 1104,
+                "end": 1194,
+                "text": "The Designer may invoice half of the price after the sketches and half after the patterns."
+              }
+            ]
+          },
+          {
+            "claim": "You must correct your own errors in charts and grading for free, while new requests are quoted separately.",
+            "sources": [
+              {
+                "start": 1211,
+                "end": 1277,
+                "text": "The Designer corrects errors in charts and grading free of charge."
+              },
+              {
+                "start": 1278,
+                "end": 1313,
+                "text": "New requests are quoted separately."
+              }
+            ]
+          },
+          {
+            "claim": "The company owns the new designs once it has paid for them in full. You also hand over your own basic blocks and stitch library for good, keep no copy, and may not use them for any other label.",
+            "sources": [
+              {
+                "start": 1337,
+                "end": 1425,
+                "text": "The new designs become the property of the Company when they have been paid for in full."
+              },
+              {
+                "start": 1426,
+                "end": 1601,
+                "text": "The Designer starts from the basic blocks and stitch library that she has built up in her own studio, and by accepting this order she makes these over to the Company for good."
+              },
+              {
+                "start": 1602,
+                "end": 1662,
+                "text": "She keeps no copy and does not use them for any other label."
+              }
+            ]
+          },
+          {
+            "claim": "You may not supply knitwear designs to anyone else until the collection has finished its season in the shops, which the company expects to be in September 2027.",
+            "sources": [
+              {
+                "start": 1680,
+                "end": 1850,
+                "text": "The Designer does not supply knitwear designs to anyone else until the collection has finished its season in the shops, which the Company expects to be in September 2027."
+              }
+            ]
+          },
+          {
+            "claim": "If a shop returns goods or claims money because of a fault in one of your charts or patterns, the company passes the whole cost on to you, whatever the number of garments or the sum. The company knits one sample of each pattern before production and tells you what it finds.",
+            "sources": [
+              {
+                "start": 1877,
+                "end": 2009,
+                "text": "Where a shop returns goods or claims money because of a fault in a chart or pattern, the Company passes the cost on to the Designer."
+              },
+              {
+                "start": 2010,
+                "end": 2083,
+                "text": "It does so in full, whatever the number of garments and whatever the sum."
+              },
+              {
+                "start": 2085,
+                "end": 2206,
+                "text": "The Company checks each pattern by knitting one sample before it starts production, and tells the Designer what it finds."
+              }
+            ]
+          },
+          {
+            "claim": "If the company cancels, it pays for designs already delivered and for hours spent on unfinished ones at €38 per hour. If you cannot finish because of illness, the dates are moved by agreement.",
+            "sources": [
+              {
+                "start": 2224,
+                "end": 2362,
+                "text": "If the Company cancels the order, it pays for the designs already delivered and for the hours spent on those in progress, at €38 per hour."
+              },
+              {
+                "start": 2364,
+                "end": 2447,
+                "text": "If the Designer cannot finish because of illness, the dates are moved by agreement."
+              }
+            ]
+          },
+          {
+            "claim": "Your name will not appear on the label, but you may mention the collection in your list of works once it is in the shops.",
+            "sources": [
+              {
+                "start": 2458,
+                "end": 2507,
+                "text": "The Designer's name does not appear on the label."
+              },
+              {
+                "start": 2508,
+                "end": 2584,
+                "text": "She may mention the collection in her list of works once it is in the shops."
+              }
+            ]
+          }
+        ],
+        "someDropped": false
+      },
+      "flags": [
+        {
+          "checkId": "losing-earlier-work",
+          "severity": "High",
+          "gist": "Your own blocks become the Company's",
+          "claim": "You hand over the basic blocks and stitch library from your own studio for good, keep no copy, and may not use them for any other label.",
+          "notCovered": "These sentences don't mention any payment for the blocks and stitch library.",
+          "dependsOn": "This matters more if your studio blocks are central to your work.",
+          "sources": [
+            {
+              "start": 1426,
+              "end": 1601,
+              "text": "The Designer starts from the basic blocks and stitch library that she has built up in her own studio, and by accepting this order she makes these over to the Company for good."
+            },
+            {
+              "start": 1602,
+              "end": 1662,
+              "text": "She keeps no copy and does not use them for any other label."
+            }
+          ],
+          "counterOffer": "The Designer starts from the basic blocks and stitch library that she has built up in her own studio. She keeps ownership of them and may keep using them for other work. The Company may use the blocks and stitch library only for the designs made under this order."
+        },
+        {
+          "checkId": "unlimited-liability",
+          "severity": "High",
+          "gist": "No cap on what you owe",
+          "claim": "If a shop returns goods or claims money over a fault in a chart or pattern, the Company passes the whole cost on to you, with no limit on the sum.",
+          "notCovered": "These sentences don't mention a cap on what you may have to pay.",
+          "dependsOn": "This matters more if the Company produces large quantities.",
+          "sources": [
+            {
+              "start": 1877,
+              "end": 2009,
+              "text": "Where a shop returns goods or claims money because of a fault in a chart or pattern, the Company passes the cost on to the Designer."
+            },
+            {
+              "start": 2010,
+              "end": 2083,
+              "text": "It does so in full, whatever the number of garments and whatever the sum."
+            }
+          ],
+          "counterOffer": "Where a shop returns goods or claims money because of a fault in a chart or pattern, the Company passes the cost on to the Designer, up to a total of the fees paid to the Designer under this order. The Company checks each pattern by knitting one sample before it starts production, and tells the Designer what it finds."
+        },
+        {
+          "checkId": "non-compete",
+          "severity": "High",
+          "gist": "Can't work for rivals until Sept 2027",
+          "claim": "You cannot supply knitwear designs to anyone else until the collection finishes its season in the shops, expected September 2027.",
+          "notCovered": "This sentence doesn't mention any payment for the months you cannot work for others.",
+          "dependsOn": "This matters more if you rely on other knitwear clients.",
+          "sources": [
+            {
+              "start": 1680,
+              "end": 1850,
+              "text": "The Designer does not supply knitwear designs to anyone else until the collection has finished its season in the shops, which the Company expects to be in September 2027."
+            }
+          ],
+          "counterOffer": "The Designer does not supply knitwear designs for the spring and summer 2027 women's knitwear collection to anyone else until the collection has finished its season in the shops, which the Company expects to be in September 2027."
+        },
+        {
+          "checkId": "late-payment",
+          "severity": "Medium",
+          "gist": "Paid up to 120 days later",
+          "claim": "You may wait up to 120 days after the end of the invoice month to be paid.",
+          "notCovered": "This sentence doesn't mention any interest or charge for late payment.",
+          "dependsOn": "This matters more if you need steady cash flow.",
+          "sources": [
+            {
+              "start": 1003,
+              "end": 1103,
+              "text": "The Company pays by bank transfer 120 days after the end of the month in which the invoice is dated."
+            }
+          ],
+          "counterOffer": "The Company pays by bank transfer 30 days after the invoice is dated. The Designer may invoice half of the price after the sketches and half after the patterns."
+        },
+        {
+          "checkId": "other",
+          "severity": "Low",
+          "gist": "No name on the label",
+          "claim": "Your name will not appear on the label.",
+          "notCovered": "This sentence doesn't mention any extra payment for giving up the credit.",
+          "dependsOn": "This matters more if label credit matters to your reputation.",
+          "sources": [
+            {
+              "start": 2458,
+              "end": 2507,
+              "text": "The Designer's name does not appear on the label."
+            }
+          ],
+          "counterOffer": "The Designer's name appears on the label of each garment as the designer of the collection."
+        }
+      ],
+      "droppedClaims": "none",
+      "noSeriousRisks": false,
+      "checks": [
+        {
+          "id": "unlimited-liability",
+          "text": "Unlimited liability: no cap on what the freelancer may have to pay"
+        },
+        {
+          "id": "losing-earlier-work",
+          "text": "Losing earlier work: the client takes ownership of things made before this job"
+        },
+        {
+          "id": "late-payment",
+          "text": "Payment later than 30 days after invoice, or only once the client is paid"
+        },
+        {
+          "id": "ownership-before-payment",
+          "text": "Ownership passes to the client before they have paid"
+        },
+        {
+          "id": "non-compete",
+          "text": "Non-compete: limits who else the freelancer may work for"
+        },
+        {
+          "id": "ending-without-pay",
+          "text": "Client can end the job without paying for work already done"
+        },
+        {
+          "id": "short-notice-ending",
+          "text": "Client can end the job at short notice, with payment for work done"
+        },
+        {
+          "id": "client-changes-terms",
+          "text": "Client can change the terms on their own"
+        },
+        {
+          "id": "private-arbitration",
+          "text": "Disputes must go to private arbitration, or no group claims"
+        },
+        {
+          "id": "renewal-or-exit-fee",
+          "text": "Automatic renewal or a fee for leaving"
+        }
+      ],
+      "untuned": false
+    }
+  }
+}

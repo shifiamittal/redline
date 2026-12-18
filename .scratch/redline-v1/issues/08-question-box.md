@@ -4,10 +4,14 @@
 
 **Blocked by:** 02
 
-**Status:** ready-for-agent
+**Status:** done
 
-- [ ] A question returns an answer with its source sentence (stories 31, 32)
-- [ ] An unanswerable question returns "the document does not answer this" (story 33)
-- [ ] An answer with a missing or altered quote never reaches the browser
-- [ ] A failed-check answer is reported as unbacked, distinct from "does not answer"
-- [ ] Covered by scripted-model analysis tests
+- [x] A question returns an answer with its source sentence (stories 31, 32)
+- [x] An unanswerable question returns "the document does not answer this" (story 33)
+- [x] An answer with a missing or altered quote never reaches the browser
+- [x] A failed-check answer is reported as unbacked, distinct from "does not answer"
+- [x] Covered by scripted-model analysis tests
+
+## Comments
+
+The 24 unanswerable fixture questions got "the document does not answer this" in all 3 final runs.

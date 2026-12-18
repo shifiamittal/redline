@@ -1,0 +1,14 @@
+.dialog {
+  width: min(32rem, calc(100vw - 2 * var(--gutter))); max-width: none; max-height: calc(100dvh - 2rem); overflow: auto;
+  padding: clamp(1.25rem, 4vw, 2rem); border: 0; background: var(--paper); color: var(--ink); box-shadow: var(--shadow-sheet);
+}
+.dialog::backdrop { background: rgba(20, 6, 28, .5); }
+.dialog h2 { font: 600 1.4rem/1.25 var(--serif); overflow-wrap: anywhere; }
+.body { display: grid; grid-template-columns: minmax(0, 1fr); gap: .75rem; margin-top: .75rem; font-size: 1rem; line-height: 1.5; overflow-wrap: anywhere; }
+.actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.5rem; }
+.actions button { min-height: 2.75rem; padding: 0 1.1rem; font-size: 1rem; }
+.main { border: 1px solid var(--plum); }
+
+@media (max-width: 30rem) {
+  .actions button { flex: 1 1 100%; }
+}

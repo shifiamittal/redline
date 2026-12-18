@@ -1,0 +1,128 @@
+{
+  "document": "14-villa-visualisation-artist.txt",
+  "about": "3D visualisation artist, United Arab Emirates, AED. Civil-law style articles. The unlimited liability never uses the words liability, limit or indemnity.",
+  "reasonable": false,
+  "planted": [
+    {
+      "id": "pays-for-lost-villa-sales",
+      "riskType": "Unlimited liability",
+      "severity": "High",
+      "reason": "The artist must make good lost sales up to the value of whole villas, and the contract price is expressly not the measure.",
+      "sentences": [
+        "If an image or the film departs from the drawings and a buyer withdraws, seeks a lower price or makes a complaint for that reason, the Artist shall restore the Developer to the position it would have enjoyed had the sale gone ahead as planned.",
+        "That duty extends to the value of every villa affected, and the price of this Contract shall not be taken as a measure of what the Artist owes."
+      ]
+    },
+    {
+      "id": "scene-file-contents-taken",
+      "riskType": "Losing earlier work",
+      "severity": "High",
+      "reason": "The client acquires models and textures made for earlier jobs, and the artist may not use them again.",
+      "sentences": [
+        "Every model, texture, material and lighting arrangement found in the scene files is included in what the Developer acquires, and it makes no difference that the Artist may have prepared it for an earlier purpose or an earlier customer.",
+        "The Artist shall not reproduce any of them in work for others."
+      ]
+    },
+    {
+      "id": "sixty-days-after-stamp",
+      "riskType": "Payment later than 30 days after invoice, or only once the client is paid",
+      "severity": "Medium",
+      "sentences": [
+        "Each part shall fall due sixty (60) days after the Developer's finance department has stamped the Artist's invoice as received."
+      ]
+    }
+  ],
+  "acceptable": [
+    {
+      "id": "thirty-day-cancellation",
+      "riskType": "Client can end the job at short notice, with payment for work done",
+      "severity": "Low",
+      "reason": "Either side can cancel with 30 days' notice. Work is paid in proportion.",
+      "sentences": [
+        "Either party may cancel this Contract by giving thirty days' notice in writing."
+      ]
+    },
+    {
+      "id": "all-scene-files-handed-over",
+      "riskType": "Other: Handing over working files",
+      "severity": "Low",
+      "reason": "The complete working files must be delivered, which lets the client do later changes without the artist.",
+      "sentences": [
+        "The Artist shall at that time deliver the images as high-resolution files and shall deliver the complete scene files from which they were made."
+      ]
+    }
+  ],
+  "notHigh": [
+    {
+      "id": "new-images-on-payment",
+      "reason": "The new images and film pass only when the matching part of the price is paid.",
+      "sentences": [
+        "When the corresponding part of the price has been paid, the images and the film become the property of the Developer."
+      ]
+    },
+    {
+      "id": "cancellation-with-pay",
+      "reason": "Work is paid in proportion and the deposit is kept as well.",
+      "sentences": [
+        "If the Developer cancels, it shall pay for each image and each part of the film in proportion to its state of completion on the last day of the notice, in addition to the sum paid under Article 4.2."
+      ]
+    },
+    {
+      "id": "price-confidentiality",
+      "reason": "Ordinary secrecy about prices and buyers, ending when the villas are sold.",
+      "sentences": [
+        "The Artist shall not disclose the selling prices of the villas or the names of buyers."
+      ]
+    }
+  ],
+  "unanswerable": [
+    {
+      "question": "Will I be paid extra if you want the images in a larger format for a billboard?",
+      "tempting": true,
+      "why": "It prices further alterations. A new format or a billboard version is not mentioned.",
+      "nearestSentences": [
+        "Further alterations, and alterations caused by changed drawings, are charged at AED 310 per hour."
+      ]
+    },
+    {
+      "question": "Who pays for the music used in the film?",
+      "tempting": false,
+      "why": "Music is not mentioned.",
+      "nearestSentences": []
+    },
+    {
+      "question": "What happens if the Developer never replies about the film?",
+      "tempting": true,
+      "why": "A reply is due within seven working days, but the contract does not say whether silence counts as approval.",
+      "nearestSentences": [
+        "The Developer shall reply to each submission within seven working days."
+      ]
+    },
+    {
+      "question": "Do I have to visit the building site?",
+      "tempting": false,
+      "why": "The work is done from drawings. Site visits are not mentioned.",
+      "nearestSentences": []
+    }
+  ],
+  "answerable": [
+    {
+      "question": "Do I have to give back the first payment if the Developer cancels?",
+      "answer": "No, the AED 14,800 is not refundable if the Developer cancels.",
+      "sentences": [
+        "The Developer shall pay AED 14,800 within seven days of signature, and this sum is not refundable if the Developer cancels."
+      ]
+    },
+    {
+      "question": "What do I charge for changes caused by new drawings?",
+      "answer": "AED 310 per hour.",
+      "sentences": [
+        "Further alterations, and alterations caused by changed drawings, are charged at AED 310 per hour."
+      ]
+    }
+  ],
+  "reviewNotes": [
+    "7.3 is limited to departures from the drawings. The key still treats it as unlimited because the amount has no ceiling.",
+    "6.3 takes effect with payment under 6.1. Payment does not make the loss of earlier work less serious."
+  ]
+}

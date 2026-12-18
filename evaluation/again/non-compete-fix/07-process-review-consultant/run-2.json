@@ -1,0 +1,448 @@
+{
+  "kind": "analysis",
+  "run": 2,
+  "agreement": "07-process-review-consultant",
+  "startedAt": "2026-12-17T09:10:24.551Z",
+  "seconds": 12.41,
+  "calls": [
+    {
+      "asked": "contract_risks",
+      "seconds": 9.184,
+      "cost": 0.000568585,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 4189,
+        "outputTokens": 1417,
+        "reasoningTokens": 127,
+        "cost": 0.000568585
+      },
+      "reply": "{\"flags\":[{\"quotes\":[\"3.3 The Consultant shall not have or acquire a Conflicting Interest at any time during the Restricted Period.\",\"\\\"Conflicting Interest\\\" means any paid or unpaid role, project or mandate for a bank, an insurer or a firm advising either of them, where any part of the role, project or mandate is to be performed in a member state of the Association of Southeast Asian Nations.\",\"\\\"Restricted Period\\\" means the period that begins on the date of this Agreement and ends eighteen months after the last day on which the Consultant works on the Assignment.\"],\"reading\":\"The Consultant may take no paid or unpaid work for any bank, insurer or their advisers in any ASEAN country from the start of the Agreement until eighteen months after the work ends, and the Firm gains.\",\"costsPerson\":true,\"checkId\":\"non-compete\",\"paidOnlyAfterClientIsPaid\":false,\"barsOtherWork\":true,\"severity\":\"High\",\"claim\":\"You cannot take any paid or unpaid work for a bank, an insurer or a firm advising either of them anywhere in ASEAN, starting now and running until eighteen months after you finish the assignment.\",\"notCovered\":\"any payment or compensation for the months you cannot work\",\"dependsOn\":\"your other clients are banks or insurers in Southeast Asia\",\"gist\":\"Can't work for banks or insurers for 18 months\"},{\"quotes\":[\"10.3 There is no corresponding restriction on the sums for which the Consultant may be liable to the Firm. Those sums include any amount that the Firm pays or credits to the Customer because of an error or omission in a Report.\"],\"reading\":\"The Consultant's liability to the Firm has no cap and can include amounts the Firm pays to the Customer for errors in a Report, and the Firm gains.\",\"costsPerson\":true,\"checkId\":\"unlimited-liability\",\"paidOnlyAfterClientIsPaid\":false,\"barsOtherWork\":false,\"severity\":\"High\",\"claim\":\"There is no limit on what you may have to pay the Firm, including anything it pays the Customer because of an error or omission in one of your reports.\",\"notCovered\":\"a cap on the amount you could owe\",\"dependsOn\":\"the Firm passes your reports to a large insurer\",\"gist\":\"No cap on what you owe\"},{\"quotes\":[\"9.1 The Consultant shall maintain professional indemnity insurance of not less than SGD 500,000 for each claim during the Assignment and for twelve months after it ends.\"],\"reading\":\"The Consultant must buy and keep professional indemnity insurance of at least SGD 500,000 per claim during the assignment and for twelve months after, and the Firm gains the protection.\",\"costsPerson\":true,\"checkId\":\"other\",\"paidOnlyAfterClientIsPaid\":false,\"barsOtherWork\":false,\"severity\":\"Medium\",\"claim\":\"You must hold professional indemnity insurance of at least SGD 500,000 per claim for the assignment and for twelve months after it ends.\",\"notCovered\":\"the full cost of the premium\",\"dependsOn\":\"you do not already hold cover at that level\",\"gist\":\"Must carry SGD 500,000 insurance\"},{\"quotes\":[\"11.2 The Firm may at any time release the Consultant from the Assignment on three Business Days' notice, in which case the Consultant shall be paid for the days worked up to and including the last day of the notice.\"],\"reading\":\"The Firm can end the assignment on three Business Days' notice and pays only for days worked up to the last day of the notice, and the Firm gains flexibility.\",\"costsPerson\":true,\"checkId\":\"short-notice-ending\",\"paidOnlyAfterClientIsPaid\":false,\"barsOtherWork\":false,\"severity\":\"Medium\",\"claim\":\"The Firm can end the assignment at any time on three Business Days' notice, paying you only for the days you have worked up to the last day of the notice.\",\"notCovered\":\"payment for the days you expected still to work\",\"dependsOn\":\"you turn down other work to keep the days free\",\"gist\":\"Ends on 3 days' notice\"},{\"quotes\":[\"13.3 A dispute that is not resolved at that meeting shall be referred to and finally resolved by arbitration in Singapore before a single arbitrator, and the hearing and the award shall be confidential.\"],\"reading\":\"Any unresolved dispute must go to confidential arbitration in Singapore before a single arbitrator, binding both sides.\",\"costsPerson\":true,\"checkId\":\"private-arbitration\",\"paidOnlyAfterClientIsPaid\":false,\"barsOtherWork\":false,\"severity\":\"Low\",\"claim\":\"Any dispute the two of you cannot settle at a meeting must be finally decided by a private arbitrator in Singapore, and the hearing stays confidential.\",\"notCovered\":\"who pays the arbitrator's costs\",\"dependsOn\":\"you would prefer to go to court\",\"gist\":\"Disputes go to private arbitration\"},{\"quotes\":[\"8.2 The obligation in clause 8.1 continues for four years after the end of this Agreement.\"],\"reading\":\"The Consultant must keep all information about the Firm and the Customer confidential for four years after the agreement ends, and the Firm gains.\",\"costsPerson\":true,\"checkId\":\"other\",\"paidOnlyAfterClientIsPaid\":false,\"barsOtherWork\":false,\"severity\":\"Low\",\"claim\":\"You must keep everything you learn about the Firm and the Customer confidential for four years after the agreement ends.\",\"notCovered\":\"any payment for the continuing restriction\",\"dependsOn\":\"you work in the same industry afterwards\",\"gist\":\"Confidentiality lasts four years\"},{\"quotes\":[\"7.3 The Consultant grants the Firm and the Customer a perpetual, royalty-free and non-exclusive licence to use any part of the Toolkit that is included in a Report, for the purpose of using that Report.\"],\"reading\":\"The Consultant gives the Firm and the Customer a perpetual, royalty-free licence to use parts of his own Toolkit included in a Report, and they gain.\",\"costsPerson\":true,\"checkId\":\"other\",\"paidOnlyAfterClientIsPaid\":false,\"barsOtherWork\":false,\"severity\":\"Low\",\"claim\":\"You give the Firm and the Customer a permanent, royalty-free licence to use any part of your own Toolkit that appears in a report.\",\"notCovered\":\"a limit on how long the licence lasts\",\"dependsOn\":\"your Toolkit embodies methods you sell to others\",\"gist\":\"Free perpetual use of your Toolkit\"}]}"
+    },
+    {
+      "asked": "contract_summary",
+      "seconds": 9.183,
+      "cost": 0.000581125,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 3479,
+        "outputTokens": 1588,
+        "reasoningTokens": 0,
+        "cost": 0.000581125
+      },
+      "reply": "{\"points\": [\n{\"quotes\": [\"The Firm engages the Consultant to carry out the Assignment, and the Consultant accepts the engagement.\", \"\\\"Assignment\\\" means the review described in Schedule A.\", \"Customer: Ondarelle Mutual Insurance\", \"Subject: handling of motor and household claims from first report to payment\"], \"definitions\": [], \"claim\": \"You are hired by the firm to review how Ondarelle Mutual Insurance handles motor and household claims, from first report to payment.\"}\n,{\"quotes\": [\"\\\"Daily Rate\\\" means SGD 1,150 for each day of at least seven hours.\", \"The Firm shall pay the Consultant the Daily Rate for each day worked on the Assignment, and a proportionate part of the Daily Rate for a part of a day.\", \"The parties expect the Assignment to require between 60 and 75 days. The Consultant shall obtain the engagement manager's approval before working more than 75 days.\"], \"definitions\": [], \"claim\": \"You are paid SGD 1,150 for each day of at least seven hours worked, and the work is expected to take 60 to 75 days; you need the engagement manager's approval to work more than 75 days.\"}\n,{\"quotes\": [\"The Consultant shall submit an invoice with a record of days worked within five Business Days after the end of each month.\", \"The Firm shall pay the amount due under each invoice no later than 30 days after the date of that invoice, whether or not the Customer has paid the Firm.\", \"All sums are stated exclusive of goods and services tax, which shall be added if it is chargeable.\"], \"definitions\": [], \"claim\": \"You send an invoice with a record of days worked within five business days after each month ends, and the firm pays within 30 days of the invoice date even if its customer has not paid. Goods and services tax is added if chargeable.\"}\n,{\"quotes\": [\"The Firm shall reimburse the reasonable cost of travel outside Singapore that is necessary for the Assignment and that the engagement manager has approved.\", \"Daily travel within Singapore is included in the Daily Rate.\"], \"definitions\": [], \"claim\": \"The firm repays approved travel costs outside Singapore; daily travel within Singapore is covered by your daily rate.\"}\n,{\"quotes\": [\"The Consultant shall deliver the Reports by the dates stated in Schedule A.\", \"Interim report: 6 March 2026\", \"Final report and presentation: 30 April 2026\"], \"definitions\": [], \"claim\": \"You must deliver an interim report by 6 March 2026 and the final report and presentation by 30 April 2026.\"}\n,{\"quotes\": [\"The Consultant assigns to the Firm the copyright in each Report, and the assignment takes effect when the Firm has paid the invoices that relate to that Report.\", \"\\\"Toolkit\\\" means the interview guides, spreadsheets, diagrams and methods that the Consultant owned before the date of this Agreement or develops otherwise than for the Assignment.\", \"The Toolkit remains the property of the Consultant.\", \"The Consultant grants the Firm and the Customer a perpetual, royalty-free and non-exclusive licence to use any part of the Toolkit that is included in a Report, for the purpose of using that Report.\"], \"definitions\": [], \"claim\": \"The firm owns the copyright in your reports once it has paid the related invoices. Your own tools and methods stay yours, but the firm and its customer may use any part of them included in a report.\"}\n,{\"quotes\": [\"This Agreement begins on 12 January 2026 and ends when the final report has been accepted by the Firm, unless it is ended earlier under this clause 11.\"], \"definitions\": [], \"claim\": \"The contract starts on 12 January 2026 and ends when the firm accepts your final report.\"}\n,{\"quotes\": [\"The Firm may at any time release the Consultant from the Assignment on three Business Days' notice, in which case the Consultant shall be paid for the days worked up to and including the last day of the notice.\", \"The Consultant may end this Agreement on 20 Business Days' notice.\", \"Either party may end this Agreement at once if the other becomes insolvent or commits a material breach that is not remedied within ten Business Days of a written request.\"], \"definitions\": [], \"claim\": \"The firm can release you from the work on three business days' notice, paying you for days worked up to the last day of notice. You can end the contract on 20 business days' notice, and either side can end it at once for insolvency or an unremedied serious breach.\"}\n,{\"quotes\": [\"The Consultant shall not disclose to any person any information concerning the affairs of the Firm or the Customer which he obtains in the course of the Assignment, except to the extent that the information is already public, that disclosure is necessary for the Assignment or that disclosure is required by law.\", \"The obligation in clause 8.1 continues for four years after the end of this Agreement.\", \"The Consultant shall not remove any record containing personal data from the Customer's premises or systems.\"], \"definitions\": [], \"claim\": \"You must keep the firm's and the customer's information private for four years after the contract ends, with limited exceptions, and you must not remove records containing personal data from the customer's premises or systems.\"}\n,{\"quotes\": [\"\\\"Restricted Period\\\" means the period that begins on the date of this Agreement and ends eighteen months after the last day on which the Consultant works on the Assignment.\", \"\\\"Conflicting Interest\\\" means any paid or unpaid role, project or mandate for a bank, an insurer or a firm advising either of them, where any part of the role, project or mandate is to be performed in a member state of the Association of Southeast Asian Nations.\", \"The Consultant shall not have or acquire a Conflicting Interest at any time during the Restricted Period.\"], \"definitions\": [], \"claim\": \"For the contract's length plus 18 months after you finish the work, you must not take any paid or unpaid role for a bank, insurer or their adviser where any part is performed in a Southeast Asian member state.\"}\n,{\"quotes\": [\"The Consultant shall maintain professional indemnity insurance of not less than SGD 500,000 for each claim during the Assignment and for twelve months after it ends.\", \"The Firm shall reimburse half of the premium for that insurance on production of the insurer's invoice.\"], \"definitions\": [], \"claim\": \"You must keep professional indemnity insurance of at least SGD 500,000 per claim during the work and for 12 months after, and the firm repays half the premium on seeing the insurer's invoice.\"}\n,{\"quotes\": [\"The Firm's total liability to the Consultant for any breach of this Agreement, negligence or other wrong shall not exceed the total of the fees that are payable to the Consultant.\", \"There is no corresponding restriction on the sums for which the Consultant may be liable to the Firm. Those sums include any amount that the Firm pays or credits to the Customer because of an error or omission in a Report.\"], \"definitions\": [], \"claim\": \"What the firm owes you is capped at your total fees, but there is no cap on what you may owe the firm, including any amount it pays its customer because of an error in one of your reports.\"}\n,{\"quotes\": [\"This Agreement is governed by the law of Singapore.\", \"A dispute that is not resolved at that meeting shall be referred to and finally resolved by arbitration in Singapore before a single arbitrator, and the hearing and the award shall be confidential.\"], \"definitions\": [], \"claim\": \"Singapore law applies, and disputes not settled in a meeting go to a private judge (an arbitrator) in Singapore, with the hearing kept confidential.\"}\n]}"
+    },
+    {
+      "asked": "counter_offers",
+      "seconds": 3.203,
+      "cost": 0.00032296,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 3912,
+        "outputTokens": 364,
+        "reasoningTokens": 0,
+        "cost": 0.00032296
+      },
+      "reply": "{\"offers\":[{\"flag\":1,\"wording\":\"The Consultant's total liability to the Firm for any breach of this Agreement, negligence or other wrong, including any amount that the Firm pays or credits to the Customer because of an error or omission in a Report, shall not exceed the total of the fees that are payable to the Consultant.\"},{\"flag\":2,\"wording\":\"The Consultant shall not have or acquire a Conflicting Interest that relates to the Customer or the Assignment during the Assignment. The Consultant is otherwise free to take any paid or unpaid role, project or mandate for a bank, an insurer or a firm advising either of them.\"},{\"flag\":3,\"wording\":\"The Consultant shall maintain professional indemnity insurance of not less than SGD 500,000 for each claim during the Assignment.\"},{\"flag\":4,\"wording\":\"The Consultant grants the Firm and the Customer a non-exclusive licence to use any part of the Toolkit that is included in a Report, for the purpose of using that Report. The licence lasts for as long as the Firm and the Customer use that Report, and no fee is payable for it.\"},{\"flag\":5,\"wording\":\"The obligation in clause 8.1 continues for twelve months after the end of this Agreement.\"},{\"flag\":6,\"wording\":\"The Firm may end this Agreement on 30 days' written notice, in which case the Consultant shall be paid the Daily Rate for the days worked up to and including the last day of the notice and for the days covered by the notice, and shall be reimbursed for reasonable costs already incurred for the Assignment that the Firm does not cancel in time.\"},{\"flag\":7,\"wording\":\"A dispute that is not resolved at that meeting may be referred by either party to the courts of Singapore.\"}]}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "analysis": {
+      "summary": {
+        "points": [
+          {
+            "claim": "You are paid SGD 1,150 for each day of at least seven hours worked, and the work is expected to take 60 to 75 days; you need the engagement manager's approval to work more than 75 days.",
+            "sources": [
+              {
+                "start": 1124,
+                "end": 1190,
+                "text": "\"Daily Rate\" means SGD 1,150 for each day of at least seven hours."
+              },
+              {
+                "start": 3189,
+                "end": 3340,
+                "text": "The Firm shall pay the Consultant the Daily Rate for each day worked on the Assignment, and a proportionate part of the Daily Rate for a part of a day."
+              },
+              {
+                "start": 3346,
+                "end": 3510,
+                "text": "The parties expect the Assignment to require between 60 and 75 days. The Consultant shall obtain the engagement manager's approval before working more than 75 days."
+              }
+            ]
+          },
+          {
+            "claim": "You send an invoice with a record of days worked within five business days after each month ends, and the firm pays within 30 days of the invoice date even if its customer has not paid. Goods and services tax is added if chargeable.",
+            "sources": [
+              {
+                "start": 3516,
+                "end": 3638,
+                "text": "The Consultant shall submit an invoice with a record of days worked within five Business Days after the end of each month."
+              },
+              {
+                "start": 3644,
+                "end": 3797,
+                "text": "The Firm shall pay the amount due under each invoice no later than 30 days after the date of that invoice, whether or not the Customer has paid the Firm."
+              },
+              {
+                "start": 3970,
+                "end": 4068,
+                "text": "All sums are stated exclusive of goods and services tax, which shall be added if it is chargeable."
+              }
+            ]
+          },
+          {
+            "claim": "The firm repays approved travel costs outside Singapore; daily travel within Singapore is covered by your daily rate.",
+            "sources": [
+              {
+                "start": 4087,
+                "end": 4242,
+                "text": "The Firm shall reimburse the reasonable cost of travel outside Singapore that is necessary for the Assignment and that the engagement manager has approved."
+              },
+              {
+                "start": 4248,
+                "end": 4308,
+                "text": "Daily travel within Singapore is included in the Daily Rate."
+              }
+            ]
+          },
+          {
+            "claim": "You must deliver an interim report by 6 March 2026 and the final report and presentation by 30 April 2026.",
+            "sources": [
+              {
+                "start": 4326,
+                "end": 4401,
+                "text": "The Consultant shall deliver the Reports by the dates stated in Schedule A."
+              },
+              {
+                "start": 9476,
+                "end": 9504,
+                "text": "Interim report: 6 March 2026"
+              },
+              {
+                "start": 9505,
+                "end": 9549,
+                "text": "Final report and presentation: 30 April 2026"
+              }
+            ]
+          },
+          {
+            "claim": "The firm owns the copyright in your reports once it has paid the related invoices. Your own tools and methods stay yours, but the firm and its customer may use any part of them included in a report.",
+            "sources": [
+              {
+                "start": 4699,
+                "end": 4859,
+                "text": "The Consultant assigns to the Firm the copyright in each Report, and the assignment takes effect when the Firm has paid the invoices that relate to that Report."
+              },
+              {
+                "start": 1490,
+                "end": 1669,
+                "text": "\"Toolkit\" means the interview guides, spreadsheets, diagrams and methods that the Consultant owned before the date of this Agreement or develops otherwise than for the Assignment."
+              },
+              {
+                "start": 4865,
+                "end": 4916,
+                "text": "The Toolkit remains the property of the Consultant."
+              },
+              {
+                "start": 4922,
+                "end": 5120,
+                "text": "The Consultant grants the Firm and the Customer a perpetual, royalty-free and non-exclusive licence to use any part of the Toolkit that is included in a Report, for the purpose of using that Report."
+              }
+            ]
+          },
+          {
+            "claim": "The contract starts on 12 January 2026 and ends when the firm accepts your final report.",
+            "sources": [
+              {
+                "start": 7186,
+                "end": 7337,
+                "text": "This Agreement begins on 12 January 2026 and ends when the final report has been accepted by the Firm, unless it is ended earlier under this clause 11."
+              }
+            ]
+          },
+          {
+            "claim": "The firm can release you from the work on three business days' notice, paying you for days worked up to the last day of notice. You can end the contract on 20 business days' notice, and either side can end it at once for insolvency or an unremedied serious breach.",
+            "sources": [
+              {
+                "start": 7344,
+                "end": 7554,
+                "text": "The Firm may at any time release the Consultant from the Assignment on three Business Days' notice, in which case the Consultant shall be paid for the days worked up to and including the last day of the notice."
+              },
+              {
+                "start": 7561,
+                "end": 7627,
+                "text": "The Consultant may end this Agreement on 20 Business Days' notice."
+              },
+              {
+                "start": 7634,
+                "end": 7805,
+                "text": "Either party may end this Agreement at once if the other becomes insolvent or commits a material breach that is not remedied within ten Business Days of a written request."
+              }
+            ]
+          },
+          {
+            "claim": "You must keep the firm's and the customer's information private for four years after the contract ends, with limited exceptions, and you must not remove records containing personal data from the customer's premises or systems.",
+            "sources": [
+              {
+                "start": 5280,
+                "end": 5592,
+                "text": "The Consultant shall not disclose to any person any information concerning the affairs of the Firm or the Customer which he obtains in the course of the Assignment, except to the extent that the information is already public, that disclosure is necessary for the Assignment or that disclosure is required by law."
+              },
+              {
+                "start": 5598,
+                "end": 5684,
+                "text": "The obligation in clause 8.1 continues for four years after the end of this Agreement."
+              },
+              {
+                "start": 5690,
+                "end": 5798,
+                "text": "The Consultant shall not remove any record containing personal data from the Customer's premises or systems."
+              }
+            ]
+          },
+          {
+            "claim": "For the contract's length plus 18 months after you finish the work, you must not take any paid or unpaid role for a bank, insurer or their adviser where any part is performed in a Southeast Asian member state.",
+            "sources": [
+              {
+                "start": 1317,
+                "end": 1488,
+                "text": "\"Restricted Period\" means the period that begins on the date of this Agreement and ends eighteen months after the last day on which the Consultant works on the Assignment."
+              },
+              {
+                "start": 810,
+                "end": 1071,
+                "text": "\"Conflicting Interest\" means any paid or unpaid role, project or mandate for a bank, an insurer or a firm advising either of them, where any part of the role, project or mandate is to be performed in a member state of the Association of Southeast Asian Nations."
+              },
+              {
+                "start": 2914,
+                "end": 3019,
+                "text": "The Consultant shall not have or acquire a Conflicting Interest at any time during the Restricted Period."
+              }
+            ]
+          },
+          {
+            "claim": "You must keep professional indemnity insurance of at least SGD 500,000 per claim during the work and for 12 months after, and the firm repays half the premium on seeing the insurer's invoice.",
+            "sources": [
+              {
+                "start": 6049,
+                "end": 6214,
+                "text": "The Consultant shall maintain professional indemnity insurance of not less than SGD 500,000 for each claim during the Assignment and for twelve months after it ends."
+              },
+              {
+                "start": 6220,
+                "end": 6323,
+                "text": "The Firm shall reimburse half of the premium for that insurance on production of the insurer's invoice."
+              }
+            ]
+          },
+          {
+            "claim": "What the firm owes you is capped at your total fees, but there is no cap on what you may owe the firm, including any amount it pays its customer because of an error in one of your reports.",
+            "sources": [
+              {
+                "start": 6489,
+                "end": 6668,
+                "text": "The Firm's total liability to the Consultant for any breach of this Agreement, negligence or other wrong shall not exceed the total of the fees that are payable to the Consultant."
+              },
+              {
+                "start": 6675,
+                "end": 6897,
+                "text": "There is no corresponding restriction on the sums for which the Consultant may be liable to the Firm. Those sums include any amount that the Firm pays or credits to the Customer because of an error or omission in a Report."
+              }
+            ]
+          },
+          {
+            "claim": "Singapore law applies, and disputes not settled in a meeting go to a private judge (an arbitrator) in Singapore, with the hearing kept confidential.",
+            "sources": [
+              {
+                "start": 8720,
+                "end": 8771,
+                "text": "This Agreement is governed by the law of Singapore."
+              },
+              {
+                "start": 8939,
+                "end": 9136,
+                "text": "A dispute that is not resolved at that meeting shall be referred to and finally resolved by arbitration in Singapore before a single arbitrator, and the hearing and the award shall be confidential."
+              }
+            ]
+          }
+        ],
+        "someDropped": true
+      },
+      "flags": [
+        {
+          "checkId": "unlimited-liability",
+          "severity": "High",
+          "gist": "No cap on what you owe",
+          "claim": "There is no limit on what you may have to pay the Firm, including anything it pays the Customer because of an error or omission in one of your reports.",
+          "notCovered": "These sentences don't mention a cap on the amount you could owe.",
+          "dependsOn": "This matters more if the Firm passes your reports to a large insurer.",
+          "sources": [
+            {
+              "start": 6670,
+              "end": 6897,
+              "text": "10.3 There is no corresponding restriction on the sums for which the Consultant may be liable to the Firm. Those sums include any amount that the Firm pays or credits to the Customer because of an error or omission in a Report."
+            }
+          ],
+          "counterOffer": "The Consultant's total liability to the Firm for any breach of this Agreement, negligence or other wrong, including any amount that the Firm pays or credits to the Customer because of an error or omission in a Report, shall not exceed the total of the fees that are payable to the Consultant."
+        },
+        {
+          "checkId": "non-compete",
+          "severity": "High",
+          "gist": "Can't work for banks or insurers for 18 months",
+          "claim": "You cannot take any paid or unpaid work for a bank, an insurer or a firm advising either of them anywhere in ASEAN, starting now and running until eighteen months after you finish the assignment.",
+          "notCovered": "These sentences don't mention any payment or compensation for the months you cannot work.",
+          "dependsOn": "This matters more if your other clients are banks or insurers in Southeast Asia.",
+          "sources": [
+            {
+              "start": 2910,
+              "end": 3019,
+              "text": "3.3 The Consultant shall not have or acquire a Conflicting Interest at any time during the Restricted Period."
+            },
+            {
+              "start": 810,
+              "end": 1071,
+              "text": "\"Conflicting Interest\" means any paid or unpaid role, project or mandate for a bank, an insurer or a firm advising either of them, where any part of the role, project or mandate is to be performed in a member state of the Association of Southeast Asian Nations."
+            },
+            {
+              "start": 1317,
+              "end": 1488,
+              "text": "\"Restricted Period\" means the period that begins on the date of this Agreement and ends eighteen months after the last day on which the Consultant works on the Assignment."
+            }
+          ],
+          "counterOffer": "The Consultant shall not have or acquire a Conflicting Interest that relates to the Customer or the Assignment during the Assignment. The Consultant is otherwise free to take any paid or unpaid role, project or mandate for a bank, an insurer or a firm advising either of them."
+        },
+        {
+          "checkId": "other",
+          "severity": "Medium",
+          "gist": "Must carry SGD 500,000 insurance",
+          "claim": "You must hold professional indemnity insurance of at least SGD 500,000 per claim for the assignment and for twelve months after it ends.",
+          "notCovered": "This sentence doesn't mention the full cost of the premium.",
+          "dependsOn": "This matters more if you do not already hold cover at that level.",
+          "sources": [
+            {
+              "start": 6045,
+              "end": 6214,
+              "text": "9.1 The Consultant shall maintain professional indemnity insurance of not less than SGD 500,000 for each claim during the Assignment and for twelve months after it ends."
+            }
+          ],
+          "counterOffer": "The Consultant shall maintain professional indemnity insurance of not less than SGD 500,000 for each claim during the Assignment."
+        },
+        {
+          "checkId": "other",
+          "severity": "Low",
+          "gist": "Free perpetual use of your Toolkit",
+          "claim": "You give the Firm and the Customer a permanent, royalty-free licence to use any part of your own Toolkit that appears in a report.",
+          "notCovered": "This sentence doesn't mention a limit on how long the licence lasts.",
+          "dependsOn": "This matters more if your Toolkit embodies methods you sell to others.",
+          "sources": [
+            {
+              "start": 4918,
+              "end": 5120,
+              "text": "7.3 The Consultant grants the Firm and the Customer a perpetual, royalty-free and non-exclusive licence to use any part of the Toolkit that is included in a Report, for the purpose of using that Report."
+            }
+          ],
+          "counterOffer": "The Consultant grants the Firm and the Customer a non-exclusive licence to use any part of the Toolkit that is included in a Report, for the purpose of using that Report. The licence lasts for as long as the Firm and the Customer use that Report, and no fee is payable for it."
+        },
+        {
+          "checkId": "other",
+          "severity": "Low",
+          "gist": "Confidentiality lasts four years",
+          "claim": "You must keep everything you learn about the Firm and the Customer confidential for four years after the agreement ends.",
+          "notCovered": "This sentence doesn't mention any payment for the continuing restriction.",
+          "dependsOn": "This matters more if you work in the same industry afterwards.",
+          "sources": [
+            {
+              "start": 5594,
+              "end": 5684,
+              "text": "8.2 The obligation in clause 8.1 continues for four years after the end of this Agreement."
+            }
+          ],
+          "counterOffer": "The obligation in clause 8.1 continues for twelve months after the end of this Agreement."
+        },
+        {
+          "checkId": "short-notice-ending",
+          "severity": "Low",
+          "gist": "Ends on 3 days' notice",
+          "claim": "The Firm can end the assignment at any time on three Business Days' notice, paying you only for the days you have worked up to the last day of the notice.",
+          "notCovered": "This sentence doesn't mention payment for the days you expected still to work.",
+          "dependsOn": "This matters more if you turn down other work to keep the days free.",
+          "sources": [
+            {
+              "start": 7339,
+              "end": 7554,
+              "text": "11.2 The Firm may at any time release the Consultant from the Assignment on three Business Days' notice, in which case the Consultant shall be paid for the days worked up to and including the last day of the notice."
+            }
+          ],
+          "counterOffer": "The Firm may end this Agreement on 30 days' written notice, in which case the Consultant shall be paid the Daily Rate for the days worked up to and including the last day of the notice and for the days covered by the notice, and shall be reimbursed for reasonable costs already incurred for the Assignment that the Firm does not cancel in time."
+        },
+        {
+          "checkId": "private-arbitration",
+          "severity": "Low",
+          "gist": "Disputes go to private arbitration",
+          "claim": "Any dispute the two of you cannot settle at a meeting must be finally decided by a private arbitrator in Singapore, and the hearing stays confidential.",
+          "notCovered": "This sentence doesn't mention who pays the arbitrator's costs.",
+          "dependsOn": "This matters more if you would prefer to go to court.",
+          "sources": [
+            {
+              "start": 8934,
+              "end": 9136,
+              "text": "13.3 A dispute that is not resolved at that meeting shall be referred to and finally resolved by arbitration in Singapore before a single arbitrator, and the hearing and the award shall be confidential."
+            }
+          ],
+          "counterOffer": "A dispute that is not resolved at that meeting may be referred by either party to the courts of Singapore."
+        }
+      ],
+      "droppedClaims": "none",
+      "noSeriousRisks": false,
+      "checks": [
+        {
+          "id": "unlimited-liability",
+          "text": "Unlimited liability: no cap on what the freelancer may have to pay"
+        },
+        {
+          "id": "losing-earlier-work",
+          "text": "Losing earlier work: the client takes ownership of things made before this job"
+        },
+        {
+          "id": "late-payment",
+          "text": "Payment later than 30 days after invoice, or only once the client is paid"
+        },
+        {
+          "id": "ownership-before-payment",
+          "text": "Ownership passes to the client before they have paid"
+        },
+        {
+          "id": "non-compete",
+          "text": "Non-compete: limits who else the freelancer may work for"
+        },
+        {
+          "id": "ending-without-pay",
+          "text": "Client can end the job without paying for work already done"
+        },
+        {
+          "id": "short-notice-ending",
+          "text": "Client can end the job at short notice, with payment for work done"
+        },
+        {
+          "id": "client-changes-terms",
+          "text": "Client can change the terms on their own"
+        },
+        {
+          "id": "private-arbitration",
+          "text": "Disputes must go to private arbitration, or no group claims"
+        },
+        {
+          "id": "renewal-or-exit-fee",
+          "text": "Automatic renewal or a fee for leaving"
+        }
+      ],
+      "untuned": false
+    }
+  }
+}

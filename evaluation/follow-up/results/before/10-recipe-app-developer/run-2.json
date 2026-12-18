@@ -1,0 +1,213 @@
+{
+  "kind": "analysis",
+  "run": 2,
+  "agreement": "10-recipe-app-developer",
+  "startedAt": "2026-12-17T09:04:14.327Z",
+  "seconds": 5.577,
+  "calls": [
+    {
+      "asked": "contract_summary",
+      "seconds": 3.267,
+      "cost": 0.00016125,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 1644,
+        "outputTokens": 459,
+        "reasoningTokens": 0,
+        "cost": 0.00016125
+      },
+      "reply": "{\"points\": [\n{\"quotes\": [\"The Developer will build a recipe app for phones and deliver it by 20 November 2026.\"], \"definitions\": [], \"claim\": \"You will build a recipe app for phones and deliver it to Saltmarsh Suppers by 20 November 2026.\"},\n{\"quotes\": [\"The Client will pay £7,500. A third is due on signature, a third on the test version and a third on delivery, each within 14 days of invoice.\"], \"definitions\": [], \"claim\": \"The client pays £7,500 in three parts: on signature, on the test version and on delivery, each within 14 days of the invoice.\"},\n{\"quotes\": [\"The app belongs to the Client once all three payments have been made. The Developer's earlier code stays the Developer's, and the Client may use it as part of the app.\"], \"definitions\": [], \"claim\": \"The app becomes the client's property once all three payments are made, but your earlier code stays yours and the client may use it as part of the app.\"},\n{\"quotes\": [\"The Developer will not use the Client's unpublished recipes, or the photographs of them, in a project for another customer. The Developer may make recipe apps for other customers.\"], \"definitions\": [], \"claim\": \"You must not use the client's unpublished recipes or their photographs in work for another customer, but you may make recipe apps for others.\"},\n{\"quotes\": [\"The Developer will fix faults in the app free of charge for 60 days after delivery.\"], \"definitions\": [], \"claim\": \"You will fix faults in the app free of charge for 60 days after delivery.\"},\n{\"quotes\": [\"The most that either party can be made to pay the other is £7,500.\"], \"definitions\": [], \"claim\": \"The most either side can be made to pay the other is £7,500.\"},\n{\"quotes\": [\"The Client may end this agreement with 30 days' written notice and will pay for the work done by the end date.\"], \"definitions\": [], \"claim\": \"The client can end the agreement with 30 days' written notice and will pay for the work done by the end date.\"}\n]}"
+    },
+    {
+      "asked": "contract_risks",
+      "seconds": 3.965,
+      "cost": 0.00018866,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2300,
+        "outputTokens": 464,
+        "reasoningTokens": 178,
+        "cost": 0.00018866
+      },
+      "reply": "{\"flags\":[{\"quotes\":[\"The Developer will not use the Client's unpublished recipes, or the photographs of them, in a project for another customer.\"],\"reading\":\"The Developer may not use the Client's unpublished recipes or photographs in work for other customers, and the Client gains.\",\"costsPerson\":true,\"checkId\":\"non-compete\",\"paidOnlyAfterClientIsPaid\":false,\"severity\":\"Low\",\"claim\":\"You can't use the client's unpublished recipes or their photographs in a project for another customer.\",\"notCovered\":\"when the recipes stop being unpublished\",\"dependsOn\":\"you build recipe apps for many customers\",\"gist\":\"Can't reuse client's recipes elsewhere\"},{\"quotes\":[\"The Client may end this agreement with 30 days' written notice and will pay for the work done by the end date.\"],\"reading\":\"The Client can end the agreement on 30 days' notice and pays only for work done by the end date, so the Developer loses the rest of the fee.\",\"costsPerson\":true,\"checkId\":\"short-notice-ending\",\"paidOnlyAfterClientIsPaid\":false,\"severity\":\"Medium\",\"claim\":\"The client can end the agreement on 30 days' notice and only has to pay for work done by that date.\",\"notCovered\":\"payment of the instalments already invoiced\",\"dependsOn\":\"the project is long\",\"gist\":\"Client can end on 30 days' notice\"}]}"
+    },
+    {
+      "asked": "counter_offers",
+      "seconds": 1.609,
+      "cost": 0.000083835,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 1567,
+        "outputTokens": 111,
+        "reasoningTokens": 0,
+        "cost": 0.000083835
+      },
+      "reply": "{\"offers\":[{\"flag\":1,\"wording\":\"The Developer may make recipe apps for other customers. The Developer will keep the Client's unpublished recipes, and the photographs of them, private and will not share them with anyone else.\"},{\"flag\":2,\"wording\":\"The Client may end this agreement with 30 days' written notice. If the Client ends it, the Client will pay for all work done up to the end date, plus a fair part of the fee for work in progress, within 14 days of invoice.\"}]}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "analysis": {
+      "summary": {
+        "points": [
+          {
+            "claim": "You will build a recipe app for phones and deliver it to Saltmarsh Suppers by 20 November 2026.",
+            "sources": [
+              {
+                "start": 100,
+                "end": 184,
+                "text": "The Developer will build a recipe app for phones and deliver it by 20 November 2026."
+              }
+            ]
+          },
+          {
+            "claim": "The client pays £7,500 in three parts: on signature, on the test version and on delivery, each within 14 days of the invoice.",
+            "sources": [
+              {
+                "start": 189,
+                "end": 330,
+                "text": "The Client will pay £7,500. A third is due on signature, a third on the test version and a third on delivery, each within 14 days of invoice."
+              }
+            ]
+          },
+          {
+            "claim": "The app becomes the client's property once all three payments are made, but your earlier code stays yours and the client may use it as part of the app.",
+            "sources": [
+              {
+                "start": 335,
+                "end": 502,
+                "text": "The app belongs to the Client once all three payments have been made. The Developer's earlier code stays the Developer's, and the Client may use it as part of the app."
+              }
+            ]
+          },
+          {
+            "claim": "You must not use the client's unpublished recipes or their photographs in work for another customer, but you may make recipe apps for others.",
+            "sources": [
+              {
+                "start": 507,
+                "end": 686,
+                "text": "The Developer will not use the Client's unpublished recipes, or the photographs of them, in a project for another customer. The Developer may make recipe apps for other customers."
+              }
+            ]
+          },
+          {
+            "claim": "You will fix faults in the app free of charge for 60 days after delivery.",
+            "sources": [
+              {
+                "start": 691,
+                "end": 774,
+                "text": "The Developer will fix faults in the app free of charge for 60 days after delivery."
+              }
+            ]
+          },
+          {
+            "claim": "The most either side can be made to pay the other is £7,500.",
+            "sources": [
+              {
+                "start": 779,
+                "end": 845,
+                "text": "The most that either party can be made to pay the other is £7,500."
+              }
+            ]
+          },
+          {
+            "claim": "The client can end the agreement with 30 days' written notice and will pay for the work done by the end date.",
+            "sources": [
+              {
+                "start": 850,
+                "end": 960,
+                "text": "The Client may end this agreement with 30 days' written notice and will pay for the work done by the end date."
+              }
+            ]
+          }
+        ],
+        "someDropped": false
+      },
+      "flags": [
+        {
+          "checkId": "non-compete",
+          "severity": "High",
+          "gist": "Can't reuse client's recipes elsewhere",
+          "claim": "You can't use the client's unpublished recipes or their photographs in a project for another customer.",
+          "notCovered": "This sentence doesn't mention when the recipes stop being unpublished.",
+          "dependsOn": "This matters more if you build recipe apps for many customers.",
+          "sources": [
+            {
+              "start": 507,
+              "end": 630,
+              "text": "The Developer will not use the Client's unpublished recipes, or the photographs of them, in a project for another customer."
+            }
+          ],
+          "counterOffer": "The Developer may make recipe apps for other customers. The Developer will keep the Client's unpublished recipes, and the photographs of them, private and will not share them with anyone else."
+        },
+        {
+          "checkId": "short-notice-ending",
+          "severity": "Low",
+          "gist": "Client can end on 30 days' notice",
+          "claim": "The client can end the agreement on 30 days' notice and only has to pay for work done by that date.",
+          "notCovered": "This sentence doesn't mention payment of the instalments already invoiced.",
+          "dependsOn": "This matters more if the project is long.",
+          "sources": [
+            {
+              "start": 850,
+              "end": 960,
+              "text": "The Client may end this agreement with 30 days' written notice and will pay for the work done by the end date."
+            }
+          ],
+          "counterOffer": "The Client may end this agreement with 30 days' written notice. If the Client ends it, the Client will pay for all work done up to the end date, plus a fair part of the fee for work in progress, within 14 days of invoice."
+        }
+      ],
+      "droppedClaims": "none",
+      "noSeriousRisks": false,
+      "checks": [
+        {
+          "id": "unlimited-liability",
+          "text": "Unlimited liability: no cap on what the freelancer may have to pay"
+        },
+        {
+          "id": "losing-earlier-work",
+          "text": "Losing earlier work: the client takes ownership of things made before this job"
+        },
+        {
+          "id": "late-payment",
+          "text": "Payment later than 30 days after invoice, or only once the client is paid"
+        },
+        {
+          "id": "ownership-before-payment",
+          "text": "Ownership passes to the client before they have paid"
+        },
+        {
+          "id": "non-compete",
+          "text": "Non-compete: limits who else the freelancer may work for"
+        },
+        {
+          "id": "ending-without-pay",
+          "text": "Client can end the job without paying for work already done"
+        },
+        {
+          "id": "short-notice-ending",
+          "text": "Client can end the job at short notice, with payment for work done"
+        },
+        {
+          "id": "client-changes-terms",
+          "text": "Client can change the terms on their own"
+        },
+        {
+          "id": "private-arbitration",
+          "text": "Disputes must go to private arbitration, or no group claims"
+        },
+        {
+          "id": "renewal-or-exit-fee",
+          "text": "Automatic renewal or a fee for leaving"
+        }
+      ],
+      "untuned": false
+    }
+  }
+}

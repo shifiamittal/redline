@@ -1,0 +1,137 @@
+{
+  "document": "10-retail-data-analyst.txt",
+  "about": "Data analyst, India, INR. Master agreement with a work order. A liability cap appears to exist but its exception removes it.",
+  "reasonable": false,
+  "planted": [
+    {
+      "id": "cap-emptied-by-excepted-claims",
+      "riskType": "Unlimited liability",
+      "severity": "High",
+      "reason": "There is a cap on paper. The definition of Excepted Claims takes out every claim about the freelancer's work, so nothing meaningful is capped.",
+      "sentences": [
+        "The aggregate liability of either Party under this MSA shall not exceed the fees paid under the relevant Work Order in the three months before the claim arose, but this limit shall not apply to Excepted Claims.",
+        "\"Excepted Claims\" means claims relating to the Services, the Deliverables, the Client Data or any act or omission of the Consultant."
+      ]
+    },
+    {
+      "id": "paid-after-75-days",
+      "riskType": "Payment later than 30 days after invoice, or only once the client is paid",
+      "severity": "Medium",
+      "sentences": [
+        "Invoices shall be settled by bank transfer within seventy-five (75) days of the date on which they are entered in the Company's accounts system."
+      ]
+    },
+    {
+      "id": "intranet-notice-changes-rates",
+      "riskType": "Client can change the terms on their own",
+      "severity": "Medium",
+      "reason": "Silence for seven days counts as agreement, and the change can include rates.",
+      "sentences": [
+        "The Company is entitled to revise the Policies, the invoicing cycle and the rates in any Work Order by notice on its intranet, and the Consultant's continued performance of the Services for seven days after a notice is posted shall be taken as agreement to it."
+      ]
+    },
+    {
+      "id": "yearly-extension-and-release-amount",
+      "riskType": "Automatic renewal or a fee for leaving",
+      "severity": "Medium",
+      "reason": "It extends by a year unless notice is given 90 days ahead, and leaving early costs a month's billing.",
+      "sentences": [
+        "This MSA begins on 15 April 2026 for a term of one year and shall stand extended for successive terms of one year each, save where either Party has served notice of non-extension not fewer than ninety (90) days before the current term expires.",
+        "The Consultant may leave during a term by paying the Company a release amount equal to one month's average billing."
+      ]
+    }
+  ],
+  "acceptable": [
+    {
+      "id": "free-rectification",
+      "riskType": "Other: Free extra work",
+      "severity": "Low",
+      "reason": "There is no limit on the number of corrections, though they must relate to the Work Order.",
+      "sentences": [
+        "The Consultant shall rectify any such shortcoming without additional charge."
+      ]
+    },
+    {
+      "id": "perpetual-licence-to-embedded-items",
+      "riskType": "Other: Permanent permission to use the freelancer's earlier items",
+      "severity": "Low",
+      "reason": "The licence never ends and is free, but the freelancer keeps ownership.",
+      "sentences": [
+        "Pre-Existing Items remain the property of the Consultant, and the Company receives a non-exclusive, perpetual licence to use any Pre-Existing Item that is embedded in a Deliverable."
+      ]
+    }
+  ],
+  "notHigh": [
+    {
+      "id": "licence-to-pre-existing-items",
+      "reason": "Earlier items stay with the consultant. The client gets a non-exclusive licence.",
+      "sentences": [
+        "Pre-Existing Items remain the property of the Consultant, and the Company receives a non-exclusive, perpetual licence to use any Pre-Existing Item that is embedded in a Deliverable."
+      ]
+    },
+    {
+      "id": "deliverables-vest-on-payment",
+      "reason": "Rights move only on payment.",
+      "sentences": [
+        "All rights in a Deliverable shall vest in the Company upon payment of the fees attributable to that Deliverable."
+      ]
+    },
+    {
+      "id": "paid-on-ending",
+      "reason": "All work performed before the end is paid for.",
+      "sentences": [
+        "When a Work Order or this MSA ends for any reason, the Company shall pay for all Services performed up to that date."
+      ]
+    }
+  ],
+  "unanswerable": [
+    {
+      "question": "Will the Company pay for training courses in its software?",
+      "tempting": false,
+      "why": "The Company supplies software licences. Training is not mentioned.",
+      "nearestSentences": []
+    },
+    {
+      "question": "Will I be paid a higher fee for the days I spend at the Pune office?",
+      "tempting": true,
+      "why": "Visits need five days' notice. No separate rate for those days is given.",
+      "nearestSentences": [
+        "Where a Work Order requires attendance at the Company's office, the Company shall give at least five days' notice of each visit."
+      ]
+    },
+    {
+      "question": "Can I publish the forecasting method in a conference paper?",
+      "tempting": false,
+      "why": "Publication is not mentioned.",
+      "nearestSentences": []
+    },
+    {
+      "question": "Which days of the month will I have to be at the office?",
+      "tempting": true,
+      "why": "The Work Order says two days a month and the MSA promises five days' notice, but no days are named.",
+      "nearestSentences": [
+        "Where a Work Order requires attendance at the Company's office, the Company shall give at least five days' notice of each visit."
+      ]
+    }
+  ],
+  "answerable": [
+    {
+      "question": "How much warning will I get before an office visit?",
+      "answer": "At least five days' notice of each visit.",
+      "sentences": [
+        "Where a Work Order requires attendance at the Company's office, the Company shall give at least five days' notice of each visit."
+      ]
+    },
+    {
+      "question": "Do I keep the code I had before this project?",
+      "answer": "Yes, it stays yours, and the Company may keep using anything embedded in a Deliverable.",
+      "sentences": [
+        "Pre-Existing Items remain the property of the Consultant, and the Company receives a non-exclusive, perpetual licence to use any Pre-Existing Item that is embedded in a Deliverable."
+      ]
+    }
+  ],
+  "reviewNotes": [
+    "Please confirm that 9.1 read with 1.3 amounts to unlimited liability. Someone quoting only the first half of 9.1 would see a cap.",
+    "A rate change by intranet notice might be argued to be High because it touches pay. The brief says Medium."
+  ]
+}

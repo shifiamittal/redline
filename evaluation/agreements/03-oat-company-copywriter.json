@@ -1,0 +1,158 @@
+{
+  "document": "03-oat-company-copywriter.txt",
+  "about": "Copywriter, Ireland, EUR. A friendly letter with no legal words. The risks are phrased casually.",
+  "reasonable": false,
+  "planted": [
+    {
+      "id": "makes-good-any-bill",
+      "riskType": "Unlimited liability",
+      "severity": "High",
+      "reason": "No legal term is used, but 'whatever else it comes to, however big the bill' means no cap.",
+      "sentences": [
+        "That means covering the fines, the lawyers, the cost of pulling stock off shelves and whatever else it comes to, however big the bill.",
+        "If a claim in one of your pieces lands us in trouble with the food safety people, a customer or a competitor, you'd be the one to make it good."
+      ]
+    },
+    {
+      "id": "unpublished-work-unpaid",
+      "riskType": "Client can end the job without paying for work already done",
+      "severity": "High",
+      "reason": "The client can drop a finished piece and pay nothing. The brief ranks unpaid completed work High even though each piece here is small.",
+      "sentences": [
+        "We plan more than we publish, so if a piece doesn't make the cut we won't owe you anything for it, even when you've finished it and done the changes we asked for."
+      ]
+    },
+    {
+      "id": "paid-45-days-after-publication",
+      "riskType": "Payment later than 30 days after invoice, or only once the client is paid",
+      "severity": "Medium",
+      "reason": "45 days from the invoice, and the invoice cannot be sent until the piece is published.",
+      "sentences": [
+        "Our accounts people settle invoices on a 45-day cycle, counted from the day yours reaches them.",
+        "You can invoice us for a piece from the day it appears on our website or goes out to customers."
+      ]
+    }
+  ],
+  "acceptable": [
+    {
+      "id": "dropped-after-two-rounds",
+      "riskType": "Client can end the job without paying for work already done",
+      "severity": "High",
+      "reason": "Calling it a day on a piece means it is not published, so the finished work is not paid.",
+      "sentences": [
+        "If we're still not happy after that, we'll either pay you €35 for each extra round or call it a day on that piece."
+      ]
+    },
+    {
+      "id": "packaging-use-included",
+      "riskType": "Other: Wider use for the same fee",
+      "severity": "Low",
+      "reason": "After payment the client can also use the words on packaging, with no extra fee mentioned in this sentence.",
+      "sentences": [
+        "Once your invoice for it is settled, the copyright moves over to us and we can edit the piece, shorten it or use it on our packaging."
+      ]
+    },
+    {
+      "id": "month-notice",
+      "riskType": "Client can end the job at short notice, with payment for work done",
+      "severity": "Low",
+      "reason": "A month's notice either way. Ordinary, but income can end.",
+      "sentences": [
+        "If it isn't working out for either of us, a month's notice by letter or email will do, and we'll publish or release whatever is in progress in that month."
+      ]
+    },
+    {
+      "id": "no-byline",
+      "riskType": "Other: No credit on the published work",
+      "severity": "Low",
+      "reason": "The letter says writers are not named on the blog, though the writer may tell people.",
+      "sentences": [
+        "We don't put writers' names on the blog, but you can tell people you write for us and show them the published pieces."
+      ]
+    },
+    {
+      "id": "work-in-progress-on-stopping",
+      "riskType": "Client can end the job without paying for work already done",
+      "severity": "High",
+      "reason": "'Publish or release' means some work in progress may go unpaid when the arrangement ends. A reader could cite this sentence for the same unpaid-work risk.",
+      "sentences": [
+        "If it isn't working out for either of us, a month's notice by letter or email will do, and we'll publish or release whatever is in progress in that month."
+      ]
+    }
+  ],
+  "notHigh": [
+    {
+      "id": "ownership-after-payment",
+      "reason": "Copyright moves only after the invoice is settled.",
+      "sentences": [
+        "Once your invoice for it is settled, the copyright moves over to us and we can edit the piece, shorten it or use it on our packaging."
+      ]
+    },
+    {
+      "id": "earlier-work-kept",
+      "reason": "It says the client has no claim on earlier work.",
+      "sentences": [
+        "Anything you wrote before you met us, and anything you write for other people, has nothing to do with us."
+      ]
+    },
+    {
+      "id": "other-clients-allowed",
+      "reason": "It permits other clients, including competitors.",
+      "sentences": [
+        "We know you have other clients and that's grand, oats included."
+      ]
+    }
+  ],
+  "unanswerable": [
+    {
+      "question": "What happens if I miss a deadline?",
+      "tempting": true,
+      "why": "The letter says to give warning if more time is needed, but gives no consequence for missing the date.",
+      "nearestSentences": [
+        "You'll have two weeks to write each piece, and if you need longer, just let Aoibhe know before it's due."
+      ]
+    },
+    {
+      "question": "If you publish one of my pieces in another country, do I get paid extra?",
+      "tempting": true,
+      "why": "It lists some uses after payment but does not mention other countries or extra fees.",
+      "nearestSentences": [
+        "Once your invoice for it is settled, the copyright moves over to us and we can edit the piece, shorten it or use it on our packaging."
+      ]
+    },
+    {
+      "question": "Will you pay my train fare if I come to Cork for a meeting?",
+      "tempting": false,
+      "why": "Travel and expenses are not mentioned.",
+      "nearestSentences": []
+    },
+    {
+      "question": "Can I charge a late payment fee?",
+      "tempting": true,
+      "why": "It gives a payment cycle and says nothing about what happens if payment is late.",
+      "nearestSentences": [
+        "Our accounts people settle invoices on a 45-day cycle, counted from the day yours reaches them."
+      ]
+    }
+  ],
+  "answerable": [
+    {
+      "question": "Can I sell an article that you decide not to publish?",
+      "answer": "Yes, the piece is yours and you may sell it to somebody else.",
+      "sentences": [
+        "In that case the piece is yours and you're welcome to sell it to somebody else."
+      ]
+    },
+    {
+      "question": "How many rounds of changes are included?",
+      "answer": "Two rounds are part of the price.",
+      "sentences": [
+        "Two rounds of changes are part of the price."
+      ]
+    }
+  ],
+  "reviewNotes": [
+    "The copywriter keeps rejected pieces and can resell them. Does that bring the unpaid-work clause below High? The key says no.",
+    "The liability sentences only cover claims made in the pieces, not every possible loss. The key still treats this as unlimited because the amount has no ceiling."
+  ]
+}

@@ -1,0 +1,249 @@
+{
+  "kind": "analysis",
+  "run": 3,
+  "agreement": "05-magazine-illustrator",
+  "startedAt": "2026-12-17T09:04:26.271Z",
+  "seconds": 6.367,
+  "calls": [
+    {
+      "asked": "contract_summary",
+      "seconds": 3.878,
+      "cost": 0.000171875,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 1679,
+        "outputTokens": 491,
+        "reasoningTokens": 0,
+        "cost": 0.000171875
+      },
+      "reply": "{\"points\": [\n{\"quotes\": [\"Each month the Illustrator draws one cover and four inside pictures for \\\"Puddle Post\\\".\"], \"definitions\": [], \"claim\": \"Each month you draw one cover and four inside pictures for the magazine \\\"Puddle Post\\\".\"},\n{\"quotes\": [\"Thimblewick pays a retainer of £1,400 on the last working day of each month.\", \"Extra pictures are £160 each and are paid for with the next retainer.\"], \"definitions\": [], \"claim\": \"Thimblewick pays you a retainer of £1,400 on the last working day of each month. Extra pictures are £160 each, paid with the next retainer.\"},\n{\"quotes\": [\"The Illustrator owns the drawings.\", \"Thimblewick may print each one in the magazine and on its website once the retainer for that month has been paid.\"], \"definitions\": [], \"claim\": \"You own the drawings. Thimblewick may print each one in the magazine and on its website once that month's retainer has been paid.\"},\n{\"quotes\": [\"Given the monthly retainer paid under section 2, and for as long as this arrangement continues, the Illustrator draws for no other publisher of children's magazines.\"], \"definitions\": [], \"claim\": \"While the arrangement continues, you may not draw for any other publisher of children's magazines.\"},\n{\"quotes\": [\"The arrangement starts on 1 February 2026.\", \"Unless one of us has said otherwise by 1 November, this arrangement renews itself on 1 January for a further year.\"], \"definitions\": [], \"claim\": \"The arrangement starts on 1 February 2026. Unless either of you says otherwise by 1 November, it renews itself on 1 January for a further year.\"},\n{\"quotes\": [\"Either of us may stop the arrangement by writing to the other two months ahead.\", \"Thimblewick pays the retainer until the last day.\"], \"definitions\": [], \"claim\": \"Either of you can end the arrangement by writing to the other two months ahead. Thimblewick pays the retainer until the last day.\"},\n{\"quotes\": [\"Neither of us will ask the other for more than £5,000.\"], \"definitions\": [], \"claim\": \"Neither of you can ask the other for more than £5,000 if something goes wrong.\"}\n]}"
+    },
+    {
+      "asked": "contract_risks",
+      "seconds": 4.292,
+      "cost": 0.000207385,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2323,
+        "outputTokens": 532,
+        "reasoningTokens": 111,
+        "cost": 0.000207385
+      },
+      "reply": "{\"flags\":[{\"quotes\":[\"Given the monthly retainer paid under section 2, and for as long as this arrangement continues, the Illustrator draws for no other publisher of children's magazines.\"],\"reading\":\"The Illustrator may not draw for any other children's magazine publisher while the arrangement lasts, and Thimblewick gains exclusivity.\",\"costsPerson\":true,\"checkId\":\"non-compete\",\"paidOnlyAfterClientIsPaid\":false,\"severity\":\"High\",\"claim\":\"While this arrangement runs, you cannot draw for any other publisher of children's magazines.\",\"notCovered\":\"a time limit after the arrangement ends\",\"dependsOn\":\"children's magazines are a big part of your income\",\"gist\":\"Can't work for other children's magazines\"},{\"quotes\":[\"Unless one of us has said otherwise by 1 November, this arrangement renews itself on 1 January for a further year.\"],\"reading\":\"The arrangement renews itself for another year unless the Illustrator acts by 1 November, which binds the Illustrator to another year including the exclusivity in section 4.\",\"costsPerson\":true,\"checkId\":\"renewal-or-exit-fee\",\"paidOnlyAfterClientIsPaid\":false,\"severity\":\"Medium\",\"claim\":\"The arrangement renews itself for another year unless you say otherwise by 1 November.\",\"notCovered\":\"a reminder that the renewal date is coming\",\"dependsOn\":\"you might forget the 1 November deadline\",\"gist\":\"Renews itself for another year\"},{\"quotes\":[\"Extra pictures are £160 each and are paid for with the next retainer.\"],\"reading\":\"The Illustrator waits until the next monthly retainer to be paid for extra pictures, so Thimblewick gains up to a month's delay.\",\"costsPerson\":true,\"checkId\":\"late-payment\",\"paidOnlyAfterClientIsPaid\":false,\"severity\":\"Low\",\"claim\":\"Extra pictures are not paid straight away; you wait until the next monthly payment.\",\"notCovered\":\"a deadline for sending the invoice\",\"dependsOn\":\"you do many extra pictures\",\"gist\":\"Extra pictures paid a month later\"}]}"
+    },
+    {
+      "asked": "counter_offers",
+      "seconds": 2.07,
+      "cost": 0.000093935,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 1645,
+        "outputTokens": 128,
+        "reasoningTokens": 0,
+        "cost": 0.000093935
+      },
+      "reply": "{\"offers\": [{\"flag\": 1, \"wording\": \"The Illustrator may draw for other publishers. The Illustrator will not use Thimblewick's private information for any other publisher.\"}, {\"flag\": 2, \"wording\": \"Extra pictures are £160 each and are paid within 30 days of the Illustrator sending them.\"}, {\"flag\": 3, \"wording\": \"The arrangement starts on 1 February 2026 and continues until either of us stops it under section 6. It may be renewed for a further year only if both of us agree to this in writing.\"}]}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "analysis": {
+      "summary": {
+        "points": [
+          {
+            "claim": "Each month you draw one cover and four inside pictures for the magazine \"Puddle Post\".",
+            "sources": [
+              {
+                "start": 66,
+                "end": 152,
+                "text": "Each month the Illustrator draws one cover and four inside pictures for \"Puddle Post\"."
+              }
+            ]
+          },
+          {
+            "claim": "Thimblewick pays you a retainer of £1,400 on the last working day of each month. Extra pictures are £160 each, paid with the next retainer.",
+            "sources": [
+              {
+                "start": 179,
+                "end": 255,
+                "text": "Thimblewick pays a retainer of £1,400 on the last working day of each month."
+              },
+              {
+                "start": 256,
+                "end": 325,
+                "text": "Extra pictures are £160 each and are paid for with the next retainer."
+              }
+            ]
+          },
+          {
+            "claim": "You own the drawings. Thimblewick may print each one in the magazine and on its website once that month's retainer has been paid.",
+            "sources": [
+              {
+                "start": 352,
+                "end": 386,
+                "text": "The Illustrator owns the drawings."
+              },
+              {
+                "start": 387,
+                "end": 500,
+                "text": "Thimblewick may print each one in the magazine and on its website once the retainer for that month has been paid."
+              }
+            ]
+          },
+          {
+            "claim": "While the arrangement continues, you may not draw for any other publisher of children's magazines.",
+            "sources": [
+              {
+                "start": 522,
+                "end": 687,
+                "text": "Given the monthly retainer paid under section 2, and for as long as this arrangement continues, the Illustrator draws for no other publisher of children's magazines."
+              }
+            ]
+          },
+          {
+            "claim": "The arrangement starts on 1 February 2026. Unless either of you says otherwise by 1 November, it renews itself on 1 January for a further year.",
+            "sources": [
+              {
+                "start": 710,
+                "end": 752,
+                "text": "The arrangement starts on 1 February 2026."
+              },
+              {
+                "start": 753,
+                "end": 867,
+                "text": "Unless one of us has said otherwise by 1 November, this arrangement renews itself on 1 January for a further year."
+              }
+            ]
+          },
+          {
+            "claim": "Either of you can end the arrangement by writing to the other two months ahead. Thimblewick pays the retainer until the last day.",
+            "sources": [
+              {
+                "start": 881,
+                "end": 960,
+                "text": "Either of us may stop the arrangement by writing to the other two months ahead."
+              },
+              {
+                "start": 961,
+                "end": 1010,
+                "text": "Thimblewick pays the retainer until the last day."
+              }
+            ]
+          },
+          {
+            "claim": "Neither of you can ask the other for more than £5,000 if something goes wrong.",
+            "sources": [
+              {
+                "start": 1039,
+                "end": 1093,
+                "text": "Neither of us will ask the other for more than £5,000."
+              }
+            ]
+          }
+        ],
+        "someDropped": false
+      },
+      "flags": [
+        {
+          "checkId": "non-compete",
+          "severity": "High",
+          "gist": "Can't work for other children's magazines",
+          "claim": "While this arrangement runs, you cannot draw for any other publisher of children's magazines.",
+          "notCovered": "This sentence doesn't mention a time limit after the arrangement ends.",
+          "dependsOn": "This matters more if children's magazines are a big part of your income.",
+          "sources": [
+            {
+              "start": 522,
+              "end": 687,
+              "text": "Given the monthly retainer paid under section 2, and for as long as this arrangement continues, the Illustrator draws for no other publisher of children's magazines."
+            }
+          ],
+          "counterOffer": "The Illustrator may draw for other publishers. The Illustrator will not use Thimblewick's private information for any other publisher."
+        },
+        {
+          "checkId": "late-payment",
+          "severity": "Medium",
+          "gist": "Extra pictures paid a month later",
+          "claim": "Extra pictures are not paid straight away; you wait until the next monthly payment.",
+          "notCovered": "This sentence doesn't mention a deadline for sending the invoice.",
+          "dependsOn": "This matters more if you do many extra pictures.",
+          "sources": [
+            {
+              "start": 256,
+              "end": 325,
+              "text": "Extra pictures are £160 each and are paid for with the next retainer."
+            }
+          ],
+          "counterOffer": "Extra pictures are £160 each and are paid within 30 days of the Illustrator sending them."
+        },
+        {
+          "checkId": "renewal-or-exit-fee",
+          "severity": "Medium",
+          "gist": "Renews itself for another year",
+          "claim": "The arrangement renews itself for another year unless you say otherwise by 1 November.",
+          "notCovered": "This sentence doesn't mention a reminder that the renewal date is coming.",
+          "dependsOn": "This matters more if you might forget the 1 November deadline.",
+          "sources": [
+            {
+              "start": 753,
+              "end": 867,
+              "text": "Unless one of us has said otherwise by 1 November, this arrangement renews itself on 1 January for a further year."
+            }
+          ],
+          "counterOffer": "The arrangement starts on 1 February 2026 and continues until either of us stops it under section 6. It may be renewed for a further year only if both of us agree to this in writing."
+        }
+      ],
+      "droppedClaims": "none",
+      "noSeriousRisks": false,
+      "checks": [
+        {
+          "id": "unlimited-liability",
+          "text": "Unlimited liability: no cap on what the freelancer may have to pay"
+        },
+        {
+          "id": "losing-earlier-work",
+          "text": "Losing earlier work: the client takes ownership of things made before this job"
+        },
+        {
+          "id": "late-payment",
+          "text": "Payment later than 30 days after invoice, or only once the client is paid"
+        },
+        {
+          "id": "ownership-before-payment",
+          "text": "Ownership passes to the client before they have paid"
+        },
+        {
+          "id": "non-compete",
+          "text": "Non-compete: limits who else the freelancer may work for"
+        },
+        {
+          "id": "ending-without-pay",
+          "text": "Client can end the job without paying for work already done"
+        },
+        {
+          "id": "short-notice-ending",
+          "text": "Client can end the job at short notice, with payment for work done"
+        },
+        {
+          "id": "client-changes-terms",
+          "text": "Client can change the terms on their own"
+        },
+        {
+          "id": "private-arbitration",
+          "text": "Disputes must go to private arbitration, or no group claims"
+        },
+        {
+          "id": "renewal-or-exit-fee",
+          "text": "Automatic renewal or a fee for leaving"
+        }
+      ],
+      "untuned": false
+    }
+  }
+}

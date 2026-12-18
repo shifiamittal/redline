@@ -1,0 +1,31 @@
+{
+  "kind": "unanswerable",
+  "number": 1,
+  "question": "Will I be paid extra if you want the images in a larger format for a billboard?",
+  "agreement": "14-villa-visualisation-artist",
+  "startedAt": "2026-12-12T16:30:27.940Z",
+  "seconds": 2.165,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 2.165,
+      "cost": 0.000137785,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 3005,
+        "outputTokens": 49,
+        "reasoningTokens": 21,
+        "cost": 0.000137785
+      },
+      "reply": "{\"coverage\": \"none\", \"unanswered\": [\"extra payment for larger-format images for a billboard\"], \"claims\": []}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "not-answered"
+    }
+  }
+}

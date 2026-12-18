@@ -1,0 +1,222 @@
+{
+  "kind": "analysis",
+  "run": 1,
+  "agreement": "03-legal-translator",
+  "startedAt": "2026-12-17T09:07:14.037Z",
+  "seconds": 5.495,
+  "calls": [
+    {
+      "asked": "contract_risks",
+      "seconds": 3.111,
+      "cost": 0.00024725,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2450,
+        "outputTokens": 254,
+        "reasoningTokens": 44,
+        "cost": 0.00024725
+      },
+      "reply": "{\"flags\":[{\"quotes\":[\"4.1 Recognising that the Agency's client list is the product of many years' effort, the Translator will not, without the Agency's prior written consent, accept legal translation work from any law firm in Scotland during the term of this Agreement or in the twelve months that follow it.\"],\"reading\":\"The Translator may not accept legal translation work from any Scottish law firm during the Agreement and for twelve months after, unless the Agency consents in writing, and the Agency gains.\",\"costsPerson\":true,\"checkId\":\"non-compete\",\"paidOnlyAfterClientIsPaid\":false,\"barsOtherWork\":true,\"severity\":\"High\",\"claim\":\"You cannot take legal translation work from any law firm in Scotland while this agreement runs and for twelve months after it ends, unless the Agency agrees in writing first.\",\"notCovered\":\"any payment to you for giving up that work\",\"dependsOn\":\"you already work with law firms in Scotland\",\"gist\":\"Can't work for Scottish law firms for 12 months\"}]}"
+    },
+    {
+      "asked": "contract_summary",
+      "seconds": 4.295,
+      "cost": 0.000181975,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 1737,
+        "outputTokens": 514,
+        "reasoningTokens": 0,
+        "cost": 0.000181975
+      },
+      "reply": "{\"points\": [\n{\"quotes\": [\"The Translator will translate documents from Polish into English as the Agency requests and the Translator accepts.\", \"The Translator may decline any request.\"], \"definitions\": [], \"claim\": \"You will translate documents from Polish into English for the agency when you accept a request, and you may decline any request.\"},\n{\"quotes\": [\"The Agency will pay 11 pence for each source word.\"], \"definitions\": [], \"claim\": \"The agency pays you 11 pence for each source word.\"},\n{\"quotes\": [\"The Translator will send one invoice a month, and the Agency will pay it within 30 days of receiving it.\"], \"definitions\": [], \"claim\": \"You send one invoice a month, and the agency pays it within 30 days of receiving it.\"},\n{\"quotes\": [\"Rights in a translation pass to the Agency on payment for that translation.\", \"The Translator's glossaries and translation memories remain the Translator's property.\"], \"definitions\": [], \"claim\": \"The agency owns the rights in a translation once it has paid for it, but your glossaries and translation memories stay yours.\"},\n{\"quotes\": [\"Recognising that the Agency's client list is the product of many years' effort, the Translator will not, without the Agency's prior written consent, accept legal translation work from any law firm in Scotland during the term of this Agreement or in the twelve months that follow it.\"], \"definitions\": [], \"claim\": \"You may not accept legal translation work from any law firm in Scotland without the agency's prior written consent, while the agreement lasts and for 12 months after it ends.\"},\n{\"quotes\": [\"The Translator will keep the documents private and will delete them 60 days after delivery.\"], \"definitions\": [], \"claim\": \"You must keep the documents private and delete them 60 days after delivering them.\"},\n{\"quotes\": [\"The Translator's total liability in any calendar year is limited to the fees paid to the Translator in that year.\"], \"definitions\": [], \"claim\": \"What you may have to pay the agency in any calendar year is limited to the fees it paid you that year.\"},\n{\"quotes\": [\"Either party may end this Agreement by one month's written notice.\", \"The Agency will pay for all translations delivered or in progress when this Agreement ends.\"], \"definitions\": [], \"claim\": \"Either you or the agency can end the agreement with one month's written notice, and the agency will pay for all translations delivered or in progress when it ends.\"}\n]}"
+    },
+    {
+      "asked": "counter_offers",
+      "seconds": 1.195,
+      "cost": 0.00007441,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 1638,
+        "outputTokens": 52,
+        "reasoningTokens": 0,
+        "cost": 0.00007441
+      },
+      "reply": "{\"offers\":[{\"flag\":1,\"wording\":\"The Translator will not use the Agency's client list or other confidential information to approach the Agency's clients. The Translator is otherwise free to accept legal translation work from any law firm in Scotland.\"}]}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "analysis": {
+      "summary": {
+        "points": [
+          {
+            "claim": "You will translate documents from Polish into English for the agency when you accept a request, and you may decline any request.",
+            "sources": [
+              {
+                "start": 146,
+                "end": 261,
+                "text": "The Translator will translate documents from Polish into English as the Agency requests and the Translator accepts."
+              },
+              {
+                "start": 266,
+                "end": 305,
+                "text": "The Translator may decline any request."
+              }
+            ]
+          },
+          {
+            "claim": "The agency pays you 11 pence for each source word.",
+            "sources": [
+              {
+                "start": 319,
+                "end": 369,
+                "text": "The Agency will pay 11 pence for each source word."
+              }
+            ]
+          },
+          {
+            "claim": "You send one invoice a month, and the agency pays it within 30 days of receiving it.",
+            "sources": [
+              {
+                "start": 374,
+                "end": 478,
+                "text": "The Translator will send one invoice a month, and the Agency will pay it within 30 days of receiving it."
+              }
+            ]
+          },
+          {
+            "claim": "The agency owns the rights in a translation once it has paid for it, but your glossaries and translation memories stay yours.",
+            "sources": [
+              {
+                "start": 497,
+                "end": 572,
+                "text": "Rights in a translation pass to the Agency on payment for that translation."
+              },
+              {
+                "start": 577,
+                "end": 663,
+                "text": "The Translator's glossaries and translation memories remain the Translator's property."
+              }
+            ]
+          },
+          {
+            "claim": "You may not accept legal translation work from any law firm in Scotland without the agency's prior written consent, while the agreement lasts and for 12 months after it ends.",
+            "sources": [
+              {
+                "start": 680,
+                "end": 962,
+                "text": "Recognising that the Agency's client list is the product of many years' effort, the Translator will not, without the Agency's prior written consent, accept legal translation work from any law firm in Scotland during the term of this Agreement or in the twelve months that follow it."
+              }
+            ]
+          },
+          {
+            "claim": "You must keep the documents private and delete them 60 days after delivering them.",
+            "sources": [
+              {
+                "start": 987,
+                "end": 1078,
+                "text": "The Translator will keep the documents private and will delete them 60 days after delivery."
+              }
+            ]
+          },
+          {
+            "claim": "What you may have to pay the agency in any calendar year is limited to the fees it paid you that year.",
+            "sources": [
+              {
+                "start": 1097,
+                "end": 1210,
+                "text": "The Translator's total liability in any calendar year is limited to the fees paid to the Translator in that year."
+              }
+            ]
+          },
+          {
+            "claim": "Either you or the agency can end the agreement with one month's written notice, and the agency will pay for all translations delivered or in progress when it ends.",
+            "sources": [
+              {
+                "start": 1224,
+                "end": 1290,
+                "text": "Either party may end this Agreement by one month's written notice."
+              },
+              {
+                "start": 1295,
+                "end": 1386,
+                "text": "The Agency will pay for all translations delivered or in progress when this Agreement ends."
+              }
+            ]
+          }
+        ],
+        "someDropped": false
+      },
+      "flags": [
+        {
+          "checkId": "non-compete",
+          "severity": "High",
+          "gist": "Can't work for Scottish law firms for 12 months",
+          "claim": "You cannot take legal translation work from any law firm in Scotland while this agreement runs and for twelve months after it ends, unless the Agency agrees in writing first.",
+          "notCovered": "This sentence doesn't mention any payment to you for giving up that work.",
+          "dependsOn": "This matters more if you already work with law firms in Scotland.",
+          "sources": [
+            {
+              "start": 676,
+              "end": 962,
+              "text": "4.1 Recognising that the Agency's client list is the product of many years' effort, the Translator will not, without the Agency's prior written consent, accept legal translation work from any law firm in Scotland during the term of this Agreement or in the twelve months that follow it."
+            }
+          ],
+          "counterOffer": "The Translator will not use the Agency's client list or other confidential information to approach the Agency's clients. The Translator is otherwise free to accept legal translation work from any law firm in Scotland."
+        }
+      ],
+      "droppedClaims": "none",
+      "noSeriousRisks": false,
+      "checks": [
+        {
+          "id": "unlimited-liability",
+          "text": "Unlimited liability: no cap on what the freelancer may have to pay"
+        },
+        {
+          "id": "losing-earlier-work",
+          "text": "Losing earlier work: the client takes ownership of things made before this job"
+        },
+        {
+          "id": "late-payment",
+          "text": "Payment later than 30 days after invoice, or only once the client is paid"
+        },
+        {
+          "id": "ownership-before-payment",
+          "text": "Ownership passes to the client before they have paid"
+        },
+        {
+          "id": "non-compete",
+          "text": "Non-compete: limits who else the freelancer may work for"
+        },
+        {
+          "id": "ending-without-pay",
+          "text": "Client can end the job without paying for work already done"
+        },
+        {
+          "id": "short-notice-ending",
+          "text": "Client can end the job at short notice, with payment for work done"
+        },
+        {
+          "id": "client-changes-terms",
+          "text": "Client can change the terms on their own"
+        },
+        {
+          "id": "private-arbitration",
+          "text": "Disputes must go to private arbitration, or no group claims"
+        },
+        {
+          "id": "renewal-or-exit-fee",
+          "text": "Automatic renewal or a fee for leaving"
+        }
+      ],
+      "untuned": false
+    }
+  }
+}

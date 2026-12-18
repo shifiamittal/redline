@@ -1,0 +1,479 @@
+{
+  "kind": "analysis",
+  "run": 1,
+  "agreement": "04-mine-safety-video-order",
+  "startedAt": "2026-12-17T09:08:47.681Z",
+  "seconds": 17.682,
+  "calls": [
+    {
+      "asked": "contract_summary",
+      "seconds": 7.432,
+      "cost": 0.000420275,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2441,
+        "outputTokens": 1256,
+        "reasoningTokens": 0,
+        "cost": 0.000420275
+      },
+      "reply": "{\"points\": [\n{\"quotes\": [\"Item 1: Script and shot list for a safety induction video / 1,600\", \"Item 2: Three filming days at the Buyer's training yard, including camera operator and sound / 6,900\", \"Item 3: Editing, captions and one 12-minute finished video / 4,200\", \"Item 4: Six short clips of up to 60 seconds cut from the same footage / 1,500\", \"Total / 14,200\"], \"definitions\": [], \"claim\": \"You agree to write a script and shot list, film for three days at the buyer's training yard, edit a 12-minute safety video and cut six short clips, for a total of 14,200 AUD excluding GST.\"},\n{\"quotes\": [\"The prices on the face of this order are fixed and include travel, equipment hire, music licences and all other costs.\", \"No extra charge is payable unless the Buyer has issued an amended order.\"], \"definitions\": [], \"claim\": \"The prices are fixed and cover travel, equipment hire, music licences and all other costs, so you cannot charge more unless the buyer issues an amended order.\"},\n{\"quotes\": [\"The Supplier may invoice each Item once it has been delivered.\", \"Invoices must quote the order number.\", \"Correct invoices are paid on the 90th day after receipt.\", \"An invoice that does not quote the order number will be returned and may be submitted again.\"], \"definitions\": [], \"claim\": \"You can invoice each item once it is delivered, and correct invoices are paid 90 days after the buyer receives them. Invoices must quote the order number or they will be returned.\"},\n{\"quotes\": [\"Delivery date for Items 3 and 4: 26 June 2026\"], \"definitions\": [], \"claim\": \"The finished video and the six short clips are due on 26 June 2026.\"},\n{\"quotes\": [\"All footage, sound recordings, scripts and edited material belong to the Buyer as and when they are recorded or written, and delivery or payment is not a condition of that ownership.\", \"Stock footage, music and software that the Supplier held before this order remain the Supplier's property, and the Buyer may use them only as part of the finished video and clips.\", \"The Supplier must hand over the original camera files with Item 3.\"], \"definitions\": [], \"claim\": \"All footage, sound recordings, scripts and edited material belong to the buyer as soon as they are recorded or written, even before payment. You keep stock footage, music and software you already owned, and you must hand over the original camera files with the finished video.\"},\n{\"quotes\": [\"The Supplier accepts this order by signing it or by starting work on any Item.\", \"These conditions apply in place of any conditions printed on the Supplier's quotation or invoice.\"], \"definitions\": [], \"claim\": \"You accept the order by signing it or by starting work on any item, and the buyer's conditions replace any conditions on your quotation or invoice.\"},\n{\"quotes\": [\"If an Item is delivered after its delivery date for a reason within the Supplier's control, the Buyer may deduct 2% of the price of that Item for each day of delay, up to a maximum of 20% of that price.\"], \"definitions\": [], \"claim\": \"If an item is late for a reason within your control, the buyer can deduct 2% of that item's price for each day of delay, up to 20% of the price.\"},\n{\"quotes\": [\"The Buyer may ask for corrections to the finished video within 15 days of delivery if it does not follow the approved script.\", \"The Supplier will make such corrections without charge on no more than two occasions.\"], \"definitions\": [], \"claim\": \"The buyer can ask for corrections to the finished video within 15 days of delivery if it does not follow the approved script, and you must make them free of charge up to two times.\"},\n{\"quotes\": [\"The Supplier must hold public liability insurance of at least AUD 10 million on each filming day and must show the certificate to the Buyer's contact on request.\"], \"definitions\": [], \"claim\": \"You must hold public liability insurance of at least AUD 10 million on each filming day and show the certificate to the buyer's contact if asked.\"},\n{\"quotes\": [\"The Supplier indemnifies the Buyer against all claims, loss, damage and expense, of any kind and in any amount, connected with the Supplier's presence on site or with the use of the video by any person.\", \"The amount of insurance held under condition 9 does not set a limit on what is payable under this condition.\"], \"definitions\": [], \"claim\": \"You must cover the buyer for all claims, loss, damage and expense of any amount connected with your presence on site or with anyone's use of the video, and your insurance does not limit what you may have to pay.\"},\n{\"quotes\": [\"The Supplier must not publish any footage of the training yard without the Buyer's approval.\", \"The Supplier may name the Buyer in a list of past customers.\"], \"definitions\": [], \"claim\": \"You must not publish any footage of the training yard without the buyer's approval, though you may name the buyer in a list of past customers.\"},\n{\"quotes\": [\"The Buyer may cancel any Item that has not been delivered.\", \"If it does so, it will pay the Supplier for the work done on that Item up to the cancellation and for any hire charges that the Supplier cannot recover.\"], \"definitions\": [], \"claim\": \"The buyer can cancel any item that has not been delivered, and must then pay you for the work done up to the cancellation and for hire charges you cannot recover.\"},\n{\"quotes\": [\"The Supplier may not transfer this order to another business without the Buyer's approval.\", \"The law of Western Australia applies to this order, and either party may bring proceedings in the courts of that State.\"], \"definitions\": [], \"claim\": \"You cannot transfer the order to another business without the buyer's approval, and the law of Western Australia applies.\"}\n]}"
+    },
+    {
+      "asked": "contract_risks",
+      "seconds": 9.401,
+      "cost": 0.00049236,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 3166,
+        "outputTokens": 1419,
+        "reasoningTokens": 72,
+        "cost": 0.00049236
+      },
+      "reply": "{\"flags\":[{\"quotes\":[\"All footage, sound recordings, scripts and edited material belong to the Buyer as and when they are recorded or written, and delivery or payment is not a condition of that ownership.\",\"The Supplier must hand over the original camera files with Item 3.\"],\"reading\":\"The Buyer owns all footage and scripts as soon as they are made, even before paying, and the Supplier must hand over the original camera files.\",\"costsPerson\":true,\"checkId\":\"ownership-before-payment\",\"paidOnlyAfterClientIsPaid\":false,\"barsOtherWork\":false,\"severity\":\"High\",\"claim\":\"The Buyer owns everything you record or write the moment you make it, even if you have not been paid. You must also hand over the original camera files.\",\"notCovered\":\"any deadline for handing over the camera files\",\"dependsOn\":\"you want to reuse or resell the footage\",\"gist\":\"Buyer owns work before paying\"},{\"quotes\":[\"The Supplier indemnifies the Buyer against all claims, loss, damage and expense, of any kind and in any amount, connected with the Supplier's presence on site or with the use of the video by any person.\",\"The amount of insurance held under condition 9 does not set a limit on what is payable under this condition.\"],\"reading\":\"The Supplier pays the Buyer for all claims connected with being on site or anyone's use of the video, with no cap, and the Buyer gains.\",\"costsPerson\":true,\"checkId\":\"unlimited-liability\",\"paidOnlyAfterClientIsPaid\":false,\"barsOtherWork\":false,\"severity\":\"High\",\"claim\":\"You must cover the Buyer for any claim, loss or expense of any amount linked to you being on site or to anyone using the video. Your insurance limit does not cap what you owe.\",\"notCovered\":\"a cap on the total amount you could pay\",\"dependsOn\":\"the video is shown widely after handover\",\"gist\":\"No cap on what you owe\"},{\"quotes\":[\"The Buyer's conditions of purchase are reviewed from time to time, and the edition displayed at the Buyer's purchasing office on the delivery date is the edition that governs this order.\",\"It is the Supplier's responsibility to check whether a newer edition has been issued since the order date.\"],\"reading\":\"The Buyer decides which edition of its conditions governs the order, and the Supplier must check for new editions, and the Buyer gains.\",\"costsPerson\":true,\"checkId\":\"client-changes-terms\",\"paidOnlyAfterClientIsPaid\":false,\"barsOtherWork\":false,\"severity\":\"High\",\"claim\":\"The Buyer can change the terms of this order on its own: whatever edition of its conditions is on display on the delivery date governs the deal. You have to keep checking for new editions yourself.\",\"notCovered\":\"any notice to you when the conditions change\",\"dependsOn\":\"you cannot visit the Buyer's purchasing office\",\"gist\":\"Buyer can change the terms alone\"},{\"quotes\":[\"Time is important to the Buyer. If an Item is delivered after its delivery date for a reason within the Supplier's control, the Buyer may deduct 2% of the price of that Item for each day of delay, up to a maximum of 20% of that price.\"],\"reading\":\"The Buyer deducts 2% of an Item's price for each day of late delivery up to 20%, and the Buyer gains.\",\"costsPerson\":true,\"checkId\":\"other\",\"paidOnlyAfterClientIsPaid\":false,\"barsOtherWork\":false,\"severity\":\"Medium\",\"claim\":\"If you deliver an Item late for a reason within your control, the Buyer can take 2% of that Item's price for each day, up to 20%.\",\"notCovered\":\"what counts as a reason within your control\",\"dependsOn\":\"the delivery date is tight\",\"gist\":\"Fines for late delivery\"},{\"quotes\":[\"Correct invoices are paid on the 90th day after receipt.\"],\"reading\":\"The Buyer pays correct invoices 90 days after receipt, and the Supplier waits for payment.\",\"costsPerson\":true,\"checkId\":\"late-payment\",\"paidOnlyAfterClientIsPaid\":false,\"barsOtherWork\":false,\"severity\":\"Medium\",\"claim\":\"The Buyer pays your correct invoices 90 days after it receives them.\",\"notCovered\":\"any interest or charge for late payment\",\"dependsOn\":\"you need cash flow to cover costs\",\"gist\":\"Paid up to 90 days later\"},{\"quotes\":[\"The Supplier must hold public liability insurance of at least AUD 10 million on each filming day and must show the certificate to the Buyer's contact on request.\"],\"reading\":\"The Supplier must hold and show AUD 10 million public liability insurance for each filming day, and the Buyer gains the assurance.\",\"costsPerson\":true,\"checkId\":\"other\",\"paidOnlyAfterClientIsPaid\":false,\"barsOtherWork\":false,\"severity\":\"Medium\",\"claim\":\"You must hold public liability insurance of at least AUD 10 million for each filming day and show the certificate when asked.\",\"notCovered\":\"who pays for the insurance\",\"dependsOn\":\"you do not already hold cover at that level\",\"gist\":\"Must carry $10m insurance\"},{\"quotes\":[\"The Supplier must not publish any footage of the training yard without the Buyer's approval.\",\"The Supplier may name the Buyer in a list of past customers.\"],\"reading\":\"The Supplier may not publish any footage of the training yard without the Buyer's approval, and the Buyer controls the footage.\",\"costsPerson\":true,\"checkId\":\"other\",\"paidOnlyAfterClientIsPaid\":false,\"barsOtherWork\":false,\"severity\":\"Low\",\"claim\":\"You cannot publish any footage of the training yard without the Buyer's approval. You may name the Buyer as a past customer.\",\"notCovered\":\"how long the restriction lasts\",\"dependsOn\":\"you show your work in a portfolio to win jobs\",\"gist\":\"Can't show footage without approval\"},{\"quotes\":[\"The Supplier accepts this order by signing it or by starting work on any Item.\",\"These conditions apply in place of any conditions printed on the Supplier's quotation or invoice.\"],\"reading\":\"The Supplier is bound by starting work on any Item, and the Buyer's conditions replace the Supplier's own terms.\",\"costsPerson\":true,\"checkId\":\"other\",\"paidOnlyAfterClientIsPaid\":false,\"barsOtherWork\":false,\"severity\":\"Low\",\"claim\":\"You accept this order, including all its conditions, simply by starting work on any Item. Your own quotation or invoice terms are pushed aside.\",\"notCovered\":\"any chance to negotiate the conditions before starting\",\"dependsOn\":\"your own terms protect you\",\"gist\":\"Starting work binds you\"}]}"
+    },
+    {
+      "asked": "counter_offers",
+      "seconds": 6.565,
+      "cost": 0.000337135,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2901,
+        "outputTokens": 724,
+        "reasoningTokens": 310,
+        "cost": 0.000337135
+      },
+      "reply": "{\"offers\": [{\"flag\": 1, \"wording\": \"The Supplier will cover the Buyer for claims, loss, damage and expense caused by the Supplier's negligence or breach of this order. The Supplier's total amount payable under this condition is limited to the total price of this order.\"}, {\"flag\": 2, \"wording\": \"All footage, sound recordings, scripts and edited material made or written for this order belong to the Buyer once the Supplier has been paid in full for them. The Supplier will hand over the original camera files with Item 3 once it has been paid for Item 3.\"}, {\"flag\": 3, \"wording\": \"The conditions of this order are the ones set out in it on the order date. Any change to these conditions applies only if both parties agree to it in writing.\"}, {\"flag\": 4, \"wording\": \"Time is important to the Buyer. If an Item is delivered after its delivery date for a reason within the Supplier's control, the Buyer may deduct 2% of the price of that Item for each day of delay, up to a maximum of 10% of that price.\"}, {\"flag\": 5, \"wording\": \"Correct invoices are paid on the 30th day after receipt.\"}, {\"flag\": 6, \"wording\": \"The Supplier must hold public liability insurance of at least AUD 5 million and will give the Buyer's contact a copy of the certificate before filming starts.\"}, {\"flag\": 7, \"wording\": \"The Supplier accepts this order by signing it. The conditions of this order, as agreed on the order date, apply to it.\"}, {\"flag\": 8, \"wording\": \"The Supplier will not publish footage of identifiable workers or of the Buyer's drilling equipment without the Buyer's approval. After delivery, the Supplier may show the finished video and clips in its own portfolio or showreel, and may name the Buyer in a list of past customers.\"}]}"
+    },
+    {
+      "asked": "counter_offers",
+      "seconds": 1.693,
+      "cost": 0.00012851,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2386,
+        "outputTokens": 44,
+        "reasoningTokens": 0,
+        "cost": 0.00012851
+      },
+      "reply": "{\"offers\":[{\"flag\":6,\"wording\":\"The Supplier must hold public liability insurance of at least AUD [amount] and will give the Buyer's contact a copy of the certificate before filming starts.\"}]}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "analysis": {
+      "summary": {
+        "points": [
+          {
+            "claim": "You agree to write a script and shot list, film for three days at the buyer's training yard, edit a 12-minute safety video and cut six short clips, for a total of 14,200 AUD excluding GST.",
+            "sources": [
+              {
+                "start": 282,
+                "end": 347,
+                "text": "Item 1: Script and shot list for a safety induction video / 1,600"
+              },
+              {
+                "start": 348,
+                "end": 448,
+                "text": "Item 2: Three filming days at the Buyer's training yard, including camera operator and sound / 6,900"
+              },
+              {
+                "start": 449,
+                "end": 515,
+                "text": "Item 3: Editing, captions and one 12-minute finished video / 4,200"
+              },
+              {
+                "start": 516,
+                "end": 593,
+                "text": "Item 4: Six short clips of up to 60 seconds cut from the same footage / 1,500"
+              },
+              {
+                "start": 594,
+                "end": 608,
+                "text": "Total / 14,200"
+              }
+            ]
+          },
+          {
+            "claim": "The prices are fixed and cover travel, equipment hire, music licences and all other costs, so you cannot charge more unless the buyer issues an amended order.",
+            "sources": [
+              {
+                "start": 1652,
+                "end": 1770,
+                "text": "The prices on the face of this order are fixed and include travel, equipment hire, music licences and all other costs."
+              },
+              {
+                "start": 1771,
+                "end": 1843,
+                "text": "No extra charge is payable unless the Buyer has issued an amended order."
+              }
+            ]
+          },
+          {
+            "claim": "You can invoice each item once it is delivered, and correct invoices are paid 90 days after the buyer receives them. Invoices must quote the order number or they will be returned.",
+            "sources": [
+              {
+                "start": 2345,
+                "end": 2407,
+                "text": "The Supplier may invoice each Item once it has been delivered."
+              },
+              {
+                "start": 2408,
+                "end": 2445,
+                "text": "Invoices must quote the order number."
+              },
+              {
+                "start": 2446,
+                "end": 2502,
+                "text": "Correct invoices are paid on the 90th day after receipt."
+              },
+              {
+                "start": 2503,
+                "end": 2595,
+                "text": "An invoice that does not quote the order number will be returned and may be submitted again."
+              }
+            ]
+          },
+          {
+            "claim": "All footage, sound recordings, scripts and edited material belong to the buyer as soon as they are recorded or written, even before payment. You keep stock footage, music and software you already owned, and you must hand over the original camera files with the finished video.",
+            "sources": [
+              {
+                "start": 2617,
+                "end": 2799,
+                "text": "All footage, sound recordings, scripts and edited material belong to the Buyer as and when they are recorded or written, and delivery or payment is not a condition of that ownership."
+              },
+              {
+                "start": 2800,
+                "end": 2979,
+                "text": "Stock footage, music and software that the Supplier held before this order remain the Supplier's property, and the Buyer may use them only as part of the finished video and clips."
+              },
+              {
+                "start": 2980,
+                "end": 3046,
+                "text": "The Supplier must hand over the original camera files with Item 3."
+              }
+            ]
+          },
+          {
+            "claim": "You accept the order by signing it or by starting work on any item, and the buyer's conditions replace any conditions on your quotation or invoice.",
+            "sources": [
+              {
+                "start": 1147,
+                "end": 1225,
+                "text": "The Supplier accepts this order by signing it or by starting work on any Item."
+              },
+              {
+                "start": 1226,
+                "end": 1323,
+                "text": "These conditions apply in place of any conditions printed on the Supplier's quotation or invoice."
+              }
+            ]
+          },
+          {
+            "claim": "If an item is late for a reason within your control, the buyer can deduct 2% of that item's price for each day of delay, up to 20% of the price.",
+            "sources": [
+              {
+                "start": 1889,
+                "end": 2091,
+                "text": "If an Item is delivered after its delivery date for a reason within the Supplier's control, the Buyer may deduct 2% of the price of that Item for each day of delay, up to a maximum of 20% of that price."
+              }
+            ]
+          },
+          {
+            "claim": "The buyer can ask for corrections to the finished video within 15 days of delivery if it does not follow the approved script, and you must make them free of charge up to two times.",
+            "sources": [
+              {
+                "start": 2107,
+                "end": 2232,
+                "text": "The Buyer may ask for corrections to the finished video within 15 days of delivery if it does not follow the approved script."
+              },
+              {
+                "start": 2233,
+                "end": 2318,
+                "text": "The Supplier will make such corrections without charge on no more than two occasions."
+              }
+            ]
+          },
+          {
+            "claim": "You must hold public liability insurance of at least AUD 10 million on each filming day and show the certificate to the buyer's contact if asked.",
+            "sources": [
+              {
+                "start": 3224,
+                "end": 3385,
+                "text": "The Supplier must hold public liability insurance of at least AUD 10 million on each filming day and must show the certificate to the Buyer's contact on request."
+              }
+            ]
+          },
+          {
+            "claim": "You must cover the buyer for all claims, loss, damage and expense of any amount connected with your presence on site or with anyone's use of the video, and your insurance does not limit what you may have to pay.",
+            "sources": [
+              {
+                "start": 3477,
+                "end": 3679,
+                "text": "The Supplier indemnifies the Buyer against all claims, loss, damage and expense, of any kind and in any amount, connected with the Supplier's presence on site or with the use of the video by any person."
+              },
+              {
+                "start": 3680,
+                "end": 3788,
+                "text": "The amount of insurance held under condition 9 does not set a limit on what is payable under this condition."
+              }
+            ]
+          },
+          {
+            "claim": "You must not publish any footage of the training yard without the buyer's approval, though you may name the buyer in a list of past customers.",
+            "sources": [
+              {
+                "start": 4165,
+                "end": 4257,
+                "text": "The Supplier must not publish any footage of the training yard without the Buyer's approval."
+              },
+              {
+                "start": 4258,
+                "end": 4318,
+                "text": "The Supplier may name the Buyer in a list of past customers."
+              }
+            ]
+          },
+          {
+            "claim": "The buyer can cancel any item that has not been delivered, and must then pay you for the work done up to the cancellation and for hire charges you cannot recover.",
+            "sources": [
+              {
+                "start": 3920,
+                "end": 3978,
+                "text": "The Buyer may cancel any Item that has not been delivered."
+              },
+              {
+                "start": 3979,
+                "end": 4131,
+                "text": "If it does so, it will pay the Supplier for the work done on that Item up to the cancellation and for any hire charges that the Supplier cannot recover."
+              }
+            ]
+          },
+          {
+            "claim": "You cannot transfer the order to another business without the buyer's approval, and the law of Western Australia applies.",
+            "sources": [
+              {
+                "start": 4332,
+                "end": 4422,
+                "text": "The Supplier may not transfer this order to another business without the Buyer's approval."
+              },
+              {
+                "start": 4423,
+                "end": 4542,
+                "text": "The law of Western Australia applies to this order, and either party may bring proceedings in the courts of that State."
+              }
+            ]
+          }
+        ],
+        "someDropped": true
+      },
+      "flags": [
+        {
+          "checkId": "unlimited-liability",
+          "severity": "High",
+          "gist": "No cap on what you owe",
+          "claim": "You must cover the Buyer for any claim, loss or expense of any amount linked to you being on site or to anyone using the video. Your insurance limit does not cap what you owe.",
+          "notCovered": "These sentences don't mention a cap on the total amount you could pay.",
+          "dependsOn": "This matters more if the video is shown widely after handover.",
+          "sources": [
+            {
+              "start": 3477,
+              "end": 3679,
+              "text": "The Supplier indemnifies the Buyer against all claims, loss, damage and expense, of any kind and in any amount, connected with the Supplier's presence on site or with the use of the video by any person."
+            },
+            {
+              "start": 3680,
+              "end": 3788,
+              "text": "The amount of insurance held under condition 9 does not set a limit on what is payable under this condition."
+            }
+          ],
+          "counterOffer": "The Supplier will cover the Buyer for claims, loss, damage and expense caused by the Supplier's negligence or breach of this order. The Supplier's total amount payable under this condition is limited to the total price of this order."
+        },
+        {
+          "checkId": "ownership-before-payment",
+          "severity": "High",
+          "gist": "Buyer owns work before paying",
+          "claim": "The Buyer owns everything you record or write the moment you make it, even if you have not been paid. You must also hand over the original camera files.",
+          "notCovered": "These sentences don't mention any deadline for handing over the camera files.",
+          "dependsOn": "This matters more if you want to reuse or resell the footage.",
+          "sources": [
+            {
+              "start": 2617,
+              "end": 2799,
+              "text": "All footage, sound recordings, scripts and edited material belong to the Buyer as and when they are recorded or written, and delivery or payment is not a condition of that ownership."
+            },
+            {
+              "start": 2980,
+              "end": 3046,
+              "text": "The Supplier must hand over the original camera files with Item 3."
+            }
+          ],
+          "counterOffer": "All footage, sound recordings, scripts and edited material made or written for this order belong to the Buyer once the Supplier has been paid in full for them. The Supplier will hand over the original camera files with Item 3 once it has been paid for Item 3."
+        },
+        {
+          "checkId": "client-changes-terms",
+          "severity": "Medium",
+          "gist": "Buyer can change the terms alone",
+          "claim": "The Buyer can change the terms of this order on its own: whatever edition of its conditions is on display on the delivery date governs the deal. You have to keep checking for new editions yourself.",
+          "notCovered": "These sentences don't mention any notice to you when the conditions change.",
+          "dependsOn": "This matters more if you cannot visit the Buyer's purchasing office.",
+          "sources": [
+            {
+              "start": 1348,
+              "end": 1534,
+              "text": "The Buyer's conditions of purchase are reviewed from time to time, and the edition displayed at the Buyer's purchasing office on the delivery date is the edition that governs this order."
+            },
+            {
+              "start": 1535,
+              "end": 1641,
+              "text": "It is the Supplier's responsibility to check whether a newer edition has been issued since the order date."
+            }
+          ],
+          "counterOffer": "The conditions of this order are the ones set out in it on the order date. Any change to these conditions applies only if both parties agree to it in writing."
+        },
+        {
+          "checkId": "other",
+          "severity": "Medium",
+          "gist": "Fines for late delivery",
+          "claim": "If you deliver an Item late for a reason within your control, the Buyer can take 2% of that Item's price for each day, up to 20%.",
+          "notCovered": "These sentences don't mention what counts as a reason within your control.",
+          "dependsOn": "This matters more if the delivery date is tight.",
+          "sources": [
+            {
+              "start": 1857,
+              "end": 2091,
+              "text": "Time is important to the Buyer. If an Item is delivered after its delivery date for a reason within the Supplier's control, the Buyer may deduct 2% of the price of that Item for each day of delay, up to a maximum of 20% of that price."
+            }
+          ],
+          "counterOffer": "Time is important to the Buyer. If an Item is delivered after its delivery date for a reason within the Supplier's control, the Buyer may deduct 2% of the price of that Item for each day of delay, up to a maximum of 10% of that price."
+        },
+        {
+          "checkId": "late-payment",
+          "severity": "Medium",
+          "gist": "Paid up to 90 days later",
+          "claim": "The Buyer pays your correct invoices 90 days after it receives them.",
+          "notCovered": "This sentence doesn't mention any interest or charge for late payment.",
+          "dependsOn": "This matters more if you need cash flow to cover costs.",
+          "sources": [
+            {
+              "start": 2446,
+              "end": 2502,
+              "text": "Correct invoices are paid on the 90th day after receipt."
+            }
+          ],
+          "counterOffer": "Correct invoices are paid on the 30th day after receipt."
+        },
+        {
+          "checkId": "other",
+          "severity": "Medium",
+          "gist": "Must carry $10m insurance",
+          "claim": "You must hold public liability insurance of at least AUD 10 million for each filming day and show the certificate when asked.",
+          "notCovered": "This sentence doesn't mention who pays for the insurance.",
+          "dependsOn": "This matters more if you do not already hold cover at that level.",
+          "sources": [
+            {
+              "start": 3224,
+              "end": 3385,
+              "text": "The Supplier must hold public liability insurance of at least AUD 10 million on each filming day and must show the certificate to the Buyer's contact on request."
+            }
+          ],
+          "counterOffer": "The Supplier must hold public liability insurance of at least AUD [amount] and will give the Buyer's contact a copy of the certificate before filming starts."
+        },
+        {
+          "checkId": "other",
+          "severity": "Low",
+          "gist": "Starting work binds you",
+          "claim": "You accept this order, including all its conditions, simply by starting work on any Item. Your own quotation or invoice terms are pushed aside.",
+          "notCovered": "These sentences don't mention any chance to negotiate the conditions before starting.",
+          "dependsOn": "This matters more if your own terms protect you.",
+          "sources": [
+            {
+              "start": 1147,
+              "end": 1225,
+              "text": "The Supplier accepts this order by signing it or by starting work on any Item."
+            },
+            {
+              "start": 1226,
+              "end": 1323,
+              "text": "These conditions apply in place of any conditions printed on the Supplier's quotation or invoice."
+            }
+          ],
+          "counterOffer": "The Supplier accepts this order by signing it. The conditions of this order, as agreed on the order date, apply to it."
+        },
+        {
+          "checkId": "other",
+          "severity": "Low",
+          "gist": "Can't show footage without approval",
+          "claim": "You cannot publish any footage of the training yard without the Buyer's approval. You may name the Buyer as a past customer.",
+          "notCovered": "These sentences don't mention how long the restriction lasts.",
+          "dependsOn": "This matters more if you show your work in a portfolio to win jobs.",
+          "sources": [
+            {
+              "start": 4165,
+              "end": 4257,
+              "text": "The Supplier must not publish any footage of the training yard without the Buyer's approval."
+            },
+            {
+              "start": 4258,
+              "end": 4318,
+              "text": "The Supplier may name the Buyer in a list of past customers."
+            }
+          ],
+          "counterOffer": "The Supplier will not publish footage of identifiable workers or of the Buyer's drilling equipment without the Buyer's approval. After delivery, the Supplier may show the finished video and clips in its own portfolio or showreel, and may name the Buyer in a list of past customers."
+        }
+      ],
+      "droppedClaims": "none",
+      "noSeriousRisks": false,
+      "checks": [
+        {
+          "id": "unlimited-liability",
+          "text": "Unlimited liability: no cap on what the freelancer may have to pay"
+        },
+        {
+          "id": "losing-earlier-work",
+          "text": "Losing earlier work: the client takes ownership of things made before this job"
+        },
+        {
+          "id": "late-payment",
+          "text": "Payment later than 30 days after invoice, or only once the client is paid"
+        },
+        {
+          "id": "ownership-before-payment",
+          "text": "Ownership passes to the client before they have paid"
+        },
+        {
+          "id": "non-compete",
+          "text": "Non-compete: limits who else the freelancer may work for"
+        },
+        {
+          "id": "ending-without-pay",
+          "text": "Client can end the job without paying for work already done"
+        },
+        {
+          "id": "short-notice-ending",
+          "text": "Client can end the job at short notice, with payment for work done"
+        },
+        {
+          "id": "client-changes-terms",
+          "text": "Client can change the terms on their own"
+        },
+        {
+          "id": "private-arbitration",
+          "text": "Disputes must go to private arbitration, or no group claims"
+        },
+        {
+          "id": "renewal-or-exit-fee",
+          "text": "Automatic renewal or a fee for leaving"
+        }
+      ],
+      "untuned": false
+    }
+  }
+}

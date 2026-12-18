@@ -1,0 +1,31 @@
+{
+  "kind": "unanswerable",
+  "number": 2,
+  "question": "What late fee can I charge if an invoice is paid after the due date?",
+  "agreement": "02-scheduling-app-developer",
+  "startedAt": "2026-12-12T16:29:54.015Z",
+  "seconds": 1.219,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.218,
+      "cost": 0.000318125,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 4145,
+        "outputTokens": 29,
+        "reasoningTokens": 0,
+        "cost": 0.000318125
+      },
+      "reply": "{\"coverage\": \"none\", \"unanswered\": [\"any late fee for invoices paid after the due date\"], \"claims\": []}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "not-answered"
+    }
+  }
+}
