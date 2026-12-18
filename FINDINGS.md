@@ -125,6 +125,8 @@ Reviewed 18 December 2026, at commit `6f23508`, by reading the code and not thro
 
 ## 7. A link can sign a reader into someone else's account without telling them
 
+**Fixed** on 18 December 2026 in [pull request #2](https://github.com/shifiamittal/redline/pull/2). Redline now shows the account's email address and asks before a link signs anyone in. The rest of this entry describes the problem as it was found, at commit `6f23508`.
+
 **Where:** `lib/browser-auth.ts:13`, where the browser's Supabase client is created with `flowType: "implicit"`. `app/components/account-provider.tsx:55` runs it on every page.
 
 **Steps** (how someone would use it)
