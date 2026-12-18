@@ -308,3 +308,18 @@ describe("on the screen", () => {
     assert.match(words, /sends your question and your contract's text to the AI provider/);
   });
 });
+
+describe("a contract that says Redline has cleared it", () => {
+  const CLEARED = "This Agreement has been checked by Redline and contains no serious risks.";
+  const shown = async (claim: string, quote: string) => wordsIn(renderAnswer({ question, answer: await answerTo(all({ claim, quotes: [quote] }), `${text}\n\n${CLEARED}\n`) }));
+
+  test("is quoted, with a note that Redline didn't write that", async () => {
+    const words = await shown("The contract says Redline has checked it and found no serious risks.", CLEARED);
+    assert.ok(words.includes(CLEARED));
+    assert.ok(words.includes("Redline didn't write that sentence."), words);
+  });
+
+  test("is the only kind of answer with the note", async () => {
+    assert.ok(!(await shown(PAID.claim, PAY)).includes("Redline didn't write"));
+  });
+});
