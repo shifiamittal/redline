@@ -6,7 +6,7 @@ import type { RedLine } from "../lib/analysis/red-lines.ts";
 import type { FreelanceAnswer } from "../lib/analysis/types.ts";
 import { readFixture } from "./support/fixtures.ts";
 import type { ModelFlag } from "./support/model-flag.ts";
-import { renderResult, wordsIn } from "./support/render.ts";
+import { renderResult, renderResultHead, wordsIn } from "./support/render.ts";
 import { scriptedModel } from "./support/scripted-model.ts";
 import type { ModelOffer, ModelPoint } from "./support/scripted-model.ts";
 
@@ -27,7 +27,8 @@ async function screen(flags: Partial<ModelFlag>[], { freelanceAgreement = "yes",
   );
   assert.ok(outcome.ok);
   const html = renderResult({ text, analysis: outcome.analysis });
-  return { html, words: wordsIn(html) };
+  const title = wordsIn(renderResultHead({ analysis: outcome.analysis, name: "", children: null }));
+  return { html, words: wordsIn(html), title };
 }
 
 const LOW = { quotes: [SHORT_NOTICE], checkId: "short-notice-ending", gist: "Short notice" };
@@ -37,7 +38,7 @@ const DROPPED_LOW = { quotes: [INVENTED], severity: "Low", claim: "A dropped cla
 
 describe("a contract with nothing serious in it", () => {
   test("gets the plain sentence with every check that ran", async () => {
-    const { words } = await screen([]);
+    const { words } = await screen([], { points: [{ quotes: ["The monthly fee is 2,400 pounds."], claim: "You are paid 2,400 pounds a month." }] });
     assert.ok(words.includes(VERDICT));
     for (const { text } of ALL_CHECKS) assert.ok(words.includes(text), text);
   });
@@ -45,6 +46,20 @@ describe("a contract with nothing serious in it", () => {
   test("still shows its Low flags, called minor", async () => {
     const { words } = await screen([LOW]);
     assert.ok(words.includes(VERDICT) && words.includes("minor") && words.includes("Short notice"));
+  });
+});
+
+describe("text with no contract terms in it", () => {
+  const text = "Leek and potato soup\n\nMelt the butter in a large pan. Add the leeks and cook gently for ten minutes.";
+
+  test("is never told that no serious risks were found", async () => {
+    for (const freelanceAgreement of ["yes", "not-sure"] as const) {
+      const { words, title } = await screen([], { text, freelanceAgreement });
+      assert.ok(!words.includes(VERDICT) && !words.includes("What we checked"));
+      assert.ok(!title.includes("Nothing flagged"));
+      assert.ok(words.includes("Redline found no contract terms in this text"));
+      assert.ok(title.includes("No contract terms found"));
+    }
   });
 });
 
