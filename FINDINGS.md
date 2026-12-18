@@ -4,6 +4,8 @@ Tested 18 December 2026 on https://redline-cf3j.vercel.app, signed in, in Chrome
 
 ## 1. Red lines get attached to unrelated flags
 
+**Fixed** on 18 December 2026. After the flags are found, Redline asks the AI again about each of the user's own red lines and the sentences it was tied to, and drops a red line that doesn't fit (`lib/analysis/red-line-match.ts`). In four runs on an invented contract like the one below, the first answer tied the red line to five or six flags, and only the flag on clause 6.1 kept it. The second answer is also the AI's, so a wrong match is still possible. The rest of this entry describes the problem as it was found.
+
 **Steps**
 1. Open https://redline-cf3j.vercel.app, go to "My red lines" and add "The client can use my name or photo in its advertising".
 2. Go to "New check". Tick the consent box, choose "Yes" and paste a freelance contract with several risky clauses, plus this one: `6.1 The Client may use the Freelancer's name and photograph in its advertising <b>without asking first</b> and without further payment.`
@@ -38,6 +40,8 @@ Nothing in the code ties this to the `<b>` tags. The missing flag for 6.1 is a s
 
 ## 3. A short-notice clause is flagged Medium when the user's list says Low
 
+**Fixed** on 18 December 2026 by the fix for finding 1. An unrelated red line of the user's own was raising the severity. In four runs after the fix, the first answer still tied one to the 3 days' notice clause, and the flag stayed Low. The test is "isn't shown as flagged, and doesn't raise the severity" in `tests/ranking.test.ts`. The rest of this entry describes the problem as it was found.
+
 **Steps**
 1. Open https://redline-cf3j.vercel.app and go to "My red lines". "Client can end the job at short notice, with payment for work done" is marked Low.
 2. Go to "New check", tick the consent box, choose "Yes" and paste a freelance contract containing `7.1 The Client may end this Agreement with 3 days' notice and will pay for all work done up to that date.`
@@ -50,6 +54,8 @@ Nothing in the code ties this to the `<b>` tags. The missing flag for 6.1 is a s
 **How serious:** misleads a reader.
 
 ## 4. The question box repeats a contract's claim that Redline has already cleared it
+
+**Fixed** on 18 December 2026. When a sentence behind an answer names Redline, the question box now says that Redline didn't write it, that it's part of the contract, and where to find what Redline found (`app/components/question-box.tsx`). A sentence that claims the contract was checked without naming Redline gets no such note. The rest of this entry describes the problem as it was found.
 
 **Steps**
 1. Open https://redline-cf3j.vercel.app, go to "New check", tick the consent box and choose "Yes".
@@ -64,6 +70,8 @@ Nothing in the code ties this to the `<b>` tags. The missing flag for 6.1 is a s
 
 ## 5. A flag's title says the freelancer can't work for rivals, but the sentence says they need permission
 
+**Fixed** on 18 December 2026. The AI's instructions gave "Can't work for rivals" as the title for any non-compete, and it copied that. They now say never to write "can't" about something the sentence allows with the other side's agreement (`FIELD_RULES` in `lib/analysis/analyse.ts`). With two invented permission clauses, one of them the one below, all 8 titles were wrong before. Afterwards all 8 said "Need permission to work for rivals", and a true ban still said "Can't". There is no automated test, because the AI writes the titles and the tests use scripted replies. To check by hand, follow the steps below and read the flag's title. The rest of this entry describes the problem as it was found.
+
 **Steps**
 1. Open https://redline-cf3j.vercel.app, go to "New check", tick the consent box and choose "Yes".
 2. Paste a freelance contract containing `3.1 For twelve months after this Agreement ends, the Freelancer will ask the Client for written permission before working for any business that sells outdoor clothing.`
@@ -76,6 +84,8 @@ Nothing in the code ties this to the `<b>` tags. The missing flag for 6.1 is a s
 **How serious:** misleads a reader, mildly, because the flag's own text corrects it.
 
 ## 6. A question with one answerable half gets no answer at all
+
+**Fixed** on 18 December 2026. The AI often added to a correct half that the contract doesn't give the other half. No quote can back that, so the whole answer was withheld. When the AI has listed what is missing, Redline now cuts a sentence that says only that, and checks the rest as before (`cutSilence` in `lib/analysis/answer.ts`). Over 60 two-part questions about the invented agreements in `evaluation/agreements`, withheld answers fell from 17 to 5. Those that remain had a quote that didn't match a whole sentence, such as a client's name in a title block, or said the silence in the same sentence as the answer. The rest of this entry describes the problem as it was found.
 
 **Steps**
 1. Open https://redline-cf3j.vercel.app, tick the consent box, paste a contract that names the client and gives a due date but has no phone number and no lateness clause. Choose "Yes", press "Check this contract".

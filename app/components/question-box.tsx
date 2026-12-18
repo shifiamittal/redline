@@ -14,6 +14,7 @@ type Problem = { message: string; aboutQuestion?: boolean; signedOut?: boolean }
 
 const UNBACKED = "Redline couldn’t back an answer with an exact sentence from your contract, so it isn’t showing you one. Your contract may still answer this. Look for it yourself, or ask in different words.";
 const REST_NOT_ANSWERED = "The document does not answer the rest of your question.";
+const NOT_OURS = "Redline didn’t write that sentence. It’s part of your contract. What Redline itself found is above the question box.";
 
 /**
  * Questions about one document, answered only from its text. Answers are kept
@@ -145,6 +146,7 @@ export function AnswerTo({ question, answer }: { question: string; answer: Answe
               </div>
             </div>
           ))}
+          {namesRedline(answer) && <p className="notice">{NOT_OURS}</p>}
           {answer.partial && <p>{REST_NOT_ANSWERED}</p>}
         </>
       ) : (
@@ -152,6 +154,11 @@ export function AnswerTo({ question, answer }: { question: string; answer: Answe
       )}
     </>
   );
+}
+
+/** Whether a sentence shown names Redline, as one does that claims Redline has approved the contract. */
+function namesRedline(answer: Extract<Answer, { outcome: "answered" }>): boolean {
+  return answer.claims.some(({ sources }) => sources.some(({ text }) => /\b(?:Redline|REDLINE)\b/.test(text)));
 }
 
 function useSecondsWhile(running: boolean): number {
@@ -176,5 +183,5 @@ function waitingMessage(seconds: number): string {
 function announce(answer: Answer): string {
   if (answer.outcome === "not-answered") return "The document does not answer this.";
   if (answer.outcome === "unbacked") return UNBACKED;
-  return [...answer.claims.map(({ claim }) => claim), answer.partial ? REST_NOT_ANSWERED : "", "The sentences behind this are below the question box."].filter(Boolean).join(" ");
+  return [...answer.claims.map(({ claim }) => claim), namesRedline(answer) ? NOT_OURS : "", answer.partial ? REST_NOT_ANSWERED : "", "The sentences behind this are below the question box."].filter(Boolean).join(" ");
 }

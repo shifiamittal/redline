@@ -100,14 +100,34 @@ export async function answerQuestion(
 const SAYS_SILENT = /\b(?:contract|agreement|document|text|clause|sentence)s?\b(?:[^.]*\b(?:says?|sets?|mentions?|states?|specif(?:y|ies))\s+no(?:thing)?\b|\s+(?:is|are)\s+silent|\s+(?:does\s+not|doesn['’]t|do\s+not|don['’]t|never)\s+(?:\w+ly\s+)?(?:say|mention|state|specify|address|answer|tell|give|set\s+out|explain|restrict|limit|stop|prevent|ban|prohibit|forbid|require)s?)\b/i;
 
 /**
+ * A whole sentence that says only that the contract leaves something out. One
+ * with a condition or a second thing in it doesn't match, so is never cut.
+ */
+const ONLY_SILENCE = new RegExp([
+  String.raw`(?<=^|[.!?]\s+)(?:The|This)\s+(?:contract|agreement|document)\s+`,
+  String.raw`(?:says\s+nothing\s+about|(?:does\s+not|doesn['’]t)\s+(?:say|mention|state|specify|give(?!\s+you\b)))\b`,
+  String.raw`(?:(?!\b(?:only|unless|except|until|but|beyond|other|else|more|though|although|and)\b)[^.!?,;:])*(?:[.!?]+(?=\s|$)|$)`,
+].join(""), "g");
+
+/**
+ * Asked two things, the model often adds to the half it can answer that the
+ * contract doesn't give the other. No sentence can back that, and the person is
+ * told it anyway, so it is cut instead of taking the good half with it.
+ */
+function cutSilence(claims: ModelPoint[]): ModelPoint[] {
+  return claims.map((point) => ({ ...point, claim: point.claim.replace(ONLY_SILENCE, "").trim() })).filter(({ claim }) => claim !== "");
+}
+
+/**
  * Decides what the person is told. One claim that can't be backed takes the whole
  * answer with it, because what is left could read as complete: "yes" without the
  * "unless". For the same reason a reply that contradicts itself is unbacked: one
  * with a claim doesn't show that the document is silent, one with none has no
  * answer in it, and one that names something missing isn't a full answer.
  */
-function checkAnswer({ coverage, unanswered, claims }: ModelAnswer, text: string): Answer {
-  if (coverage === "none" && claims.length === 0) return { outcome: "not-answered" };
+function checkAnswer({ coverage, unanswered, claims: sent }: ModelAnswer, text: string): Answer {
+  if (coverage === "none" && sent.length === 0) return { outcome: "not-answered" };
+  const claims = coverage === "part" && unanswered.length > 0 ? cutSilence(sent) : sent;
   const findSentence = createSourceCheck(text);
   const backed = claims
     .filter(({ claim }) => !SAYS_SILENT.test(claim))

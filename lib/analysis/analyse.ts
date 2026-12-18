@@ -2,6 +2,7 @@ import { askModel, delimited, DOCUMENT_IS_DATA, documentMessage, isListOfText, i
 import type { AnalysisFailure, ModelAnswer } from "./ask-model.ts";
 import { askForCounterOffers } from "./counter-offer.ts";
 import type { Model } from "./model.ts";
+import { askWhichFit } from "./red-line-match.ts";
 import { checkItFits, checksInForce, FIXED_CHECKS, isFixedCheck, isOwn, OTHER, SEVERITIES, severityUnder } from "./red-lines.ts";
 import type { RedLine, Severity } from "./red-lines.ts";
 import { createSourceCheck, createWholeSentenceFinder } from "./source-check.ts";
@@ -47,7 +48,7 @@ const FIELD_RULES = `- "reading": one sentence of notes for yourself, using only
 - "claim": one or two short sentences in everyday words, spoken to the person as "you". Say firmly what the quoted sentences say, then stop. Agree with your "reading" about who pays and who gains. Do not add what could happen as a result, whether it is usual, or your opinion of it. What the sentences leave out belongs in "notCovered", never here.
 - "notCovered": one short sentence naming something that matters to this risk and that the quoted sentences leave out. Write only the words that finish "This sentence doesn't mention ...": a thing, never a verb, such as "who pays for delivery" or "a limit on the number of returns". Read the quotes again first: it must be true of them. Name a general matter, such as a limit, a deadline, notice or payment, and never a particular item, task or date from elsewhere in the contract. If another part of the contract covers the point, choose a different one, and never refer to other parts of the contract. null if there is nothing useful to say.
 - "dependsOn": what in the person's own situation makes the risk bigger. Write only the words that finish "This matters more if ...", such as "the project is long". null if the risk is the same for everyone.
-- "gist": two to five everyday words for a small label, such as "Paid up to 60 days later". Say what happens and avoid the legal name for it: "No cap on what you owe", not "Unlimited liability"; "Can't work for rivals", not "Non-compete"; "Client can change the terms alone", not "Unilateral changes". No full stop.`;
+- "gist": two to five everyday words for a small label, such as "Paid up to 60 days later". Say what happens and avoid the legal name for it: "No cap on what you owe", not "Unlimited liability"; "Can't work for rivals", not "Non-compete"; "Client can change the terms alone", not "Unilateral changes". Never say "can't" about something the quoted sentences allow with the other side's agreement: "Need permission to work for rivals", not "Can't work for rivals". No full stop.`;
 
 const ONLY_THE_QUOTES = `The person sees only the quoted sentences under the claim. Every fact, amount, date and name in "claim", "notCovered", "dependsOn" and "gist" must be in those sentences. Do not mention anything you know only from another clause or a schedule, not even to say it is left out. If the claim needs a fact from another sentence, quote that sentence too. Do not guess at what a sentence might be read to mean, and do not say what will happen.`;
 
@@ -160,7 +161,7 @@ export async function analyse(
 
   const findSentence = createSourceCheck(text);
   const findWhole = createWholeSentenceFinder(text);
-  const found: Omit<Flag, "counterOffer">[] = [];
+  const backed: Backed[] = [];
   const dropped: Severity[] = [];
   const pieces: { severity: Severity; sources: SourceSentence[] }[] = [];
   for (const { quotes, ...said } of risks.value) {
@@ -172,7 +173,7 @@ export async function analyse(
     const exact = quotes.map(findSentence);
     const whole = quotes.map((quote, i) => exact[i] ?? findWhole(quote));
     if (quotes.length === 0 || !areAllFound(whole)) dropped.push(severity);
-    else if (areAllFound(exact)) found.push(toFlag(said, exact, checks));
+    else if (areAllFound(exact)) backed.push({ said, sources: exact });
     else pieces.push({ severity, sources: whole.filter(({ start }, i) => whole.findIndex((other) => other.start === start) === i) });
   }
 
@@ -182,12 +183,14 @@ export async function analyse(
     const again = await reread(pieces.map(({ sources }) => sources), redLines, ids, model, stopped);
     for (const [i, { severity, sources }] of pieces.entries()) {
       const said = again.ok ? again.value[i]! : null;
-      if (said?.costsPerson) found.push(toFlag(said, sources, checks));
+      if (said?.costsPerson) backed.push({ said, sources });
       else dropped.push(severity);
     }
   }
 
-  found.sort(worstFirst);
+  const fitting = await keepFittingRedLines(backed, checks, model, stopped);
+  if (!fitting.ok) return fitting;
+  const found = fitting.value.map(({ said, sources }) => toFlag(said, sources, checks)).sort(worstFirst);
   const offers = await askForCounterOffers(text, found, model, stopped);
   if (!offers.ok) return offers;
   const flags = found.map((flag, i): Flag => ({ ...flag, counterOffer: offers.value[i]! }));
@@ -208,6 +211,35 @@ export async function analyse(
 
 /** What the model said of some sentences, apart from which they are. */
 type Said = Omit<ModelFlag, "quotes">;
+/** The same, with sentences that are in the document. */
+type Backed = { said: Said; sources: SourceSentence[] };
+
+/**
+ * Takes away each of the person's own red lines that doesn't fit the sentences
+ * it was tied to, so it can't be shown as found or raise a severity. The risk
+ * itself stays, under whatever else it came under.
+ */
+async function keepFittingRedLines(backed: Backed[], checks: Map<string, RedLine>, model: Model, signal: AbortSignal): Promise<ModelAnswer<Backed[]>> {
+  const pairs = backed.flatMap(({ said, sources }) =>
+    [...new Set([said.checkId, ...said.ownRedLines ?? []])].filter((id) => id !== OTHER && isOwn({ id })).map((id) => ({ said, id, sources })));
+  const fit = await askWhichFit(
+    pairs.map(({ id, sources }) => ({ redLine: checks.get(id)!.text, sentences: sources.map(({ text }) => text) })), model, signal);
+  if (!fit.ok) return fit;
+  return {
+    ok: true,
+    value: backed.map(({ said, sources }) => {
+      const wrong = new Set(pairs.filter((pair, i) => pair.said === said && !fit.value[i]).map(({ id }) => id));
+      return {
+        said: {
+          ...said,
+          checkId: wrong.has(said.checkId) ? OTHER : said.checkId,
+          ownRedLines: (said.ownRedLines ?? []).filter((id) => !wrong.has(id)),
+        },
+        sources,
+      };
+    }),
+  };
+}
 
 /** Asks what some whole sentences say, set by set, in the order given. */
 function reread(sets: SourceSentence[][], redLines: readonly RedLine[], ids: Ids, model: Model, signal: AbortSignal): Promise<ModelAnswer<Said[]>> {
