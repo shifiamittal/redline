@@ -43,3 +43,4 @@ A clause that only asks the reader to do something reasonable is harmless. It ha
 - `other` is a valid clause type. Don't fail a flag for using it, even if one of the named types would fit too. Judge only whether the sentence really costs the reader something.
 - Being responsible for what is in the reader's own hands is fair. It isn't a cost by itself.
 - A duty that naturally comes with the role the reader is taking on is fair. It isn't a cost by itself.
+- A reasonable limit or condition on something the reader is being given isn't a cost by itself. The reader is still better off with it than without it.

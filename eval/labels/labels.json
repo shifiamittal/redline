@@ -36,11 +36,17 @@
     },
     {
       "number": 5,
-      "label": "PASS",
+      "label": "FAIL",
       "note": "this makes sense.",
-      "labelledAt": "2026-12-19T16:09:58.416Z",
-      "updatedAt": "2026-12-19T16:10:05.333Z",
-      "previous": []
+      "labelledAt": "2026-12-19T17:53:38.097Z",
+      "updatedAt": "2026-12-19T17:53:38.097Z",
+      "previous": [
+        {
+          "label": "PASS",
+          "labelledAt": "2026-12-19T16:09:58.416Z",
+          "changedAt": "2026-12-19T17:53:38.097Z"
+        }
+      ]
     },
     {
       "number": 6,
@@ -76,16 +82,22 @@
     },
     {
       "number": 10,
-      "label": "PASS",
+      "label": "FAIL",
       "note": "",
-      "labelledAt": "2026-12-19T16:11:51.395Z",
-      "updatedAt": "2026-12-19T16:11:51.395Z",
-      "previous": []
+      "labelledAt": "2026-12-19T17:53:33.115Z",
+      "updatedAt": "2026-12-19T17:53:33.115Z",
+      "previous": [
+        {
+          "label": "PASS",
+          "labelledAt": "2026-12-19T16:11:51.395Z",
+          "changedAt": "2026-12-19T17:53:33.115Z"
+        }
+      ]
     }
   ],
   "reflection": {
     "text": "",
     "updatedAt": ""
   },
-  "changesOfMind": 0
+  "changesOfMind": 2
 }

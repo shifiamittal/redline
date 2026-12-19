@@ -4,6 +4,9 @@
   "model": [
     "claude-opus-5-5"
   ],
+  "ranAs": "subagent",
+  "blind": false,
+  "caveat": "Not blind. The subagent was given recent messages from the conversation. None of them said how any flag was labelled. It ran before the labels on flags 5 and 10 were changed.",
   "flagsFrom": "2026-12-19T14-45-44Z.json",
   "verdicts": [
     {
