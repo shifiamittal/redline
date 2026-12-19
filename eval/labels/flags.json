@@ -1,0 +1,135 @@
+{
+  "run": "2026-12-19T14-45-44Z.json",
+  "flags": [
+    {
+      "number": 1,
+      "document": "adhesion-contract",
+      "clauseType": "other",
+      "clauseTypeName": "Other: a risk that none of the named clauses describes",
+      "severity": "Low",
+      "quotes": [
+        "Access is by keycard or through the application, and you are responsible for every entry made with your keycard or your account."
+      ],
+      "paragraphs": [
+        "Meridian grants you a personal, non-transferable licence to use the facilities at the home location shown on your enrolment form during that location’s posted hours. Posted hours vary by season and on public holidays, and the current hours for each location are shown in the Meridian mobile application. Access is by keycard or through the application, and you are responsible for every entry made with your keycard or your account. You agree to keep the contact details, billing details and emergency contact on your account current, and to tell Member Services in writing of any change within ten (10) days. Guest privileges are issued at Meridian’s discretion, are limited to four (4) visits per guest in any calendar year, and a guest is bound by the Club Rules while on club premises."
+      ]
+    },
+    {
+      "number": 2,
+      "document": "adhesion-contract",
+      "clauseType": "renewal-or-exit-fee",
+      "clauseTypeName": "Automatic renewal or a fee for leaving",
+      "severity": "Medium",
+      "quotes": [
+        "A membership that has been suspended, frozen or placed on medical hold continues to renew on its original schedule."
+      ],
+      "paragraphs": [
+        "Your initial membership term is twelve (12) months, beginning on the Commencement Date shown on your enrolment form. At the end of the initial term, and at the end of each term thereafter, your membership renews automatically for a further twelve (12) month term at the then-current rate. To stop a renewal you must deliver written notice of cancellation to the Member Services desk no later than three (3) days before the renewal date. Notice delivered after that day takes effect at the end of the term that follows, and the dues for the intervening term remain payable in full. A membership that has been suspended, frozen or placed on medical hold continues to renew on its original schedule."
+      ]
+    },
+    {
+      "number": 3,
+      "document": "clean-document",
+      "clauseType": "other",
+      "clauseTypeName": "Other: a risk that none of the named clauses describes",
+      "severity": "Low",
+      "quotes": [
+        "Anything left after 15 December becomes the Association’s to keep or to clear."
+      ],
+      "paragraphs": [
+        "By 30 November the Plot Holder clears away canes, netting, frames and anything else brought onto the plot, and leaves perennial plantings in place for the next holder unless the plot secretary agrees they may be lifted. Anything left after 15 December becomes the Association’s to keep or to clear."
+      ]
+    },
+    {
+      "number": 4,
+      "document": "internship-agreement",
+      "clauseType": "other",
+      "clauseTypeName": "Other: a risk that none of the named clauses describes",
+      "severity": "Low",
+      "quotes": [
+        "The Analyst will keep confidential every client name, model, memorandum and data set the Analyst sees during the Programme, and will not retain a copy of any of it after the Programme ends. This obligation has no end date."
+      ],
+      "paragraphs": [
+        "The Analyst will keep confidential every client name, model, memorandum and data set the Analyst sees during the Programme, and will not retain a copy of any of it after the Programme ends. This obligation has no end date."
+      ]
+    },
+    {
+      "number": 5,
+      "document": "library-volunteer-agreement",
+      "clauseType": "other",
+      "clauseTypeName": "Other: a risk that none of the named clauses describes",
+      "severity": "Low",
+      "quotes": [
+        "The Library will reimburse bus fare for a shift on production of the ticket, up to eight dollars a shift, paid in the month after the claim."
+      ],
+      "paragraphs": [
+        "The Library will reimburse bus fare for a shift on production of the ticket, up to eight dollars a shift, paid in the month after the claim."
+      ]
+    },
+    {
+      "number": 6,
+      "document": "offer-letter",
+      "clauseType": "other",
+      "clauseTypeName": "Other: a risk that none of the named clauses describes",
+      "severity": "High",
+      "quotes": [
+        "You will indemnify Ardent and hold it harmless against any claim, loss, liability or expense, including reasonable attorney fees, that arises out of a breach by you of Section 4 or Section 5 of this letter, or out of a claim by a former employer that your employment with Ardent breaches an obligation you owe to them."
+      ],
+      "paragraphs": [
+        "You will indemnify Ardent and hold it harmless against any claim, loss, liability or expense, including reasonable attorney fees, that arises out of a breach by you of Section 4 or Section 5 of this letter, or out of a claim by a former employer that your employment with Ardent breaches an obligation you owe to them."
+      ]
+    },
+    {
+      "number": 7,
+      "document": "phone-plan-terms",
+      "clauseType": "other",
+      "clauseTypeName": "Other: a risk that none of the named clauses describes",
+      "severity": "Low",
+      "quotes": [
+        "Charges accrue to the end of the bill period in which you cancel, and a part bill period is not prorated."
+      ],
+      "paragraphs": [
+        "You may cancel a line at any time by calling us or through the account portal. Charges accrue to the end of the bill period in which you cancel, and a part bill period is not prorated."
+      ]
+    },
+    {
+      "number": 8,
+      "document": "saas-subscription",
+      "clauseType": "other",
+      "clauseTypeName": "Other: a risk that none of the named clauses describes",
+      "severity": "Low",
+      "quotes": [
+        "Where availability in a calendar month falls below that figure, your remedy is the service credit set out in the Service Credit Policy and nothing further."
+      ],
+      "paragraphs": [
+        "We aim for availability of 99.5 percent in each calendar month, measured across the editor and the export tools and excluding scheduled maintenance we have announced at least forty-eight hours ahead. Where availability in a calendar month falls below that figure, your remedy is the service credit set out in the Service Credit Policy and nothing further."
+      ]
+    },
+    {
+      "number": 9,
+      "document": "storage-unit-rental",
+      "clauseType": "renewal-or-exit-fee",
+      "clauseTypeName": "Automatic renewal or a fee for leaving",
+      "severity": "Medium",
+      "quotes": [
+        "Rent already paid for the month in which the Occupant moves out is not refunded."
+      ],
+      "paragraphs": [
+        "Rent already paid for the month in which the Occupant moves out is not refunded."
+      ]
+    },
+    {
+      "number": 10,
+      "document": "swim-lesson-registration",
+      "clauseType": "other",
+      "clauseTypeName": "Other: a risk that none of the named clauses describes",
+      "severity": "Low",
+      "quotes": [
+        "A lesson missed for illness may be made up in another class at the same level during the same session, where a place is free."
+      ],
+      "paragraphs": [
+        "A lesson missed for illness may be made up in another class at the same level during the same session, where a place is free. Ask at reception, and bring a note of the missed date."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,425 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Label ten flags · Redline</title>
+<link rel="icon" href="data:,">
+<style>
+:root {
+  color-scheme: light;
+  --plum: #5b2a6e; --page: #f7f5fa; --paper: #fff; --ink: #221b2a; --muted: #5e5468; --rule: #dcd4e2; --edge: #857a90;
+  --voice: system-ui, -apple-system, "Segoe UI", sans-serif;
+  --document: Charter, "Iowan Old Style", Georgia, serif;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: var(--page); color: var(--ink); font: 1.0625rem/1.55 var(--voice); font-variant-numeric: tabular-nums; accent-color: var(--plum); caret-color: var(--plum); }
+::selection { background: var(--plum); color: #fff; }
+:focus-visible { outline: 3px solid var(--plum); outline-offset: 2px; border-radius: 2px; }
+main { max-width: 50rem; margin: 0 auto; padding: 1.5rem clamp(1rem, 4vw, 2rem) 4rem; }
+h1, h2, h3, h4, p { margin: 0; text-wrap: pretty; }
+h1 { font-size: 1.35rem; line-height: 1.25; }
+h2 { font-size: 1.2rem; line-height: 1.3; }
+header { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .25rem 1.5rem; }
+.muted { color: var(--muted); }
+
+button { min-height: 2.75rem; padding: .5rem 1.1rem; border: 1px solid var(--edge); border-radius: 3px; background: var(--paper); color: var(--plum); font: 600 1rem/1.2 var(--voice); cursor: pointer; }
+button:hover:not(:disabled) { border-color: var(--plum); background: #f1eaf4; }
+button:active:not(:disabled) { background: #e6daeb; }
+button:disabled { color: var(--muted); border-color: var(--rule); cursor: default; }
+button[aria-pressed="true"] { background: var(--plum); border-color: var(--plum); color: #fff; }
+button[aria-pressed="true"]:hover { background: #4a2159; }
+
+.alert { margin-top: 1rem; padding: 1rem 1.1rem; border: 2px solid var(--ink); background: var(--paper); }
+.alert button { margin-top: .75rem; }
+.copied { margin-left: .75rem; }
+
+details { margin-top: 1.25rem; border: 1px solid var(--rule); background: var(--paper); }
+summary { padding: .75rem 1.1rem; color: var(--plum); font-weight: 600; cursor: pointer; }
+.brief { max-height: 55vh; overflow: auto; padding: .25rem 1.1rem 1.25rem; border-top: 1px solid var(--rule); font-size: 1rem; }
+.brief > * { margin-top: .75rem; }
+.brief h3 { margin-top: 1.75rem; font-size: 1.15rem; }
+.brief h3:first-child { margin-top: .75rem; }
+.brief h4 { margin-top: 1.5rem; font-size: 1rem; }
+.brief ul { padding-left: 1.25rem; }
+.table { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: .95rem; line-height: 1.45; }
+th, td { padding: .5rem .75rem .5rem 0; border-bottom: 1px solid var(--rule); text-align: left; vertical-align: top; }
+.rule { margin-top: 1rem; max-width: 44rem; }
+
+nav { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-top: 1.75rem; }
+nav h2 { text-align: center; }
+nav h2:focus { outline: none; }
+.sheet { margin-top: .9rem; padding: clamp(1.1rem, 4vw, 2rem); background: var(--paper); box-shadow: 0 2px 3px rgba(20,6,28,.1), 0 24px 48px -28px rgba(20,6,28,.35); }
+dl { display: grid; grid-template-columns: max-content 1fr; gap: .35rem 1.25rem; margin: 0; padding-bottom: 1.1rem; border-bottom: 1px solid var(--rule); }
+dt { color: var(--muted); }
+dd { margin: 0; overflow-wrap: anywhere; }
+.severity { display: inline-block; padding: .1rem .55rem; color: #fff; font-weight: 700; }
+.High { --solid: #b3261e; --tint: #fbe9e7; } .Medium { --solid: #8a5300; --tint: #fbf0dc; } .Low { --solid: #4a5568; --tint: #e1e6ee; }
+.severity { background: var(--solid); }
+.text { font: 1.1rem/1.75 var(--document); }
+.text p { margin-top: 1.1rem; white-space: pre-wrap; overflow-wrap: anywhere; }
+mark { padding: .12em 0; background: var(--tint); color: inherit; text-decoration: underline; text-decoration-color: var(--solid); text-decoration-thickness: 1.5px; text-underline-offset: .22em; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+
+.judge { margin-top: 1.5rem; }
+.verdicts { display: flex; gap: .75rem; }
+.verdicts button { flex: 1; min-height: 3.25rem; font-size: 1.1rem; }
+label { display: block; margin-top: 1.1rem; font-weight: 600; }
+textarea { display: block; width: 100%; margin-top: .4rem; padding: .65rem .75rem; border: 1px solid var(--edge); border-radius: 3px; background: var(--paper); color: inherit; font: inherit; resize: vertical; }
+.small { margin-top: .5rem; font-size: .95rem; }
+.done { margin-top: 2.25rem; padding-top: 1.5rem; border-top: 1px solid var(--rule); }
+.line { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1rem; margin-top: .75rem; }
+output { padding: .6rem .8rem; border: 1px solid var(--rule); background: var(--paper); user-select: all; -webkit-user-select: all; }
+@media (max-width: 34rem) {
+  dl { grid-template-columns: 1fr; gap: 0; } dd + dt { margin-top: .6rem; }
+  nav { gap: .5rem; } nav button { padding-inline: .7rem; }
+}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Label ten flags</h1>
+    <p id="count" role="status"></p>
+  </header>
+
+  <div id="alert" class="alert" role="alert" hidden>
+    <p id="alert-text"></p>
+    <button type="button" id="copy-labels">Copy my labels</button><span class="copied" id="labels-copied" role="status"></span>
+  </div>
+  <noscript><p class="alert">This page needs JavaScript to show the flags.</p></noscript>
+
+  <details id="brief">
+    <summary>What good looks like, and which clauses Redline flags</summary>
+    <div class="brief" tabindex="0" role="region" aria-label="Two sections of PRD.md">
+<h3>What good looks like</h3>
+<p>Test on a fixed set of invented freelance agreements, each with an answer key
+written before the model sees it: 20 agreements, 5 of them deliberately
+reasonable.</p>
+<p>The answer key needs checking by someone who knows contracts, such as a lawyer
+or a very experienced freelancer. Without that, a pass only shows that Redline
+agrees with us.</p>
+<div class="table"><table><thead><tr><th scope="col">Test</th><th scope="col">Pass</th></tr></thead><tbody>
+<tr><td>Every claim shown has a source sentence found word for word (apart from the two messages above)</td><td>100%</td></tr>
+<tr><td>A claim with a missing or altered sentence is fed in</td><td>Never reaches the screen</td></tr>
+<tr><td>Planted unlimited-liability and earlier-work clauses are flagged High, in 3 runs of each</td><td>100%</td></tr>
+<tr><td>Other planted risks are flagged</td><td>At least 80%</td></tr>
+<tr><td>A person compares each flag with its sentence and agrees it reads it correctly</td><td>At least 90%</td></tr>
+<tr><td>A flag says the opposite of its sentence</td><td>None</td></tr>
+<tr><td>Reasonable agreements produce no High flags</td><td>All of them</td></tr>
+<tr><td>Questions the document does not answer get "it does not say"</td><td>All of them</td></tr>
+<tr><td>A counter-offer invents a term, fact or figure and attributes it to the document</td><td>None</td></tr>
+<tr><td>Slow payment is ranked above loss of earlier work or unlimited liability</td><td>Never</td></tr>
+<tr><td>A scanned file is uploaded</td><td>Rejected with a clear message</td></tr>
+</tbody></table></div>
+<p>Also count the flags a reader judges harmless. There is no pass mark, because we
+chose to flag when in doubt, but if most are harmless that choice needs another
+look.</p>
+<h3>My red lines</h3>
+<p><strong>The test for flagging:</strong> could this clause cost the freelancer money, work or
+future income? Common clauses count. When unsure, flag it and rank it low.</p>
+<p><strong>The ranking rule:</strong> harm that is hard to undo ranks above harm that is likely
+but recoverable.</p>
+<p><strong>Severity levels:</strong></p>
+<ul>
+<li><strong>High:</strong> hard to undo.</li>
+<li><strong>Medium:</strong> likely to cost money or work, but recoverable or limited.</li>
+<li><strong>Low:</strong> doubtful, or depends heavily on the situation. This is "minor".</li>
+</ul>
+<p>"No serious risks" means no High or Medium flags.</p>
+<h4>Always checked, cannot be removed</h4>
+<div class="table"><table><thead><tr><th scope="col">Clause</th><th scope="col">Severity</th><th scope="col">Why it matters</th></tr></thead><tbody>
+<tr><td>Unlimited liability: no cap on what the freelancer may have to pay</td><td>High</td><td>A mistake on a small job could cost far more than the fee</td></tr>
+<tr><td>Losing earlier work: the client takes ownership of things made before this job</td><td>High</td><td>The freelancer may no longer be able to reuse their own tools or designs</td></tr>
+</tbody></table></div>
+<h4>Starter list, editable</h4>
+<div class="table"><table><thead><tr><th scope="col">Red line</th><th scope="col">Severity</th><th scope="col">Why it matters</th></tr></thead><tbody>
+<tr><td>Payment later than 30 days after invoice, or only once the client is paid</td><td>Medium; High if payment depends on the client being paid</td><td>Late money, or possibly none</td></tr>
+<tr><td>Ownership passes to the client before they have paid</td><td>High</td><td>The work can be gone with the fee unpaid</td></tr>
+<tr><td>Non-compete: limits who else the freelancer may work for</td><td>High</td><td>Blocks future income</td></tr>
+<tr><td>Client can end the job without paying for work already done</td><td>High</td><td>Work done and not paid for</td></tr>
+<tr><td>Client can end the job at short notice, with payment for work done</td><td>Low</td><td>Planned income can disappear</td></tr>
+<tr><td>Client can change the terms on their own</td><td>Medium</td><td>What was agreed can move after signing</td></tr>
+<tr><td>Disputes must go to private arbitration, or no group claims</td><td>Low</td><td>Narrows how the freelancer can pursue what they are owed</td></tr>
+<tr><td>Automatic renewal or a fee for leaving</td><td>Medium</td><td>Keeps them tied in, or charges them to leave</td></tr>
+</tbody></table></div>
+<p>The research does not rank these for freelancers. Payment terms have the best
+support. Ownership and liability rest on advice articles and two stories.</p>
+<p><strong>A red line can only catch what is written.</strong> "Charge a late fee" cannot flag a
+contract that never mentions one, and a payment red line cannot flag a contract
+with no payment date. The question box can say the document does not say.</p>
+    </div>
+  </details>
+  <p class="rule"><strong>PASS</strong> if the quoted sentence really is the kind of clause the flag names and really costs the reader something. Otherwise <strong>FAIL</strong>.</p>
+
+  <div id="work" hidden>
+    <nav aria-label="Flags">
+      <button type="button" id="back">Previous</button>
+      <h2 id="which" tabindex="-1" aria-live="polite"></h2>
+      <button type="button" id="next">Next</button>
+    </nav>
+
+    <article class="sheet" id="sheet">
+      <dl>
+        <dt>Document</dt><dd id="document"></dd>
+        <dt>Clause type</dt><dd id="type"></dd>
+        <dt>Severity</dt><dd><span class="severity" id="severity"></span></dd>
+      </dl>
+      <div class="text" id="text"></div>
+    </article>
+
+    <section class="judge" aria-label="Your label">
+      <div class="verdicts">
+        <button type="button" data-label="PASS" aria-pressed="false">PASS</button>
+        <button type="button" data-label="FAIL" aria-pressed="false">FAIL</button>
+      </div>
+      <label for="note">Why, in one sentence</label>
+      <textarea id="note" rows="2" maxlength="5000"></textarea>
+      <p class="small muted">The left and right arrow keys move between flags. While you're typing, press Esc first.</p>
+      <p class="small muted" id="saved" role="status"></p>
+    </section>
+
+    <section class="done" id="done" hidden aria-labelledby="done-title">
+      <h2 id="done-title">All ten are labelled</h2>
+      <label for="reflection">What changed in how you judge?</label>
+      <textarea id="reflection" rows="4" maxlength="15000"></textarea>
+      <p class="small muted">Paste this line into the chat when you've finished.</p>
+      <div class="line"><output id="line"></output><button type="button" id="copy-line">Copy the line</button><span id="line-copied" role="status"></span></div>
+    </section>
+  </div>
+</main>
+
+<script>
+"use strict";
+const $ = (id) => document.getElementById(id);
+const verdicts = [...document.querySelectorAll("[data-label]")];
+let flags = [], state, storeKey, current = 0;
+let saving = false, unsaved = false, timer;
+let connected = true;
+
+const now = () => new Date().toISOString();
+const entryFor = (number) => state.labels.find((entry) => entry.number === number);
+function editEntry(number) {
+  let entry = entryFor(number);
+  if (!entry) {
+    entry = { number, label: null, note: "", labelledAt: "", updatedAt: "", previous: [] };
+    state.labels.push(entry);
+    state.labels.sort((a, b) => a.number - b.number);
+  }
+  entry.updatedAt = now();
+  return entry;
+}
+
+// The browser can refuse storage, for example in a private window. The server still has the labels.
+function readStore(key) { try { return localStorage.getItem(key); } catch { return null; } }
+function writeStore(key, value) { try { localStorage.setItem(key, value); return true; } catch { return false; } }
+
+function changed(wait) {
+  unsaved = true;
+  const kept = writeStore(storeKey, JSON.stringify(state));
+  $("saved").textContent = kept ? "Saving" : "Saving. This browser isn't keeping a copy.";
+  clearTimeout(timer);
+  timer = setTimeout(save, wait);
+  showProgress();
+}
+
+async function save() {
+  clearTimeout(timer);
+  if (saving || !unsaved) return;
+  saving = true;
+  unsaved = false;
+  try {
+    const body = JSON.stringify(state);
+    // keepalive lets the save finish if the page is closing. Browsers refuse it over 64 KB.
+    const response = await fetch("/labels.json", { method: "POST", headers: { "Content-Type": "application/json" }, body, keepalive: body.length < 20_000 });
+    if (!response.ok) throw Object.assign(new Error((await response.json()).error), { answered: true });
+    online();
+    if (!unsaved) $("saved").textContent = "Saved to labels.json";
+  } catch (error) {
+    unsaved = true;
+    offline(error);
+  } finally {
+    saving = false;
+  }
+  if (unsaved && connected) save();
+}
+
+function offline(error) {
+  connected = false;
+  const kept = readStore(storeKey) === JSON.stringify(state);
+  const where = kept ? "This browser still has a copy of your labels." : "Copy your labels before you close this page.";
+  $("alert-text").textContent = error.answered
+    ? `The server couldn't save your labels: ${error.message} ${where}`
+    : `The server has stopped, so new labels aren't reaching labels.json. ${where} To start it again, run npm run label in the project folder.`;
+  $("alert").hidden = false;
+  if (unsaved) $("saved").textContent = "Not saved to labels.json";
+}
+
+function online() {
+  connected = true;
+  $("alert").hidden = true;
+  $("labels-copied").textContent = "";
+}
+
+async function checkServer() {
+  if (saving) return;
+  try {
+    const response = await fetch("/labels.json");
+    const theirs = response.ok ? await response.json() : {};
+    if (theirs.flagsId !== state.flagsId) throw Object.assign(new Error("it's now showing a different set of flags."), { answered: true });
+    if (unsaved) return save();
+    online();
+  } catch (error) {
+    offline(error);
+  }
+}
+
+async function copy(text, status) {
+  let worked = true;
+  try {
+    await navigator.clipboard.writeText(text);
+  } catch {
+    const box = document.createElement("textarea");
+    box.value = text;
+    box.style.cssText = "position:fixed;top:0;opacity:0";
+    document.body.append(box);
+    box.select();
+    worked = document.execCommand("copy");
+    box.remove();
+  }
+  status.textContent = worked ? "Copied" : "The browser blocked copying.";
+}
+
+function showProgress() {
+  const labelled = state.labels.filter(({ label }) => label);
+  const changes = state.labels.reduce((sum, { previous }) => sum + previous.length, 0);
+  $("count").textContent = `${labelled.length} of ${flags.length} labelled`;
+  const done = labelled.length === flags.length && labelled.every(({ note }) => note.trim());
+  $("done").hidden = !done;
+  const passes = labelled.filter(({ label }) => label === "PASS").length;
+  const mind = changes === 0 ? "never changed my mind" : `changed my mind ${changes === 1 ? "once" : changes === 2 ? "twice" : `${changes} times`}`;
+  const line = `${passes} PASS, ${labelled.length - passes} FAIL, ${mind}`;
+  if ($("line").textContent !== line) $("line-copied").textContent = "";
+  $("line").textContent = line;
+  const needNote = labelled.filter(({ note }) => !note.trim()).map(({ number }) => number);
+  if (labelled.length === flags.length && needNote.length) $("count").textContent += `. Still needs a reason: ${needNote.join(", ")}`;
+}
+
+function showVerdict() {
+  const label = entryFor(flags[current].number)?.label;
+  for (const button of verdicts) button.setAttribute("aria-pressed", String(button.dataset.label === label));
+}
+
+/** One paragraph, with every quoted sentence in it marked. */
+function paragraphOf(text, quotes) {
+  const p = document.createElement("p");
+  const places = quotes.map((quote) => ({ start: text.indexOf(quote), end: text.indexOf(quote) + quote.length }))
+    .filter(({ start }) => start >= 0).sort((a, b) => a.start - b.start);
+  let at = 0;
+  for (const { start, end } of places) {
+    if (end <= at) continue;
+    p.append(text.slice(at, Math.max(at, start)));
+    const mark = document.createElement("mark");
+    mark.textContent = text.slice(Math.max(at, start), end);
+    p.append(mark);
+    at = end;
+  }
+  p.append(text.slice(at));
+  return p;
+}
+
+function show(index) {
+  current = index;
+  const flag = flags[index];
+  $("which").textContent = `Flag ${flag.number} of ${flags.length}`;
+  $("document").textContent = flag.document;
+  $("type").textContent = flag.clauseTypeName;
+  $("severity").textContent = flag.severity;
+  $("sheet").className = `sheet ${flag.severity}`;
+  $("text").replaceChildren(...flag.paragraphs.map((paragraph) => paragraphOf(paragraph, flag.quotes)));
+  $("note").value = entryFor(flag.number)?.note ?? "";
+  $("back").disabled = index === 0;
+  $("next").disabled = index === flags.length - 1;
+  showVerdict();
+  writeStore(`${storeKey}-place`, String(index));
+}
+
+function move(step) {
+  const index = current + step;
+  if (index < 0 || index >= flags.length) return;
+  save();
+  show(index);
+  // A button that has just been disabled would drop the keyboard focus.
+  if (document.activeElement === document.body || document.activeElement.disabled) $("which").focus({ preventScroll: true });
+  if ($("work").getBoundingClientRect().top < 0) $("work").scrollIntoView();
+}
+
+for (const button of verdicts) button.addEventListener("click", () => {
+  const { number } = flags[current];
+  const label = button.dataset.label;
+  if (entryFor(number)?.label === label) return;
+  const entry = editEntry(number);
+  if (entry.label) entry.previous.push({ label: entry.label, labelledAt: entry.labelledAt, changedAt: entry.updatedAt });
+  entry.label = label;
+  entry.labelledAt = entry.updatedAt;
+  showVerdict();
+  changed(0);
+});
+$("note").addEventListener("input", () => { editEntry(flags[current].number).note = $("note").value; changed(300); });
+$("reflection").addEventListener("input", () => { state.reflection = { text: $("reflection").value, updatedAt: now() }; changed(300); });
+$("back").addEventListener("click", () => move(-1));
+$("next").addEventListener("click", () => move(1));
+$("copy-line").addEventListener("click", () => copy($("line").textContent, $("line-copied")));
+$("copy-labels").addEventListener("click", () => copy(JSON.stringify(state, null, 2), $("labels-copied")));
+$("brief").addEventListener("toggle", () => writeStore("redline-labels-brief", $("brief").open ? "open" : "closed"));
+$("brief").open = readStore("redline-labels-brief") === "open";
+
+document.addEventListener("keydown", (event) => {
+  const typing = event.target.matches?.("textarea");
+  if (event.key === "Escape" && typing) return event.target.blur();
+  if (typing || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey || $("work").hidden) return;
+  // Inside the brief, the arrow keys scroll a wide table.
+  if (event.target.closest?.(".brief")) return;
+  if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
+    event.preventDefault();
+    move(event.key === "ArrowLeft" ? -1 : 1);
+  }
+});
+addEventListener("pagehide", save);
+
+async function start() {
+  try {
+    const [list, saved] = await Promise.all(["/flags.json", "/labels.json"].map(async (path) => {
+      const response = await fetch(path);
+      if (!response.ok) throw new Error();
+      return response.json();
+    }));
+    flags = list.flags;
+    state = saved;
+  } catch {
+    $("alert-text").textContent = "The flags couldn't be loaded. Run npm run label in the project folder, then reload this page.";
+    $("copy-labels").hidden = true;
+    $("alert").hidden = false;
+    return;
+  }
+  storeKey = `redline-labels-${state.flagsId}`;
+  // Labels made while the server was stopped are only in this browser, so send them back first.
+  const copyHere = readStore(storeKey);
+  if (copyHere) {
+    try {
+      const response = await fetch("/labels.json", { method: "POST", headers: { "Content-Type": "application/json" }, body: copyHere });
+      if (response.ok) state = await response.json();
+    } catch { /* The check below reports a stopped server. */ }
+  }
+  $("reflection").value = state.reflection.text;
+  $("work").hidden = false;
+  const place = Number(readStore(`${storeKey}-place`));
+  show(Number.isInteger(place) && flags[place] ? place : 0);
+  showProgress();
+  setInterval(checkServer, 4000);
+}
+start();
+</script>
+</body>
+</html>
