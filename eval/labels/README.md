@@ -37,3 +37,15 @@ The ten are sorted by document, then by where the first quote appears. The page 
 The browser keeps a copy too, and sends it back when the page opens. So deleting `labels.json` doesn't clear the labels: to start over, clear this site's data in the browser as well, with the server stopped.
 
 Labels belong to the ten flags they were made on. If `flags.json` changes, the server won't start until the old `labels.json` is moved away.
+
+## The second ten
+
+```
+npm run label -- set-2
+```
+
+These come from the first run of each of the twenty freelance agreements, in `evaluation/again/full-check-1/`. The flags and labels are in `set-2/`, so the first ten stay as they were.
+
+They were picked by the same order and hash as the first ten. The first two groups held 51 flags from 16 agreements, so each of the ten is from a different agreement.
+
+Label all ten before running the judge on them. Two labels in the first set were changed after reading the judge's reasons, so that set can't fully test it.

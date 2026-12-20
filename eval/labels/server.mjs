@@ -5,9 +5,17 @@ import { createServer } from "node:http";
 import { fileURLToPath } from "node:url";
 
 const at = (name) => fileURLToPath(new URL(name, import.meta.url));
+/** Later sets each have their own folder here. With no name, it's the first ten. */
+const set = process.argv[2] ?? "";
+if (!/^[a-z0-9-]*$/.test(set) || !existsSync(at(`./${set && `${set}/`}flags.json`))) {
+  console.error(`There is no set of flags called "${set}".`);
+  process.exit(1);
+}
+const inSet = (name) => at(`./${set && `${set}/`}${name}`);
+const command = `npm run label${set && ` -- ${set}`}`;
 const HOST = "127.0.0.1";
-const LABELS = at("labels.json");
-const flagsText = readFileSync(at("flags.json"), "utf8");
+const LABELS = inSet("labels.json");
+const flagsText = readFileSync(inSet("flags.json"), "utf8");
 const { run, flags } = JSON.parse(flagsText);
 /** Ties the labels to these ten flags, so they can't end up on another ten. */
 const flagsId = createHash("sha256").update(flagsText).digest("hex").slice(0, 16);
@@ -95,7 +103,7 @@ const server = createServer(async (request, response) => {
   if (!ownHosts.includes(host) || (origin && !ownHosts.some((own) => origin === `http://${own}`))) return json(403, { error: "Not allowed." });
 
   const route = `${request.method} ${request.url.split("?")[0]}`;
-  if (route === "GET /") return reply(200, "text/html", readFileSync(at("index.html")));
+  if (route === "GET /") return reply(200, "text/html", readFileSync(at("index.html"), "utf8").replaceAll("npm run label", command));
   if (route === "GET /flags.json") return reply(200, "application/json", flagsText);
   if (route === "GET /labels.json") return json(200, state);
   if (route === "POST /labels.json") {
