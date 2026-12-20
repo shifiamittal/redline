@@ -58,6 +58,7 @@ dd { margin: 0; overflow-wrap: anywhere; }
 .severity { display: inline-block; padding: .1rem .55rem; color: #fff; font-weight: 700; }
 .High { --solid: #b3261e; --tint: #fbe9e7; } .Medium { --solid: #8a5300; --tint: #fbf0dc; } .Low { --solid: #4a5568; --tint: #e1e6ee; }
 .severity { background: var(--solid); }
+#rule { white-space: pre-line; }
 .text { font: 1.1rem/1.75 var(--document); }
 .text p { margin-top: 1.1rem; white-space: pre-wrap; overflow-wrap: anywhere; }
 mark { padding: .12em 0; background: var(--tint); color: inherit; text-decoration: underline; text-decoration-color: var(--solid); text-decoration-thickness: 1.5px; text-underline-offset: .22em; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
@@ -151,7 +152,7 @@ contract that never mentions one, and a payment red line cannot flag a contract
 with no payment date. The question box can say the document does not say.</p>
     </div>
   </details>
-  <p class="rule"><strong>PASS</strong> if the quoted sentence really is the kind of clause the flag names and really costs the reader something. Otherwise <strong>FAIL</strong>.</p>
+  <p class="rule" id="rule"><strong>PASS</strong> if the quoted sentence really is the kind of clause the flag names and really costs the reader something. Otherwise <strong>FAIL</strong>.</p>
 
   <div id="work" hidden>
     <nav aria-label="Flags">
@@ -396,6 +397,8 @@ async function start() {
       return response.json();
     }));
     flags = list.flags;
+    // Sets 1 and 2 were labelled under the rule written in the page. Later sets carry their own.
+    if (list.rule) $("rule").textContent = list.rule;
     state = saved;
   } catch {
     $("alert-text").textContent = "The flags couldn't be loaded. Run npm run label in the project folder, then reload this page.";

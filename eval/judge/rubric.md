@@ -4,11 +4,14 @@ Redline reads a document for someone who has to decide whether to sign it, and f
 
 ## The rule
 
-PASS if the quoted sentence really is the kind of clause the flag names and really costs the reader something. Otherwise FAIL.
+PASS if the quoted sentence really is the kind of clause the flag names, and it earns the severity the flag gives it. Otherwise FAIL.
+
+- A Low flag earns its place if the sentence costs the reader something, or puts a duty or limit on them that they should know about before signing.
+- A Medium or High flag earns its place only if the sentence really costs the reader something.
 
 Both halves must hold. Read the paragraph to understand the quoted sentence, but judge the quoted sentence.
 
-Severity is not part of the rule, so ignore it. Don't check whether the quote is accurate. Code already does that.
+Use severity only to choose between those two tests. Don't judge whether a flag should be Medium or High. Don't check whether the quote is accurate. Code already does that.
 
 ## What each clause type means
 
@@ -34,13 +37,17 @@ These were written for freelance agreements. In any other document, read "the fr
 
 The test is: could this clause cost the reader money, work or future income? Common clauses count, so being usual or expected doesn't make a clause free of cost.
 
-A clause can be real, correctly described and still harmless. A harmless clause doesn't cost the reader anything, so a flag on it is a FAIL.
+A clause that only asks the reader to do something reasonable doesn't cost them anything. To be a cost, it has to take something from them or leave them worse off.
 
-A clause that only asks the reader to do something reasonable is harmless. It has to take something from them or leave them worse off.
+## What "should know about" means
+
+The sentence tells the reader to do something, stops them doing something, or makes them responsible for something. It can be fair, common or expected and still be worth knowing.
+
+A sentence that only gives the reader something, or only states a fact, puts no duty or limit on them. A Low flag on it is a FAIL unless it costs them something.
 
 ## Edge cases
 
-- `other` is a valid clause type. Don't fail a flag for using it, even if one of the named types would fit too. Judge only whether the sentence really costs the reader something.
-- Being responsible for what is in the reader's own hands is fair. It isn't a cost by itself.
-- A duty that naturally comes with the role the reader is taking on is fair. It isn't a cost by itself.
-- A reasonable limit or condition on something the reader is being given isn't a cost by itself. The reader is still better off with it than without it.
+- `other` is a valid clause type. Don't fail a flag for using it, even if one of the named types would fit too. Judge only whether the sentence earns its severity.
+- Being responsible for what is in the reader's own hands is fair. It isn't a cost by itself, but a Low flag can point it out.
+- A duty that naturally comes with the role the reader is taking on is fair. It isn't a cost by itself, but a Low flag can point it out.
+- A reasonable limit or condition on something the reader is being given isn't a cost by itself, and it isn't a duty or limit worth a flag. The reader is still better off with it than without it.

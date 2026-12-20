@@ -6,6 +6,8 @@ A person reads ten flags from one eval run and marks each one PASS or FAIL.
 
 PASS if the quoted sentence really is the kind of clause the flag names and really costs the reader something. Otherwise FAIL.
 
+This is the rule for the first and second ten. The third ten use a newer one, described below.
+
 ## Open the page
 
 ```
@@ -49,3 +51,24 @@ These come from the first run of each of the twenty freelance agreements, in `ev
 They were picked by the same order and hash as the first ten. The first two groups held 51 flags from 16 agreements, so each of the ten is from a different agreement.
 
 Label all ten before running the judge on them. Two labels in the first set were changed after reading the judge's reasons, so that set can't fully test it.
+
+## The third ten
+
+```
+npm run label -- set-3
+```
+
+The rule changed after the second ten. A Low flag now passes if the sentence costs the reader something, or puts a duty or limit on them that they should know about before signing. A Medium or High flag still has to cost the reader something. The clause type must be right in both cases. The page shows the new rule for this set, and `eval/judge/rubric.md` gives it in full.
+
+The earlier labels were made under the old rule, so don't use them to test a judge on this one.
+
+These come from the same run as the second ten, leaving out any flag that shares a sentence with them. The order is the same hash. Each flag is from a different agreement, and they were taken in these groups:
+
+1. One with a named clause type that the answer key didn't plant.
+2. Three Medium `other` flags that the key didn't plant.
+3. Three Low `other` flags that the key didn't plant.
+4. Three that match a planted clause of the same type, each a different named type.
+
+The groups were set before the flags were read. They make sure the ten include named types and more than one severity, so the counts don't say how often Redline is right overall.
+
+Label all ten before running the judge on them.
