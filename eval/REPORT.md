@@ -1,6 +1,16 @@
 # Redline eval report
 
-Draft, 20 December 2026. Places marked TODO are missing something I need to add.
+## Summary
+
+Redline reads a contract for a freelancer and flags the clauses that could cost them. I tested whether its flags can be trusted, on 41 invented documents in three sets. The results are from 19 to 21 December 2026.
+
+- The 20 freelance agreements decide whether Redline is good enough. It found 54/54 planted clauses in them, after I fixed faults that the same agreements had shown. In nine other documents, such as a phone plan, it found 25/27.
+- Of the 11 targets I set before testing, it meets six and misses two. The other three need a person to read the flags, and I have read only a small sample.
+- The first miss is a serious warning on a fair contract: 4/5 fair agreements came back with no High flag, and the target is all five.
+- The second is the question box, which should say when a contract doesn't answer a question. It did that for 73/77, and the target is all of them.
+- I also built a judge, a second model that checks the flags. It passed 104/111 freelance flags, but it hasn't yet been shown to agree with me well enough to replace my own labels.
+
+A model wrote all the documents, so these numbers are an upper bound. Real contracts may be harder.
 
 ## What Redline does
 
