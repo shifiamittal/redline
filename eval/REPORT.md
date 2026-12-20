@@ -225,26 +225,41 @@ We disagreed on two flags, and I left no note on either:
 - Garden licence: anything left on the plot after 15 December becomes the Association's. The judge called the deadline reasonable and the clause harmless.
 - Storage rental: rent already paid for the month you move out isn't refunded. The judge said this is neither an automatic renewal nor a fee for leaving, so the type was wrong.
 
-I also ran the judge once on every flag in the run, and it passed 48/66. It passed 11/11 High flags, 25/27 Medium and 12/28 Low. On the clean documents it passed 2/8. These are the judge's opinions, and I have labelled only ten of the 66 myself.
+I then labelled 16 of the 111 freelance flags, in two sets, and passed 15/16:
 
-TODO: the 48/66 was judged under the first rule, which I have since changed. There is no count for all 66 under the new one.
+| Labels | Rule | Of the flags I passed, the judge passed | Of the flags I failed, the judge failed |
+|---|---|---|---|
+| 10 flags | First rule | 3/10 | 0/0 |
+| 6 flags | New rule | 5/5 | 0/1 |
 
-### My labels on freelance flags
+The 3/10 made me change the rule. The judge was failing Low flags that cost the reader nothing but were still worth knowing about. Under the new rule, a Low flag also passes if it points out a duty or limit the reader should know about before signing.
 
-I labelled 16 of the 111 flags from the first run of each freelance agreement on 19 December, in two sets. I passed 15/16. The judge has seen the same 16 and none of the other 95.
+One of the ten was the goose flag. I passed it and the judge failed it, and the answer key agrees with the judge that it shouldn't be High.
 
-| Set | Rule | I passed | Of those, the judge passed | I failed | Of those, the judge failed |
-|---|---|---|---|---|---|
-| Second set, 10 flags | Same as the first ten | 10/10 | 3/10 | 0/10 | 0/0 |
-| Third set, 6 flags | New rule | 5/6 | 5/5 | 1/6 | 0/1 |
+### The judge on every flag
 
-In the second set the judge failed seven flags that I passed, and six of them were Low. I changed the rule because of that set. A Low flag now also passes if it points out a duty or limit the reader should know about before signing.
+I then ran the judge, blind and under the new rule, on every flag Redline showed for the freelance agreements and the nine other documents. It read each set once.
 
-The seven include the goose flag, so I passed a flag that the freelance test counts as a mistake. My rule asked only whether the type was right and whether the clause cost the reader something. It didn't ask whether High was too strong.
+| Severity | Freelance agreements, judge passed | Other documents, judge passed |
+|---|---|---|
+| High | 33/34 | 11/11 |
+| Medium | 31/34 | 25/27 |
+| Low | 40/43 | 23/28 |
+| All | 104/111 | 59/66 |
 
-The one flag I failed is in the instrument manual translator's agreement. It says the client may keep using some of the translator's own material inside a delivered file at no extra cost. I failed it because it didn't seem to tell the reader anything more. The judge passed it as a limit on what the translator can charge for.
+On the five fair agreements it passed 16/18 flags, and on the three clean documents it passed 4/8.
 
-Under the new rule the judge has passed all six flags it has seen. A judge that always said PASS would get the same score, so I can't yet say that it catches bad flags, and I don't rely on it in place of my own labels.
+Under the first rule it had passed 48/66 on the nine documents. It passed the same 48 this time and 11 more. All 11 were Low flags, which is what the new rule changed.
+
+It failed 14 of the 177 flags:
+
+- Seven only give the reader something. Three let the freelancer show the work in a portfolio. The others are repaid bus fare, make-up lessons, carrying missed lessons forward and a bonus.
+- Three name the wrong clause type. One is the goose flag. One calls a refund rule a fee for leaving. One files a late fee the reader pays under late payment, which is about the client paying late.
+- Four cost the reader nothing, in its view. Two are Medium flags on fixing your own errors and covering claims about your own work. The others are an hourly rate with a limit on hours, and a statement that volunteering is unpaid.
+
+So the judge does fail flags under the new rule. The goose flag is the best sign that it catches real mistakes.
+
+These are still the judge's opinions. I have labelled only six flags under the new rule, and the judge passed the one I failed. I can't say how many of its 163 passes are right, so I don't use its count in place of my own labels.
 
 ## Limits
 
@@ -261,8 +276,8 @@ Under the new rule the judge has passed all six flags it has seen. A judge that 
 2. Stop Redline calling a narrow limit, like the goose clause, a High non-compete. Fair agreements with no High flags should go from 4/5 to 5/5. The planted clauses should stay at 45/45 and 42/42. This is one of the two targets the newest version misses.
 3. Stop the question box answering with something close to what was asked, such as mileage when the question is about travel time. Unanswerable questions met with "it does not say" should rise from 73/77, while the 40/40 stays the same.
 4. Read more of the flags from the newest run. I have read 8 of 111, and the three targets that need a person can't be settled on a sample that small.
-5. Stop Redline flagging sentences that only give the reader something. The volunteer agreement got a flag for repaying bus fare, and the swimming registration got one for offering a make-up lesson. I failed both, and so did the judge. The 8 flags on clean documents should go down, while recall stays at 25/27 or better. The 0/3 may not move, because each clean document has other flags too, and Redline is meant to flag when in doubt. The 8 was 5 in the run before, with no change to the analysis, so I would compare several runs before and after.
+5. Stop Redline flagging sentences that only give the reader something. The volunteer agreement got a flag for repaying bus fare, and the swimming registration got one for offering a make-up lesson. I failed both, and so did the judge, which failed five more of this kind. The 8 flags on clean documents should go down, while recall stays at 25/27 or better. The 0/3 may not move, because each clean document has other flags too, and Redline is meant to flag when in doubt. The 8 was 5 in the run before, with no change to the analysis, so I would compare several runs before and after.
 6. Catch automatic renewals that roll on from one period to the next, which is what both misses in the nine documents do. Automatic renewal should rise from 4/6, and recall with it from 25/27.
 7. Get indemnity clauses named as unlimited liability when they have no cap. The right-type count should rise from 20/27, and recall should stay the same.
 
-For the judge, I need more flags that I would fail, because one isn't enough to test it. The number to watch is how many of the flags I fail it also fails, which is 0/1 under the new rule.
+For the judge, I would label more flags under the new rule, starting with the 14 it failed and some it passed. One flag that I failed isn't enough to test it. The number to watch is how many of the flags I fail it also fails, which is 0/1 under the new rule.
