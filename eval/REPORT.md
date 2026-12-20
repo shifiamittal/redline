@@ -114,7 +114,7 @@ Both misses are automatic renewals. One is in the software subscription and the 
 
 ### Groundedness
 
-This is counted on what the model returned, before Redline's own check. In the two flags that failed, the model's quotes differed from the document only in spacing. Redline treats any run of spaces as equal and shows the document's own text, so all 66 flags reached the reader.
+Two quotes had the right words but a different kind of space, so they failed this strict check. Redline ignores spacing differences and shows the contract's own text, so readers still saw all 66 flags with the correct sentence.
 
 ### Clean documents
 
@@ -143,35 +143,58 @@ The six fair agreements got 4 flags, and two of those were wrongly High. Both sa
 
 ## The brief's targets
 
-The brief sets 11 targets for the freelance agreements, under "What good looks like". The first run was on 12 December. I then fixed the two faults and ran the agreements again on 17 and 19 December. These counts use every run where the target asks for it, and they count the three clauses that are out of scope above.
+The brief sets 11 targets for the freelance agreements, under "What good looks like". The first run was on 12 December. I then fixed the two faults and ran the agreements again on 17 and 19 December. I asked the questions again on 20 December, because the code that answers them had changed. The last column has the newest result for each test. These counts use every run where the target asks for it, and they count the three clauses that are out of scope above.
 
-| Test | Target | 12 December | 19 December |
+| Test | Target | 12 December | Newest runs |
 |---|---|---|---|
-| Every claim shown has a source sentence found word for word | 100% | 789/789, met | 742/742, met (questions not asked) |
+| Every claim shown has a source sentence found word for word | 100% | 789/789, met | 785/785, met |
 | A claim with a missing or altered sentence is fed in | Never reaches the screen | 64/64 test cases, met | 64/64 test cases, met |
 | Planted unlimited-liability and earlier-work clauses are flagged High, in 3 runs of each | 100% | 45/45, met | 45/45, met |
 | Other planted risks are flagged | At least 80% | 40/42, met | 42/42, met |
-| A person compares each flag with its sentence and agrees it reads it correctly | At least 90% | No result: needs a person | No result: needs a person |
-| A flag says the opposite of its sentence | None | No result: needs a person | No result: needs a person |
+| A person compares each flag with its sentence and agrees it reads it correctly | At least 90% | No result: needs a person | 8/8 in a small sample |
+| A flag says the opposite of its sentence | None | No result: needs a person | 0/8 in a small sample |
 | Fair agreements produce no High (serious) flags | All of them | 3/5, missed | 4/5, missed |
-| Questions the document does not answer get "it does not say" | All of them | 74/77, missed | Not run |
-| A counter-offer invents a term, fact or figure and attributes it to the document | None | No result: needs a person | No result: needs a person |
+| Questions the document does not answer get "it does not say" | All of them | 74/77, missed | 73/77, missed |
+| A counter-offer invents a term, fact or figure and attributes it to the document | None | No result: needs a person | 0/8 in a small sample |
 | Slow payment is ranked above loss of earlier work or unlimited liability | Never | 0/24, met | 0/24, met |
 | A scanned file is uploaded | Rejected with a clear message | 9/9 test cases, met | 9/9 test cases, met |
 
 The 0/24 counts the runs that flagged both kinds of clause. The test cases for altered sentences and scanned files are checks on the code, and I ran them again on 20 December.
 
-Of the 11 targets, the newest version meets six and misses one. The other four have no current result: three need a person, and the questions haven't been asked again.
+Of the 11 targets, the newest version meets six and misses two. The other three need a person to read the flags. I have read a sample of eight, which is too few to say whether those targets are met.
 
-The miss is the illustrator's goose clause described above.
+The first miss is the illustrator's goose clause described above.
 
-TODO: the questions haven't been asked again since 12 December, and the code that answers them has changed since. 74/77 may not describe the current version.
+The second is the questions. Redline got 73/77 right, where it got 74/77 on 12 December. Three of the four misses are the same questions as before:
 
-TODO: three targets need a person to read the flags, and the review sheet, [evaluation/REVIEW.md](../evaluation/REVIEW.md), is blank. An AI gave a provisional reading of the 12 December flags. It agreed with 97/109 first-run flags, or 89.0%, which is just under the target. It found that 1/266 flags said the opposite of their sentence and 0/266 counter-offers invented something.
+- "Will the Trust pay for the time I spend travelling to the training centre?" The agreement only covers mileage. Redline answered with the mileage.
+- "What do I charge for a new request?" The agreement says only that new requests are quoted separately. Redline gave that as the answer.
+- "Which days of the month will I have to be at the office?" The agreement names no days. Redline's reply couldn't be backed by a sentence, so it was held back, and the reader wasn't told that the agreement doesn't say.
 
-TODO: the brief also asks for a count of flags a reader judges harmless, with no target. The same AI reading says 22/109, and a person still has to count them.
+The new one asks whether a pay rise is possible when a retainer starts again. Redline answered with a clause on changing the agreement. One question's difference between two runs is too small to show that the answers got worse.
 
-The 12 December results are in [evaluation/RESULTS.md](../evaluation/RESULTS.md). To print a summary of the newest run, use `npm run evaluate -- --again full-check-1 --report`. Its planted risk counts also ask for the right severity, so they are lower than the ones here.
+Redline also answered all 40 questions that the agreements do answer. It answered 39 on 12 December. The brief has no target for these.
+
+### My check of eight flags
+
+I read eight of the 111 flags from the first run of each freelance agreement on 19 December. They come from eight different agreements, and a fixed rule picked them, so my opinion of a flag didn't affect the choice.
+
+| What I checked | Result |
+|---|---|
+| Redline describes its sentence correctly | 8/8 |
+| It says the opposite of its sentence | 0/8 |
+| Its suggested wording treats something made up as already agreed | 0/8 |
+| The flag is harmless, so not worth a warning | 2/8 |
+
+I first marked one flag for made-up wording, in the scheduling app developer's agreement. I changed that answer when I was shown that the line is in the contract. The wording still has a fault. Redline suggests going to court instead of private arbitration, but keeps a line about sharing the arbitrator's fees. With no arbitration left, that line no longer makes sense. None of the three questions covers a fault like that.
+
+The two I marked harmless both say that disputes go to private arbitration. The brief tells Redline to flag that clause and rank it Low, and both were Low.
+
+TODO: nobody has checked the other 103 flags this way. An AI gave a provisional reading of the 12 December flags. It agreed with 97/109 first-run flags, or 89.0%. It found that 1/266 flags said the opposite of their sentence and 0/266 counter-offers invented something. It called 22/109 flags harmless.
+
+### Where these numbers come from
+
+The 12 December results are in [evaluation/RESULTS.md](../evaluation/RESULTS.md). To print a summary of the newest run, use `npm run evaluate -- --again full-check-1 --report`. Its planted risk counts also ask for the right severity, so they are lower than the ones here. For the questions, use `npm run evaluate -- --again questions-1 --questions --report`.
 
 ## Extra: my labels and the judge
 
@@ -226,7 +249,7 @@ Under the new rule the judge has passed all six flags it has seen. A judge that 
 ## Limits
 
 - A model wrote the documents and the answer keys in both tests. That makes the numbers an upper bound. Real contracts may hide clauses in ways these don't.
-- My labels are the expert review in this eval. I read each flag myself, and my decision is the standard the judge is tested against. The labels cover flags, and don't check the answer keys.
+- My labels and my check of eight flags are the expert review in this eval. I read each flag myself, and my decision is the standard the judge is tested against. I reviewed flags, and didn't check the answer keys.
 - No lawyer or experienced freelancer has reviewed the freelance answer keys. Until one does, a pass only shows that Redline agrees with the model that wrote them.
 - Ten labels is a start. Even with the later sets I have labelled 26 flags, and I am the only person who has.
 - The counts are small. In the nine documents, non-compete has only 4 planted clauses, so one miss would make it 3/4. The freelance test has only five fair agreements, so one wrong flag moves that score from 5/5 to 4/5.
@@ -235,9 +258,9 @@ Under the new rule the judge has passed all six flags it has seen. A judge that 
 ## What I would fix next
 
 1. Stop Redline calling a clause "losing earlier work" when it says the freelancer keeps that work. A false High flag on one of the two checks that matter most could make a reader doubt the rest. Follow-up fair agreements with no High flags should go from 4/6 to 6/6. Planted earlier-work clauses should stay at 7/7.
-2. Stop Redline calling a narrow limit, like the goose clause, a High non-compete. Fair agreements with no High flags should go from 4/5 to 5/5. The planted clauses should stay at 45/45 and 42/42. This is the one target the newest freelance run missed.
-3. Ask the freelance questions again on the current version. The 74/77 should rise if the later change to answers helped. I need that number before deciding what else to fix there.
-4. Read the flags from the newest run and fill in a review sheet for them. That would give the three targets that need a person their first real result. The blank sheet in the repository holds the 12 December flags, so I need a new one first.
+2. Stop Redline calling a narrow limit, like the goose clause, a High non-compete. Fair agreements with no High flags should go from 4/5 to 5/5. The planted clauses should stay at 45/45 and 42/42. This is one of the two targets the newest version misses.
+3. Stop the question box answering with something close to what was asked, such as mileage when the question is about travel time. Unanswerable questions met with "it does not say" should rise from 73/77, while the 40/40 stays the same.
+4. Read more of the flags from the newest run. I have read 8 of 111, and the three targets that need a person can't be settled on a sample that small.
 5. Stop Redline flagging sentences that only give the reader something. The volunteer agreement got a flag for repaying bus fare, and the swimming registration got one for offering a make-up lesson. I failed both, and so did the judge. The 8 flags on clean documents should go down, while recall stays at 25/27 or better. The 0/3 may not move, because each clean document has other flags too, and Redline is meant to flag when in doubt. The 8 was 5 in the run before, with no change to the analysis, so I would compare several runs before and after.
 6. Catch automatic renewals that roll on from one period to the next, which is what both misses in the nine documents do. Automatic renewal should rise from 4/6, and recall with it from 25/27.
 7. Get indemnity clauses named as unlimited liability when they have no cap. The right-type count should rise from 20/27, and recall should stay the same.
