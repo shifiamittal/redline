@@ -171,6 +171,13 @@ describe("counting a run", () => {
       assert.deepEqual(run.leftOut.map(({ document }) => document), ["clean"]);
     });
 
+    test("a newer run that only asked questions is passed over", () => {
+      const root = withRun();
+      writeJson(join(root, "runs", "two", "run.json"), { startedAt: "2026-01-08T00:00:00.000Z", commit: "abc", model: "a/model", fingerprint: "", settings: {}, unfinished: [] });
+      writeJson(join(root, "runs", "two", "loaded", "answerable-1.json"), { kind: "answerable", number: 1, question: "?", agreement: "loaded", startedAt: "", seconds: 1, calls: [], outcome: { ok: false, reason: "failed" } });
+      assert.equal(newestSaved(root, set)!.path, "runs/one");
+    });
+
     test("the newest run of the set is used, and never another set's", async () => {
       const root = withRun();
       mkdirSync(join(root, "eval-runs"));

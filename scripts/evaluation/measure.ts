@@ -163,7 +163,9 @@ export function newestSaved(root: string, set: TestSet): { path: string; run: Me
   const evaluated = (parent && existsSync(join(root, parent)) ? readdirSync(join(root, parent)) : []).flatMap((name) => {
     const path = `${parent}/${name}`;
     const record = readRecord(join(root, path));
-    return record ? [{ path, startedAt: record.startedAt, set: set.name, read: () => measureEvaluateRun(set, set.read(join(root, set.folder)), join(root, path)) }] : [];
+    // A run that only asked questions has no flags to measure.
+    const hasFlags = readResults(join(root, path)).some(({ kind }) => kind === "analysis");
+    return record && hasFlags ? [{ path, startedAt: record.startedAt, set: set.name, read: () => measureEvaluateRun(set, set.read(join(root, set.folder)), join(root, path)) }] : [];
   });
   const [newest] = [...saved, ...evaluated].filter((run) => run.set === set.name).sort((a, b) => b.startedAt.localeCompare(a.startedAt));
   return newest ? { path: newest.path, run: newest.read() } : null;
