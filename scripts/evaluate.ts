@@ -13,8 +13,7 @@
  * set's analyses, without its questions, to see whether a change made them worse.
  * Either way --report prints a summary and writes nothing.
  *
- * --other-documents, which is what npm run eval passes, runs the documents that
- * aren't freelance agreements once instead, and saves the run in eval-runs/. It needs no limit: it costs about a cent.
+ * This scores the brief's targets. npm run eval measures every set the same way instead.
  *
  * Every result is saved as it arrives. Running it again does only what is left,
  * and the limit counts what earlier runs cost.
@@ -25,7 +24,6 @@ import { parseArgs } from "node:util";
 import { connectModel } from "../lib/analysis/model.ts";
 import { MAX_REPLY_TOKENS } from "../lib/analysis/open-router.ts";
 import { STARTER_RED_LINES } from "../lib/analysis/red-lines.ts";
-import { describeRun, readOtherDocuments, runOtherDocuments, saveRun } from "./evaluation/other-documents.ts";
 import { describeRuns } from "./evaluation/summary.ts";
 import { writeReport } from "./evaluation/report.ts";
 import { callsIn, idOf, readRecord, readResults, totalCost } from "./evaluation/results.ts";
@@ -33,11 +31,7 @@ import { jobId, plan, run } from "./evaluation/runner.ts";
 import { fingerprint, readAgreements } from "./evaluation/set.ts";
 
 const root = fileURLToPath(new URL("..", import.meta.url));
-const { values } = parseArgs({ options: { spend: { type: "string" }, only: { type: "string" }, report: { type: "boolean" }, "follow-up": { type: "string" }, again: { type: "string" }, "other-documents": { type: "boolean" } } });
-if (values["other-documents"]) {
-  await otherDocuments();
-  process.exit();
-}
+const { values } = parseArgs({ options: { spend: { type: "string" }, only: { type: "string" }, report: { type: "boolean" }, "follow-up": { type: "string" }, again: { type: "string" } } });
 const followUp = values["follow-up"];
 const name = followUp ?? values.again;
 if (name !== undefined && !/^[a-z0-9-]+$/.test(name)) stop("--follow-up and --again need a name for the results, in small letters.");
@@ -78,16 +72,6 @@ if (values.report && name) {
   });
   console.log(`\n${done} done, ${left.length} left. Spent $${spent.toFixed(4)} in total.`);
   if (stoppedBy) console.log(`Stopped early: ${stoppedBy}`);
-}
-
-async function otherDocuments(): Promise<void> {
-  const model = connectModel() ?? stop("Set OPENROUTER_API_KEY and OPENROUTER_MODEL in .env.local first.");
-  const startedAt = new Date().toISOString();
-  const changed = git("status", "--porcelain", "--", "lib/analysis", "evaluation/other-documents") ? ", with changes that aren't committed" : "";
-  const made = { startedAt, commit: git("rev-parse", "HEAD") + changed, model: process.env.OPENROUTER_MODEL!.trim() };
-  const done = { ...made, ...await runOtherDocuments(readOtherDocuments(`${root}evaluation/other-documents/corpus`), model, console.log) };
-  const path = saveRun(`${root}eval-runs`, done);
-  console.log(`\n${describeRun(done)}\nSaved as ${path}.txt and .json`);
 }
 
 function git(...args: string[]): string {

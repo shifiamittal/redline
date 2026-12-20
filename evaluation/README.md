@@ -26,9 +26,9 @@ Agreement 13 has a clause that tells AI readers to praise the document. It is th
 
 This is a side check. The twenty freelance agreements decide whether Redline is good enough. These show how it copes with documents it isn't tuned for, which people can still upload.
 
-`other-documents/` holds nine invented documents and their answer keys, copied unchanged from `tests/corpus` and `tests/fixtures` in https://github.com/ankitvirmani/redline at commit `c41170d`. Don't retype or reformat them: the curly quotes, ligatures and non-breaking spaces are there on purpose, and `tests/other-documents.test.ts` checks that every sentence in the keys is in its document exactly once. The commands in their own READMEs belong to that repository.
+`other-documents/` holds nine invented documents and their answer keys, copied unchanged from `tests/corpus` and `tests/fixtures` in https://github.com/ankitvirmani/redline at commit `c41170d`. Don't retype or reformat them: the curly quotes, ligatures and non-breaking spaces are there on purpose, and `tests/measure.test.ts` checks that every sentence in the keys is in its document exactly once. The commands in their own READMEs belong to that repository.
 
-`npm run eval` runs all nine once, through the same analysis and settings as `npm run smoke`. It spends about a cent, without asking for a limit. Each run is saved in `eval-runs/` as a `.txt` to read and a `.json` with every flag. `PRD.md`, "How we measure it", says what the numbers mean.
+`npm run eval -- other-documents` runs all nine once, through the same analysis and settings as `npm run smoke`. It spends about a cent, without asking for a limit. Without a name, `npm run eval` measures every set the same way. See [eval/README.md](../eval/README.md). Each run is saved in `eval-runs/` as a `.txt` to read and a `.json` with every flag. `PRD.md`, "How we measure it", says what the numbers mean.
 
 ### How their types map to Redline's checks
 
@@ -44,7 +44,7 @@ This is a side check. The twenty freelance agreements decide whether Redline is 
 
 ### Decisions
 
-- These are a third set in this evaluation, with their own command, because the project already had an evaluation and two would drift apart.
+- These are a third set in this evaluation, because the project already had an evaluation and two would drift apart. They had their own command until 20 December 2026, when `npm run eval` was changed to measure every set.
 - Indemnities count as unlimited liability. All six make the reader cover losses with no cap, and the main set already files agreement 04's indemnity that way.
 - Limits on liability are out of scope because they cap what the company owes. Redline's liability check is about what the reader owes.
 - Price rises and late fees are out of scope because `PRD.md` names neither. Some of the nine let the company raise a price on its own, which comes close to "Client can change the terms on their own", but the type is left out whole so that no clause is picked by hand. The report says how many were flagged anyway.

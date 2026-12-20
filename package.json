@@ -10,7 +10,7 @@
     "test": "node --test \"tests/**/*.test.ts\"",
     "smoke": "node --env-file-if-exists=.env.local scripts/smoke.ts",
     "evaluate": "node --env-file-if-exists=.env.local scripts/evaluate.ts",
-    "eval": "node --env-file-if-exists=.env.local scripts/evaluate.ts --other-documents",
+    "eval": "node --env-file-if-exists=.env.local scripts/eval.ts",
     "label": "node eval/labels/server.mjs",
     "sample": "node --env-file-if-exists=.env.local scripts/make-sample.ts",
     "typecheck": "next typegen && tsc --noEmit"
