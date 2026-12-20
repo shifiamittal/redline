@@ -1,0 +1,44 @@
+{
+  "kind": "answerable",
+  "number": 1,
+  "question": "What happens if the Brand moves a shoot at the last minute?",
+  "agreement": "06-agency-product-photographer",
+  "startedAt": "2026-12-20T18:14:24.445Z",
+  "seconds": 2.009,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 2.009,
+      "cost": 0.000172985,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 3271,
+        "outputTokens": 110,
+        "reasoningTokens": 0,
+        "cost": 0.000172985
+      },
+      "reply": "{\"coverage\": \"all\", \"unanswered\": [], \"claims\": [{\"quotes\": [\"If the Brand moves a shoot date with less than three business days' warning, the Agency will pay the Photographer half of the day rate for the lost day and the full day rate for the new one.\"], \"definitions\": [], \"claim\": \"If the Brand moves a shoot date with less than three business days' warning, the agency pays you half the day rate for the lost day and the full day rate for the new one.\"}]}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "answered",
+      "claims": [
+        {
+          "claim": "If the Brand moves a shoot date with less than three business days' warning, the agency pays you half the day rate for the lost day and the full day rate for the new one.",
+          "sources": [
+            {
+              "start": 894,
+              "end": 1084,
+              "text": "If the Brand moves a shoot date with less than three business days' warning, the Agency will pay the Photographer half of the day rate for the lost day and the full day rate for the new one."
+            }
+          ]
+        }
+      ],
+      "partial": false
+    }
+  }
+}

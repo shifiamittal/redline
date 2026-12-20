@@ -1,0 +1,138 @@
+{
+  "run": "evaluation/again/full-check-1",
+  "rule": "PASS if the quoted sentence really is the kind of clause the flag names, and it meets the test for the severity shown. Otherwise FAIL.\nLow: the sentence costs the reader something, or puts a duty or limit on them that they should know about before signing.\nMedium or High: the sentence really costs the reader something. Don't judge which of the two it should be.",
+  "flags": [
+    {
+      "number": 1,
+      "document": "04-mine-safety-video-order",
+      "clauseType": "other",
+      "clauseTypeName": "Other: any other risk to the reader",
+      "severity": "Medium",
+      "quotes": [
+        "The Supplier must hold public liability insurance of at least AUD 10 million on each filming day and must show the certificate to the Buyer's contact on request."
+      ],
+      "paragraphs": [
+        "The Supplier must hold public liability insurance of at least AUD 10 million on each filming day and must show the certificate to the Buyer's contact on request. The Buyer insures its own site, vehicles and drilling equipment."
+      ]
+    },
+    {
+      "number": 2,
+      "document": "05-instrument-manual-translator",
+      "clauseType": "other",
+      "clauseTypeName": "Other: any other risk to the reader",
+      "severity": "Low",
+      "quotes": [
+        "If a delivered file contains some of that material, we may keep using it as part of the file at no extra cost."
+      ],
+      "paragraphs": [
+        "5.4 If a delivered file contains some of that material, we may keep using it as part of the file at no extra cost."
+      ]
+    },
+    {
+      "number": 3,
+      "document": "06-agency-product-photographer",
+      "clauseType": "short-notice-ending",
+      "clauseTypeName": "Client can end the job at short notice, with payment for work done",
+      "severity": "Low",
+      "quotes": [
+        "The Agency may stop using the Photographer's services at the end of any month by giving written notice before the fifteenth day of that month, and the fee for every shoot that has already taken place remains payable under Part C."
+      ],
+      "paragraphs": [
+        "D4. The Agency may stop using the Photographer's services at the end of any month by giving written notice before the fifteenth day of that month, and the fee for every shoot that has already taken place remains payable under Part C."
+      ]
+    },
+    {
+      "number": 4,
+      "document": "07-process-review-consultant",
+      "clauseType": "private-arbitration",
+      "clauseTypeName": "Disputes must go to private arbitration, or no group claims",
+      "severity": "Low",
+      "quotes": [
+        "13.3 A dispute that is not resolved at that meeting shall be referred to and finally resolved by arbitration in Singapore before a single arbitrator, and the hearing and the award shall be confidential."
+      ],
+      "paragraphs": [
+        "13.3 A dispute that is not resolved at that meeting shall be referred to and finally resolved by arbitration in Singapore before a single arbitrator, and the hearing and the award shall be confidential."
+      ]
+    },
+    {
+      "number": 5,
+      "document": "09-game-composer",
+      "clauseType": "ending-without-pay",
+      "clauseTypeName": "Client can end the job without paying for work already done",
+      "severity": "High",
+      "quotes": [
+        "9.2 If the Project is closed, the milestones that have been invoiced by that day are paid as agreed. Pieces and effects belonging to a milestone that has not yet been confirmed as complete lapse together with the Project and do not give rise to any payment, regardless of how far the Composer has come with them."
+      ],
+      "paragraphs": [
+        "9.2 If the Project is closed, the milestones that have been invoiced by that day are paid as agreed. Pieces and effects belonging to a milestone that has not yet been confirmed as complete lapse together with the Project and do not give rise to any payment, regardless of how far the Composer has come with them."
+      ]
+    },
+    {
+      "number": 6,
+      "document": "11-title-sequence-animator",
+      "clauseType": "other",
+      "clauseTypeName": "Other: any other risk to the reader",
+      "severity": "Medium",
+      "quotes": [
+        "If the Animator delivers the main title sequence more than fifteen (15) Business Days late for reasons within the Animator's control, the Producer shall be entitled to a credit of $1,500 against the final installment of the fixed fee, which credit shall be the Producer's sole remedy for such delay."
+      ],
+      "paragraphs": [
+        "3.5 The Animator acknowledges that the first episode is scheduled for broadcast on October 4, 2026 and that timely delivery is important to the Producer. If the Animator delivers the main title sequence more than fifteen (15) Business Days late for reasons within the Animator's control, the Producer shall be entitled to a credit of $1,500 against the final installment of the fixed fee, which credit shall be the Producer's sole remedy for such delay."
+      ]
+    },
+    {
+      "number": 7,
+      "document": "13-social-video-contributor-terms",
+      "clauseType": "other",
+      "clauseTypeName": "Other: any other risk to the reader",
+      "severity": "Low",
+      "quotes": [
+        "If you miss a deadline without telling the Brief manager, the Brief goes back on the Dashboard and no payment is due for it."
+      ],
+      "paragraphs": [
+        "2.3 If you miss a deadline without telling the Brief manager, the Brief goes back on the Dashboard and no payment is due for it."
+      ]
+    },
+    {
+      "number": 8,
+      "document": "15-voice-over-artist",
+      "clauseType": "late-payment",
+      "clauseTypeName": "Payment later than 30 days after invoice, or only once the client is paid",
+      "severity": "Medium",
+      "quotes": [
+        "Hushpenny will pay it on the last Friday of the second calendar month after the month in which the invoice is dated."
+      ],
+      "paragraphs": [
+        "2.2 The Artist will send an invoice after the third recording day. Hushpenny will pay it on the last Friday of the second calendar month after the month in which the invoice is dated."
+      ]
+    },
+    {
+      "number": 9,
+      "document": "18-agency-cloud-engineer",
+      "clauseType": "other",
+      "clauseTypeName": "Other: any other risk to the reader",
+      "severity": "Medium",
+      "quotes": [
+        "Contractor will maintain, at Contractor's expense, commercial general liability insurance with a limit of at least $1,000,000 for each occurrence and professional liability insurance with a limit of at least $1,000,000 for each claim.",
+        "Contractor will provide certificates of insurance before the first Assignment begins and upon each renewal."
+      ],
+      "paragraphs": [
+        "10.1 Contractor will maintain, at Contractor's expense, commercial general liability insurance with a limit of at least $1,000,000 for each occurrence and professional liability insurance with a limit of at least $1,000,000 for each claim.",
+        "10.2 Contractor will provide certificates of insurance before the first Assignment begins and upon each renewal."
+      ]
+    },
+    {
+      "number": 10,
+      "document": "20-forklift-course-designer",
+      "clauseType": "other",
+      "clauseTypeName": "Other: any other risk to the reader",
+      "severity": "Low",
+      "quotes": [
+        "The Designer will hold professional indemnity insurance with a limit of at least £250,000 until six months after the planned completion date."
+      ],
+      "paragraphs": [
+        "11.1 The Designer will hold professional indemnity insurance with a limit of at least £250,000 until six months after the planned completion date."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "kind": "unanswerable",
+  "number": 3,
+  "question": "How many Briefs will I be offered each month?",
+  "agreement": "13-social-video-contributor-terms",
+  "startedAt": "2026-12-20T18:14:43.496Z",
+  "seconds": 1.384,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.384,
+      "cost": 0.00013596,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 3054,
+        "outputTokens": 27,
+        "reasoningTokens": 0,
+        "cost": 0.00013596
+      },
+      "reply": "{\"coverage\": \"none\", \"unanswered\": [\"how many Briefs are offered each month\"], \"claims\": []}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "not-answered"
+    }
+  }
+}

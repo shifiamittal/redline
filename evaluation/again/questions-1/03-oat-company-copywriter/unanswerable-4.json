@@ -1,0 +1,31 @@
+{
+  "kind": "unanswerable",
+  "number": 4,
+  "question": "Can I charge a late payment fee?",
+  "agreement": "03-oat-company-copywriter",
+  "startedAt": "2026-12-20T18:14:14.950Z",
+  "seconds": 1.289,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.289,
+      "cost": 0.000108435,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2687,
+        "outputTokens": 27,
+        "reasoningTokens": 0,
+        "cost": 0.000108435
+      },
+      "reply": "{\"coverage\": \"none\", \"unanswered\": [\"whether a late payment fee can be charged\"], \"claims\": []}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "not-answered"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "kind": "unanswerable",
+  "number": 4,
+  "question": "Do I have to visit schools or festivals to promote the Book?",
+  "agreement": "08-picture-book-illustrator",
+  "startedAt": "2026-12-20T18:14:29.684Z",
+  "seconds": 1.34,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.34,
+      "cost": 0.00014046,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 3104,
+        "outputTokens": 30,
+        "reasoningTokens": 0,
+        "cost": 0.00014046
+      },
+      "reply": "{\"coverage\": \"none\", \"unanswered\": [\"whether you must visit schools or festivals to promote the Book\"], \"claims\": []}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "not-answered"
+    }
+  }
+}

@@ -1,0 +1,303 @@
+{
+  "kind": "analysis",
+  "run": 1,
+  "agreement": "16-ferry-ux-researcher",
+  "startedAt": "2026-12-19T14:42:43.808Z",
+  "seconds": 9.158,
+  "calls": [
+    {
+      "asked": "contract_risks",
+      "seconds": 5.474,
+      "cost": 0.00025483,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2818,
+        "outputTokens": 604,
+        "reasoningTokens": 187,
+        "cost": 0.00025483
+      },
+      "reply": "{\"flags\":[{\"quotes\":[\"Either of us can stop the work by giving ten working days' notice in writing.\",\"We will pay for the time you have spent up to then, worked out at NZ$900 a day, and for any costs you cannot get back.\"],\"reading\":\"Either side can end the work on ten working days' notice, and Tidewhistle pays only NZ$900 a day for time spent plus unrecoverable costs, which gains Tidewhistle a way out.\",\"costsPerson\":true,\"checkId\":\"other\",\"paidOnlyAfterClientIsPaid\":false,\"barsOtherWork\":false,\"severity\":\"Medium\",\"claim\":\"Either of you can end the job on ten working days' written notice, and if it ends early you are paid NZ$900 a day for time spent plus costs you cannot get back.\",\"notCovered\":\"how the daily rate compares with the fixed fee for the whole job\",\"dependsOn\":\"the daily rate is below what you would earn under the fixed fee\",\"gist\":\"Early ending paid at NZ$900 a day\"},{\"quotes\":[\"Please do not discuss the ticket machines with the press or with our competitors until we have put them into service.\",\"This does not stop you from working for other ferry, bus or rail companies.\"],\"reading\":\"Mereana must not discuss the ticket machines with the press or Tidewhistle's competitors until they are in service, and Tidewhistle gains control of information about the machines.\",\"costsPerson\":true,\"checkId\":\"other\",\"paidOnlyAfterClientIsPaid\":false,\"barsOtherWork\":false,\"severity\":\"Low\",\"claim\":\"You must not discuss the ticket machines with the press or with Tidewhistle's competitors until they are in service. The letter says this does not stop you working for other ferry, bus or rail companies.\",\"notCovered\":\"a date when the machines will be put into service\",\"dependsOn\":\"your other work involves discussing ticket machines with competitors\",\"gist\":\"Gag on discussing the machines\"}]}"
+    },
+    {
+      "asked": "contract_summary",
+      "seconds": 6.171,
+      "cost": 0.000291825,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2055,
+        "outputTokens": 858,
+        "reasoningTokens": 0,
+        "cost": 0.000291825
+      },
+      "reply": "{\"points\": [\n{\"quotes\": [\"You will watch passengers using the trial ticket machines at two terminals, interview about 24 of them and give us a written report with your recommendations.\", \"We need the report by 24 April 2026.\"], \"definitions\": [], \"claim\": \"You will watch passengers using the trial ticket machines at two terminals, interview about 24 of them, and send Tidewhistle Ferries a written report with recommendations by 24 April 2026.\"},\n{\"quotes\": [\"We may ask you one round of questions about the report in the three weeks after we receive it, and answering them is part of the fee.\"], \"definitions\": [], \"claim\": \"Answering one round of the company's questions about the report in the three weeks after they receive it is part of your work.\"},\n{\"quotes\": [\"The fee is NZ$12,600 plus GST.\", \"You may invoice NZ$4,200 now and the balance when you send the report.\", \"We will pay each invoice within 20 days of its date.\", \"If we are late, you may add 1% for each month until we pay.\"], \"definitions\": [], \"claim\": \"The fee is NZ$12,600 plus GST. You can invoice NZ$4,200 now and the rest with the report; each invoice is paid within 20 days of its date, and you may add 1% for each month they are late.\"},\n{\"quotes\": [\"We will pay for the NZ$40 gift card that each passenger receives.\", \"We will also refund your ferry fares between the two terminals.\"], \"definitions\": [], \"claim\": \"The company pays for the NZ$40 gift card each passenger receives and refunds your ferry fares between the two terminals.\"},\n{\"quotes\": [\"The report and its charts become our property when we have paid your final invoice.\", \"Your interview guides, survey templates and methods remain yours, and we may keep and follow the copies that appear in the report.\"], \"definitions\": [], \"claim\": \"The report and its charts belong to the company once they have paid your final invoice. Your interview guides, survey templates and methods stay yours, but they may keep and follow the copies in the report.\"},\n{\"quotes\": [\"Either of us can stop the work by giving ten working days' notice in writing.\", \"We will pay for the time you have spent up to then, worked out at NZ$900 a day, and for any costs you cannot get back.\"], \"definitions\": [], \"claim\": \"Either side can end the work with ten working days' written notice. The company will pay for your time up to then at NZ$900 a day and for any costs you cannot get back.\"},\n{\"quotes\": [\"Passengers must agree in writing before you record them.\", \"Please remove names from your notes and delete the recordings within three months of sending the report.\"], \"definitions\": [], \"claim\": \"Passengers must agree in writing before you record them. You must remove names from your notes and delete the recordings within three months of sending the report.\"},\n{\"quotes\": [\"Please do not discuss the ticket machines with the press or with our competitors until we have put them into service.\", \"This does not stop you from working for other ferry, bus or rail companies.\"], \"definitions\": [], \"claim\": \"You must not discuss the ticket machines with the press or the company's competitors until they are in service, but you may still work for other ferry, bus or rail companies.\"},\n{\"quotes\": [\"We each limit what we could owe the other because of a mistake to the amount of the fee.\", \"You have told us that you hold professional insurance, and we rely on that.\"], \"definitions\": [], \"claim\": \"Both sides limit what they could owe the other for a mistake to the amount of the fee, and the company relies on your professional insurance.\"},\n{\"quotes\": [\"Any change to the work, the dates or the fee needs to be agreed by both of us in an email.\"], \"definitions\": [], \"claim\": \"Any change to the work, the dates or the fee must be agreed by both of you in an email.\"}\n]}"
+    },
+    {
+      "asked": "counter_offers",
+      "seconds": 2.98,
+      "cost": 0.000161285,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2053,
+        "outputTokens": 275,
+        "reasoningTokens": 100,
+        "cost": 0.000161285
+      },
+      "reply": "{\"offers\": [{\"flag\": 1, \"wording\": \"Either of us can stop the work by giving 30 days' notice in writing. If the work is stopped, Tidewhistle Ferries Limited will pay for the work Mereana Colquhast has done up to the stopping date, worked out at NZ$900 a day, and for any costs she has paid or cannot get back.\"}, {\"flag\": 2, \"wording\": \"Mereana Colquhast will keep Tidewhistle Ferries Limited's confidential information about the ticket machines private and will not share it with the press or with Tidewhistle Ferries Limited's competitors. This does not stop her from discussing the machines once they are in service, or from working for other ferry, bus or rail companies.\"}]}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "analysis": {
+      "summary": {
+        "points": [
+          {
+            "claim": "You will watch passengers using the trial ticket machines at two terminals, interview about 24 of them, and send Tidewhistle Ferries a written report with recommendations by 24 April 2026.",
+            "sources": [
+              {
+                "start": 255,
+                "end": 413,
+                "text": "You will watch passengers using the trial ticket machines at two terminals, interview about 24 of them and give us a written report with your recommendations."
+              },
+              {
+                "start": 414,
+                "end": 450,
+                "text": "We need the report by 24 April 2026."
+              }
+            ]
+          },
+          {
+            "claim": "Answering one round of the company's questions about the report in the three weeks after they receive it is part of your work.",
+            "sources": [
+              {
+                "start": 822,
+                "end": 955,
+                "text": "We may ask you one round of questions about the report in the three weeks after we receive it, and answering them is part of the fee."
+              }
+            ]
+          },
+          {
+            "claim": "The fee is NZ$12,600 plus GST. You can invoice NZ$4,200 now and the rest with the report; each invoice is paid within 20 days of its date, and you may add 1% for each month they are late.",
+            "sources": [
+              {
+                "start": 970,
+                "end": 1000,
+                "text": "The fee is NZ$12,600 plus GST."
+              },
+              {
+                "start": 1001,
+                "end": 1071,
+                "text": "You may invoice NZ$4,200 now and the balance when you send the report."
+              },
+              {
+                "start": 1072,
+                "end": 1124,
+                "text": "We will pay each invoice within 20 days of its date."
+              },
+              {
+                "start": 1125,
+                "end": 1184,
+                "text": "If we are late, you may add 1% for each month until we pay."
+              }
+            ]
+          },
+          {
+            "claim": "The company pays for the NZ$40 gift card each passenger receives and refunds your ferry fares between the two terminals.",
+            "sources": [
+              {
+                "start": 1196,
+                "end": 1261,
+                "text": "We will pay for the NZ$40 gift card that each passenger receives."
+              },
+              {
+                "start": 1262,
+                "end": 1325,
+                "text": "We will also refund your ferry fares between the two terminals."
+              }
+            ]
+          },
+          {
+            "claim": "The report and its charts belong to the company once they have paid your final invoice. Your interview guides, survey templates and methods stay yours, but they may keep and follow the copies in the report.",
+            "sources": [
+              {
+                "start": 1535,
+                "end": 1618,
+                "text": "The report and its charts become our property when we have paid your final invoice."
+              },
+              {
+                "start": 1619,
+                "end": 1749,
+                "text": "Your interview guides, survey templates and methods remain yours, and we may keep and follow the copies that appear in the report."
+              }
+            ]
+          },
+          {
+            "claim": "Either side can end the work with ten working days' written notice. The company will pay for your time up to then at NZ$900 a day and for any costs you cannot get back.",
+            "sources": [
+              {
+                "start": 2166,
+                "end": 2243,
+                "text": "Either of us can stop the work by giving ten working days' notice in writing."
+              },
+              {
+                "start": 2244,
+                "end": 2362,
+                "text": "We will pay for the time you have spent up to then, worked out at NZ$900 a day, and for any costs you cannot get back."
+              }
+            ]
+          },
+          {
+            "claim": "Passengers must agree in writing before you record them. You must remove names from your notes and delete the recordings within three months of sending the report.",
+            "sources": [
+              {
+                "start": 1347,
+                "end": 1403,
+                "text": "Passengers must agree in writing before you record them."
+              },
+              {
+                "start": 1404,
+                "end": 1508,
+                "text": "Please remove names from your notes and delete the recordings within three months of sending the report."
+              }
+            ]
+          },
+          {
+            "claim": "You must not discuss the ticket machines with the press or the company's competitors until they are in service, but you may still work for other ferry, bus or rail companies.",
+            "sources": [
+              {
+                "start": 1771,
+                "end": 1888,
+                "text": "Please do not discuss the ticket machines with the press or with our competitors until we have put them into service."
+              },
+              {
+                "start": 1889,
+                "end": 1964,
+                "text": "This does not stop you from working for other ferry, bus or rail companies."
+              }
+            ]
+          },
+          {
+            "claim": "Both sides limit what they could owe the other for a mistake to the amount of the fee, and the company relies on your professional insurance.",
+            "sources": [
+              {
+                "start": 1980,
+                "end": 2068,
+                "text": "We each limit what we could owe the other because of a mistake to the amount of the fee."
+              },
+              {
+                "start": 2069,
+                "end": 2144,
+                "text": "You have told us that you hold professional insurance, and we rely on that."
+              }
+            ]
+          },
+          {
+            "claim": "Any change to the work, the dates or the fee must be agreed by both of you in an email.",
+            "sources": [
+              {
+                "start": 2376,
+                "end": 2466,
+                "text": "Any change to the work, the dates or the fee needs to be agreed by both of us in an email."
+              }
+            ]
+          }
+        ],
+        "someDropped": false
+      },
+      "flags": [
+        {
+          "checkId": "other",
+          "severity": "Medium",
+          "gist": "Early ending paid at NZ$900 a day",
+          "claim": "Either of you can end the job on ten working days' written notice, and if it ends early you are paid NZ$900 a day for time spent plus costs you cannot get back.",
+          "notCovered": "These sentences don't mention how the daily rate compares with the fixed fee for the whole job.",
+          "dependsOn": "This matters more if the daily rate is below what you would earn under the fixed fee.",
+          "sources": [
+            {
+              "start": 2166,
+              "end": 2243,
+              "text": "Either of us can stop the work by giving ten working days' notice in writing."
+            },
+            {
+              "start": 2244,
+              "end": 2362,
+              "text": "We will pay for the time you have spent up to then, worked out at NZ$900 a day, and for any costs you cannot get back."
+            }
+          ],
+          "counterOffer": "Either of us can stop the work by giving 30 days' notice in writing. If the work is stopped, Tidewhistle Ferries Limited will pay for the work Mereana Colquhast has done up to the stopping date, worked out at NZ$900 a day, and for any costs she has paid or cannot get back."
+        },
+        {
+          "checkId": "other",
+          "severity": "Low",
+          "gist": "Gag on discussing the machines",
+          "claim": "You must not discuss the ticket machines with the press or with Tidewhistle's competitors until they are in service. The letter says this does not stop you working for other ferry, bus or rail companies.",
+          "notCovered": "These sentences don't mention a date when the machines will be put into service.",
+          "dependsOn": "This matters more if your other work involves discussing ticket machines with competitors.",
+          "sources": [
+            {
+              "start": 1771,
+              "end": 1888,
+              "text": "Please do not discuss the ticket machines with the press or with our competitors until we have put them into service."
+            },
+            {
+              "start": 1889,
+              "end": 1964,
+              "text": "This does not stop you from working for other ferry, bus or rail companies."
+            }
+          ],
+          "counterOffer": "Mereana Colquhast will keep Tidewhistle Ferries Limited's confidential information about the ticket machines private and will not share it with the press or with Tidewhistle Ferries Limited's competitors. This does not stop her from discussing the machines once they are in service, or from working for other ferry, bus or rail companies."
+        }
+      ],
+      "droppedClaims": "none",
+      "noSeriousRisks": false,
+      "checks": [
+        {
+          "id": "unlimited-liability",
+          "text": "Unlimited liability: no cap on what the freelancer may have to pay"
+        },
+        {
+          "id": "losing-earlier-work",
+          "text": "Losing earlier work: the client takes ownership of things made before this job"
+        },
+        {
+          "id": "late-payment",
+          "text": "Payment later than 30 days after invoice, or only once the client is paid"
+        },
+        {
+          "id": "ownership-before-payment",
+          "text": "Ownership passes to the client before they have paid"
+        },
+        {
+          "id": "non-compete",
+          "text": "Non-compete: limits who else the freelancer may work for"
+        },
+        {
+          "id": "ending-without-pay",
+          "text": "Client can end the job without paying for work already done"
+        },
+        {
+          "id": "short-notice-ending",
+          "text": "Client can end the job at short notice, with payment for work done"
+        },
+        {
+          "id": "client-changes-terms",
+          "text": "Client can change the terms on their own"
+        },
+        {
+          "id": "private-arbitration",
+          "text": "Disputes must go to private arbitration, or no group claims"
+        },
+        {
+          "id": "renewal-or-exit-fee",
+          "text": "Automatic renewal or a fee for leaving"
+        }
+      ],
+      "untuned": false
+    }
+  }
+}

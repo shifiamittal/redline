@@ -1,0 +1,31 @@
+{
+  "kind": "unanswerable",
+  "number": 3,
+  "question": "Will you pay for my paints and paper?",
+  "agreement": "08-picture-book-illustrator",
+  "startedAt": "2026-12-20T18:14:29.352Z",
+  "seconds": 1.207,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.207,
+      "cost": 0.000137785,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 3085,
+        "outputTokens": 25,
+        "reasoningTokens": 0,
+        "cost": 0.000137785
+      },
+      "reply": "{\"coverage\": \"none\", \"unanswered\": [\"who pays for paints and paper\"], \"claims\": []}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "not-answered"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "kind": "unanswerable",
+  "number": 4,
+  "question": "Which days of the month will I have to be at the office?",
+  "agreement": "10-retail-data-analyst",
+  "startedAt": "2026-12-20T18:14:34.897Z",
+  "seconds": 2.389,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 2.386,
+      "cost": 0.000228585,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 3579,
+        "outputTokens": 240,
+        "reasoningTokens": 119,
+        "cost": 0.000228585
+      },
+      "reply": "{\"coverage\": \"part\", \"unanswered\": [\"which specific days of the month the office visits fall on\"], \"claims\": [{\"quotes\": [\"The Consultant may perform the Services remotely. Where a Work Order requires attendance at the Company's office, the Company shall give at least five days' notice of each visit.\"], \"definitions\": [], \"claim\": \"The contract does not name the exact days, but the work order requires you to attend the company's Pune office for two days each month, and the company must give you at least five days' notice of each visit.\"}]}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "unbacked"
+    }
+  }
+}

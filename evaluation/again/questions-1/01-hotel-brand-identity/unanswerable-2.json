@@ -1,0 +1,31 @@
+{
+  "kind": "unanswerable",
+  "number": 2,
+  "question": "Will I be credited by name on the hotel website or menus?",
+  "agreement": "01-hotel-brand-identity",
+  "startedAt": "2026-12-20T18:14:06.892Z",
+  "seconds": 1.906,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.905,
+      "cost": 0.000261425,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 3379,
+        "outputTokens": 32,
+        "reasoningTokens": 0,
+        "cost": 0.000261425
+      },
+      "reply": "{\"coverage\": \"none\", \"unanswered\": [\"whether you will be credited by name on the hotel website or menus\"], \"claims\": []}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "not-answered"
+    }
+  }
+}

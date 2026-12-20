@@ -1,0 +1,31 @@
+{
+  "kind": "unanswerable",
+  "number": 2,
+  "question": "Who pays for shipping the knitted samples?",
+  "agreement": "17-knitwear-pattern-designer",
+  "startedAt": "2026-12-20T18:14:54.466Z",
+  "seconds": 1.183,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.183,
+      "cost": 0.00010446,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2634,
+        "outputTokens": 27,
+        "reasoningTokens": 0,
+        "cost": 0.00010446
+      },
+      "reply": "{\"coverage\": \"none\", \"unanswered\": [\"who pays for shipping the knitted samples\"], \"claims\": []}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "not-answered"
+    }
+  }
+}

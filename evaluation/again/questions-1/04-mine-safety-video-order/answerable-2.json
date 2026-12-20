@@ -1,0 +1,44 @@
+{
+  "kind": "answerable",
+  "number": 2,
+  "question": "What happens if they close the yard on a filming day?",
+  "agreement": "04-mine-safety-video-order",
+  "startedAt": "2026-12-20T18:14:18.948Z",
+  "seconds": 2.212,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 2.211,
+      "cost": 0.00014511,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2976,
+        "outputTokens": 87,
+        "reasoningTokens": 0,
+        "cost": 0.00014511
+      },
+      "reply": "{\"coverage\": \"all\", \"unanswered\": [], \"claims\": [{\"quotes\": [\"If a filming day is lost because the Buyer has closed the yard, the Buyer will pay for that day in full and will arrange another.\"], \"definitions\": [], \"claim\": \"If the buyer closes the yard and you lose a filming day, the buyer pays for that day in full and arranges another filming day.\"}]}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "answered",
+      "claims": [
+        {
+          "claim": "If the buyer closes the yard and you lose a filming day, the buyer pays for that day in full and arranges another filming day.",
+          "sources": [
+            {
+              "start": 969,
+              "end": 1098,
+              "text": "If a filming day is lost because the Buyer has closed the yard, the Buyer will pay for that day in full and will arrange another."
+            }
+          ]
+        }
+      ],
+      "partial": false
+    }
+  }
+}

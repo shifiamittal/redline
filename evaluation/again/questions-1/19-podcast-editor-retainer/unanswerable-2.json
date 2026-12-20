@@ -1,0 +1,31 @@
+{
+  "kind": "unanswerable",
+  "number": 2,
+  "question": "Will you pay for my editing software?",
+  "agreement": "19-podcast-editor-retainer",
+  "startedAt": "2026-12-20T18:15:00.766Z",
+  "seconds": 1.394,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.393,
+      "cost": 0.000116835,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2809,
+        "outputTokens": 24,
+        "reasoningTokens": 0,
+        "cost": 0.000116835
+      },
+      "reply": "{\"coverage\": \"none\", \"unanswered\": [\"who pays for editing software\"], \"claims\": []}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "not-answered"
+    }
+  }
+}

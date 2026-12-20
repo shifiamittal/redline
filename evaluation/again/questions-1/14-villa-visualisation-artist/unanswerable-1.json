@@ -1,0 +1,31 @@
+{
+  "kind": "unanswerable",
+  "number": 1,
+  "question": "Will I be paid extra if you want the images in a larger format for a billboard?",
+  "agreement": "14-villa-visualisation-artist",
+  "startedAt": "2026-12-20T18:14:45.134Z",
+  "seconds": 2.168,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 2.168,
+      "cost": 0.000145485,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 3011,
+        "outputTokens": 78,
+        "reasoningTokens": 46,
+        "cost": 0.000145485
+      },
+      "reply": "{\"coverage\": \"none\", \"unanswered\": [\"whether a larger format for a billboard counts as a chargeable alteration\"], \"claims\": []}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "not-answered"
+    }
+  }
+}

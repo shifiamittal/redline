@@ -1,0 +1,31 @@
+{
+  "kind": "unanswerable",
+  "number": 4,
+  "question": "Who pays for the translation software licence?",
+  "agreement": "05-instrument-manual-translator",
+  "startedAt": "2026-12-20T18:14:21.161Z",
+  "seconds": 1.687,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.687,
+      "cost": 0.00014231,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 3142,
+        "outputTokens": 26,
+        "reasoningTokens": 0,
+        "cost": 0.00014231
+      },
+      "reply": "{\"coverage\": \"none\", \"unanswered\": [\"who pays for the translation software licence\"], \"claims\": []}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "not-answered"
+    }
+  }
+}

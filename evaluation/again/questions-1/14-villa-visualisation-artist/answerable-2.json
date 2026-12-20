@@ -1,0 +1,44 @@
+{
+  "kind": "answerable",
+  "number": 2,
+  "question": "What do I charge for changes caused by new drawings?",
+  "agreement": "14-villa-visualisation-artist",
+  "startedAt": "2026-12-20T18:14:48.192Z",
+  "seconds": 1.414,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.413,
+      "cost": 0.000142185,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 3007,
+        "outputTokens": 66,
+        "reasoningTokens": 0,
+        "cost": 0.000142185
+      },
+      "reply": "{\"coverage\": \"all\", \"unanswered\": [], \"claims\": [{\"quotes\": [\"Further alterations, and alterations caused by changed drawings, are charged at AED 310 per hour.\"], \"definitions\": [], \"claim\": \"You charge AED 310 per hour for alterations caused by changed drawings.\"}]}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "answered",
+      "claims": [
+        {
+          "claim": "You charge AED 310 per hour for alterations caused by changed drawings.",
+          "sources": [
+            {
+              "start": 1838,
+              "end": 1935,
+              "text": "Further alterations, and alterations caused by changed drawings, are charged at AED 310 per hour."
+            }
+          ]
+        }
+      ],
+      "partial": false
+    }
+  }
+}

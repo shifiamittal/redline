@@ -1,0 +1,44 @@
+{
+  "kind": "answerable",
+  "number": 1,
+  "question": "Can I work for a bus company at the same time?",
+  "agreement": "16-ferry-ux-researcher",
+  "startedAt": "2026-12-20T18:14:53.202Z",
+  "seconds": 1.263,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.262,
+      "cost": 0.00011381,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2602,
+        "outputTokens": 74,
+        "reasoningTokens": 0,
+        "cost": 0.00011381
+      },
+      "reply": "{\"coverage\": \"all\", \"unanswered\": [], \"claims\": [{\"quotes\": [\"This does not stop you from working for other ferry, bus or rail companies.\"], \"definitions\": [], \"claim\": \"The confidentiality rule does not stop you from working for other bus companies, so you may work for a bus company at the same time.\"}]}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "answered",
+      "claims": [
+        {
+          "claim": "The confidentiality rule does not stop you from working for other bus companies, so you may work for a bus company at the same time.",
+          "sources": [
+            {
+              "start": 1889,
+              "end": 1964,
+              "text": "This does not stop you from working for other ferry, bus or rail companies."
+            }
+          ]
+        }
+      ],
+      "partial": false
+    }
+  }
+}

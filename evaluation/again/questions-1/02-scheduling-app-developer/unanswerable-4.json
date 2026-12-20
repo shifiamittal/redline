@@ -1,0 +1,31 @@
+{
+  "kind": "unanswerable",
+  "number": 4,
+  "question": "How much professional insurance do I need to carry?",
+  "agreement": "02-scheduling-app-developer",
+  "startedAt": "2026-12-20T18:14:11.868Z",
+  "seconds": 1.267,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.267,
+      "cost": 0.000216485,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 4121,
+        "outputTokens": 29,
+        "reasoningTokens": 0,
+        "cost": 0.000216485
+      },
+      "reply": "{\"coverage\": \"none\", \"unanswered\": [\"whether you must carry professional insurance, and how much\"], \"claims\": []}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "not-answered"
+    }
+  }
+}

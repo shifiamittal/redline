@@ -1,0 +1,31 @@
+{
+  "kind": "unanswerable",
+  "number": 4,
+  "question": "What happens if I am ill and cannot finish on time?",
+  "agreement": "01-hotel-brand-identity",
+  "startedAt": "2026-12-20T18:14:08.800Z",
+  "seconds": 1.298,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.298,
+      "cost": 0.00026065,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 3372,
+        "outputTokens": 31,
+        "reasoningTokens": 0,
+        "cost": 0.00026065
+      },
+      "reply": "{\"coverage\": \"none\", \"unanswered\": [\"what happens if the designer is ill and cannot finish on time\"], \"claims\": []}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "not-answered"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "kind": "unanswerable",
+  "number": 1,
+  "question": "How much extra will I get if my voice is used in an advert?",
+  "agreement": "15-voice-over-artist",
+  "startedAt": "2026-12-20T18:14:48.403Z",
+  "seconds": 1.306,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.306,
+      "cost": 0.000117385,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2803,
+        "outputTokens": 28,
+        "reasoningTokens": 0,
+        "cost": 0.000117385
+      },
+      "reply": "{\"coverage\": \"none\", \"unanswered\": [\"the amount of the extra fee for advertising use\"], \"claims\": []}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "not-answered"
+    }
+  }
+}

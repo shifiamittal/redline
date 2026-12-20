@@ -1,0 +1,31 @@
+{
+  "kind": "unanswerable",
+  "number": 3,
+  "question": "Will my name appear in the credits of the video?",
+  "agreement": "04-mine-safety-video-order",
+  "startedAt": "2026-12-20T18:14:17.417Z",
+  "seconds": 1.529,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.529,
+      "cost": 0.00013151,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2978,
+        "outputTokens": 32,
+        "reasoningTokens": 0,
+        "cost": 0.00013151
+      },
+      "reply": "{\"coverage\": \"none\", \"unanswered\": [\"whether the supplier's name will appear in the credits of the video\"], \"claims\": []}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "not-answered"
+    }
+  }
+}

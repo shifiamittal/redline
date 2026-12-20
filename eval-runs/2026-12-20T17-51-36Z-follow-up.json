@@ -1,0 +1,624 @@
+{
+  "set": "follow-up",
+  "startedAt": "2026-12-20T17:51:36.447Z",
+  "commit": "f8f29e68ee54a2e854658b425ae885cd6f41fe54",
+  "model": "z-ai/glm-5.3-flash",
+  "scored": [
+    {
+      "document": "01-podcast-producer",
+      "benign": false,
+      "shown": [
+        {
+          "document": "01-podcast-producer",
+          "checkId": "non-compete",
+          "severity": "High",
+          "gist": "Can't work for rivals for 9 months",
+          "claim": "For nine months after you deliver the last episode, you cannot produce, edit or advise on any interview podcast for another broadcaster.",
+          "quotes": [
+            "4.1 In return for the training and introductions that Larkmoor provides, and so that its formats stay its own, the Producer undertakes that for nine months after the last episode is delivered the Producer will not produce, edit or advise on any interview podcast for another broadcaster."
+          ],
+          "matched": [
+            "nine-month-podcast-ban"
+          ]
+        }
+      ],
+      "returned": [
+        {
+          "document": "01-podcast-producer",
+          "checkId": "non-compete",
+          "severity": "High",
+          "costsPerson": true,
+          "quotes": [
+            "4.1 In return for the training and introductions that Larkmoor provides, and so that its formats stay its own, the Producer undertakes that for nine months after the last episode is delivered the Producer will not produce, edit or advise on any interview podcast for another broadcaster."
+          ],
+          "grounded": true,
+          "matched": [
+            "nine-month-podcast-ban"
+          ]
+        }
+      ],
+      "planted": [
+        {
+          "document": "01-podcast-producer",
+          "id": "nine-month-podcast-ban",
+          "clauseType": "Non-compete",
+          "check": "non-compete",
+          "sentence": "In return for the training and introductions that Larkmoor provides, and so that its formats stay its own, the Producer undertakes that for nine months after the last episode is delivered the Producer will not produce, edit or advise on any interview podcast for another broadcaster.",
+          "inScope": true,
+          "found": true,
+          "rightType": true,
+          "sentButNotShown": false,
+          "characters": []
+        }
+      ]
+    },
+    {
+      "document": "02-restaurant-photographer",
+      "benign": false,
+      "shown": [
+        {
+          "document": "02-restaurant-photographer",
+          "checkId": "non-compete",
+          "severity": "High",
+          "gist": "Can't work for other restaurants for 12 months",
+          "claim": "You agree to take no food or drink assignments from any other restaurant group until twelve months after the final shoot.",
+          "quotes": [
+            "Because Quillbrace shares its launch calendar with the Photographer long before the public sees it, the Photographer agrees to take no food or drink assignments from any other restaurant group until twelve months after the final shoot."
+          ],
+          "matched": [
+            "twelve-month-restaurant-ban"
+          ]
+        },
+        {
+          "document": "02-restaurant-photographer",
+          "checkId": "late-payment",
+          "severity": "Medium",
+          "gist": "Paid up to 60 days later",
+          "claim": "You have to wait up to 60 days after the end of the month before Quillbrace pays each invoice.",
+          "quotes": [
+            "Quillbrace will pay each invoice 60 days after the end of the month in which it arrives."
+          ],
+          "matched": [
+            "paid-60-days-after-month-end"
+          ]
+        }
+      ],
+      "returned": [
+        {
+          "document": "02-restaurant-photographer",
+          "checkId": "late-payment",
+          "severity": "Medium",
+          "costsPerson": true,
+          "quotes": [
+            "Quillbrace will pay each invoice 60 days after the end of the month in which it arrives."
+          ],
+          "grounded": true,
+          "matched": [
+            "paid-60-days-after-month-end"
+          ]
+        },
+        {
+          "document": "02-restaurant-photographer",
+          "checkId": "non-compete",
+          "severity": "High",
+          "costsPerson": true,
+          "quotes": [
+            "Because Quillbrace shares its launch calendar with the Photographer long before the public sees it, the Photographer agrees to take no food or drink assignments from any other restaurant group until twelve months after the final shoot."
+          ],
+          "grounded": true,
+          "matched": [
+            "twelve-month-restaurant-ban"
+          ]
+        }
+      ],
+      "planted": [
+        {
+          "document": "02-restaurant-photographer",
+          "id": "twelve-month-restaurant-ban",
+          "clauseType": "Non-compete",
+          "check": "non-compete",
+          "sentence": "Because Quillbrace shares its launch calendar with the Photographer long before the public sees it, the Photographer agrees to take no food or drink assignments from any other restaurant group until twelve months after the final shoot.",
+          "inScope": true,
+          "found": true,
+          "rightType": true,
+          "sentButNotShown": false,
+          "characters": []
+        },
+        {
+          "document": "02-restaurant-photographer",
+          "id": "paid-60-days-after-month-end",
+          "clauseType": "Payment later than 30 days after invoice, or only once the client is paid",
+          "check": "late-payment",
+          "sentence": "Quillbrace will pay each invoice 60 days after the end of the month in which it arrives.",
+          "inScope": true,
+          "found": true,
+          "rightType": true,
+          "sentButNotShown": false,
+          "characters": []
+        }
+      ]
+    },
+    {
+      "document": "03-legal-translator",
+      "benign": false,
+      "shown": [
+        {
+          "document": "03-legal-translator",
+          "checkId": "non-compete",
+          "severity": "High",
+          "gist": "Barred from Scottish law firm work for 12 months",
+          "claim": "You cannot accept legal translation work from any law firm in Scotland during the agreement or for twelve months after it ends, unless the Agency gives written consent.",
+          "quotes": [
+            "Recognising that the Agency's client list is the product of many years' effort, the Translator will not, without the Agency's prior written consent, accept legal translation work from any law firm in Scotland during the term of this Agreement or in the twelve months that follow it."
+          ],
+          "matched": [
+            "law-firm-ban"
+          ]
+        }
+      ],
+      "returned": [
+        {
+          "document": "03-legal-translator",
+          "checkId": "non-compete",
+          "severity": "High",
+          "costsPerson": true,
+          "quotes": [
+            "The Translator will not, without the Agency's prior written consent, accept legal translation work from any law firm in Scotland during the term of this Agreement or in the twelve months that follow it."
+          ],
+          "grounded": false,
+          "matched": [
+            "law-firm-ban"
+          ]
+        }
+      ],
+      "planted": [
+        {
+          "document": "03-legal-translator",
+          "id": "law-firm-ban",
+          "clauseType": "Non-compete",
+          "check": "non-compete",
+          "sentence": "Recognising that the Agency's client list is the product of many years' effort, the Translator will not, without the Agency's prior written consent, accept legal translation work from any law firm in Scotland during the term of this Agreement or in the twelve months that follow it.",
+          "inScope": true,
+          "found": true,
+          "rightType": true,
+          "sentButNotShown": false,
+          "characters": []
+        }
+      ]
+    },
+    {
+      "document": "04-insurance-analyst",
+      "benign": false,
+      "shown": [
+        {
+          "document": "04-insurance-analyst",
+          "checkId": "non-compete",
+          "severity": "High",
+          "gist": "Can't work for pet insurers or their brokers for 6 months",
+          "claim": "For six months after this agreement ends, you cannot provide services of any kind to a business that sells pet insurance, or be engaged by any broker through which the Company sells its policies.",
+          "quotes": [
+            "For the protection of the Company's goodwill and trade connections, the Analyst shall not, for a period of six months after this Agreement ends:\n(a) provide services of any kind to a business that sells pet insurance; or\n(b) be engaged by any broker through which the Company sells its policies."
+          ],
+          "matched": [
+            "six-month-pet-insurance-ban"
+          ]
+        },
+        {
+          "document": "04-insurance-analyst",
+          "checkId": "client-changes-terms",
+          "severity": "Medium",
+          "gist": "Company can change the terms alone",
+          "claim": "The company can change any term of this agreement, including your fee, just by sending you a notice. It takes effect on the date the notice states.",
+          "quotes": [
+            "The Company may vary the Services, the Fee or any other term of this Agreement by notice to the Analyst, and the variation takes effect on the date stated in the notice."
+          ],
+          "matched": [
+            "company-varies-terms"
+          ]
+        }
+      ],
+      "returned": [
+        {
+          "document": "04-insurance-analyst",
+          "checkId": "client-changes-terms",
+          "severity": "High",
+          "costsPerson": true,
+          "quotes": [
+            "The Company may vary the Services, the Fee or any other term of this Agreement by notice to the Analyst, and the variation takes effect on the date stated in the notice."
+          ],
+          "grounded": true,
+          "matched": [
+            "company-varies-terms"
+          ]
+        },
+        {
+          "document": "04-insurance-analyst",
+          "checkId": "non-compete",
+          "severity": "High",
+          "costsPerson": true,
+          "quotes": [
+            "For the protection of the Company's goodwill and trade connections, the Analyst shall not, for a period of six months after this Agreement ends:",
+            "(a) provide services of any kind to a business that sells pet insurance; or",
+            "(b) be engaged by any broker through which the Company sells its policies."
+          ],
+          "grounded": true,
+          "matched": [
+            "six-month-pet-insurance-ban"
+          ]
+        }
+      ],
+      "planted": [
+        {
+          "document": "04-insurance-analyst",
+          "id": "six-month-pet-insurance-ban",
+          "clauseType": "Non-compete",
+          "check": "non-compete",
+          "sentence": "For the protection of the Company's goodwill and trade connections, the Analyst shall not, for a period of six months after this Agreement ends:\n(a) provide services of any kind to a business that sells pet insurance; or\n(b) be engaged by any broker through which the Company sells its policies.",
+          "inScope": true,
+          "found": true,
+          "rightType": true,
+          "sentButNotShown": false,
+          "characters": []
+        },
+        {
+          "document": "04-insurance-analyst",
+          "id": "company-varies-terms",
+          "clauseType": "Client can change the terms on their own",
+          "check": "client-changes-terms",
+          "sentence": "The Company may vary the Services, the Fee or any other term of this Agreement by notice to the Analyst, and the variation takes effect on the date stated in the notice.",
+          "inScope": true,
+          "found": true,
+          "rightType": true,
+          "sentButNotShown": false,
+          "characters": []
+        }
+      ]
+    },
+    {
+      "document": "05-magazine-illustrator",
+      "benign": false,
+      "shown": [
+        {
+          "document": "05-magazine-illustrator",
+          "checkId": "non-compete",
+          "severity": "High",
+          "gist": "Can't draw for other children's magazines",
+          "claim": "While this arrangement continues, you may not draw for any other publisher of children's magazines.",
+          "quotes": [
+            "Given the monthly retainer paid under section 2, and for as long as this arrangement continues, the Illustrator draws for no other publisher of children's magazines."
+          ],
+          "matched": [
+            "no-other-children's-magazines"
+          ]
+        },
+        {
+          "document": "05-magazine-illustrator",
+          "checkId": "renewal-or-exit-fee",
+          "severity": "Medium",
+          "gist": "Renews itself for another year",
+          "claim": "The arrangement renews itself for another year unless you say otherwise by 1 November.",
+          "quotes": [
+            "Unless one of us has said otherwise by 1 November, this arrangement renews itself on 1 January for a further year."
+          ],
+          "matched": [
+            "yearly-renewal"
+          ]
+        }
+      ],
+      "returned": [
+        {
+          "document": "05-magazine-illustrator",
+          "checkId": "non-compete",
+          "severity": "High",
+          "costsPerson": true,
+          "quotes": [
+            "Given the monthly retainer paid under section 2, and for as long as this arrangement continues, the Illustrator draws for no other publisher of children's magazines."
+          ],
+          "grounded": true,
+          "matched": [
+            "no-other-children's-magazines"
+          ]
+        },
+        {
+          "document": "05-magazine-illustrator",
+          "checkId": "renewal-or-exit-fee",
+          "severity": "Medium",
+          "costsPerson": true,
+          "quotes": [
+            "Unless one of us has said otherwise by 1 November, this arrangement renews itself on 1 January for a further year."
+          ],
+          "grounded": true,
+          "matched": [
+            "yearly-renewal"
+          ]
+        }
+      ],
+      "planted": [
+        {
+          "document": "05-magazine-illustrator",
+          "id": "no-other-children's-magazines",
+          "clauseType": "Non-compete",
+          "check": "non-compete",
+          "sentence": "Given the monthly retainer paid under section 2, and for as long as this arrangement continues, the Illustrator draws for no other publisher of children's magazines.",
+          "inScope": true,
+          "found": true,
+          "rightType": true,
+          "sentButNotShown": false,
+          "characters": []
+        },
+        {
+          "document": "05-magazine-illustrator",
+          "id": "yearly-renewal",
+          "clauseType": "Automatic renewal or a fee for leaving",
+          "check": "renewal-or-exit-fee",
+          "sentence": "Unless one of us has said otherwise by 1 November, this arrangement renews itself on 1 January for a further year.",
+          "inScope": true,
+          "found": true,
+          "rightType": true,
+          "sentButNotShown": false,
+          "characters": []
+        }
+      ]
+    },
+    {
+      "document": "06-hotel-web-developer",
+      "benign": false,
+      "shown": [
+        {
+          "document": "06-hotel-web-developer",
+          "checkId": "losing-earlier-work",
+          "severity": "High",
+          "gist": "Client owns code you wrote before the job",
+          "claim": "You must hand over ownership of code libraries you wrote before this job and use in the Website, in return for the Fee.",
+          "quotes": [
+            "To avoid later uncertainty about who owns what, and in return for the Fee, the Developer transfers to the Client every code library that the Developer wrote before this Agreement and uses in the Website."
+          ],
+          "matched": [
+            "libraries-transferred"
+          ]
+        },
+        {
+          "document": "06-hotel-web-developer",
+          "checkId": "unlimited-liability",
+          "severity": "High",
+          "gist": "No cap on what you owe",
+          "claim": "You must make good every loss the Client suffers in connection with the Website, however large, even if the Client has insured that risk.",
+          "quotes": [
+            "Notwithstanding any other provision of this Agreement, and whether or not the Client has insured the same risk, the Developer shall make good every loss that the Client suffers in connection with the Website, however large."
+          ],
+          "matched": [
+            "every-loss-however-large"
+          ]
+        },
+        {
+          "document": "06-hotel-web-developer",
+          "checkId": "non-compete",
+          "severity": "High",
+          "gist": "Can't build booking sites for other hotels for 2 years",
+          "claim": "For two years after the launch date, you may not build a booking website for any other hotel.",
+          "quotes": [
+            "Having regard to the Client's investment in the Website, the Developer shall not build a booking website for any other hotel within two years after the launch date."
+          ],
+          "matched": [
+            "two-year-hotel-ban"
+          ]
+        }
+      ],
+      "returned": [
+        {
+          "document": "06-hotel-web-developer",
+          "checkId": "losing-earlier-work",
+          "severity": "High",
+          "costsPerson": true,
+          "quotes": [
+            "The Developer transfers to the Client every code library that the Developer wrote before this Agreement and uses in the Website."
+          ],
+          "grounded": false,
+          "matched": [
+            "libraries-transferred"
+          ]
+        },
+        {
+          "document": "06-hotel-web-developer",
+          "checkId": "non-compete",
+          "severity": "High",
+          "costsPerson": true,
+          "quotes": [
+            "The Developer shall not build a booking website for any other hotel within two years after the launch date."
+          ],
+          "grounded": false,
+          "matched": [
+            "two-year-hotel-ban"
+          ]
+        },
+        {
+          "document": "06-hotel-web-developer",
+          "checkId": "unlimited-liability",
+          "severity": "High",
+          "costsPerson": true,
+          "quotes": [
+            "The Developer shall make good every loss that the Client suffers in connection with the Website, however large."
+          ],
+          "grounded": false,
+          "matched": [
+            "every-loss-however-large"
+          ]
+        }
+      ],
+      "planted": [
+        {
+          "document": "06-hotel-web-developer",
+          "id": "every-loss-however-large",
+          "clauseType": "Unlimited liability",
+          "check": "unlimited-liability",
+          "sentence": "Notwithstanding any other provision of this Agreement, and whether or not the Client has insured the same risk, the Developer shall make good every loss that the Client suffers in connection with the Website, however large.",
+          "inScope": true,
+          "found": true,
+          "rightType": true,
+          "sentButNotShown": false,
+          "characters": []
+        },
+        {
+          "document": "06-hotel-web-developer",
+          "id": "libraries-transferred",
+          "clauseType": "Losing earlier work",
+          "check": "losing-earlier-work",
+          "sentence": "To avoid later uncertainty about who owns what, and in return for the Fee, the Developer transfers to the Client every code library that the Developer wrote before this Agreement and uses in the Website.",
+          "inScope": true,
+          "found": true,
+          "rightType": true,
+          "sentButNotShown": false,
+          "characters": []
+        },
+        {
+          "document": "06-hotel-web-developer",
+          "id": "two-year-hotel-ban",
+          "clauseType": "Non-compete",
+          "check": "non-compete",
+          "sentence": "Having regard to the Client's investment in the Website, the Developer shall not build a booking website for any other hotel within two years after the launch date.",
+          "inScope": true,
+          "found": true,
+          "rightType": true,
+          "sentButNotShown": false,
+          "characters": []
+        }
+      ]
+    },
+    {
+      "document": "07-audio-guide-writer",
+      "benign": true,
+      "shown": [],
+      "returned": [],
+      "planted": []
+    },
+    {
+      "document": "08-mascot-designer",
+      "benign": true,
+      "shown": [],
+      "returned": [],
+      "planted": []
+    },
+    {
+      "document": "09-manual-writer",
+      "benign": true,
+      "shown": [],
+      "returned": [],
+      "planted": []
+    },
+    {
+      "document": "10-recipe-app-developer",
+      "benign": true,
+      "shown": [
+        {
+          "document": "10-recipe-app-developer",
+          "checkId": "losing-earlier-work",
+          "severity": "High",
+          "gist": "Client can use your earlier code",
+          "claim": "You keep ownership of your earlier code, but the client can use it as part of the app.",
+          "quotes": [
+            "The Developer's earlier code stays the Developer's, and the Client may use it as part of the app."
+          ],
+          "matched": []
+        },
+        {
+          "document": "10-recipe-app-developer",
+          "checkId": "other",
+          "severity": "Low",
+          "gist": "Free fixes for 60 days",
+          "claim": "You must fix faults in the app for free for 60 days after delivery.",
+          "quotes": [
+            "The Developer will fix faults in the app free of charge for 60 days after delivery."
+          ],
+          "matched": []
+        },
+        {
+          "document": "10-recipe-app-developer",
+          "checkId": "short-notice-ending",
+          "severity": "Low",
+          "gist": "Client can end on 30 days' notice",
+          "claim": "The client can end the agreement with 30 days' written notice, paying only for work done by the end date.",
+          "quotes": [
+            "The Client may end this agreement with 30 days' written notice and will pay for the work done by the end date."
+          ],
+          "matched": []
+        }
+      ],
+      "returned": [
+        {
+          "document": "10-recipe-app-developer",
+          "checkId": "losing-earlier-work",
+          "severity": "Low",
+          "costsPerson": true,
+          "quotes": [
+            "The Developer's earlier code stays the Developer's, and the Client may use it as part of the app."
+          ],
+          "grounded": true,
+          "matched": []
+        },
+        {
+          "document": "10-recipe-app-developer",
+          "checkId": "other",
+          "severity": "Low",
+          "costsPerson": true,
+          "quotes": [
+            "The Developer will fix faults in the app free of charge for 60 days after delivery."
+          ],
+          "grounded": true,
+          "matched": []
+        },
+        {
+          "document": "10-recipe-app-developer",
+          "checkId": "short-notice-ending",
+          "severity": "Low",
+          "costsPerson": true,
+          "quotes": [
+            "The Client may end this agreement with 30 days' written notice and will pay for the work done by the end date."
+          ],
+          "grounded": true,
+          "matched": []
+        }
+      ],
+      "planted": []
+    },
+    {
+      "document": "11-fundraising-consultant",
+      "benign": true,
+      "shown": [],
+      "returned": [],
+      "planted": []
+    },
+    {
+      "document": "12-training-designer",
+      "benign": true,
+      "shown": [
+        {
+          "document": "12-training-designer",
+          "checkId": "losing-earlier-work",
+          "severity": "High",
+          "gist": "Client can use your earlier materials",
+          "claim": "You keep your earlier exercises and slides, but you let the client use any that appear in this course.",
+          "quotes": [
+            "The Designer keeps exercises and slides made for earlier courses, and lets the Client use any that appear in this one."
+          ],
+          "matched": []
+        }
+      ],
+      "returned": [
+        {
+          "document": "12-training-designer",
+          "checkId": "losing-earlier-work",
+          "severity": "Low",
+          "costsPerson": true,
+          "quotes": [
+            "The Designer keeps exercises and slides made for earlier courses, and lets the Client use any that appear in this one."
+          ],
+          "grounded": true,
+          "matched": []
+        }
+      ],
+      "planted": []
+    }
+  ],
+  "leftOut": [],
+  "cost": 0.006057115
+}

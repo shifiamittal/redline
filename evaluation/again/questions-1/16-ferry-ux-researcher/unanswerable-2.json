@@ -1,0 +1,31 @@
+{
+  "kind": "unanswerable",
+  "number": 2,
+  "question": "Who finds the passengers for me to interview?",
+  "agreement": "16-ferry-ux-researcher",
+  "startedAt": "2026-12-20T18:14:51.977Z",
+  "seconds": 1.717,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.717,
+      "cost": 0.000106135,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2593,
+        "outputTokens": 46,
+        "reasoningTokens": 18,
+        "cost": 0.000106135
+      },
+      "reply": "{\"coverage\": \"none\", \"unanswered\": [\"who arranges or finds the passengers to interview\"], \"claims\": []}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "not-answered"
+    }
+  }
+}

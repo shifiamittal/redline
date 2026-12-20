@@ -1,0 +1,139 @@
+{
+  "run": "evaluation/again/full-check-1",
+  "flags": [
+    {
+      "number": 1,
+      "document": "02-scheduling-app-developer",
+      "clauseType": "other",
+      "clauseTypeName": "Other: a risk that none of the named clauses describes",
+      "severity": "Low",
+      "quotes": [
+        "Contractor shall bear all ordinary expenses of performing the Services."
+      ],
+      "paragraphs": [
+        "Section 2.4. Expenses. Contractor shall bear all ordinary expenses of performing the Services. Company shall reimburse travel that Company has requested and approved in advance."
+      ]
+    },
+    {
+      "number": 2,
+      "document": "04-mine-safety-video-order",
+      "clauseType": "other",
+      "clauseTypeName": "Other: a risk that none of the named clauses describes",
+      "severity": "Low",
+      "quotes": [
+        "The Supplier must not publish any footage of the training yard without the Buyer's approval."
+      ],
+      "paragraphs": [
+        "The Supplier must not publish any footage of the training yard without the Buyer's approval. The Supplier may name the Buyer in a list of past customers."
+      ]
+    },
+    {
+      "number": 3,
+      "document": "05-instrument-manual-translator",
+      "clauseType": "other",
+      "clauseTypeName": "Other: a risk that none of the named clauses describes",
+      "severity": "Low",
+      "quotes": [
+        "You delete our source texts when we ask you to, except for one copy that you may keep as proof of your work."
+      ],
+      "paragraphs": [
+        "6.2 You delete our source texts when we ask you to, except for one copy that you may keep as proof of your work."
+      ]
+    },
+    {
+      "number": 4,
+      "document": "07-process-review-consultant",
+      "clauseType": "other",
+      "clauseTypeName": "Other: a risk that none of the named clauses describes",
+      "severity": "Low",
+      "quotes": [
+        "4.2 The parties expect the Assignment to require between 60 and 75 days. The Consultant shall obtain the engagement manager's approval before working more than 75 days."
+      ],
+      "paragraphs": [
+        "4.2 The parties expect the Assignment to require between 60 and 75 days. The Consultant shall obtain the engagement manager's approval before working more than 75 days."
+      ]
+    },
+    {
+      "number": 5,
+      "document": "08-picture-book-illustrator",
+      "clauseType": "non-compete",
+      "clauseTypeName": "Non-compete: limits who else the freelancer may work for",
+      "severity": "High",
+      "quotes": [
+        "While the Book is in print, please do not draw the goose for another picture book, because readers would think the two belonged together.",
+        "That is the only limit on your other work, and you are free to illustrate for any other publisher at any time."
+      ],
+      "paragraphs": [
+        "While the Book is in print, please do not draw the goose for another picture book, because readers would think the two belonged together. That is the only limit on your other work, and you are free to illustrate for any other publisher at any time."
+      ]
+    },
+    {
+      "number": 6,
+      "document": "10-retail-data-analyst",
+      "clauseType": "other",
+      "clauseTypeName": "Other: a risk that none of the named clauses describes",
+      "severity": "Low",
+      "quotes": [
+        "The Consultant shall rectify any such shortcoming without additional charge."
+      ],
+      "paragraphs": [
+        "4.2 The Consultant shall rectify any such shortcoming without additional charge."
+      ]
+    },
+    {
+      "number": 7,
+      "document": "11-title-sequence-animator",
+      "clauseType": "other",
+      "clauseTypeName": "Other: a risk that none of the named clauses describes",
+      "severity": "Low",
+      "quotes": [
+        "The Animator shall not disclose the content of any unaired episode, the identity of any interviewee or the Producer's budget, except to assistants who need such information in order to perform the Services.",
+        "The Animator acknowledges that a breach of Section 7.1 could cause harm for which money would not be an adequate remedy, and agrees that the Producer may ask a court for an order to prevent or stop such a breach."
+      ],
+      "paragraphs": [
+        "7.1 The Animator shall not disclose the content of any unaired episode, the identity of any interviewee or the Producer's budget, except to assistants who need such information in order to perform the Services.",
+        "7.2 The Animator acknowledges that a breach of Section 7.1 could cause harm for which money would not be an adequate remedy, and agrees that the Producer may ask a court for an order to prevent or stop such a breach."
+      ]
+    },
+    {
+      "number": 8,
+      "document": "16-ferry-ux-researcher",
+      "clauseType": "other",
+      "clauseTypeName": "Other: a risk that none of the named clauses describes",
+      "severity": "Low",
+      "quotes": [
+        "Please do not discuss the ticket machines with the press or with our competitors until we have put them into service.",
+        "This does not stop you from working for other ferry, bus or rail companies."
+      ],
+      "paragraphs": [
+        "6. Confidentiality. Please do not discuss the ticket machines with the press or with our competitors until we have put them into service. This does not stop you from working for other ferry, bus or rail companies."
+      ]
+    },
+    {
+      "number": 9,
+      "document": "18-agency-cloud-engineer",
+      "clauseType": "other",
+      "clauseTypeName": "Other: a risk that none of the named clauses describes",
+      "severity": "Low",
+      "quotes": [
+        "The obligations in this Article continue for five years after the end of the last Assignment, and for policyholder data they continue for as long as the data is protected by law."
+      ],
+      "paragraphs": [
+        "7.6 The obligations in this Article continue for five years after the end of the last Assignment, and for policyholder data they continue for as long as the data is protected by law."
+      ]
+    },
+    {
+      "number": 10,
+      "document": "20-forklift-course-designer",
+      "clauseType": "other",
+      "clauseTypeName": "Other: a risk that none of the named clauses describes",
+      "severity": "Low",
+      "quotes": [
+        "The Designer grants the Trust a permanent and royalty-free licence to use, copy and adapt any Background Materials that are included in the Course Materials, so that the Trust can run and update the course. The Trust may pass on the benefit of that licence to other training charities that run the course, but not to a commercial training provider."
+      ],
+      "paragraphs": [
+        "7.3 The Designer grants the Trust a permanent and royalty-free licence to use, copy and adapt any Background Materials that are included in the Course Materials, so that the Trust can run and update the course. The Trust may pass on the benefit of that licence to other training charities that run the course, but not to a commercial training provider."
+      ]
+    }
+  ]
+}

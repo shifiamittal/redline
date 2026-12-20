@@ -1,0 +1,44 @@
+{
+  "kind": "answerable",
+  "number": 1,
+  "question": "Do I get a share if a soundtrack album comes out?",
+  "agreement": "09-game-composer",
+  "startedAt": "2026-12-20T18:14:32.548Z",
+  "seconds": 1.64,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.638,
+      "cost": 0.000164835,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 3299,
+        "outputTokens": 69,
+        "reasoningTokens": 0,
+        "cost": 0.000164835
+      },
+      "reply": "{\"coverage\": \"all\", \"unanswered\": [], \"claims\": [{\"quotes\": [\"If a soundtrack album is released, the Composer receives 40% of the net income from it.\"], \"definitions\": [], \"claim\": \"You receive 40% of the net income from a soundtrack album if one is released.\"}]}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "answered",
+      "claims": [
+        {
+          "claim": "You receive 40% of the net income from a soundtrack album if one is released.",
+          "sources": [
+            {
+              "start": 1666,
+              "end": 1753,
+              "text": "If a soundtrack album is released, the Composer receives 40% of the net income from it."
+            }
+          ]
+        }
+      ],
+      "partial": false
+    }
+  }
+}

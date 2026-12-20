@@ -1,0 +1,44 @@
+{
+  "kind": "answerable",
+  "number": 2,
+  "question": "Can I charge interest if they pay late?",
+  "agreement": "01-hotel-brand-identity",
+  "startedAt": "2026-12-20T18:14:09.503Z",
+  "seconds": 1.35,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.348,
+      "cost": 0.000172035,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 3375,
+        "outputTokens": 75,
+        "reasoningTokens": 0,
+        "cost": 0.000172035
+      },
+      "reply": "{\"coverage\": \"all\", \"unanswered\": [], \"claims\": [{\"quotes\": [\"Interest shall accrue on any overdue sum at 4% a year above the Bank of England base rate.\"], \"definitions\": [], \"claim\": \"You can charge interest on any overdue sum at 4% a year above the Bank of England base rate.\"}]}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "answered",
+      "claims": [
+        {
+          "claim": "You can charge interest on any overdue sum at 4% a year above the Bank of England base rate.",
+          "sources": [
+            {
+              "start": 2984,
+              "end": 3074,
+              "text": "Interest shall accrue on any overdue sum at 4% a year above the Bank of England base rate."
+            }
+          ]
+        }
+      ],
+      "partial": false
+    }
+  }
+}

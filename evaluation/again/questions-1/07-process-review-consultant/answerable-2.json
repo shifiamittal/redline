@@ -1,0 +1,49 @@
+{
+  "kind": "answerable",
+  "number": 2,
+  "question": "Who owns the interview guides I already had?",
+  "agreement": "07-process-review-consultant",
+  "startedAt": "2026-12-20T18:14:27.730Z",
+  "seconds": 1.621,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.62,
+      "cost": 0.00022821,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 4014,
+        "outputTokens": 108,
+        "reasoningTokens": 15,
+        "cost": 0.00022821
+      },
+      "reply": "{\"coverage\": \"all\", \"unanswered\": [], \"claims\": [{\"quotes\": [\"The Toolkit remains the property of the Consultant.\"], \"definitions\": [\"\\\"Toolkit\\\" means the interview guides, spreadsheets, diagrams and methods that the Consultant owned before the date of this Agreement or develops otherwise than for the Assignment.\"], \"claim\": \"The interview guides you owned before the agreement are part of the Toolkit, and they remain your property.\"}]}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "answered",
+      "claims": [
+        {
+          "claim": "The interview guides you owned before the agreement are part of the Toolkit, and they remain your property.",
+          "sources": [
+            {
+              "start": 4865,
+              "end": 4916,
+              "text": "The Toolkit remains the property of the Consultant."
+            },
+            {
+              "start": 1490,
+              "end": 1669,
+              "text": "\"Toolkit\" means the interview guides, spreadsheets, diagrams and methods that the Consultant owned before the date of this Agreement or develops otherwise than for the Assignment."
+            }
+          ]
+        }
+      ],
+      "partial": false
+    }
+  }
+}

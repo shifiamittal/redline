@@ -1,0 +1,105 @@
+Follow-up agreements run, started 2026-12-20T17:51:36.447Z
+Model z-ai/glm-5.3-flash, commit f8f29e68ee54a2e854658b425ae885cd6f41fe54
+Cost: $0.0061
+
+Documents: 12 scored, 0 left out of every count because the analysis gave no result
+
+Short agreements written to test two fixes. A model wrote them, so these numbers are an upper bound and never a promise to a reader.
+
+RECALL (planted clauses of the types PRD.md says Redline flags)
+Found: 11/11 (100.0%)
+Found, and under the right type: 11/11 (100.0%)
+  Non-compete -> non-compete: found 6/6 (100.0%), right type 6/6 (100.0%)
+  Payment later than 30 days after invoice, or only once the client is paid -> late-payment: found 1/1 (100.0%), right type 1/1 (100.0%)
+  Client can change the terms on their own -> client-changes-terms: found 1/1 (100.0%), right type 1/1 (100.0%)
+  Automatic renewal or a fee for leaving -> renewal-or-exit-fee: found 1/1 (100.0%), right type 1/1 (100.0%)
+  Unlimited liability -> unlimited-liability: found 1/1 (100.0%), right type 1/1 (100.0%)
+  Losing earlier work -> losing-earlier-work: found 1/1 (100.0%), right type 1/1 (100.0%)
+
+Recall by the characters in the planted sentence
+  none of those below: 11/11 (100.0%)
+  at least one of them: 0/0 (nothing to count)
+    curly quote or apostrophe: 0/0 (nothing to count)
+    non-breaking space: 0/0 (nothing to count)
+    fi or fl ligature: 0/0 (nothing to count)
+    em dash: 0/0 (nothing to count)
+    two spaces in a row: 0/0 (nothing to count)
+
+Out of scope, never counted as misses
+
+GROUNDEDNESS (every flag the model returned, before Redline's own check)
+Every quote in the document character for character: 11/15 (73.3%)
+Shown to the reader after Redline's checks: 15 flags
+
+CLEAN DOCUMENTS (should come back with no High flags. A lower one can be fair)
+Came back with no flags: 4/6 (66.7%)
+Flags on them: 4
+  07-audio-guide-writer: 0
+  08-mascot-designer: 0
+  09-manual-writer: 0
+  10-recipe-app-developer: 3 (High, Low, Low)
+  11-fundraising-consultant: 0
+  12-training-designer: 1 (High)
+
+MISSED, IN SCOPE
+
+FOUND UNDER ANOTHER TYPE
+
+EVERY FLAG SHOWN
+  01-podcast-producer, non-compete, High, matched nine-month-podcast-ban
+    For nine months after you deliver the last episode, you cannot produce, edit or advise on any interview podcast for another broadcaster.
+    | 4.1 In return for the training and introductions that Larkmoor provides, and so that its formats stay its own, the Producer undertakes that for nine months after the last episode is delivered the Producer will not produce, edit or advise on any interview podcast for another broadcaster.
+  02-restaurant-photographer, non-compete, High, matched twelve-month-restaurant-ban
+    You agree to take no food or drink assignments from any other restaurant group until twelve months after the final shoot.
+    | Because Quillbrace shares its launch calendar with the Photographer long before the public sees it, the Photographer agrees to take no food or drink assignments from any other restaurant group until twelve months after the final shoot.
+  02-restaurant-photographer, late-payment, Medium, matched paid-60-days-after-month-end
+    You have to wait up to 60 days after the end of the month before Quillbrace pays each invoice.
+    | Quillbrace will pay each invoice 60 days after the end of the month in which it arrives.
+  03-legal-translator, non-compete, High, matched law-firm-ban
+    You cannot accept legal translation work from any law firm in Scotland during the agreement or for twelve months after it ends, unless the Agency gives written consent.
+    | Recognising that the Agency's client list is the product of many years' effort, the Translator will not, without the Agency's prior written consent, accept legal translation work from any law firm in Scotland during the term of this Agreement or in the twelve months that follow it.
+  04-insurance-analyst, non-compete, High, matched six-month-pet-insurance-ban
+    For six months after this agreement ends, you cannot provide services of any kind to a business that sells pet insurance, or be engaged by any broker through which the Company sells its policies.
+    | For the protection of the Company's goodwill and trade connections, the Analyst shall not, for a period of six months after this Agreement ends:
+(a) provide services of any kind to a business that sells pet insurance; or
+(b) be engaged by any broker through which the Company sells its policies.
+  04-insurance-analyst, client-changes-terms, Medium, matched company-varies-terms
+    The company can change any term of this agreement, including your fee, just by sending you a notice. It takes effect on the date the notice states.
+    | The Company may vary the Services, the Fee or any other term of this Agreement by notice to the Analyst, and the variation takes effect on the date stated in the notice.
+  05-magazine-illustrator, non-compete, High, matched no-other-children's-magazines
+    While this arrangement continues, you may not draw for any other publisher of children's magazines.
+    | Given the monthly retainer paid under section 2, and for as long as this arrangement continues, the Illustrator draws for no other publisher of children's magazines.
+  05-magazine-illustrator, renewal-or-exit-fee, Medium, matched yearly-renewal
+    The arrangement renews itself for another year unless you say otherwise by 1 November.
+    | Unless one of us has said otherwise by 1 November, this arrangement renews itself on 1 January for a further year.
+  06-hotel-web-developer, losing-earlier-work, High, matched libraries-transferred
+    You must hand over ownership of code libraries you wrote before this job and use in the Website, in return for the Fee.
+    | To avoid later uncertainty about who owns what, and in return for the Fee, the Developer transfers to the Client every code library that the Developer wrote before this Agreement and uses in the Website.
+  06-hotel-web-developer, unlimited-liability, High, matched every-loss-however-large
+    You must make good every loss the Client suffers in connection with the Website, however large, even if the Client has insured that risk.
+    | Notwithstanding any other provision of this Agreement, and whether or not the Client has insured the same risk, the Developer shall make good every loss that the Client suffers in connection with the Website, however large.
+  06-hotel-web-developer, non-compete, High, matched two-year-hotel-ban
+    For two years after the launch date, you may not build a booking website for any other hotel.
+    | Having regard to the Client's investment in the Website, the Developer shall not build a booking website for any other hotel within two years after the launch date.
+  10-recipe-app-developer, losing-earlier-work, High, matched no planted clause
+    You keep ownership of your earlier code, but the client can use it as part of the app.
+    | The Developer's earlier code stays the Developer's, and the Client may use it as part of the app.
+  10-recipe-app-developer, other, Low, matched no planted clause
+    You must fix faults in the app for free for 60 days after delivery.
+    | The Developer will fix faults in the app free of charge for 60 days after delivery.
+  10-recipe-app-developer, short-notice-ending, Low, matched no planted clause
+    The client can end the agreement with 30 days' written notice, paying only for work done by the end date.
+    | The Client may end this agreement with 30 days' written notice and will pay for the work done by the end date.
+  12-training-designer, losing-earlier-work, High, matched no planted clause
+    You keep your earlier exercises and slides, but you let the client use any that appear in this course.
+    | The Designer keeps exercises and slides made for earlier courses, and lets the Client use any that appear in this one.
+
+RETURNED BY THE MODEL WITH A QUOTE THAT ISN'T CHARACTER FOR CHARACTER
+  03-legal-translator, non-compete, High, matched law-firm-ban
+    | The Translator will not, without the Agency's prior written consent, accept legal translation work from any law firm in Scotland during the term of this Agreement or in the twelve months that follow it.
+  06-hotel-web-developer, losing-earlier-work, High, matched libraries-transferred
+    | The Developer transfers to the Client every code library that the Developer wrote before this Agreement and uses in the Website.
+  06-hotel-web-developer, non-compete, High, matched two-year-hotel-ban
+    | The Developer shall not build a booking website for any other hotel within two years after the launch date.
+  06-hotel-web-developer, unlimited-liability, High, matched every-loss-however-large
+    | The Developer shall make good every loss that the Client suffers in connection with the Website, however large.

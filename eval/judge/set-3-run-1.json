@@ -1,0 +1,45 @@
+{
+  "run": 1,
+  "judgedAt": "2026-12-20T15:36:17.949Z",
+  "model": [
+    "claude-opus-5-5"
+  ],
+  "ranAs": "separate claude process in an empty folder, with no tools, project files or conversation",
+  "blind": true,
+  "documentNames": "The judge saw numbers in place of document names.",
+  "flagsFrom": "eval/labels/set-3/flags.json",
+  "only": "The six flags labelled so far. The judge hasn't seen the others.",
+  "verdicts": [
+    {
+      "number": 1,
+      "verdict": "PASS",
+      "reason": "The Supplier must hold AUD 10 million of cover on every filming day, which could cost them real money in premiums, so it is a genuine cost that earns Medium under `other`."
+    },
+    {
+      "number": 2,
+      "verdict": "PASS",
+      "reason": "The other side may keep using the reader's material in delivered files without paying extra, which limits the reader's ability to charge for it and is worth knowing at Low."
+    },
+    {
+      "number": 3,
+      "verdict": "PASS",
+      "reason": "The Agency can end the work at month end on roughly two weeks' notice while paying for shoots already done, which matches short-notice ending and puts the Photographer's planned income at risk."
+    },
+    {
+      "number": 4,
+      "verdict": "PASS",
+      "reason": "The sentence sends unresolved disputes to final, confidential arbitration in Singapore, which is private arbitration and limits how the reader can pursue what they are owed."
+    },
+    {
+      "number": 5,
+      "verdict": "PASS",
+      "reason": "If the Project is closed, work on milestones not yet confirmed as complete goes unpaid however far along it is, so the Composer could lose pay for work already done."
+    },
+    {
+      "number": 6,
+      "verdict": "PASS",
+      "reason": "The Animator loses $1,500 of the fixed fee if the title sequence is more than fifteen Business Days late for reasons within their control, which is a real monetary cost even though it is capped as the sole remedy."
+    }
+  ],
+  "rubric": "# Judging a flag\n\nRedline reads a document for someone who has to decide whether to sign it, and flags clauses that could cost them. \"The reader\" is that person, whatever the document calls them. Each flag names a clause type and quotes one or more sentences. Judge whether the flag is right.\n\n## The rule\n\nPASS if the quoted sentence really is the kind of clause the flag names, and it earns the severity the flag gives it. Otherwise FAIL.\n\n- A Low flag earns its place if the sentence costs the reader something, or puts a duty or limit on them that they should know about before signing.\n- A Medium or High flag earns its place only if the sentence really costs the reader something.\n\nBoth halves must hold. Read the paragraph to understand the quoted sentence, but judge the quoted sentence.\n\nUse severity only to choose between those two tests. Don't judge whether a flag should be Medium or High. Don't check whether the quote is accurate. Code already does that.\n\n## What each clause type means\n\nThe sentence has to do what its type describes. Sharing a topic with it isn't enough.\n\n| Clause type | What it means | Why it matters |\n|---|---|---|\n| `unlimited-liability` | Unlimited liability: no cap on what the freelancer may have to pay | A mistake on a small job could cost far more than the fee |\n| `losing-earlier-work` | Losing earlier work: the client takes ownership of things made before this job | The freelancer may no longer be able to reuse their own tools or designs |\n| `late-payment` | Payment later than 30 days after invoice, or only once the client is paid | Late money, or possibly none |\n| `ownership-before-payment` | Ownership passes to the client before they have paid | The work can be gone with the fee unpaid |\n| `non-compete` | Non-compete: limits who else the freelancer may work for | Blocks future income |\n| `ending-without-pay` | Client can end the job without paying for work already done | Work done and not paid for |\n| `short-notice-ending` | Client can end the job at short notice, with payment for work done | Planned income can disappear |\n| `client-changes-terms` | Client can change the terms on their own | What was agreed can move after signing |\n| `private-arbitration` | Disputes must go to private arbitration, or no group claims | Narrows how the freelancer can pursue what they are owed |\n| `renewal-or-exit-fee` | Automatic renewal or a fee for leaving | Keeps them tied in, or charges them to leave |\n| `other` | Any other risk to the reader | It depends on the clause |\n\nThese were written for freelance agreements. In any other document, read \"the freelancer\" as the reader and \"the client\" as the other side.\n\n## What \"costs the reader something\" means\n\nThe test is: could this clause cost the reader money, work or future income? Common clauses count, so being usual or expected doesn't make a clause free of cost.\n\nA clause that only asks the reader to do something reasonable doesn't cost them anything. To be a cost, it has to take something from them or leave them worse off.\n\n## What \"should know about\" means\n\nThe sentence tells the reader to do something, stops them doing something, or makes them responsible for something. It can be fair, common or expected and still be worth knowing.\n\nA sentence that only gives the reader something, or only states a fact, puts no duty or limit on them. A Low flag on it is a FAIL unless it costs them something.\n\n## Edge cases\n\n- `other` is a valid clause type. Don't fail a flag for using it, even if one of the named types would fit too. Judge only whether the sentence earns its severity.\n- Being responsible for what is in the reader's own hands is fair. It isn't a cost by itself, but a Low flag can point it out.\n- A duty that naturally comes with the role the reader is taking on is fair. It isn't a cost by itself, but a Low flag can point it out.\n- A reasonable limit or condition on something the reader is being given isn't a cost by itself, and it isn't a duty or limit worth a flag. The reader is still better off with it than without it.\n"
+}

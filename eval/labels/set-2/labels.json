@@ -1,0 +1,91 @@
+{
+  "run": "evaluation/again/full-check-1",
+  "flagsId": "26179061fc5955bd",
+  "labels": [
+    {
+      "number": 1,
+      "label": "PASS",
+      "note": "It says Other so I don't know if it maps to a specific any other clause type. It does cost the reader but nothing extra ordinary or unexpected so low flagging it with low severity makes sense.",
+      "labelledAt": "2026-12-20T14:41:19.002Z",
+      "updatedAt": "2026-12-20T14:42:44.397Z",
+      "previous": []
+    },
+    {
+      "number": 2,
+      "label": "PASS",
+      "note": "Difficult to assess the clause type as it's other. Further, it again makes sense to flag it as low as it seems like a general policy which hon't the reader in any extra ordinary way. ",
+      "labelledAt": "2026-12-20T14:43:34.617Z",
+      "updatedAt": "2026-12-20T14:44:15.044Z",
+      "previous": []
+    },
+    {
+      "number": 3,
+      "label": "PASS",
+      "note": "same as previous.",
+      "labelledAt": "2026-12-20T14:44:39.384Z",
+      "updatedAt": "2026-12-20T14:44:44.076Z",
+      "previous": []
+    },
+    {
+      "number": 4,
+      "label": "PASS",
+      "note": "same as previous",
+      "labelledAt": "2026-12-20T14:45:00.501Z",
+      "updatedAt": "2026-12-20T14:45:04.030Z",
+      "previous": []
+    },
+    {
+      "number": 5,
+      "label": "PASS",
+      "note": "The clause makes sense as it's a non-compete. It seems worth flagging as it restricts the user from drawing it further. ",
+      "labelledAt": "2026-12-20T14:45:36.022Z",
+      "updatedAt": "2026-12-20T14:46:03.104Z",
+      "previous": []
+    },
+    {
+      "number": 6,
+      "label": "PASS",
+      "note": "",
+      "labelledAt": "2026-12-20T14:46:29.500Z",
+      "updatedAt": "2026-12-20T14:46:29.500Z",
+      "previous": []
+    },
+    {
+      "number": 7,
+      "label": "PASS",
+      "note": "",
+      "labelledAt": "2026-12-20T14:47:15.836Z",
+      "updatedAt": "2026-12-20T14:47:15.836Z",
+      "previous": []
+    },
+    {
+      "number": 8,
+      "label": "PASS",
+      "note": "",
+      "labelledAt": "2026-12-20T14:47:18.367Z",
+      "updatedAt": "2026-12-20T14:47:18.367Z",
+      "previous": []
+    },
+    {
+      "number": 9,
+      "label": "PASS",
+      "note": "",
+      "labelledAt": "2026-12-20T14:47:19.984Z",
+      "updatedAt": "2026-12-20T14:47:19.984Z",
+      "previous": []
+    },
+    {
+      "number": 10,
+      "label": "PASS",
+      "note": "",
+      "labelledAt": "2026-12-20T14:47:21.851Z",
+      "updatedAt": "2026-12-20T14:47:21.851Z",
+      "previous": []
+    }
+  ],
+  "reflection": {
+    "text": "",
+    "updatedAt": ""
+  },
+  "changesOfMind": 0
+}

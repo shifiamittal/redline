@@ -1,0 +1,31 @@
+{
+  "kind": "unanswerable",
+  "number": 1,
+  "question": "Will the six trainees who test the pilot lessons be beginners?",
+  "agreement": "20-forklift-course-designer",
+  "startedAt": "2026-12-20T18:15:04.118Z",
+  "seconds": 1.592,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.592,
+      "cost": 0.00022446,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 4234,
+        "outputTokens": 27,
+        "reasoningTokens": 0,
+        "cost": 0.00022446
+      },
+      "reply": "{\"coverage\": \"none\", \"unanswered\": [\"whether the pilot trainees will be beginners\"], \"claims\": []}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "not-answered"
+    }
+  }
+}

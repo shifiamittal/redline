@@ -1,0 +1,44 @@
+{
+  "kind": "answerable",
+  "number": 2,
+  "question": "How fast am I paid once a video is approved?",
+  "agreement": "13-social-video-contributor-terms",
+  "startedAt": "2026-12-20T18:14:44.882Z",
+  "seconds": 1.614,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.613,
+      "cost": 0.00014441,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 3060,
+        "outputTokens": 59,
+        "reasoningTokens": 0,
+        "cost": 0.00014441
+      },
+      "reply": "{\"coverage\": \"all\", \"unanswered\": [], \"claims\": [{\"quotes\": [\"Payment for approved Content is sent to your chosen account within ten days of approval.\"], \"definitions\": [], \"claim\": \"You are paid within ten days of your video being approved.\"}]}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "answered",
+      "claims": [
+        {
+          "claim": "You are paid within ten days of your video being approved.",
+          "sources": [
+            {
+              "start": 2230,
+              "end": 2318,
+              "text": "Payment for approved Content is sent to your chosen account within ten days of approval."
+            }
+          ]
+        }
+      ],
+      "partial": false
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "kind": "answerable",
+  "number": 1,
+  "question": "How many sets of changes are included in the fee?",
+  "agreement": "01-hotel-brand-identity",
+  "startedAt": "2026-12-20T18:14:09.399Z",
+  "seconds": 1.449,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.435,
+      "cost": 0.00016866,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 3380,
+        "outputTokens": 60,
+        "reasoningTokens": 0,
+        "cost": 0.00016866
+      },
+      "reply": "{\"coverage\": \"all\", \"unanswered\": [], \"claims\": [{\"quotes\": [\"The Fee covers the development of the chosen direction and two sets of amendments to it.\"], \"definitions\": [], \"claim\": \"The fee includes two sets of amendments to the chosen direction.\"}]}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "answered",
+      "claims": [
+        {
+          "claim": "The fee includes two sets of amendments to the chosen direction.",
+          "sources": [
+            {
+              "start": 2123,
+              "end": 2211,
+              "text": "The Fee covers the development of the chosen direction and two sets of amendments to it."
+            }
+          ]
+        }
+      ],
+      "partial": false
+    }
+  }
+}

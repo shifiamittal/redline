@@ -1,0 +1,31 @@
+{
+  "kind": "unanswerable",
+  "number": 2,
+  "question": "What is the Agency charging the End Client for my time?",
+  "agreement": "18-agency-cloud-engineer",
+  "startedAt": "2026-12-20T18:14:56.946Z",
+  "seconds": 2.007,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 2.007,
+      "cost": 0.00031301,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 5398,
+        "outputTokens": 32,
+        "reasoningTokens": 0,
+        "cost": 0.00031301
+      },
+      "reply": "{\"coverage\": \"none\", \"unanswered\": [\"what rate the Agency charges the End Client for the contractor's time\"], \"claims\": []}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "not-answered"
+    }
+  }
+}

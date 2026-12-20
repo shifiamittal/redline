@@ -1,0 +1,31 @@
+{
+  "kind": "unanswerable",
+  "number": 4,
+  "question": "Do I have to pay for the cloud training certificates the job needs?",
+  "agreement": "18-agency-cloud-engineer",
+  "startedAt": "2026-12-20T18:14:58.137Z",
+  "seconds": 2.033,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 2.033,
+      "cost": 0.00031366,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 5400,
+        "outputTokens": 34,
+        "reasoningTokens": 9,
+        "cost": 0.00031366
+      },
+      "reply": "{\"coverage\": \"none\", \"unanswered\": [\"who pays for cloud training certificates\"], \"claims\": []}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "not-answered"
+    }
+  }
+}

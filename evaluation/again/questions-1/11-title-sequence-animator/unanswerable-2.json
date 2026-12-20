@@ -1,0 +1,31 @@
+{
+  "kind": "unanswerable",
+  "number": 2,
+  "question": "Do I get paid extra if the series is sold to a foreign broadcaster?",
+  "agreement": "11-title-sequence-animator",
+  "startedAt": "2026-12-20T18:14:37.288Z",
+  "seconds": 1.493,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.493,
+      "cost": 0.000316935,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 5447,
+        "outputTokens": 33,
+        "reasoningTokens": 0,
+        "cost": 0.000316935
+      },
+      "reply": "{\"coverage\": \"none\", \"unanswered\": [\"whether you get paid extra if the series is sold to a foreign broadcaster\"], \"claims\": []}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "not-answered"
+    }
+  }
+}

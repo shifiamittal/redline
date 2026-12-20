@@ -1,0 +1,31 @@
+{
+  "kind": "unanswerable",
+  "number": 3,
+  "question": "Will you pay for the writing software I use?",
+  "agreement": "12-help-centre-technical-writer",
+  "startedAt": "2026-12-20T18:14:40.907Z",
+  "seconds": 1.193,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.193,
+      "cost": 0.000116235,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2791,
+        "outputTokens": 27,
+        "reasoningTokens": 0,
+        "cost": 0.000116235
+      },
+      "reply": "{\"coverage\": \"none\", \"unanswered\": [\"who pays for the writing software you use\"], \"claims\": []}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "not-answered"
+    }
+  }
+}

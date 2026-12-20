@@ -1,0 +1,44 @@
+{
+  "kind": "answerable",
+  "number": 2,
+  "question": "What do I get if you cancel a job?",
+  "agreement": "05-instrument-manual-translator",
+  "startedAt": "2026-12-20T18:14:21.780Z",
+  "seconds": 1.62,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.619,
+      "cost": 0.00015896,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 3144,
+        "outputTokens": 92,
+        "reasoningTokens": 0,
+        "cost": 0.00015896
+      },
+      "reply": "{\"coverage\": \"all\", \"unanswered\": [], \"claims\": [{\"quotes\": [\"If we cancel a job that has been agreed, we pay for the words already translated and 25% of the price of the rest.\"], \"definitions\": [], \"claim\": \"If the client cancels a job you have agreed, they pay you for the words you have already translated plus 25% of the price of the remaining words.\"}]}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "answered",
+      "claims": [
+        {
+          "claim": "If the client cancels a job you have agreed, they pay you for the words you have already translated plus 25% of the price of the remaining words.",
+          "sources": [
+            {
+              "start": 4603,
+              "end": 4717,
+              "text": "If we cancel a job that has been agreed, we pay for the words already translated and 25% of the price of the rest."
+            }
+          ]
+        }
+      ],
+      "partial": false
+    }
+  }
+}

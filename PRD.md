@@ -126,6 +126,44 @@ Also count the flags a reader judges harmless. There is no pass mark, because we
 chose to flag when in doubt, but if most are harmless that choice needs another
 look.
 
+## How we measure it
+
+We measure Redline the same way on every set of test documents that has an answer
+key, including any set we add later:
+
+- **Recall:** planted clauses found, out of the planted clauses of the types this
+  brief says Redline flags. A clause is found when a flag shown to the reader
+  quotes a sentence that overlaps it. Whether that flag named the right type is
+  counted separately.
+- **Groundedness:** flags whose quoted sentences appear in the document character
+  for character, out of all the flags the model returned. This is counted before
+  Redline drops the ones it can't back.
+- **Clean documents:** how many flags come back on the documents with no planted
+  clauses.
+
+Each document counts once. If it was read more than once, the first run counts.
+A clause type that "My red lines" doesn't name is out of scope and never counts as
+a miss. A document that gets no result is left out of every count, and the report
+says how many were.
+
+`npm run eval` measures every set. There are three now:
+
+- **The 20 freelance agreements** decide whether Redline is good enough, against the
+  targets above. The five reasonable ones have no planted clauses. They should get no
+  High flags, but a lower flag on one can be fair.
+- **Nine invented documents from outside this project**, such as a gym membership and
+  a job offer, are a side check, because people can upload those too. They have 40
+  planted clauses, and three of the nine are clean and should get no flags. Two of
+  their seven clause types are out of scope: limits on what the company owes the
+  reader, and price rises and late fees.
+- **Twelve short follow-up agreements** were written to test two fixes. Six are
+  reasonable and have no planted clauses. Like the five above, they should get no
+  High flags.
+
+**The limit.** A model wrote all three sets, so the numbers are an upper bound and never a
+promise to a reader. None of the nine is a freelance contract, so a good result on
+them doesn't show that Redline works for freelancers.
+
 ## My red lines
 
 **The test for flagging:** could this clause cost the freelancer money, work or

@@ -1,0 +1,31 @@
+{
+  "kind": "unanswerable",
+  "number": 3,
+  "question": "How much can I claim for a hotel night?",
+  "agreement": "18-agency-cloud-engineer",
+  "startedAt": "2026-12-20T18:14:58.134Z",
+  "seconds": 1.904,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.904,
+      "cost": 0.00031276,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 5408,
+        "outputTokens": 28,
+        "reasoningTokens": 0,
+        "cost": 0.00031276
+      },
+      "reply": "{\"coverage\": \"none\", \"unanswered\": [\"the amount reimbursable for a hotel night\"], \"claims\": []}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "not-answered"
+    }
+  }
+}

@@ -84,6 +84,7 @@ Set both Supabase values or neither. A deployed site needs all four settings. Ne
 | `npm run typecheck` | Checks the TypeScript types |
 | `npm run smoke` | Sends two invented contracts to the real model. Costs a little |
 | `npm run evaluate` | Shows what an evaluation run would do. It spends money only if you [give it a limit](evaluation/README.md#running-it) |
+| `npm run eval` | Measures every set of invented test documents through the real model. Costs about five cents. Add `-- --saved` to measure the newest saved runs for nothing. See [the guide](eval/README.md) |
 
 ## More detail
 

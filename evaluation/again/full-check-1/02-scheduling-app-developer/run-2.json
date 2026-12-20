@@ -1,0 +1,394 @@
+{
+  "kind": "analysis",
+  "run": 2,
+  "agreement": "02-scheduling-app-developer",
+  "startedAt": "2026-12-19T14:43:08.688Z",
+  "seconds": 27.927,
+  "calls": [
+    {
+      "asked": "contract_summary",
+      "seconds": 8.259,
+      "cost": 0.000507475,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 3597,
+        "outputTokens": 1258,
+        "reasoningTokens": 3,
+        "cost": 0.000507475
+      },
+      "reply": "{\"points\": [\n{\"quotes\": [\"Company hereby engages Contractor, and Contractor hereby accepts such engagement, to perform the software development services described in Exhibit A (the \\\"Services\\\").\", \"Deliver a first working version by March 20, 2026 and a final version by May 8, 2026.\"], \"definitions\": [], \"claim\": \"You will build a patient text-message appointment reminder module for the company, with a first working version by March 20, 2026 and a final version by May 8, 2026.\"},\n{\"quotes\": [\"Company shall pay Contractor at the rate of $95 per hour for Services actually performed, up to a maximum of 420 hours unless Company authorizes additional hours in writing.\", \"Company shall pay each properly submitted invoice within thirty (30) days of receipt.\"], \"definitions\": [], \"claim\": \"The company pays you $95 per hour for up to 420 hours unless it approves more in writing, and pays each properly submitted invoice within 30 days.\"},\n{\"quotes\": [\"Contractor shall submit an itemized invoice on or about the fifteenth and the last day of each calendar month.\", \"Company may withhold any amount that it disputes in good faith, provided that it notifies Contractor of the reason within ten (10) days of receipt of the invoice and pays the undisputed portion when due.\"], \"definitions\": [], \"claim\": \"You send itemized invoices around the 15th and last day of each month. The company can hold back an amount it disputes in good faith if it tells you why within 10 days, but must pay the rest when due.\"},\n{\"quotes\": [\"All Work Product shall be deemed a \\\"work made for hire\\\" to the fullest extent permitted by law and shall be the sole and exclusive property of Company from the moment of its creation.\", \"To the extent that any Work Product does not qualify as a work made for hire, Contractor hereby irrevocably assigns to Company all right, title and interest in and to such Work Product, without further consideration.\"], \"definitions\": [], \"claim\": \"Everything you create for this work belongs to the company from the moment it is created, and you give up any rights to it without extra payment.\"},\n{\"quotes\": [\"This Agreement commences on the Effective Date and continues until completion of the Services, unless earlier terminated as provided herein.\", \"Either party may terminate this Agreement for any reason upon thirty (30) days' prior written notice to the other party.\"], \"definitions\": [], \"claim\": \"The contract starts on January 12, 2026 and lasts until the work is finished. Either side can end it for any reason with 30 days' written notice.\"},\n{\"quotes\": [\"Either party may terminate this Agreement immediately upon written notice if the other party materially breaches this Agreement and fails to cure such breach within fifteen (15) days after receiving notice thereof.\"], \"definitions\": [], \"claim\": \"Either side can end the contract immediately in writing if the other seriously breaks it and does not fix the problem within 15 days of being told.\"},\n{\"quotes\": [\"Upon any termination, Company shall pay Contractor for all Services performed and all approved expenses incurred through the effective date of termination.\", \"Contractor shall return all equipment, credentials and records belonging to Company within five (5) business days.\"], \"definitions\": [], \"claim\": \"If the contract ends, the company pays you for work done and approved expenses up to that date, and you return its equipment, credentials and records within 5 business days.\"},\n{\"quotes\": [\"Each party shall hold in confidence all non-public information disclosed by the other party and shall use such information solely for purposes of performing or receiving the Services.\", \"The obligations in this Article V survive for a period of three (3) years following termination of this Agreement, except that trade secrets remain protected for as long as they qualify as such under applicable law.\"], \"definitions\": [], \"claim\": \"You and the company both keep each other's non-public information private, for 3 years after the contract ends, or longer for trade secrets.\"},\n{\"quotes\": [\"Contractor shall use only fictitious patient records in the test environment and shall not access any live clinic data.\"], \"definitions\": [], \"claim\": \"You may use only made-up patient records in the test environment and must not touch any live clinic data.\"},\n{\"quotes\": [\"Contractor agrees that during the term of this Agreement and for one (1) year thereafter Contractor shall refrain from rendering services, whether as an employee, consultant or owner, to any enterprise that offers appointment scheduling or client communication software anywhere in the United States.\"], \"definitions\": [], \"claim\": \"During the contract and for 1 year after, you may not work for any business in the United States that offers appointment scheduling or client communication software.\"},\n{\"quotes\": [\"Contractor shall correct, without charge, any reproducible error in the messaging module that is reported within thirty (30) days after its delivery.\", \"THE AGGREGATE LIABILITY OF EITHER PARTY ARISING OUT OF OR RELATING TO THIS AGREEMENT, INCLUDING UNDER ANY INDEMNITY, SHALL NOT EXCEED THE TOTAL AMOUNT PAID AND PAYABLE TO CONTRACTOR UNDER ARTICLE II.\"], \"definitions\": [], \"claim\": \"You fix errors in the module free of charge if reported within 30 days of delivery. Each side's total liability is capped at the total amount paid and payable to you.\"},\n{\"quotes\": [\"Any controversy or claim arising out of or relating to this Agreement that is not resolved under Section 8.1 shall be finally settled by confidential binding arbitration before one arbitrator seated in Wilmington, Delaware.\", \"EACH PARTY KNOWINGLY WAIVES THE RIGHT TO A TRIAL BY JURY AND THE RIGHT TO PARTICIPATE IN ANY CLASS, COLLECTIVE OR REPRESENTATIVE PROCEEDING.\"], \"definitions\": [], \"claim\": \"Disputes not settled by 20 days of good-faith talks go to a private judge (an arbitrator) in Wilmington, Delaware. You give up the right to a jury trial and to join a class action.\"}\n]}"
+    },
+    {
+      "asked": "contract_risks",
+      "seconds": 11.872,
+      "cost": 0.00062603,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 4354,
+        "outputTokens": 1628,
+        "reasoningTokens": 199,
+        "cost": 0.00062603
+      },
+      "reply": "{\"flags\":[{\"quotes\":[\"Contractor agrees that during the term of this Agreement and for one (1) year thereafter Contractor shall refrain from rendering services, whether as an employee, consultant or owner, to any enterprise that offers appointment scheduling or client communication software anywhere in the United States.\"],\"reading\":\"Casimir Dunwoodle may not work for any scheduling or client-communication software business anywhere in the US during the job and for a year after, and Vantrelloy gains.\",\"costsPerson\":true,\"checkId\":\"non-compete\",\"paidOnlyAfterClientIsPaid\":false,\"barsOtherWork\":true,\"severity\":\"High\",\"claim\":\"You cannot work for any company that makes scheduling or client-communication software anywhere in the US during the job and for one year after it ends.\",\"notCovered\":\"any payment to you for the year you cannot work\",\"dependsOn\":\"you work in or near this software field\",\"gist\":\"Can't work for rivals for a year after\"},{\"quotes\":[\"\\\"Work Product\\\" means all software, source code, object code, documentation, designs, libraries, utilities, inventions and know-how that (a) are conceived or developed by Contractor in the course of the Services, or (b) are incorporated into or necessary for the use of any of the foregoing, irrespective of when or by whom such items were first conceived or developed.\",\"All Work Product shall be deemed a \\\"work made for hire\\\" to the fullest extent permitted by law and shall be the sole and exclusive property of Company from the moment of its creation.\",\"To the extent that any Work Product does not qualify as a work made for hire, Contractor hereby irrevocably assigns to Company all right, title and interest in and to such Work Product, without further consideration.\"],\"reading\":\"Vantrelloy owns everything Casimir Dunwoodle builds or incorporates, even things made before the job, from the moment of creation and without extra payment.\",\"costsPerson\":true,\"checkId\":\"losing-earlier-work\",\"paidOnlyAfterClientIsPaid\":false,\"barsOtherWork\":false,\"severity\":\"High\",\"claim\":\"The company owns everything you create for the job, and also anything you made earlier that gets built into or is needed for the work, from the moment it exists and with no extra payment.\",\"notCovered\":\"any limit on how far back the ownership reaches\",\"dependsOn\":\"you bring your own code or tools into the project\",\"gist\":\"Company owns your earlier work too\"},{\"quotes\":[\"Company may withhold any amount that it disputes in good faith, provided that it notifies Contractor of the reason within ten (10) days of receipt of the invoice and pays the undisputed portion when due.\"],\"reading\":\"Vantrelloy may hold back any part of an invoice it says it disputes, while paying the rest; Casimir Dunwoodle waits for the disputed money.\",\"costsPerson\":true,\"checkId\":\"other\",\"paidOnlyAfterClientIsPaid\":false,\"barsOtherWork\":false,\"severity\":\"Medium\",\"claim\":\"The company can hold back any part of your invoice it says it disputes in good faith, and only has to pay the rest on time.\",\"notCovered\":\"a deadline for paying the disputed amount later\",\"dependsOn\":\"you rely on steady cash flow\",\"gist\":\"Company can withhold disputed invoice amounts\"},{\"quotes\":[\"Any controversy or claim arising out of or relating to this Agreement that is not resolved under Section 8.1 shall be finally settled by confidential binding arbitration before one arbitrator seated in Wilmington, Delaware.\",\"EACH PARTY KNOWINGLY WAIVES THE RIGHT TO A TRIAL BY JURY AND THE RIGHT TO PARTICIPATE IN ANY CLASS, COLLECTIVE OR REPRESENTATIVE PROCEEDING.\"],\"reading\":\"Casimir Dunwoodle must take any dispute to confidential arbitration in Wilmington, Delaware, and gives up jury trial and group claims.\",\"costsPerson\":true,\"checkId\":\"private-arbitration\",\"paidOnlyAfterClientIsPaid\":false,\"barsOtherWork\":false,\"severity\":\"Medium\",\"claim\":\"Any dispute must be settled in confidential arbitration in Wilmington, Delaware, and you give up a jury trial and any group claim.\",\"notCovered\":\"who pays your travel to Delaware\",\"dependsOn\":\"you live far from Delaware\",\"gist\":\"Confidential arbitration in Delaware\"},{\"quotes\":[\"Contractor shall correct, without charge, any reproducible error in the messaging module that is reported within thirty (30) days after its delivery.\"],\"reading\":\"Casimir Dunwoodle must fix reported errors for free within thirty days of delivery; Vantrelloy gains.\",\"costsPerson\":true,\"checkId\":\"other\",\"paidOnlyAfterClientIsPaid\":false,\"barsOtherWork\":false,\"severity\":\"Low\",\"claim\":\"You must fix any reproducible error reported within thirty days of delivery without charge.\",\"notCovered\":\"a limit on how many fixes you must make\",\"dependsOn\":null,\"gist\":\"Free fixes for 30 days\"},{\"quotes\":[\"Company shall pay Contractor at the rate of $95 per hour for Services actually performed, up to a maximum of 420 hours unless Company authorizes additional hours in writing.\"],\"reading\":\"Vantrelloy pays Casimir Dunwoodle for at most 420 hours unless it agrees in writing to more, so extra hours may go unpaid.\",\"costsPerson\":true,\"checkId\":\"other\",\"paidOnlyAfterClientIsPaid\":false,\"barsOtherWork\":false,\"severity\":\"Medium\",\"claim\":\"You are paid for at most 420 hours unless the company authorizes more in writing, so work beyond that may go unpaid.\",\"notCovered\":\"what happens if the work simply needs more hours\",\"dependsOn\":\"the work takes longer than planned\",\"gist\":\"Pay capped at 420 hours\"},{\"quotes\":[\"Contractor shall not include in the Work Product any component licensed on terms that would require Company to disclose its own source code.\"],\"reading\":\"Casimir Dunwoodle may not use certain open-source licences in the work, which can restrict how the job is done; Vantrelloy gains.\",\"costsPerson\":true,\"checkId\":\"other\",\"paidOnlyAfterClientIsPaid\":false,\"barsOtherWork\":false,\"severity\":\"Low\",\"claim\":\"You may not include any component whose licence would require the company to disclose its own source code.\",\"notCovered\":\"who checks or approves the licences you pick\",\"dependsOn\":\"you rely on copyleft-licensed libraries\",\"gist\":\"Restriction on open-source components\"},{\"quotes\":[\"Contractor shall not engage any subcontractor without the prior written consent of Company.\"],\"reading\":\"Casimir Dunwoodle needs Vantrelloy's written permission before using any subcontractor.\",\"costsPerson\":true,\"checkId\":\"other\",\"paidOnlyAfterClientIsPaid\":false,\"barsOtherWork\":false,\"severity\":\"Low\",\"claim\":\"You need the company's prior written consent before using any subcontractor.\",\"notCovered\":\"how quickly the company must answer a request\",\"dependsOn\":\"you planned to delegate part of the work\",\"gist\":\"Need permission to subcontract\"}]}"
+    },
+    {
+      "asked": "contract_sentences",
+      "seconds": 3.365,
+      "cost": 0.000167075,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 1671,
+        "outputTokens": 167,
+        "reasoningTokens": 0,
+        "cost": 0.000167075
+      },
+      "reply": "{\"entries\":[{\"entry\":1,\"reading\":\"The Contractor must not work for any business offering appointment scheduling or client communication software anywhere in the US, during the agreement and for one year after, because of exposure to Company's product plans; Company gains by blocking rivals.\",\"costsPerson\":true,\"checkId\":\"non-compete\",\"paidOnlyAfterClientIsPaid\":false,\"barsOtherWork\":true,\"severity\":\"High\",\"claim\":\"You can't work for any company that offers appointment scheduling or client communication software anywhere in the US, while the agreement runs and for one year after it ends.\",\"notCovered\":\"any payment or compensation for the year you can't work\",\"dependsOn\":\"you work in or near that software field, or want to later\",\"gist\":\"Can't work for rivals for 1 year\"}]}"
+    },
+    {
+      "asked": "counter_offers",
+      "seconds": 12.655,
+      "cost": 0.00065546,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 4122,
+        "outputTokens": 1631,
+        "reasoningTokens": 1043,
+        "cost": 0.00065546
+      },
+      "reply": "{\"offers\": [{\"flag\": 1, \"wording\": \"\\\"Work Product\\\" means all software, source code, object code, documentation, designs, libraries, utilities, inventions and know-how that Contractor conceives or develops specifically for the Services. Work Product does not include any item that Contractor conceived or developed before the Effective Date or outside the Services, even if it is incorporated into or used with the Work Product; Contractor retains ownership of those items and grants Company a perpetual, royalty-free license to use them as incorporated in the Work Product. All Work Product shall be deemed a \\\"work made for hire\\\" to the fullest extent permitted by law and shall be the sole and exclusive property of Company from the moment of its creation. To the extent that any Work Product does not qualify as a work made for hire, Contractor hereby assigns to Company all right, title and interest in and to such Work Product as part of the compensation payable under Article II.\"}, {\"flag\": 2, \"wording\": \"Contractor may perform services for any enterprise, including enterprises that offer appointment scheduling or client communication software, provided that Contractor shall not use or disclose Company's confidential information in doing so.\"}, {\"flag\": 3, \"wording\": \"Company shall pay Contractor at the rate of $95 per hour for all Services actually performed. Contractor shall not perform more than 420 hours without Company's prior written approval, and Company shall pay for any approved hours performed above that maximum.\"}, {\"flag\": 4, \"wording\": \"Company may withhold only the specific portion of an invoice that it disputes in good faith, provided that it notifies Contractor of the amount and reason within ten (10) days of receipt of the invoice, pays the undisputed portion when due, and pays any withheld amount within fifteen (15) days after the dispute is resolved.\"}, {\"flag\": 5, \"wording\": \"Contractor may engage subcontractors after giving Company written notice, and Contractor remains responsible for any subcontractor's performance and compliance with this Agreement.\"}, {\"flag\": 6, \"wording\": \"Contractor shall not include in the Work Product any component licensed on terms that would require Company to disclose its own source code, unless Company agrees to that component in writing.\"}, {\"flag\": 7, \"wording\": \"Contractor shall correct, without charge, any reproducible error in the messaging module that is reported within thirty (30) days after its delivery and that results from work performed by Contractor under this Agreement.\"}, {\"flag\": 8, \"wording\": \"Any controversy or claim arising out of or relating to this Agreement that is not resolved under Section 8.1 shall be finally settled by binding arbitration before one arbitrator seated in Portland, Oregon. The parties shall share the arbitrator's fees equally, and each party shall bear its own attorneys' fees.\"}]}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "analysis": {
+      "summary": {
+        "points": [
+          {
+            "claim": "You will build a patient text-message appointment reminder module for the company, with a first working version by March 20, 2026 and a final version by May 8, 2026.",
+            "sources": [
+              {
+                "start": 792,
+                "end": 959,
+                "text": "Company hereby engages Contractor, and Contractor hereby accepts such engagement, to perform the software development services described in Exhibit A (the \"Services\")."
+              },
+              {
+                "start": 10514,
+                "end": 10599,
+                "text": "Deliver a first working version by March 20, 2026 and a final version by May 8, 2026."
+              }
+            ]
+          },
+          {
+            "claim": "The company pays you $95 per hour for up to 420 hours unless it approves more in writing, and pays each properly submitted invoice within 30 days.",
+            "sources": [
+              {
+                "start": 1948,
+                "end": 2121,
+                "text": "Company shall pay Contractor at the rate of $95 per hour for Services actually performed, up to a maximum of 420 hours unless Company authorizes additional hours in writing."
+              },
+              {
+                "start": 2257,
+                "end": 2342,
+                "text": "Company shall pay each properly submitted invoice within thirty (30) days of receipt."
+              }
+            ]
+          },
+          {
+            "claim": "You send itemized invoices around the 15th and last day of each month. The company can hold back an amount it disputes in good faith if it tells you why within 10 days, but must pay the rest when due.",
+            "sources": [
+              {
+                "start": 2146,
+                "end": 2256,
+                "text": "Contractor shall submit an itemized invoice on or about the fifteenth and the last day of each calendar month."
+              },
+              {
+                "start": 2375,
+                "end": 2578,
+                "text": "Company may withhold any amount that it disputes in good faith, provided that it notifies Contractor of the reason within ten (10) days of receipt of the invoice and pays the undisputed portion when due."
+              }
+            ]
+          },
+          {
+            "claim": "Everything you create for this work belongs to the company from the moment it is created, and you give up any rights to it without extra payment.",
+            "sources": [
+              {
+                "start": 4124,
+                "end": 4307,
+                "text": "All Work Product shall be deemed a \"work made for hire\" to the fullest extent permitted by law and shall be the sole and exclusive property of Company from the moment of its creation."
+              },
+              {
+                "start": 4308,
+                "end": 4524,
+                "text": "To the extent that any Work Product does not qualify as a work made for hire, Contractor hereby irrevocably assigns to Company all right, title and interest in and to such Work Product, without further consideration."
+              }
+            ]
+          },
+          {
+            "claim": "Either side can end the contract immediately in writing if the other seriously breaks it and does not fix the problem within 15 days of being told.",
+            "sources": [
+              {
+                "start": 3155,
+                "end": 3369,
+                "text": "Either party may terminate this Agreement immediately upon written notice if the other party materially breaches this Agreement and fails to cure such breach within fifteen (15) days after receiving notice thereof."
+              }
+            ]
+          },
+          {
+            "claim": "If the contract ends, the company pays you for work done and approved expenses up to that date, and you return its equipment, credentials and records within 5 business days.",
+            "sources": [
+              {
+                "start": 3407,
+                "end": 3562,
+                "text": "Upon any termination, Company shall pay Contractor for all Services performed and all approved expenses incurred through the effective date of termination."
+              },
+              {
+                "start": 3563,
+                "end": 3677,
+                "text": "Contractor shall return all equipment, credentials and records belonging to Company within five (5) business days."
+              }
+            ]
+          },
+          {
+            "claim": "You and the company both keep each other's non-public information private, for 3 years after the contract ends, or longer for trade secrets.",
+            "sources": [
+              {
+                "start": 5292,
+                "end": 5475,
+                "text": "Each party shall hold in confidence all non-public information disclosed by the other party and shall use such information solely for purposes of performing or receiving the Services."
+              },
+              {
+                "start": 5932,
+                "end": 6147,
+                "text": "The obligations in this Article V survive for a period of three (3) years following termination of this Agreement, except that trade secrets remain protected for as long as they qualify as such under applicable law."
+              }
+            ]
+          },
+          {
+            "claim": "You may use only made-up patient records in the test environment and must not touch any live clinic data.",
+            "sources": [
+              {
+                "start": 5788,
+                "end": 5907,
+                "text": "Contractor shall use only fictitious patient records in the test environment and shall not access any live clinic data."
+              }
+            ]
+          },
+          {
+            "claim": "You fix errors in the module free of charge if reported within 30 days of delivery. Each side's total liability is capped at the total amount paid and payable to you.",
+            "sources": [
+              {
+                "start": 7420,
+                "end": 7569,
+                "text": "Contractor shall correct, without charge, any reproducible error in the messaging module that is reported within thirty (30) days after its delivery."
+              },
+              {
+                "start": 7797,
+                "end": 7996,
+                "text": "THE AGGREGATE LIABILITY OF EITHER PARTY ARISING OUT OF OR RELATING TO THIS AGREEMENT, INCLUDING UNDER ANY INDEMNITY, SHALL NOT EXCEED THE TOTAL AMOUNT PAID AND PAYABLE TO CONTRACTOR UNDER ARTICLE II."
+              }
+            ]
+          }
+        ],
+        "someDropped": true
+      },
+      "flags": [
+        {
+          "checkId": "losing-earlier-work",
+          "severity": "High",
+          "gist": "Company owns your earlier work too",
+          "claim": "The company owns everything you create for the job, and also anything you made earlier that gets built into or is needed for the work, from the moment it exists and with no extra payment.",
+          "notCovered": "These sentences don't mention any limit on how far back the ownership reaches.",
+          "dependsOn": "This matters more if you bring your own code or tools into the project.",
+          "sources": [
+            {
+              "start": 3730,
+              "end": 4098,
+              "text": "\"Work Product\" means all software, source code, object code, documentation, designs, libraries, utilities, inventions and know-how that (a) are conceived or developed by Contractor in the course of the Services, or (b) are incorporated into or necessary for the use of any of the foregoing, irrespective of when or by whom such items were first conceived or developed."
+            },
+            {
+              "start": 4124,
+              "end": 4307,
+              "text": "All Work Product shall be deemed a \"work made for hire\" to the fullest extent permitted by law and shall be the sole and exclusive property of Company from the moment of its creation."
+            },
+            {
+              "start": 4308,
+              "end": 4524,
+              "text": "To the extent that any Work Product does not qualify as a work made for hire, Contractor hereby irrevocably assigns to Company all right, title and interest in and to such Work Product, without further consideration."
+            }
+          ],
+          "counterOffer": "\"Work Product\" means all software, source code, object code, documentation, designs, libraries, utilities, inventions and know-how that Contractor conceives or develops specifically for the Services. Work Product does not include any item that Contractor conceived or developed before the Effective Date or outside the Services, even if it is incorporated into or used with the Work Product; Contractor retains ownership of those items and grants Company a perpetual, royalty-free license to use them as incorporated in the Work Product. All Work Product shall be deemed a \"work made for hire\" to the fullest extent permitted by law and shall be the sole and exclusive property of Company from the moment of its creation. To the extent that any Work Product does not qualify as a work made for hire, Contractor hereby assigns to Company all right, title and interest in and to such Work Product as part of the compensation payable under Article II."
+        },
+        {
+          "checkId": "non-compete",
+          "severity": "High",
+          "gist": "Can't work for rivals for 1 year",
+          "claim": "You can't work for any company that offers appointment scheduling or client communication software anywhere in the US, while the agreement runs and for one year after it ends.",
+          "notCovered": "This sentence doesn't mention any payment or compensation for the year you can't work.",
+          "dependsOn": "This matters more if you work in or near that software field, or want to later.",
+          "sources": [
+            {
+              "start": 6467,
+              "end": 6835,
+              "text": "In recognition of Contractor's exposure to Company's product plans, Contractor agrees that during the term of this Agreement and for one (1) year thereafter Contractor shall refrain from rendering services, whether as an employee, consultant or owner, to any enterprise that offers appointment scheduling or client communication software anywhere in the United States."
+            }
+          ],
+          "counterOffer": "Contractor may perform services for any enterprise, including enterprises that offer appointment scheduling or client communication software, provided that Contractor shall not use or disclose Company's confidential information in doing so."
+        },
+        {
+          "checkId": "other",
+          "severity": "Medium",
+          "gist": "Pay capped at 420 hours",
+          "claim": "You are paid for at most 420 hours unless the company authorizes more in writing, so work beyond that may go unpaid.",
+          "notCovered": "This sentence doesn't mention what happens if the work simply needs more hours.",
+          "dependsOn": "This matters more if the work takes longer than planned.",
+          "sources": [
+            {
+              "start": 1948,
+              "end": 2121,
+              "text": "Company shall pay Contractor at the rate of $95 per hour for Services actually performed, up to a maximum of 420 hours unless Company authorizes additional hours in writing."
+            }
+          ],
+          "counterOffer": "Company shall pay Contractor at the rate of $95 per hour for all Services actually performed. Contractor shall not perform more than 420 hours without Company's prior written approval, and Company shall pay for any approved hours performed above that maximum."
+        },
+        {
+          "checkId": "other",
+          "severity": "Medium",
+          "gist": "Company can withhold disputed invoice amounts",
+          "claim": "The company can hold back any part of your invoice it says it disputes in good faith, and only has to pay the rest on time.",
+          "notCovered": "This sentence doesn't mention a deadline for paying the disputed amount later.",
+          "dependsOn": "This matters more if you rely on steady cash flow.",
+          "sources": [
+            {
+              "start": 2375,
+              "end": 2578,
+              "text": "Company may withhold any amount that it disputes in good faith, provided that it notifies Contractor of the reason within ten (10) days of receipt of the invoice and pays the undisputed portion when due."
+            }
+          ],
+          "counterOffer": "Company may withhold only the specific portion of an invoice that it disputes in good faith, provided that it notifies Contractor of the amount and reason within ten (10) days of receipt of the invoice, pays the undisputed portion when due, and pays any withheld amount within fifteen (15) days after the dispute is resolved."
+        },
+        {
+          "checkId": "other",
+          "severity": "Low",
+          "gist": "Need permission to subcontract",
+          "claim": "You need the company's prior written consent before using any subcontractor.",
+          "notCovered": "This sentence doesn't mention how quickly the company must answer a request.",
+          "dependsOn": "This matters more if you planned to delegate part of the work.",
+          "sources": [
+            {
+              "start": 1810,
+              "end": 1901,
+              "text": "Contractor shall not engage any subcontractor without the prior written consent of Company."
+            }
+          ],
+          "counterOffer": "Contractor may engage subcontractors after giving Company written notice, and Contractor remains responsible for any subcontractor's performance and compliance with this Agreement."
+        },
+        {
+          "checkId": "other",
+          "severity": "Low",
+          "gist": "Restriction on open-source components",
+          "claim": "You may not include any component whose licence would require the company to disclose its own source code.",
+          "notCovered": "This sentence doesn't mention who checks or approves the licences you pick.",
+          "dependsOn": "This matters more if you rely on copyleft-licensed libraries.",
+          "sources": [
+            {
+              "start": 4842,
+              "end": 4982,
+              "text": "Contractor shall not include in the Work Product any component licensed on terms that would require Company to disclose its own source code."
+            }
+          ],
+          "counterOffer": "Contractor shall not include in the Work Product any component licensed on terms that would require Company to disclose its own source code, unless Company agrees to that component in writing."
+        },
+        {
+          "checkId": "other",
+          "severity": "Low",
+          "gist": "Free fixes for 30 days",
+          "claim": "You must fix any reproducible error reported within thirty days of delivery without charge.",
+          "notCovered": "This sentence doesn't mention a limit on how many fixes you must make.",
+          "dependsOn": null,
+          "sources": [
+            {
+              "start": 7420,
+              "end": 7569,
+              "text": "Contractor shall correct, without charge, any reproducible error in the messaging module that is reported within thirty (30) days after its delivery."
+            }
+          ],
+          "counterOffer": "Contractor shall correct, without charge, any reproducible error in the messaging module that is reported within thirty (30) days after its delivery and that results from work performed by Contractor under this Agreement."
+        },
+        {
+          "checkId": "private-arbitration",
+          "severity": "Low",
+          "gist": "Confidential arbitration in Delaware",
+          "claim": "Any dispute must be settled in confidential arbitration in Wilmington, Delaware, and you give up a jury trial and any group claim.",
+          "notCovered": "These sentences don't mention who pays your travel to Delaware.",
+          "dependsOn": "This matters more if you live far from Delaware.",
+          "sources": [
+            {
+              "start": 8355,
+              "end": 8578,
+              "text": "Any controversy or claim arising out of or relating to this Agreement that is not resolved under Section 8.1 shall be finally settled by confidential binding arbitration before one arbitrator seated in Wilmington, Delaware."
+            },
+            {
+              "start": 8579,
+              "end": 8719,
+              "text": "EACH PARTY KNOWINGLY WAIVES THE RIGHT TO A TRIAL BY JURY AND THE RIGHT TO PARTICIPATE IN ANY CLASS, COLLECTIVE OR REPRESENTATIVE PROCEEDING."
+            }
+          ],
+          "counterOffer": "Any controversy or claim arising out of or relating to this Agreement that is not resolved under Section 8.1 shall be finally settled by binding arbitration before one arbitrator seated in Portland, Oregon. The parties shall share the arbitrator's fees equally, and each party shall bear its own attorneys' fees."
+        }
+      ],
+      "droppedClaims": "none",
+      "noSeriousRisks": false,
+      "checks": [
+        {
+          "id": "unlimited-liability",
+          "text": "Unlimited liability: no cap on what the freelancer may have to pay"
+        },
+        {
+          "id": "losing-earlier-work",
+          "text": "Losing earlier work: the client takes ownership of things made before this job"
+        },
+        {
+          "id": "late-payment",
+          "text": "Payment later than 30 days after invoice, or only once the client is paid"
+        },
+        {
+          "id": "ownership-before-payment",
+          "text": "Ownership passes to the client before they have paid"
+        },
+        {
+          "id": "non-compete",
+          "text": "Non-compete: limits who else the freelancer may work for"
+        },
+        {
+          "id": "ending-without-pay",
+          "text": "Client can end the job without paying for work already done"
+        },
+        {
+          "id": "short-notice-ending",
+          "text": "Client can end the job at short notice, with payment for work done"
+        },
+        {
+          "id": "client-changes-terms",
+          "text": "Client can change the terms on their own"
+        },
+        {
+          "id": "private-arbitration",
+          "text": "Disputes must go to private arbitration, or no group claims"
+        },
+        {
+          "id": "renewal-or-exit-fee",
+          "text": "Automatic renewal or a fee for leaving"
+        }
+      ],
+      "untuned": false
+    }
+  }
+}

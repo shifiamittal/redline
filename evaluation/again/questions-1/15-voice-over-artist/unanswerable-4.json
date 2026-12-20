@@ -1,0 +1,31 @@
+{
+  "kind": "unanswerable",
+  "number": 4,
+  "question": "Which museums are the guides for?",
+  "agreement": "15-voice-over-artist",
+  "startedAt": "2026-12-20T18:14:49.710Z",
+  "seconds": 1.2,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.2,
+      "cost": 0.00011491,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2780,
+        "outputTokens": 25,
+        "reasoningTokens": 0,
+        "cost": 0.00011491
+      },
+      "reply": "{\"coverage\": \"none\", \"unanswered\": [\"which museums the guides are for\"], \"claims\": []}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "not-answered"
+    }
+  }
+}

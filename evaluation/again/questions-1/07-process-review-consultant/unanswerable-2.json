@@ -1,0 +1,31 @@
+{
+  "kind": "unanswerable",
+  "number": 2,
+  "question": "Which insurance company should I buy the professional indemnity cover from?",
+  "agreement": "07-process-review-consultant",
+  "startedAt": "2026-12-20T18:14:25.985Z",
+  "seconds": 1.054,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.054,
+      "cost": 0.00020786,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 4006,
+        "outputTokens": 29,
+        "reasoningTokens": 0,
+        "cost": 0.00020786
+      },
+      "reply": "{\"coverage\": \"none\", \"unanswered\": [\"which insurance company to buy professional indemnity cover from\"], \"claims\": []}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "not-answered"
+    }
+  }
+}

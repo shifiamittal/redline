@@ -1,0 +1,103 @@
+{
+  "run": "2026-12-19T14-45-44Z.json",
+  "flagsId": "3f5839e575743313",
+  "labels": [
+    {
+      "number": 1,
+      "label": "FAIL",
+      "note": "I think it's an ok clause for the freelancer to be responsible for every entry made with the freelancer's keycard or account.",
+      "labelledAt": "2026-12-19T16:06:41.879Z",
+      "updatedAt": "2026-12-19T16:07:17.963Z",
+      "previous": []
+    },
+    {
+      "number": 2,
+      "label": "PASS",
+      "note": "",
+      "labelledAt": "2026-12-19T16:08:05.694Z",
+      "updatedAt": "2026-12-19T16:08:05.694Z",
+      "previous": []
+    },
+    {
+      "number": 3,
+      "label": "PASS",
+      "note": "",
+      "labelledAt": "2026-12-19T16:08:46.530Z",
+      "updatedAt": "2026-12-19T16:08:46.530Z",
+      "previous": []
+    },
+    {
+      "number": 4,
+      "label": "FAIL",
+      "note": "I think this is a fair clause that the analyst should keep these aspects confidential. ",
+      "labelledAt": "2026-12-19T16:09:14.414Z",
+      "updatedAt": "2026-12-19T16:09:33.485Z",
+      "previous": []
+    },
+    {
+      "number": 5,
+      "label": "FAIL",
+      "note": "this makes sense.",
+      "labelledAt": "2026-12-19T17:53:38.097Z",
+      "updatedAt": "2026-12-19T17:53:38.097Z",
+      "previous": [
+        {
+          "label": "PASS",
+          "labelledAt": "2026-12-19T16:09:58.416Z",
+          "changedAt": "2026-12-19T17:53:38.097Z"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "label": "PASS",
+      "note": "",
+      "labelledAt": "2026-12-19T16:10:36.911Z",
+      "updatedAt": "2026-12-19T16:10:36.911Z",
+      "previous": []
+    },
+    {
+      "number": 7,
+      "label": "PASS",
+      "note": "",
+      "labelledAt": "2026-12-19T16:10:56.113Z",
+      "updatedAt": "2026-12-19T16:10:56.113Z",
+      "previous": []
+    },
+    {
+      "number": 8,
+      "label": "PASS",
+      "note": "",
+      "labelledAt": "2026-12-19T16:11:24.378Z",
+      "updatedAt": "2026-12-19T16:11:24.378Z",
+      "previous": []
+    },
+    {
+      "number": 9,
+      "label": "PASS",
+      "note": "",
+      "labelledAt": "2026-12-19T16:11:31.978Z",
+      "updatedAt": "2026-12-19T16:11:31.978Z",
+      "previous": []
+    },
+    {
+      "number": 10,
+      "label": "FAIL",
+      "note": "",
+      "labelledAt": "2026-12-19T17:53:33.115Z",
+      "updatedAt": "2026-12-19T17:53:33.115Z",
+      "previous": [
+        {
+          "label": "PASS",
+          "labelledAt": "2026-12-19T16:11:51.395Z",
+          "changedAt": "2026-12-19T17:53:33.115Z"
+        }
+      ]
+    }
+  ],
+  "reflection": {
+    "text": "",
+    "updatedAt": ""
+  },
+  "changesOfMind": 2
+}

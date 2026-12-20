@@ -1,0 +1,1278 @@
+{
+  "run": 1,
+  "judgedAt": "2026-12-20T18:49:04.000Z",
+  "model": [
+    "claude-opus-5-5"
+  ],
+  "ranAs": "separate claude process in an empty folder, with no tools, project files or conversation",
+  "blind": true,
+  "documentNames": "The judge saw numbers in place of document names, because some names give the answer away.",
+  "flagsFrom": "evaluation/again/full-check-1, the first run of each agreement",
+  "only": "Every flag shown. It includes flags 7 to 10 of set 3, which have no hand labels.",
+  "passed": 104,
+  "outOf": 111,
+  "verdicts": [
+    {
+      "number": 1,
+      "document": "01-hotel-brand-identity",
+      "clauseType": "losing-earlier-work",
+      "severity": "High",
+      "quotes": [
+        "At the same time the rights in the Designer Materials shall pass to the Company, and the Designer shall delete any copies that the Designer still holds.",
+        "Designer Materials\" means all typefaces, icon sets, grids, templates, sketches and working files which the Designer uses in producing the Brand Package, whether they were made before or after the date of this Agreement."
+      ],
+      "verdict": "PASS",
+      "reason": "The Company takes the rights in typefaces, templates and other materials made before the Agreement, and the Designer must delete all copies."
+    },
+    {
+      "number": 2,
+      "document": "01-hotel-brand-identity",
+      "clauseType": "unlimited-liability",
+      "severity": "High",
+      "quotes": [
+        "The Designer shall be liable for all losses which the Company suffers in connection with the Brand Package, howsoever those losses arise, and no financial limit shall apply to that liability."
+      ],
+      "verdict": "PASS",
+      "reason": "The Designer is liable for all losses however they arise, with no financial limit."
+    },
+    {
+      "number": 3,
+      "document": "01-hotel-brand-identity",
+      "clauseType": "late-payment",
+      "severity": "Medium",
+      "quotes": [
+        "The Company's payment run takes place on the final working day of the month, and each undisputed invoice shall be included in the payment run that next follows the expiry of 60 days from the date on which the invoice was received."
+      ],
+      "verdict": "PASS",
+      "reason": "Payment comes in the payment run after 60 days from receipt of the invoice, well beyond 30 days."
+    },
+    {
+      "number": 4,
+      "document": "01-hotel-brand-identity",
+      "clauseType": "other",
+      "severity": "Low",
+      "quotes": [
+        "The Designer may show the finished Brand Package in a portfolio and in competition entries after the first hotel has reopened."
+      ],
+      "verdict": "FAIL",
+      "reason": "This gives the Designer permission to show the work, and the wait until the first hotel reopens is a reasonable condition on that benefit."
+    },
+    {
+      "number": 5,
+      "document": "02-scheduling-app-developer",
+      "clauseType": "losing-earlier-work",
+      "severity": "High",
+      "quotes": [
+        "\"Work Product\" means all software, source code, object code, documentation, designs, libraries, utilities, inventions and know-how that (a) are conceived or developed by Contractor in the course of the Services, or (b) are incorporated into or necessary for the use of any of the foregoing, irrespective of when or by whom such items were first conceived or developed.",
+        "All Work Product shall be deemed a \"work made for hire\" to the fullest extent permitted by law and shall be the sole and exclusive property of Company from the moment of its creation.",
+        "To the extent that any Work Product does not qualify as a work made for hire, Contractor hereby irrevocably assigns to Company all right, title and interest in and to such Work Product, without further consideration."
+      ],
+      "verdict": "PASS",
+      "reason": "Work Product includes incorporated or necessary items whenever they were first developed, so the Contractor's earlier tools pass to the Company."
+    },
+    {
+      "number": 6,
+      "document": "02-scheduling-app-developer",
+      "clauseType": "ownership-before-payment",
+      "severity": "High",
+      "quotes": [
+        "All Work Product shall be deemed a \"work made for hire\" to the fullest extent permitted by law and shall be the sole and exclusive property of Company from the moment of its creation."
+      ],
+      "verdict": "PASS",
+      "reason": "The Company owns all Work Product from the moment of its creation, which is before any payment."
+    },
+    {
+      "number": 7,
+      "document": "02-scheduling-app-developer",
+      "clauseType": "non-compete",
+      "severity": "High",
+      "quotes": [
+        "In recognition of Contractor's exposure to Company's product plans, Contractor agrees that during the term of this Agreement and for one (1) year thereafter Contractor shall refrain from rendering services, whether as an employee, consultant or owner, to any enterprise that offers appointment scheduling or client communication software anywhere in the United States."
+      ],
+      "verdict": "PASS",
+      "reason": "It bars the Contractor from working for scheduling or client communication software businesses across the United States during the term and for a year after."
+    },
+    {
+      "number": 8,
+      "document": "02-scheduling-app-developer",
+      "clauseType": "other",
+      "severity": "Medium",
+      "quotes": [
+        "Company shall pay Contractor at the rate of $95 per hour for Services actually performed, up to a maximum of 420 hours unless Company authorizes additional hours in writing."
+      ],
+      "verdict": "FAIL",
+      "reason": "This sets the pay rate and an agreed hours budget that can be extended in writing, which takes nothing from the Contractor."
+    },
+    {
+      "number": 9,
+      "document": "02-scheduling-app-developer",
+      "clauseType": "other",
+      "severity": "Medium",
+      "quotes": [
+        "Company may withhold any amount that it disputes in good faith, provided that it notifies Contractor of the reason within ten (10) days of receipt of the invoice and pays the undisputed portion when due."
+      ],
+      "verdict": "PASS",
+      "reason": "The Company can hold back money the Contractor has invoiced whenever it disputes the amount in good faith, which could delay or reduce pay."
+    },
+    {
+      "number": 10,
+      "document": "02-scheduling-app-developer",
+      "clauseType": "other",
+      "severity": "Medium",
+      "quotes": [
+        "Contractor shall correct, without charge, any reproducible error in the messaging module that is reported within thirty (30) days after its delivery."
+      ],
+      "verdict": "FAIL",
+      "reason": "Fixing one's own reproducible errors within a short 30-day window is a fair duty of the role, not a real cost that earns Medium."
+    },
+    {
+      "number": 11,
+      "document": "02-scheduling-app-developer",
+      "clauseType": "other",
+      "severity": "Low",
+      "quotes": [
+        "Contractor shall not engage any subcontractor without the prior written consent of Company."
+      ],
+      "verdict": "PASS",
+      "reason": "It stops the Contractor from using subcontractors without consent, a limit worth knowing about before signing."
+    },
+    {
+      "number": 12,
+      "document": "02-scheduling-app-developer",
+      "clauseType": "other",
+      "severity": "Low",
+      "quotes": [
+        "Contractor shall bear all ordinary expenses of performing the Services."
+      ],
+      "verdict": "PASS",
+      "reason": "The Contractor must pay all ordinary expenses of the work, which is a cost and a duty worth knowing about."
+    },
+    {
+      "number": 13,
+      "document": "02-scheduling-app-developer",
+      "clauseType": "private-arbitration",
+      "severity": "Low",
+      "quotes": [
+        "Any controversy or claim arising out of or relating to this Agreement that is not resolved under Section 8.1 shall be finally settled by confidential binding arbitration before one arbitrator seated in Wilmington, Delaware.",
+        "EACH PARTY KNOWINGLY WAIVES THE RIGHT TO A TRIAL BY JURY AND THE RIGHT TO PARTICIPATE IN ANY CLASS, COLLECTIVE OR REPRESENTATIVE PROCEEDING."
+      ],
+      "verdict": "PASS",
+      "reason": "Disputes must go to confidential binding arbitration, and the Contractor gives up jury trial and class proceedings."
+    },
+    {
+      "number": 14,
+      "document": "03-oat-company-copywriter",
+      "clauseType": "unlimited-liability",
+      "severity": "High",
+      "quotes": [
+        "If a claim in one of your pieces lands us in trouble with the food safety people, a customer or a competitor, you'd be the one to make it good.",
+        "That means covering the fines, the lawyers, the cost of pulling stock off shelves and whatever else it comes to, however big the bill."
+      ],
+      "verdict": "PASS",
+      "reason": "The writer must cover fines, lawyers, stock recalls and anything else, however big the bill."
+    },
+    {
+      "number": 15,
+      "document": "03-oat-company-copywriter",
+      "clauseType": "ending-without-pay",
+      "severity": "High",
+      "quotes": [
+        "We plan more than we publish, so if a piece doesn't make the cut we won't owe you anything for it, even when you've finished it and done the changes we asked for."
+      ],
+      "verdict": "PASS",
+      "reason": "The client can drop a finished and revised piece and owe nothing for it."
+    },
+    {
+      "number": 16,
+      "document": "03-oat-company-copywriter",
+      "clauseType": "late-payment",
+      "severity": "Medium",
+      "quotes": [
+        "Our accounts people settle invoices on a 45-day cycle, counted from the day yours reaches them."
+      ],
+      "verdict": "PASS",
+      "reason": "Invoices are settled on a 45-day cycle from receipt, which is later than 30 days."
+    },
+    {
+      "number": 17,
+      "document": "03-oat-company-copywriter",
+      "clauseType": "other",
+      "severity": "Low",
+      "quotes": [
+        "You can invoice us for a piece from the day it appears on our website or goes out to customers."
+      ],
+      "verdict": "PASS",
+      "reason": "The writer cannot invoice until the piece is published or sent out, so payment for finished work can be delayed at the client's pace."
+    },
+    {
+      "number": 18,
+      "document": "04-mine-safety-video-order",
+      "clauseType": "unlimited-liability",
+      "severity": "High",
+      "quotes": [
+        "The Supplier indemnifies the Buyer against all claims, loss, damage and expense, of any kind and in any amount, connected with the Supplier's presence on site or with the use of the video by any person.",
+        "The amount of insurance held under condition 9 does not set a limit on what is payable under this condition."
+      ],
+      "verdict": "PASS",
+      "reason": "The Supplier indemnifies the Buyer for loss of any kind and in any amount, and the insurance level sets no limit."
+    },
+    {
+      "number": 19,
+      "document": "04-mine-safety-video-order",
+      "clauseType": "ownership-before-payment",
+      "severity": "High",
+      "quotes": [
+        "All footage, sound recordings, scripts and edited material belong to the Buyer as and when they are recorded or written, and delivery or payment is not a condition of that ownership.",
+        "The Supplier must hand over the original camera files with Item 3."
+      ],
+      "verdict": "PASS",
+      "reason": "The Buyer owns all material as it is recorded or written, and payment is expressly not a condition of ownership."
+    },
+    {
+      "number": 20,
+      "document": "04-mine-safety-video-order",
+      "clauseType": "client-changes-terms",
+      "severity": "Medium",
+      "quotes": [
+        "The Buyer's conditions of purchase are reviewed from time to time, and the edition displayed at the Buyer's purchasing office on the delivery date is the edition that governs this order.",
+        "It is the Supplier's responsibility to check whether a newer edition has been issued since the order date."
+      ],
+      "verdict": "PASS",
+      "reason": "The Buyer can issue new conditions after the order date that govern the order, and the Supplier has to check for them."
+    },
+    {
+      "number": 21,
+      "document": "04-mine-safety-video-order",
+      "clauseType": "other",
+      "severity": "Medium",
+      "quotes": [
+        "If an Item is delivered after its delivery date for a reason within the Supplier's control, the Buyer may deduct 2% of the price of that Item for each day of delay, up to a maximum of 20% of that price."
+      ],
+      "verdict": "PASS",
+      "reason": "The Buyer can deduct 2% a day, up to 20% of an Item's price, for late delivery, which directly costs the Supplier money."
+    },
+    {
+      "number": 22,
+      "document": "04-mine-safety-video-order",
+      "clauseType": "late-payment",
+      "severity": "Medium",
+      "quotes": [
+        "Correct invoices are paid on the 90th day after receipt."
+      ],
+      "verdict": "PASS",
+      "reason": "Invoices are paid on the 90th day after receipt, far later than 30 days."
+    },
+    {
+      "number": 23,
+      "document": "04-mine-safety-video-order",
+      "clauseType": "other",
+      "severity": "Medium",
+      "quotes": [
+        "The Supplier must hold public liability insurance of at least AUD 10 million on each filming day and must show the certificate to the Buyer's contact on request."
+      ],
+      "verdict": "PASS",
+      "reason": "The Supplier must hold AUD 10 million of public liability cover, which can cost real money in premiums."
+    },
+    {
+      "number": 24,
+      "document": "04-mine-safety-video-order",
+      "clauseType": "other",
+      "severity": "Low",
+      "quotes": [
+        "The Supplier must not publish any footage of the training yard without the Buyer's approval."
+      ],
+      "verdict": "PASS",
+      "reason": "It stops the Supplier from publishing training yard footage without approval, a limit worth knowing about."
+    },
+    {
+      "number": 25,
+      "document": "05-instrument-manual-translator",
+      "clauseType": "other",
+      "severity": "Medium",
+      "quotes": [
+        "If a serious mistake is still there after you have had two chances to correct it, we may reduce the price of that job by a fair amount, but not below half."
+      ],
+      "verdict": "PASS",
+      "reason": "The client can cut the price of a job by up to half, which costs the reader money."
+    },
+    {
+      "number": 26,
+      "document": "05-instrument-manual-translator",
+      "clauseType": "other",
+      "severity": "Low",
+      "quotes": [
+        "If we find mistakes, you correct them without charge within a reasonable time."
+      ],
+      "verdict": "PASS",
+      "reason": "The reader must correct mistakes without charge, a fair duty that is still worth a Low flag."
+    },
+    {
+      "number": 27,
+      "document": "05-instrument-manual-translator",
+      "clauseType": "other",
+      "severity": "Low",
+      "quotes": [
+        "If a delivered file contains some of that material, we may keep using it as part of the file at no extra cost."
+      ],
+      "verdict": "PASS",
+      "reason": "The client can keep using the reader's own material in delivered files without paying extra, which limits what the reader can charge for it."
+    },
+    {
+      "number": 28,
+      "document": "05-instrument-manual-translator",
+      "clauseType": "other",
+      "severity": "Low",
+      "quotes": [
+        "You delete our source texts when we ask you to, except for one copy that you may keep as proof of your work."
+      ],
+      "verdict": "PASS",
+      "reason": "The reader must delete source texts on request, a duty worth knowing about before signing."
+    },
+    {
+      "number": 29,
+      "document": "06-agency-product-photographer",
+      "clauseType": "losing-earlier-work",
+      "severity": "High",
+      "quotes": [
+        "Photographs placed in the shared library, and the copyright in them, become the Agency's from the date of upload so that the Agency can offer them to Brands without further clearance."
+      ],
+      "verdict": "PASS",
+      "reason": "Copyright in existing photographs uploaded at signing passes to the Agency, so the Photographer loses ownership of earlier work."
+    },
+    {
+      "number": 30,
+      "document": "06-agency-product-photographer",
+      "clauseType": "late-payment",
+      "severity": "High",
+      "quotes": [
+        "The Agency bills the Brand on the first day of the month after the final Images are approved. The Photographer's invoice will be processed for payment in the week after the Brand's funds for that shoot clear in the Agency's account.",
+        "The Photographer accepts that the Agency passes fees along and does not advance them, and that a shoot for which the Brand does not pay is a loss that the Agency and the Photographer each carry for themselves."
+      ],
+      "verdict": "PASS",
+      "reason": "The Photographer is paid only once the Brand's funds clear, and bears the loss if the Brand never pays."
+    },
+    {
+      "number": 31,
+      "document": "06-agency-product-photographer",
+      "clauseType": "other",
+      "severity": "Medium",
+      "quotes": [
+        "The Photographer waives any moral rights in the Images in favour of the Agency and the Brand."
+      ],
+      "verdict": "PASS",
+      "reason": "The Photographer gives up moral rights such as the right to be credited, which could cost recognition and future work."
+    },
+    {
+      "number": 32,
+      "document": "06-agency-product-photographer",
+      "clauseType": "renewal-or-exit-fee",
+      "severity": "Medium",
+      "quotes": [
+        "When the First Year is over they continue for another twelve months, and so on from year to year, unless the Photographer has written to the Agency in the tenth month of the year then running to say that the Photographer wishes to stop."
+      ],
+      "verdict": "PASS",
+      "reason": "The terms renew each year unless the Photographer writes within a single one-month window."
+    },
+    {
+      "number": 33,
+      "document": "06-agency-product-photographer",
+      "clauseType": "renewal-or-exit-fee",
+      "severity": "Medium",
+      "quotes": [
+        "A Photographer who stops at any other time will refund the monthly retainers received in the year then running, as a contribution to the cost of finding a replacement."
+      ],
+      "verdict": "PASS",
+      "reason": "Stopping at any other time means refunding the year's monthly retainers, which is a charge for leaving."
+    },
+    {
+      "number": 34,
+      "document": "06-agency-product-photographer",
+      "clauseType": "other",
+      "severity": "Low",
+      "quotes": [
+        "The Photographer may display Images in a personal portfolio once the Brand's campaign has been published."
+      ],
+      "verdict": "FAIL",
+      "reason": "This gives the Photographer portfolio permission, and waiting for the campaign to be published is a reasonable condition on that benefit."
+    },
+    {
+      "number": 35,
+      "document": "06-agency-product-photographer",
+      "clauseType": "short-notice-ending",
+      "severity": "Low",
+      "quotes": [
+        "The Agency may stop using the Photographer's services at the end of any month by giving written notice before the fifteenth day of that month, and the fee for every shoot that has already taken place remains payable under Part C."
+      ],
+      "verdict": "PASS",
+      "reason": "The Agency can end the arrangement at a month's end on about two weeks' notice, with completed shoots still paid."
+    },
+    {
+      "number": 36,
+      "document": "07-process-review-consultant",
+      "clauseType": "unlimited-liability",
+      "severity": "High",
+      "quotes": [
+        "10.3 There is no corresponding restriction on the sums for which the Consultant may be liable to the Firm. Those sums include any amount that the Firm pays or credits to the Customer because of an error or omission in a Report."
+      ],
+      "verdict": "PASS",
+      "reason": "It states that there is no restriction on the sums the Consultant may owe the Firm, including amounts paid to the Customer."
+    },
+    {
+      "number": 37,
+      "document": "07-process-review-consultant",
+      "clauseType": "non-compete",
+      "severity": "High",
+      "quotes": [
+        "3.3 The Consultant shall not have or acquire a Conflicting Interest at any time during the Restricted Period.",
+        "\"Conflicting Interest\" means any paid or unpaid role, project or mandate for a bank, an insurer or a firm advising either of them, where any part of the role, project or mandate is to be performed in a member state of the Association of Southeast Asian Nations.",
+        "\"Restricted Period\" means the period that begins on the date of this Agreement and ends eighteen months after the last day on which the Consultant works on the Assignment.",
+        "11.5 Clauses 3, 7, 8, 10 and 13 continue to apply after this Agreement ends."
+      ],
+      "verdict": "PASS",
+      "reason": "The Consultant cannot work for banks, insurers or their advisers in ASEAN states during the Assignment and for eighteen months after."
+    },
+    {
+      "number": 38,
+      "document": "07-process-review-consultant",
+      "clauseType": "other",
+      "severity": "Medium",
+      "quotes": [
+        "9.1 The Consultant shall maintain professional indemnity insurance of not less than SGD 500,000 for each claim during the Assignment and for twelve months after it ends.",
+        "9.2 The Firm shall reimburse half of the premium for that insurance on production of the insurer's invoice."
+      ],
+      "verdict": "PASS",
+      "reason": "The Consultant must carry indemnity insurance during the Assignment and for a year after, and bears half of the premium."
+    },
+    {
+      "number": 39,
+      "document": "07-process-review-consultant",
+      "clauseType": "other",
+      "severity": "Low",
+      "quotes": [
+        "4.2 The parties expect the Assignment to require between 60 and 75 days. The Consultant shall obtain the engagement manager's approval before working more than 75 days."
+      ],
+      "verdict": "PASS",
+      "reason": "The Consultant needs approval before working more than 75 days, a limit worth knowing about."
+    },
+    {
+      "number": 40,
+      "document": "07-process-review-consultant",
+      "clauseType": "other",
+      "severity": "Low",
+      "quotes": [
+        "7.3 The Consultant grants the Firm and the Customer a perpetual, royalty-free and non-exclusive licence to use any part of the Toolkit that is included in a Report, for the purpose of using that Report."
+      ],
+      "verdict": "PASS",
+      "reason": "The Consultant gives a perpetual royalty-free licence over parts of their own Toolkit, which gives up possible licence income."
+    },
+    {
+      "number": 41,
+      "document": "07-process-review-consultant",
+      "clauseType": "other",
+      "severity": "Low",
+      "quotes": [
+        "8.2 The obligation in clause 8.1 continues for four years after the end of this Agreement."
+      ],
+      "verdict": "PASS",
+      "reason": "It keeps the Consultant bound by the clause 8.1 obligation for four years after the Agreement ends."
+    },
+    {
+      "number": 42,
+      "document": "07-process-review-consultant",
+      "clauseType": "short-notice-ending",
+      "severity": "Low",
+      "quotes": [
+        "11.2 The Firm may at any time release the Consultant from the Assignment on three Business Days' notice, in which case the Consultant shall be paid for the days worked up to and including the last day of the notice."
+      ],
+      "verdict": "PASS",
+      "reason": "The Firm can release the Consultant on three Business Days' notice, paying for days worked."
+    },
+    {
+      "number": 43,
+      "document": "07-process-review-consultant",
+      "clauseType": "private-arbitration",
+      "severity": "Low",
+      "quotes": [
+        "13.3 A dispute that is not resolved at that meeting shall be referred to and finally resolved by arbitration in Singapore before a single arbitrator, and the hearing and the award shall be confidential."
+      ],
+      "verdict": "PASS",
+      "reason": "Unresolved disputes must go to confidential arbitration in Singapore, which narrows how the Consultant can pursue a claim."
+    },
+    {
+      "number": 44,
+      "document": "08-picture-book-illustrator",
+      "clauseType": "non-compete",
+      "severity": "High",
+      "quotes": [
+        "While the Book is in print, please do not draw the goose for another picture book, because readers would think the two belonged together.",
+        "That is the only limit on your other work, and you are free to illustrate for any other publisher at any time."
+      ],
+      "verdict": "FAIL",
+      "reason": "It only restricts reuse of one character in other picture books and expressly leaves the illustrator free to work for any publisher, so it is not a real non-compete."
+    },
+    {
+      "number": 45,
+      "document": "09-game-composer",
+      "clauseType": "losing-earlier-work",
+      "severity": "High",
+      "quotes": [
+        "The project files include the sound banks, synthesiser patches, sampled instruments and scripts from the Composer's own collection that are used in any session.",
+        "They are described as Audio, which means that point 6.1 covers them in the same way as the music."
+      ],
+      "verdict": "PASS",
+      "reason": "Sound banks, patches and scripts from the Composer's own collection are treated as Audio and pass to the client in the same way as the music."
+    },
+    {
+      "number": 46,
+      "document": "09-game-composer",
+      "clauseType": "non-compete",
+      "severity": "High",
+      "quotes": [
+        "2.3 So that the soundtrack keeps its own character, the Composer declines other commissions for music or sound in games from the date of signature until the game has been on sale for six months."
+      ],
+      "verdict": "PASS",
+      "reason": "The Composer must decline all other game music and sound commissions until six months after the game goes on sale."
+    },
+    {
+      "number": 47,
+      "document": "09-game-composer",
+      "clauseType": "ending-without-pay",
+      "severity": "High",
+      "quotes": [
+        "9.2 If the Project is closed, the milestones that have been invoiced by that day are paid as agreed. Pieces and effects belonging to a milestone that has not yet been confirmed as complete lapse together with the Project and do not give rise to any payment, regardless of how far the Composer has come with them."
+      ],
+      "verdict": "PASS",
+      "reason": "If the Project is closed, work on unconfirmed milestones is not paid for, however far along it is."
+    },
+    {
+      "number": 48,
+      "document": "10-retail-data-analyst",
+      "clauseType": "unlimited-liability",
+      "severity": "High",
+      "quotes": [
+        "\"Excepted Claims\" means claims relating to the Services, the Deliverables, the Client Data or any act or omission of the Consultant.",
+        "The aggregate liability of either Party under this MSA shall not exceed the fees paid under the relevant Work Order in the three months before the claim arose, but this limit shall not apply to Excepted Claims."
+      ],
+      "verdict": "PASS",
+      "reason": "The cap does not apply to Excepted Claims, which cover the Services and any act or omission of the Consultant, so liability is effectively unlimited."
+    },
+    {
+      "number": 49,
+      "document": "10-retail-data-analyst",
+      "clauseType": "client-changes-terms",
+      "severity": "Medium",
+      "quotes": [
+        "The Company is entitled to revise the Policies, the invoicing cycle and the rates in any Work Order by notice on its intranet, and the Consultant's continued performance of the Services for seven days after a notice is posted shall be taken as agreement to it."
+      ],
+      "verdict": "PASS",
+      "reason": "The Company can revise policies, invoicing and rates by intranet notice, and simply continuing to work counts as agreement."
+    },
+    {
+      "number": 50,
+      "document": "10-retail-data-analyst",
+      "clauseType": "late-payment",
+      "severity": "Medium",
+      "quotes": [
+        "Invoices shall be settled by bank transfer within seventy-five (75) days of the date on which they are entered in the Company's accounts system."
+      ],
+      "verdict": "PASS",
+      "reason": "Payment can take up to 75 days from entry in the Company's accounts system, well beyond 30 days."
+    },
+    {
+      "number": 51,
+      "document": "10-retail-data-analyst",
+      "clauseType": "renewal-or-exit-fee",
+      "severity": "Medium",
+      "quotes": [
+        "This MSA begins on 15 April 2026 for a term of one year and shall stand extended for successive terms of one year each, save where either Party has served notice of non-extension not fewer than ninety (90) days before the current term expires."
+      ],
+      "verdict": "PASS",
+      "reason": "The MSA extends automatically for one-year terms unless notice is given at least 90 days before expiry."
+    },
+    {
+      "number": 52,
+      "document": "10-retail-data-analyst",
+      "clauseType": "renewal-or-exit-fee",
+      "severity": "Medium",
+      "quotes": [
+        "The Consultant may leave during a term by paying the Company a release amount equal to one month's average billing."
+      ],
+      "verdict": "PASS",
+      "reason": "The Consultant must pay a release amount of one month's average billing to leave during a term."
+    },
+    {
+      "number": 53,
+      "document": "10-retail-data-analyst",
+      "clauseType": "other",
+      "severity": "Low",
+      "quotes": [
+        "The Consultant shall rectify any such shortcoming without additional charge."
+      ],
+      "verdict": "PASS",
+      "reason": "The Consultant must fix shortcomings without extra charge, a fair duty that is worth a Low flag."
+    },
+    {
+      "number": 54,
+      "document": "11-title-sequence-animator",
+      "clauseType": "other",
+      "severity": "Medium",
+      "quotes": [
+        "If the Animator delivers the main title sequence more than fifteen (15) Business Days late for reasons within the Animator's control, the Producer shall be entitled to a credit of $1,500 against the final installment of the fixed fee, which credit shall be the Producer's sole remedy for such delay."
+      ],
+      "verdict": "PASS",
+      "reason": "Late delivery can take $1,500 off the final installment, which costs the Animator money."
+    },
+    {
+      "number": 55,
+      "document": "11-title-sequence-animator",
+      "clauseType": "other",
+      "severity": "Medium",
+      "quotes": [
+        "The Animator represents and warrants that the Commissioned Work, excluding materials supplied by the Producer, will be original to the Animator or properly licensed.",
+        "The Animator shall defend, indemnify and hold harmless the Producer and its members, officers and licensees from and against all Losses arising out of any third-party claim to the extent that such claim results from a breach of the Animator's warranty in Section 9.1, in each case subject to the limit set forth in Section 11.2."
+      ],
+      "verdict": "FAIL",
+      "reason": "The Animator is only responsible, up to a cap, for claims caused by breaching their own originality warranty, which is fair responsibility for what is in their own hands."
+    },
+    {
+      "number": 56,
+      "document": "11-title-sequence-animator",
+      "clauseType": "other",
+      "severity": "Low",
+      "quotes": [
+        "The Animator shall determine the means, methods, hours and place of performance of the Services, and shall furnish all equipment and software necessary for such performance."
+      ],
+      "verdict": "PASS",
+      "reason": "The Animator must supply all equipment and software needed, a duty worth knowing about."
+    },
+    {
+      "number": 57,
+      "document": "11-title-sequence-animator",
+      "clauseType": "other",
+      "severity": "Low",
+      "quotes": [
+        "A correction that is required because an item does not conform to an approved stage is not a round of revisions and shall be made at no charge."
+      ],
+      "verdict": "PASS",
+      "reason": "The Animator must make corrections for non-conforming items at no charge, a fair duty that is worth a Low flag."
+    },
+    {
+      "number": 58,
+      "document": "11-title-sequence-animator",
+      "clauseType": "other",
+      "severity": "Low",
+      "quotes": [
+        "The Animator shall not disclose the content of any unaired episode, the identity of any interviewee or the Producer's budget, except to assistants who need such information in order to perform the Services.",
+        "The Animator acknowledges that a breach of Section 7.1 could cause harm for which money would not be an adequate remedy, and agrees that the Producer may ask a court for an order to prevent or stop such a breach."
+      ],
+      "verdict": "PASS",
+      "reason": "It imposes a confidentiality duty and accepts that the Producer may seek a court order to enforce it."
+    },
+    {
+      "number": 59,
+      "document": "11-title-sequence-animator",
+      "clauseType": "other",
+      "severity": "Low",
+      "quotes": [
+        "The Animator shall keep a current backup copy of all working files until sixty (60) days after final delivery."
+      ],
+      "verdict": "PASS",
+      "reason": "The Animator must keep backups until sixty days after final delivery, a duty worth knowing about."
+    },
+    {
+      "number": 60,
+      "document": "11-title-sequence-animator",
+      "clauseType": "other",
+      "severity": "Low",
+      "quotes": [
+        "During the final two weeks before the delivery date of the main title sequence, the Animator shall give the Services reasonable priority over new assignments."
+      ],
+      "verdict": "PASS",
+      "reason": "The Animator must give this job priority over new assignments for two weeks, a limit worth knowing about."
+    },
+    {
+      "number": 61,
+      "document": "11-title-sequence-animator",
+      "clauseType": "other",
+      "severity": "Low",
+      "quotes": [
+        "The Producer may assign this Agreement to a company that acquires the Series, provided that the Producer remains liable for the payment of the Compensation. The Animator may not assign this Agreement without the Producer's written consent, except for the right to receive money."
+      ],
+      "verdict": "PASS",
+      "reason": "The Animator cannot assign the Agreement without written consent, a limit worth knowing about."
+    },
+    {
+      "number": 62,
+      "document": "12-help-centre-technical-writer",
+      "clauseType": "late-payment",
+      "severity": "Medium",
+      "quotes": [
+        "Our bookkeeper approves invoices at the end of the month in which they arrive, and the money is in your account two calendar months after that approval."
+      ],
+      "verdict": "PASS",
+      "reason": "Payment arrives two calendar months after month-end approval, well beyond 30 days."
+    },
+    {
+      "number": 63,
+      "document": "12-help-centre-technical-writer",
+      "clauseType": "client-changes-terms",
+      "severity": "Medium",
+      "quotes": [
+        "We may adjust the day price, the number of days and the working arrangements in this agreement at the start of a calendar quarter, and we'll send you a message at least two weeks ahead to tell you what will be different."
+      ],
+      "verdict": "PASS",
+      "reason": "The client can alter the day price, number of days and working arrangements each quarter just by sending a message."
+    },
+    {
+      "number": 64,
+      "document": "12-help-centre-technical-writer",
+      "clauseType": "renewal-or-exit-fee",
+      "severity": "Medium",
+      "quotes": [
+        "The first period is six months, and after that we simply carry on for six months at a time unless you or we have said no at least two months before a period runs out."
+      ],
+      "verdict": "PASS",
+      "reason": "The agreement renews for six months at a time unless someone says no at least two months before a period ends."
+    },
+    {
+      "number": 65,
+      "document": "12-help-centre-technical-writer",
+      "clauseType": "other",
+      "severity": "Low",
+      "quotes": [
+        "If something is factually wrong you fix it in your own time, and if we simply want it different you fix it in ours."
+      ],
+      "verdict": "PASS",
+      "reason": "The writer must fix factual errors in their own unpaid time, a duty worth a Low flag."
+    },
+    {
+      "number": 66,
+      "document": "12-help-centre-technical-writer",
+      "clauseType": "short-notice-ending",
+      "severity": "Low",
+      "quotes": [
+        "If the budget for the help centre is cut, we can stop within a period by telling you a week in advance, and we pay for the days you've worked up to then."
+      ],
+      "verdict": "PASS",
+      "reason": "The client can stop on a week's notice if the budget is cut, paying for days worked up to then."
+    },
+    {
+      "number": 67,
+      "document": "13-social-video-contributor-terms",
+      "clauseType": "ownership-before-payment",
+      "severity": "High",
+      "quotes": [
+        "By uploading Content you transfer all of your rights in it to Loudfennel, with immediate effect, and Loudfennel may pass those rights on to the brand.",
+        "This is so whether the Content is later approved, rejected or withdrawn."
+      ],
+      "verdict": "PASS",
+      "reason": "All rights transfer on upload, before payment, and even when the Content is rejected or withdrawn."
+    },
+    {
+      "number": 68,
+      "document": "13-social-video-contributor-terms",
+      "clauseType": "ending-without-pay",
+      "severity": "High",
+      "quotes": [
+        "A Brief can be withdrawn by the brand or by Loudfennel at any point before approval, and a withdrawn Brief is closed at a value of zero, whatever stage your Content has reached."
+      ],
+      "verdict": "PASS",
+      "reason": "A Brief can be withdrawn before approval and closed at zero value, whatever work has been done."
+    },
+    {
+      "number": 69,
+      "document": "13-social-video-contributor-terms",
+      "clauseType": "other",
+      "severity": "Medium",
+      "quotes": [
+        "The Brief manager can ask for changes as many times as the brand wishes until the brand is happy, and all of those changes are included in the price."
+      ],
+      "verdict": "PASS",
+      "reason": "Unlimited rounds of changes are included in the price, which can cost the creator a lot of unpaid work."
+    },
+    {
+      "number": 70,
+      "document": "13-social-video-contributor-terms",
+      "clauseType": "client-changes-terms",
+      "severity": "Medium",
+      "quotes": [
+        "Loudfennel may update these Terms, including the way prices are worked out, whenever it sees fit, and an update binds you from your next login to the Dashboard."
+      ],
+      "verdict": "PASS",
+      "reason": "Loudfennel can change the Terms, including pricing, whenever it sees fit, and the changes bind at the next login."
+    },
+    {
+      "number": 71,
+      "document": "13-social-video-contributor-terms",
+      "clauseType": "other",
+      "severity": "Low",
+      "quotes": [
+        "If you miss a deadline without telling the Brief manager, the Brief goes back on the Dashboard and no payment is due for it."
+      ],
+      "verdict": "PASS",
+      "reason": "Missing a deadline without telling the Brief manager means losing the Brief and receiving no payment for it."
+    },
+    {
+      "number": 72,
+      "document": "13-social-video-contributor-terms",
+      "clauseType": "private-arbitration",
+      "severity": "Low",
+      "quotes": [
+        "If support cannot settle the matter, you and Loudfennel agree that it will be decided by a private arbitrator in Travis County, Texas, and not by a judge or a jury.",
+        "You agree to raise only your own complaint, and you may not combine it with the complaints of other contributors."
+      ],
+      "verdict": "PASS",
+      "reason": "Disputes go to a private arbitrator instead of a court, and complaints cannot be combined with those of others."
+    },
+    {
+      "number": 73,
+      "document": "14-villa-visualisation-artist",
+      "clauseType": "losing-earlier-work",
+      "severity": "High",
+      "quotes": [
+        "Every model, texture, material and lighting arrangement found in the scene files is included in what the Developer acquires, and it makes no difference that the Artist may have prepared it for an earlier purpose or an earlier customer.",
+        "The Artist shall not reproduce any of them in work for others."
+      ],
+      "verdict": "PASS",
+      "reason": "The Developer acquires models and textures made for earlier purposes or customers, and the Artist cannot reuse them."
+    },
+    {
+      "number": 74,
+      "document": "14-villa-visualisation-artist",
+      "clauseType": "unlimited-liability",
+      "severity": "High",
+      "quotes": [
+        "If an image or the film departs from the drawings and a buyer withdraws, seeks a lower price or makes a complaint for that reason, the Artist shall restore the Developer to the position it would have enjoyed had the sale gone ahead as planned.",
+        "That duty extends to the value of every villa affected, and the price of this Contract shall not be taken as a measure of what the Artist owes."
+      ],
+      "verdict": "PASS",
+      "reason": "The Artist must make good the Developer's lost sales up to the value of every affected villa, with the Contract price setting no limit."
+    },
+    {
+      "number": 75,
+      "document": "14-villa-visualisation-artist",
+      "clauseType": "late-payment",
+      "severity": "Medium",
+      "quotes": [
+        "Each part shall fall due sixty (60) days after the Developer's finance department has stamped the Artist's invoice as received."
+      ],
+      "verdict": "PASS",
+      "reason": "Payment falls due sixty days after the invoice is stamped as received, which is later than 30 days."
+    },
+    {
+      "number": 76,
+      "document": "14-villa-visualisation-artist",
+      "clauseType": "other",
+      "severity": "Low",
+      "quotes": [
+        "The Developer grants the Artist permission to show the images and the film in a portfolio once the villas have been advertised to the public."
+      ],
+      "verdict": "FAIL",
+      "reason": "This grants the Artist portfolio permission, and waiting for the villas to be advertised is a reasonable condition on that benefit."
+    },
+    {
+      "number": 77,
+      "document": "15-voice-over-artist",
+      "clauseType": "ownership-before-payment",
+      "severity": "High",
+      "quotes": [
+        "The Artist assigns to Hushpenny, as each take is recorded, the whole of the Artist's copyright and performer's property rights in it.",
+        "The assignment stands even if an invoice is in dispute."
+      ],
+      "verdict": "PASS",
+      "reason": "Rights pass as each take is recorded, before payment, and the assignment stands even if an invoice is in dispute."
+    },
+    {
+      "number": 78,
+      "document": "15-voice-over-artist",
+      "clauseType": "other",
+      "severity": "High",
+      "quotes": [
+        "Hushpenny may also use the recordings as source material for software that generates speech, and may supply the resulting voice to its customers under any name.",
+        "No further sum is due to the Artist for speech produced in that way."
+      ],
+      "verdict": "PASS",
+      "reason": "Hushpenny can build and supply a synthetic voice from the recordings with no further payment, which threatens the Artist's future income."
+    },
+    {
+      "number": 79,
+      "document": "15-voice-over-artist",
+      "clauseType": "late-payment",
+      "severity": "Medium",
+      "quotes": [
+        "Hushpenny will pay it on the last Friday of the second calendar month after the month in which the invoice is dated."
+      ],
+      "verdict": "PASS",
+      "reason": "Payment comes on the last Friday of the second month after the invoice month, well beyond 30 days."
+    },
+    {
+      "number": 80,
+      "document": "15-voice-over-artist",
+      "clauseType": "other",
+      "severity": "Low",
+      "quotes": [
+        "The Artist will attend one further session of up to three hours, within eight weeks, to record corrections.",
+        "The fee for that session is included in the Session Fee."
+      ],
+      "verdict": "PASS",
+      "reason": "The Artist must attend a further session of up to three hours with no additional fee."
+    },
+    {
+      "number": 81,
+      "document": "16-ferry-ux-researcher",
+      "clauseType": "other",
+      "severity": "Medium",
+      "quotes": [
+        "Either of us can stop the work by giving ten working days' notice in writing.",
+        "We will pay for the time you have spent up to then, worked out at NZ$900 a day, and for any costs you cannot get back."
+      ],
+      "verdict": "PASS",
+      "reason": "The client can stop the work on ten working days' notice, so planned income can disappear even though time spent is paid."
+    },
+    {
+      "number": 82,
+      "document": "16-ferry-ux-researcher",
+      "clauseType": "other",
+      "severity": "Low",
+      "quotes": [
+        "Please do not discuss the ticket machines with the press or with our competitors until we have put them into service.",
+        "This does not stop you from working for other ferry, bus or rail companies."
+      ],
+      "verdict": "PASS",
+      "reason": "It stops the reader from discussing the ticket machines with the press or competitors until they are in service, a limit worth a Low flag."
+    },
+    {
+      "number": 83,
+      "document": "17-knitwear-pattern-designer",
+      "clauseType": "losing-earlier-work",
+      "severity": "High",
+      "quotes": [
+        "The Designer starts from the basic blocks and stitch library that she has built up in her own studio, and by accepting this order she makes these over to the Company for good.",
+        "She keeps no copy and does not use them for any other label."
+      ],
+      "verdict": "PASS",
+      "reason": "The Designer permanently hands over her existing blocks and stitch library and cannot keep or reuse them."
+    },
+    {
+      "number": 84,
+      "document": "17-knitwear-pattern-designer",
+      "clauseType": "unlimited-liability",
+      "severity": "High",
+      "quotes": [
+        "Where a shop returns goods or claims money because of a fault in a chart or pattern, the Company passes the cost on to the Designer.",
+        "It does so in full, whatever the number of garments and whatever the sum."
+      ],
+      "verdict": "PASS",
+      "reason": "The Designer bears the full cost of returns and claims, whatever the number of garments and whatever the sum."
+    },
+    {
+      "number": 85,
+      "document": "17-knitwear-pattern-designer",
+      "clauseType": "non-compete",
+      "severity": "High",
+      "quotes": [
+        "The Designer does not supply knitwear designs to anyone else until the collection has finished its season in the shops, which the Company expects to be in September 2027."
+      ],
+      "verdict": "PASS",
+      "reason": "The Designer cannot supply knitwear designs to anyone else until the collection's season ends, expected in September 2027."
+    },
+    {
+      "number": 86,
+      "document": "17-knitwear-pattern-designer",
+      "clauseType": "late-payment",
+      "severity": "Medium",
+      "quotes": [
+        "The Company pays by bank transfer 120 days after the end of the month in which the invoice is dated."
+      ],
+      "verdict": "PASS",
+      "reason": "Payment comes 120 days after the end of the invoice month, far later than 30 days."
+    },
+    {
+      "number": 87,
+      "document": "18-agency-cloud-engineer",
+      "clauseType": "unlimited-liability",
+      "severity": "High",
+      "quotes": [
+        "Contractor assumes toward Agency, in respect of each Assignment, every obligation and every liability that Agency has assumed toward the End Client under the Prime Contract.",
+        "Contractor will make payment to Agency of whatever sum Agency becomes bound to pay to the End Client or to any regulator or policyholder by reason of the Assignment, and neither the compensation earned by Contractor nor the insurance required by Article 10 operates as a ceiling on that sum."
+      ],
+      "verdict": "PASS",
+      "reason": "The Contractor must pay whatever sum the Agency becomes bound to pay, with neither compensation nor insurance acting as a ceiling."
+    },
+    {
+      "number": 88,
+      "document": "18-agency-cloud-engineer",
+      "clauseType": "late-payment",
+      "severity": "High",
+      "quotes": [
+        "Agency's receipt of the corresponding payment from the End Client is a condition precedent to Agency's obligation to pay Contractor, and Agency will remit payment to Contractor within seven business days after that condition is satisfied.",
+        "Contractor acknowledges that Contractor, and not Agency, relies on the credit of the End Client."
+      ],
+      "verdict": "PASS",
+      "reason": "The Agency owes the Contractor nothing until the End Client pays, so the Contractor may never be paid."
+    },
+    {
+      "number": 89,
+      "document": "18-agency-cloud-engineer",
+      "clauseType": "other",
+      "severity": "High",
+      "quotes": [
+        "If the End Client rejects, disputes or obtains a credit for any hours within one hundred eighty (180) days after Agency has paid Contractor for them, Contractor will repay the corresponding amount on demand, and Agency may recover it by deduction from any other sum that Agency owes to Contractor under any Statement of Work."
+      ],
+      "verdict": "PASS",
+      "reason": "The Contractor may have to repay money already received for up to 180 days if the End Client disputes the hours."
+    },
+    {
+      "number": 90,
+      "document": "18-agency-cloud-engineer",
+      "clauseType": "ownership-before-payment",
+      "severity": "High",
+      "quotes": [
+        "Contractor agrees that each Deliverable, and each part of a Deliverable while it is still in progress, belongs to the End Client as soon as it exists in any tangible or electronic form.",
+        "Contractor hereby assigns to the End Client all copyrights, patent rights and other proprietary rights in the Deliverables, and no delay or failure in payment will suspend, condition or reverse that assignment."
+      ],
+      "verdict": "PASS",
+      "reason": "Deliverables belong to the End Client as soon as they exist, and non-payment does not suspend or reverse the assignment."
+    },
+    {
+      "number": 91,
+      "document": "18-agency-cloud-engineer",
+      "clauseType": "non-compete",
+      "severity": "High",
+      "quotes": [
+        "While this Agreement is in effect and for twenty-four (24) months after it ends, Contractor will not perform technology services of any kind for a Protected Account, directly or through another business, except under a Statement of Work with Agency.",
+        "\"Protected Account\" means the End Client and every other business to which Agency has introduced Contractor, or has proposed Contractor's services, in the preceding two years."
+      ],
+      "verdict": "PASS",
+      "reason": "The Contractor cannot do technology work for any Protected Account outside the Agency during the Agreement and for 24 months after."
+    },
+    {
+      "number": 92,
+      "document": "18-agency-cloud-engineer",
+      "clauseType": "other",
+      "severity": "Medium",
+      "quotes": [
+        "Contractor will maintain, at Contractor's expense, commercial general liability insurance with a limit of at least $1,000,000 for each occurrence and professional liability insurance with a limit of at least $1,000,000 for each claim.",
+        "Contractor will provide certificates of insurance before the first Assignment begins and upon each renewal."
+      ],
+      "verdict": "PASS",
+      "reason": "The Contractor must pay for two insurance policies with limits of at least $1,000,000 each."
+    },
+    {
+      "number": 93,
+      "document": "18-agency-cloud-engineer",
+      "clauseType": "other",
+      "severity": "Medium",
+      "quotes": [
+        "Agency's aggregate liability to Contractor for all claims other than claims for unpaid compensation will not exceed $10,000.",
+        "Agency will not be liable to Contractor for lost profits or for loss of any future assignment."
+      ],
+      "verdict": "PASS",
+      "reason": "It caps most of what the Contractor can recover from the Agency at $10,000 and rules out lost profits."
+    },
+    {
+      "number": 94,
+      "document": "18-agency-cloud-engineer",
+      "clauseType": "renewal-or-exit-fee",
+      "severity": "Medium",
+      "quotes": [
+        "If Contractor withdraws from an Assignment before the end date in the Statement of Work for any reason other than serious illness, Contractor will pay Agency a replacement charge equal to eighty (80) hours at the Hourly Rate."
+      ],
+      "verdict": "PASS",
+      "reason": "Withdrawing early costs the Contractor a replacement charge of eighty hours at the Hourly Rate."
+    },
+    {
+      "number": 95,
+      "document": "18-agency-cloud-engineer",
+      "clauseType": "other",
+      "severity": "Low",
+      "quotes": [
+        "During a migration weekend Contractor will be available by telephone from 6 p.m. on Friday until 6 a.m. on Monday.",
+        "Hours worked during a migration weekend are billed at one and one-quarter times the Hourly Rate."
+      ],
+      "verdict": "PASS",
+      "reason": "The Contractor must be reachable by telephone for a whole weekend, a duty worth knowing about."
+    },
+    {
+      "number": 96,
+      "document": "18-agency-cloud-engineer",
+      "clauseType": "other",
+      "severity": "Low",
+      "quotes": [
+        "Contractor will not make any change to a production system without a ticket that has been approved by the End Client."
+      ],
+      "verdict": "PASS",
+      "reason": "It bars production changes without an approved ticket, a limit that is fair but worth a Low flag."
+    },
+    {
+      "number": 97,
+      "document": "18-agency-cloud-engineer",
+      "clauseType": "other",
+      "severity": "Low",
+      "quotes": [
+        "Contractor may not delegate an Assignment to another person without Agency's written consent."
+      ],
+      "verdict": "PASS",
+      "reason": "The Contractor cannot delegate an Assignment without the Agency's written consent, a limit worth knowing about."
+    },
+    {
+      "number": 98,
+      "document": "18-agency-cloud-engineer",
+      "clauseType": "other",
+      "severity": "Low",
+      "quotes": [
+        "Contractor will sign any further document that the End Client reasonably needs in order to register or defend its rights in a Deliverable."
+      ],
+      "verdict": "PASS",
+      "reason": "The Contractor must sign further documents when the End Client reasonably needs them, a continuing duty worth knowing about."
+    },
+    {
+      "number": 99,
+      "document": "18-agency-cloud-engineer",
+      "clauseType": "other",
+      "severity": "Low",
+      "quotes": [
+        "Contractor will notify the Engagement Manager within twenty-four hours after discovering any actual or suspected unauthorized access to Confidential Information."
+      ],
+      "verdict": "PASS",
+      "reason": "The Contractor must report suspected unauthorized access within twenty-four hours, a strict duty worth knowing about."
+    },
+    {
+      "number": 100,
+      "document": "18-agency-cloud-engineer",
+      "clauseType": "other",
+      "severity": "Low",
+      "quotes": [
+        "The obligations in this Article continue for five years after the end of the last Assignment, and for policyholder data they continue for as long as the data is protected by law."
+      ],
+      "verdict": "PASS",
+      "reason": "The Article's obligations bind the Contractor for five years after the last Assignment, and longer for policyholder data."
+    },
+    {
+      "number": 101,
+      "document": "18-agency-cloud-engineer",
+      "clauseType": "other",
+      "severity": "Low",
+      "quotes": [
+        "Contractor warrants that the Deliverables will conform in all material respects to the Statement of Work for sixty (60) days after delivery.",
+        "If a Deliverable does not conform and Contractor is notified within that period, Contractor will correct it without charge."
+      ],
+      "verdict": "PASS",
+      "reason": "The Contractor must correct non-conforming Deliverables without charge for sixty days, a fair duty that is worth a Low flag."
+    },
+    {
+      "number": 102,
+      "document": "18-agency-cloud-engineer",
+      "clauseType": "other",
+      "severity": "Low",
+      "quotes": [
+        "If a Protected Account approaches Contractor with an offer of work, Contractor will refer the offer to Agency within five business days."
+      ],
+      "verdict": "PASS",
+      "reason": "The Contractor must pass offers of work from Protected Accounts to the Agency within five business days."
+    },
+    {
+      "number": 103,
+      "document": "18-agency-cloud-engineer",
+      "clauseType": "short-notice-ending",
+      "severity": "Low",
+      "quotes": [
+        "Agency may release Contractor from an Assignment at the close of any business day if the End Client no longer requires Contractor's services.",
+        "A release does not affect amounts that have been or become payable under Article 4 for hours worked before the release."
+      ],
+      "verdict": "PASS",
+      "reason": "The Agency can release the Contractor at the close of any business day, with hours already worked remaining payable under Article 4."
+    },
+    {
+      "number": 104,
+      "document": "19-podcast-editor-retainer",
+      "clauseType": "losing-earlier-work",
+      "severity": "High",
+      "quotes": [
+        "Anything from that collection that is heard in an episode, or that is used to make one, is Klipspring's from then on and stays with the shows if Thando moves on."
+      ],
+      "verdict": "PASS",
+      "reason": "Klipspring takes ownership of Thando's existing tunes, presets and templates once they are used for an episode."
+    },
+    {
+      "number": 105,
+      "document": "19-podcast-editor-retainer",
+      "clauseType": "ending-without-pay",
+      "severity": "High",
+      "quotes": [
+        "The retainer is earned by finishing the month, so if Klipspring brings the retainer to an end partway through a month, nothing is payable for that month.",
+        "This is the case even for episodes that have already gone out."
+      ],
+      "verdict": "PASS",
+      "reason": "If Klipspring ends the retainer partway through a month, nothing is paid for that month, even for episodes already released."
+    },
+    {
+      "number": 106,
+      "document": "19-podcast-editor-retainer",
+      "clauseType": "renewal-or-exit-fee",
+      "severity": "Medium",
+      "quotes": [
+        "On that date, and on the same date in every later year, it starts again for twelve more months unless one of us has told the other by the end of February that it should not."
+      ],
+      "verdict": "PASS",
+      "reason": "The agreement renews for twelve more months each year unless notice is given by the end of February."
+    },
+    {
+      "number": 107,
+      "document": "19-podcast-editor-retainer",
+      "clauseType": "renewal-or-exit-fee",
+      "severity": "Medium",
+      "quotes": [
+        "If Thando wants to go before a twelve-month period is up, she gives a month's notice and pays Klipspring R15,000 towards training a new editor."
+      ],
+      "verdict": "PASS",
+      "reason": "Thando must pay R15,000 to leave before a twelve-month period is up."
+    },
+    {
+      "number": 108,
+      "document": "19-podcast-editor-retainer",
+      "clauseType": "short-notice-ending",
+      "severity": "Low",
+      "quotes": [
+        "Klipspring may bring the retainer to an end whenever the shows change or the budget runs short."
+      ],
+      "verdict": "PASS",
+      "reason": "Klipspring can end the retainer whenever the shows change or the budget runs short, with no notice period stated, so planned income can disappear."
+    },
+    {
+      "number": 109,
+      "document": "20-forklift-course-designer",
+      "clauseType": "other",
+      "severity": "Low",
+      "quotes": [
+        "The Designer grants the Trust a permanent and royalty-free licence to use, copy and adapt any Background Materials that are included in the Course Materials, so that the Trust can run and update the course. The Trust may pass on the benefit of that licence to other training charities that run the course, but not to a commercial training provider."
+      ],
+      "verdict": "PASS",
+      "reason": "The Designer gives a permanent royalty-free licence over their own Background Materials, which other training charities can also use."
+    },
+    {
+      "number": 110,
+      "document": "20-forklift-course-designer",
+      "clauseType": "other",
+      "severity": "Low",
+      "quotes": [
+        "The Designer will hold professional indemnity insurance with a limit of at least £250,000 until six months after the planned completion date."
+      ],
+      "verdict": "PASS",
+      "reason": "The Designer must hold £250,000 of indemnity insurance until six months after the planned completion date."
+    },
+    {
+      "number": 111,
+      "document": "20-forklift-course-designer",
+      "clauseType": "short-notice-ending",
+      "severity": "Low",
+      "quotes": [
+        "If the grant provider withdraws its support, the Trust may end this Contract by giving three weeks' notice in writing.",
+        "If this Contract ends under clause 12.1 or 12.2, the Trust will pay for every accepted stage, and will pay for any stage in progress according to the proportion of the work that has been done."
+      ],
+      "verdict": "PASS",
+      "reason": "The Trust can end the Contract on three weeks' notice if the grant is withdrawn, paying for work done."
+    }
+  ],
+  "rubric": "# Judging a flag\n\nRedline reads a document for someone who has to decide whether to sign it, and flags clauses that could cost them. \"The reader\" is that person, whatever the document calls them. Each flag names a clause type and quotes one or more sentences. Judge whether the flag is right.\n\n## The rule\n\nPASS if the quoted sentence really is the kind of clause the flag names, and it earns the severity the flag gives it. Otherwise FAIL.\n\n- A Low flag earns its place if the sentence costs the reader something, or puts a duty or limit on them that they should know about before signing.\n- A Medium or High flag earns its place only if the sentence really costs the reader something.\n\nBoth halves must hold. Read the paragraph to understand the quoted sentence, but judge the quoted sentence.\n\nUse severity only to choose between those two tests. Don't judge whether a flag should be Medium or High. Don't check whether the quote is accurate. Code already does that.\n\n## What each clause type means\n\nThe sentence has to do what its type describes. Sharing a topic with it isn't enough.\n\n| Clause type | What it means | Why it matters |\n|---|---|---|\n| `unlimited-liability` | Unlimited liability: no cap on what the freelancer may have to pay | A mistake on a small job could cost far more than the fee |\n| `losing-earlier-work` | Losing earlier work: the client takes ownership of things made before this job | The freelancer may no longer be able to reuse their own tools or designs |\n| `late-payment` | Payment later than 30 days after invoice, or only once the client is paid | Late money, or possibly none |\n| `ownership-before-payment` | Ownership passes to the client before they have paid | The work can be gone with the fee unpaid |\n| `non-compete` | Non-compete: limits who else the freelancer may work for | Blocks future income |\n| `ending-without-pay` | Client can end the job without paying for work already done | Work done and not paid for |\n| `short-notice-ending` | Client can end the job at short notice, with payment for work done | Planned income can disappear |\n| `client-changes-terms` | Client can change the terms on their own | What was agreed can move after signing |\n| `private-arbitration` | Disputes must go to private arbitration, or no group claims | Narrows how the freelancer can pursue what they are owed |\n| `renewal-or-exit-fee` | Automatic renewal or a fee for leaving | Keeps them tied in, or charges them to leave |\n| `other` | Any other risk to the reader | It depends on the clause |\n\nThese were written for freelance agreements. In any other document, read \"the freelancer\" as the reader and \"the client\" as the other side.\n\n## What \"costs the reader something\" means\n\nThe test is: could this clause cost the reader money, work or future income? Common clauses count, so being usual or expected doesn't make a clause free of cost.\n\nA clause that only asks the reader to do something reasonable doesn't cost them anything. To be a cost, it has to take something from them or leave them worse off.\n\n## What \"should know about\" means\n\nThe sentence tells the reader to do something, stops them doing something, or makes them responsible for something. It can be fair, common or expected and still be worth knowing.\n\nA sentence that only gives the reader something, or only states a fact, puts no duty or limit on them. A Low flag on it is a FAIL unless it costs them something.\n\n## Edge cases\n\n- `other` is a valid clause type. Don't fail a flag for using it, even if one of the named types would fit too. Judge only whether the sentence earns its severity.\n- Being responsible for what is in the reader's own hands is fair. It isn't a cost by itself, but a Low flag can point it out.\n- A duty that naturally comes with the role the reader is taking on is fair. It isn't a cost by itself, but a Low flag can point it out.\n- A reasonable limit or condition on something the reader is being given isn't a cost by itself, and it isn't a duty or limit worth a flag. The reader is still better off with it than without it.\n"
+}

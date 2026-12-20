@@ -1,0 +1,59 @@
+{
+  "run": "evaluation/again/full-check-1",
+  "flagsId": "9e8d45b8ff4b26bc",
+  "labels": [
+    {
+      "number": 1,
+      "label": "PASS",
+      "note": "I do agree this should be pass as the reader should know about it but not sure if it costs reader anything and why it should be medium.",
+      "labelledAt": "2026-12-20T15:32:32.259Z",
+      "updatedAt": "2026-12-20T15:32:32.259Z",
+      "previous": []
+    },
+    {
+      "number": 2,
+      "label": "FAIL",
+      "note": "I don't think this is a pass even with low severity. To me it doesn't seem like it's giving any additional piece of information.",
+      "labelledAt": "2026-12-20T15:32:53.122Z",
+      "updatedAt": "2026-12-20T15:33:17.186Z",
+      "previous": []
+    },
+    {
+      "number": 3,
+      "label": "PASS",
+      "note": "this makes sense and the clause type agrees with the clause. Low severity also makes sense as important to know but doesn't cost anything to the reader.",
+      "labelledAt": "2026-12-20T15:33:51.433Z",
+      "updatedAt": "2026-12-20T15:34:29.141Z",
+      "previous": []
+    },
+    {
+      "number": 4,
+      "label": "PASS",
+      "note": "",
+      "labelledAt": "2026-12-20T15:34:45.006Z",
+      "updatedAt": "2026-12-20T15:34:45.006Z",
+      "previous": []
+    },
+    {
+      "number": 5,
+      "label": "PASS",
+      "note": "totally makes sense. ",
+      "labelledAt": "2026-12-20T15:35:16.913Z",
+      "updatedAt": "2026-12-20T15:35:21.292Z",
+      "previous": []
+    },
+    {
+      "number": 6,
+      "label": "PASS",
+      "note": "",
+      "labelledAt": "2026-12-20T15:35:42.316Z",
+      "updatedAt": "2026-12-20T15:35:42.316Z",
+      "previous": []
+    }
+  ],
+  "reflection": {
+    "text": "",
+    "updatedAt": ""
+  },
+  "changesOfMind": 0
+}

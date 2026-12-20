@@ -1,0 +1,356 @@
+{
+  "kind": "analysis",
+  "run": 3,
+  "agreement": "19-podcast-editor-retainer",
+  "startedAt": "2026-12-19T14:45:04.651Z",
+  "seconds": 11.686,
+  "calls": [
+    {
+      "asked": "contract_risks",
+      "seconds": 8.307,
+      "cost": 0.00040143,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 3026,
+        "outputTokens": 1128,
+        "reasoningTokens": 173,
+        "cost": 0.00040143
+      },
+      "reply": "{\"flags\": [{\"quotes\": [\"The retainer is earned by finishing the month, so if Klipspring brings the retainer to an end partway through a month, nothing is payable for that month.\", \"This is the case even for episodes that have already gone out.\"], \"reading\": \"Klipspring pays nothing for a month it ends partway through, even for episodes already released, and Klipspring gains.\", \"costsPerson\": true, \"checkId\": \"ending-without-pay\", \"paidOnlyAfterClientIsPaid\": false, \"barsOtherWork\": false, \"severity\": \"High\", \"claim\": \"If Klipspring ends the retainer partway through a month, you get nothing for that month, even for episodes that have already gone out.\", \"notCovered\": \"a deadline for telling you it is ending\", \"dependsOn\": \"you have already done much of the month's work\", \"gist\": \"No pay for the month if they end it\"}, {\"quotes\": [\"Klipspring may bring the retainer to an end whenever the shows change or the budget runs short.\"], \"reading\": \"Klipspring may end the retainer at any time for its own reasons, and Klipspring gains.\", \"costsPerson\": true, \"checkId\": \"short-notice-ending\", \"paidOnlyAfterClientIsPaid\": false, \"barsOtherWork\": false, \"severity\": \"High\", \"claim\": \"Klipspring can end the retainer at any time if the shows change or the budget runs short.\", \"notCovered\": \"any notice period before it ends\", \"dependsOn\": \"you rely on this retainer for your income\", \"gist\": \"They can end it any time\"}, {\"quotes\": [\"If Thando wants to go before a twelve-month period is up, she gives a month's notice and pays Klipspring R15,000 towards training a new editor.\"], \"reading\": \"Thando pays Klipspring R15,000 and gives a month's notice if she leaves before the twelve-month period is up, and Klipspring gains.\", \"costsPerson\": true, \"checkId\": \"renewal-or-exit-fee\", \"paidOnlyAfterClientIsPaid\": false, \"barsOtherWork\": false, \"severity\": \"Medium\", \"claim\": \"If you leave before the twelve-month period is up, you must give a month's notice and pay Klipspring R15,000.\", \"notCovered\": \"whether the fee is reduced the longer you stay\", \"dependsOn\": \"you want or need to leave early\", \"gist\": \"R15,000 fee for leaving early\"}, {\"quotes\": [\"On that date, and on the same date in every later year, it starts again for twelve more months unless one of us has told the other by the end of February that it should not.\"], \"reading\": \"The retainer renews itself for twelve months unless either side gives notice by the end of February, and Klipspring gains a further year of Thando's work.\", \"costsPerson\": true, \"checkId\": \"renewal-or-exit-fee\", \"paidOnlyAfterClientIsPaid\": false, \"barsOtherWork\": false, \"severity\": \"Medium\", \"claim\": \"The retainer renews itself for another twelve months each year unless you tell Klipspring by the end of February that it should not.\", \"notCovered\": \"how the notice must be given\", \"dependsOn\": \"you might forget the February deadline\", \"gist\": \"Auto-renews for 12 months\"}, {\"quotes\": [\"Anything from that collection that is heard in an episode, or that is used to make one, is Klipspring's from then on and stays with the shows if Thando moves on.\"], \"reading\": \"Klipspring takes ownership of Thando's own opening tunes, transitions, presets and templates once they are used on an episode, and Klipspring gains.\", \"costsPerson\": true, \"checkId\": \"losing-earlier-work\", \"paidOnlyAfterClientIsPaid\": false, \"barsOtherWork\": false, \"severity\": \"High\", \"claim\": \"Anything from your own collection of tunes, transitions, presets and templates that is used on an episode becomes Klipspring's for good, even after you leave.\", \"notCovered\": \"any payment for handing over your collection\", \"dependsOn\": \"your collection is central to how you work\", \"gist\": \"They own your presets and tunes\"}]}"
+    },
+    {
+      "asked": "contract_summary",
+      "seconds": 8.68,
+      "cost": 0.0004166,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2272,
+        "outputTokens": 1292,
+        "reasoningTokens": 0,
+        "cost": 0.0004166
+      },
+      "reply": "{\"points\": [\n{\"quotes\": [\"Klipspring makes three weekly podcasts about food, football and family history. Thando edits all three. That comes to about twelve episodes a month, each between 35 and 50 minutes long once it is finished.\"], \"definitions\": [], \"claim\": \"You edit three weekly podcasts for Klipspring, about twelve episodes a month, each 35 to 50 minutes long when finished.\"}\n,{\"quotes\": [\"For each episode Thando: - cleans up the sound and evens out the levels; - takes out mistakes, long pauses and anything the producer marks for removal; - adds the opening, the adverts and the closing music; and - writes a short list of chapter times.\"], \"definitions\": [], \"claim\": \"For each episode you clean up the sound, remove mistakes and marked parts, add the opening, adverts and closing music, and write a list of chapter times.\"}\n,{\"quotes\": [\"Klipspring sends the raw recordings by Monday evening. Thando sends back a finished episode by Thursday at noon. If the recordings arrive late, the finished episode can be late by the same amount of time.\"], \"definitions\": [], \"claim\": \"Klipspring sends recordings by Monday evening and you return a finished episode by Thursday at noon; if recordings arrive late, your deadline moves back by the same amount.\"}\n,{\"quotes\": [\"The producer may ask for one set of changes to each episode. Anything after that costs R450 an hour.\"], \"definitions\": [], \"claim\": \"The producer can ask for one set of changes per episode free; changes after that are charged at R450 an hour.\"}\n,{\"quotes\": [\"The retainer is R21,600 a month and covers up to twelve episodes. Every episode above twelve is R1,900.\"], \"definitions\": [], \"claim\": \"You are paid R21,600 a month for up to twelve episodes, and R1,900 for each episode above twelve.\"}\n,{\"quotes\": [\"Thando invoices on the 25th, and Klipspring pays by the 7th of the following month. If Klipspring pays late, Thando may pause work until the money arrives.\"], \"definitions\": [], \"claim\": \"You send your invoice on the 25th and Klipspring pays by the 7th of the next month; if it pays late, you may pause work until the money arrives.\"}\n,{\"quotes\": [\"The retainer is earned by finishing the month, so if Klipspring brings the retainer to an end partway through a month, nothing is payable for that month. This is the case even for episodes that have already gone out.\"], \"definitions\": [], \"claim\": \"If Klipspring ends the retainer partway through a month, nothing is payable for that month, even for episodes already released.\"}\n,{\"quotes\": [\"Klipspring owns the raw recordings, the names of the shows and the artwork. It owns each finished episode once the retainer for that month has been paid.\"], \"definitions\": [], \"claim\": \"Klipspring owns the raw recordings, show names and artwork, and owns each finished episode once that month's retainer has been paid.\"}\n,{\"quotes\": [\"Anything from that collection that is heard in an episode, or that is used to make one, is Klipspring's from then on and stays with the shows if Thando moves on.\"], \"definitions\": [], \"claim\": \"Anything from your own collection of tunes, presets and templates that is used in an episode becomes Klipspring's and stays with the shows if you leave.\"}\n,{\"quotes\": [\"Thando is named as editor in the notes of every episode.\"], \"definitions\": [], \"claim\": \"You are named as editor in the notes of every episode.\"}\n,{\"quotes\": [\"Thando works from home and keeps her own hours. She may edit for other podcasts, radio stations and publishers. She gives two weeks' warning before taking a holiday, and Klipspring finds cover for that time. The retainer is reduced by R1,800 for each episode that somebody else edits.\"], \"definitions\": [], \"claim\": \"You work from home with your own hours and may edit for others; you give two weeks' warning before a holiday, and the retainer drops by R1,800 for each episode someone else edits.\"}\n,{\"quotes\": [\"Thando keeps a copy of every finished episode for 90 days. If a recording is lost or damaged through her carelessness, the most she has to pay is one month's retainer.\"], \"definitions\": [], \"claim\": \"You keep a copy of every finished episode for 90 days, and if a recording is lost or damaged through your carelessness, the most you have to pay is one month's retainer.\"}\n,{\"quotes\": [\"Thando keeps those to herself.\"], \"definitions\": [], \"claim\": \"You keep private things guests say before the recording starts to yourself.\"}\n,{\"quotes\": [\"The retainer runs to 31 May 2027.\"], \"definitions\": [], \"claim\": \"The retainer runs to 31 May 2027.\"}\n,{\"quotes\": [\"On that date, and on the same date in every later year, it starts again for twelve more months unless one of us has told the other by the end of February that it should not.\"], \"definitions\": [], \"claim\": \"It renews for twelve more months each year on 31 May unless either side says it should not by the end of February.\"}\n,{\"quotes\": [\"If Thando wants to go before a twelve-month period is up, she gives a month's notice and pays Klipspring R15,000 towards training a new editor.\"], \"definitions\": [], \"claim\": \"If you leave before a twelve-month period is up, you give a month's notice and pay Klipspring R15,000 towards training a new editor.\"}\n,{\"quotes\": [\"Klipspring may bring the retainer to an end whenever the shows change or the budget runs short.\"], \"definitions\": [], \"claim\": \"Klipspring can end the retainer at any time if the shows change or the budget runs short.\"}\n]}"
+    },
+    {
+      "asked": "counter_offers",
+      "seconds": 2.988,
+      "cost": 0.00018676,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2446,
+        "outputTokens": 259,
+        "reasoningTokens": 0,
+        "cost": 0.00018676
+      },
+      "reply": "{\"offers\":[{\"flag\":1,\"wording\":\"Thando keeps her collection of opening tunes, transitions, noise-removal presets and session templates. Klipspring may use anything from that collection that is heard in an episode, or that is used to make one, in the shows, but Thando stays the owner of it and may keep using it for other work.\"},{\"flag\":2,\"wording\":\"If Klipspring brings the retainer to an end partway through a month, Klipspring pays for the episodes finished and for any episodes that have already gone out, worked out at R1,900 per episode.\"},{\"flag\":3,\"wording\":\"On 31 May 2027, and on the same date in every later year, the retainer starts again for twelve more months if both of us agree to it in writing.\"},{\"flag\":4,\"wording\":\"If Thando wants to go, she gives Klipspring 30 days' notice and pays nothing for leaving.\"},{\"flag\":5,\"wording\":\"Klipspring may bring the retainer to an end if the shows change or the budget runs short, by giving Thando 30 days' notice and paying for all work done up to the end date.\"}]}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "analysis": {
+      "summary": {
+        "points": [
+          {
+            "claim": "You edit three weekly podcasts for Klipspring, about twelve episodes a month, each 35 to 50 minutes long when finished.",
+            "sources": [
+              {
+                "start": 211,
+                "end": 416,
+                "text": "Klipspring makes three weekly podcasts about food, football and family history. Thando edits all three. That comes to about twelve episodes a month, each between 35 and 50 minutes long once it is finished."
+              }
+            ]
+          },
+          {
+            "claim": "For each episode you clean up the sound, remove mistakes and marked parts, add the opening, adverts and closing music, and write a list of chapter times.",
+            "sources": [
+              {
+                "start": 428,
+                "end": 678,
+                "text": "For each episode Thando:\n- cleans up the sound and evens out the levels;\n- takes out mistakes, long pauses and anything the producer marks for removal;\n- adds the opening, the adverts and the closing music; and\n- writes a short list of chapter times."
+              }
+            ]
+          },
+          {
+            "claim": "Klipspring sends recordings by Monday evening and you return a finished episode by Thursday at noon; if recordings arrive late, your deadline moves back by the same amount.",
+            "sources": [
+              {
+                "start": 680,
+                "end": 884,
+                "text": "Klipspring sends the raw recordings by Monday evening. Thando sends back a finished episode by Thursday at noon. If the recordings arrive late, the finished episode can be late by the same amount of time."
+              }
+            ]
+          },
+          {
+            "claim": "The producer can ask for one set of changes per episode free; changes after that are charged at R450 an hour.",
+            "sources": [
+              {
+                "start": 886,
+                "end": 986,
+                "text": "The producer may ask for one set of changes to each episode. Anything after that costs R450 an hour."
+              }
+            ]
+          },
+          {
+            "claim": "You are paid R21,600 a month for up to twelve episodes, and R1,900 for each episode above twelve.",
+            "sources": [
+              {
+                "start": 999,
+                "end": 1102,
+                "text": "The retainer is R21,600 a month and covers up to twelve episodes. Every episode above twelve is R1,900."
+              }
+            ]
+          },
+          {
+            "claim": "You send your invoice on the 25th and Klipspring pays by the 7th of the next month; if it pays late, you may pause work until the money arrives.",
+            "sources": [
+              {
+                "start": 1104,
+                "end": 1259,
+                "text": "Thando invoices on the 25th, and Klipspring pays by the 7th of the following month. If Klipspring pays late, Thando may pause work until the money arrives."
+              }
+            ]
+          },
+          {
+            "claim": "If Klipspring ends the retainer partway through a month, nothing is payable for that month, even for episodes already released.",
+            "sources": [
+              {
+                "start": 1261,
+                "end": 1477,
+                "text": "The retainer is earned by finishing the month, so if Klipspring brings the retainer to an end partway through a month, nothing is payable for that month. This is the case even for episodes that have already gone out."
+              }
+            ]
+          },
+          {
+            "claim": "Klipspring owns the raw recordings, show names and artwork, and owns each finished episode once that month's retainer has been paid.",
+            "sources": [
+              {
+                "start": 1497,
+                "end": 1650,
+                "text": "Klipspring owns the raw recordings, the names of the shows and the artwork. It owns each finished episode once the retainer for that month has been paid."
+              }
+            ]
+          },
+          {
+            "claim": "Anything from your own collection of tunes, presets and templates that is used in an episode becomes Klipspring's and stays with the shows if you leave.",
+            "sources": [
+              {
+                "start": 1792,
+                "end": 1953,
+                "text": "Anything from that collection that is heard in an episode, or that is used to make one, is Klipspring's from then on and stays with the shows if Thando moves on."
+              }
+            ]
+          },
+          {
+            "claim": "You are named as editor in the notes of every episode.",
+            "sources": [
+              {
+                "start": 2050,
+                "end": 2106,
+                "text": "Thando is named as editor in the notes of every episode."
+              }
+            ]
+          },
+          {
+            "claim": "You work from home with your own hours and may edit for others; you give two weeks' warning before a holiday, and the retainer drops by R1,800 for each episode someone else edits.",
+            "sources": [
+              {
+                "start": 2122,
+                "end": 2406,
+                "text": "Thando works from home and keeps her own hours. She may edit for other podcasts, radio stations and publishers. She gives two weeks' warning before taking a holiday, and Klipspring finds cover for that time. The retainer is reduced by R1,800 for each episode that somebody else edits."
+              }
+            ]
+          },
+          {
+            "claim": "You keep a copy of every finished episode for 90 days, and if a recording is lost or damaged through your carelessness, the most you have to pay is one month's retainer.",
+            "sources": [
+              {
+                "start": 2421,
+                "end": 2588,
+                "text": "Thando keeps a copy of every finished episode for 90 days. If a recording is lost or damaged through her carelessness, the most she has to pay is one month's retainer."
+              }
+            ]
+          },
+          {
+            "claim": "You keep private things guests say before the recording starts to yourself.",
+            "sources": [
+              {
+                "start": 2792,
+                "end": 2822,
+                "text": "Thando keeps those to herself."
+              }
+            ]
+          },
+          {
+            "claim": "The retainer runs to 31 May 2027.",
+            "sources": [
+              {
+                "start": 2834,
+                "end": 2867,
+                "text": "The retainer runs to 31 May 2027."
+              }
+            ]
+          },
+          {
+            "claim": "If you leave before a twelve-month period is up, you give a month's notice and pay Klipspring R15,000 towards training a new editor.",
+            "sources": [
+              {
+                "start": 3044,
+                "end": 3187,
+                "text": "If Thando wants to go before a twelve-month period is up, she gives a month's notice and pays Klipspring R15,000 towards training a new editor."
+              }
+            ]
+          },
+          {
+            "claim": "Klipspring can end the retainer at any time if the shows change or the budget runs short.",
+            "sources": [
+              {
+                "start": 3189,
+                "end": 3284,
+                "text": "Klipspring may bring the retainer to an end whenever the shows change or the budget runs short."
+              }
+            ]
+          }
+        ],
+        "someDropped": true
+      },
+      "flags": [
+        {
+          "checkId": "losing-earlier-work",
+          "severity": "High",
+          "gist": "They own your presets and tunes",
+          "claim": "Anything from your own collection of tunes, transitions, presets and templates that is used on an episode becomes Klipspring's for good, even after you leave.",
+          "notCovered": "This sentence doesn't mention any payment for handing over your collection.",
+          "dependsOn": "This matters more if your collection is central to how you work.",
+          "sources": [
+            {
+              "start": 1792,
+              "end": 1953,
+              "text": "Anything from that collection that is heard in an episode, or that is used to make one, is Klipspring's from then on and stays with the shows if Thando moves on."
+            }
+          ],
+          "counterOffer": "Thando keeps her collection of opening tunes, transitions, noise-removal presets and session templates. Klipspring may use anything from that collection that is heard in an episode, or that is used to make one, in the shows, but Thando stays the owner of it and may keep using it for other work."
+        },
+        {
+          "checkId": "ending-without-pay",
+          "severity": "High",
+          "gist": "No pay for the month if they end it",
+          "claim": "If Klipspring ends the retainer partway through a month, you get nothing for that month, even for episodes that have already gone out.",
+          "notCovered": "These sentences don't mention a deadline for telling you it is ending.",
+          "dependsOn": "This matters more if you have already done much of the month's work.",
+          "sources": [
+            {
+              "start": 1261,
+              "end": 1414,
+              "text": "The retainer is earned by finishing the month, so if Klipspring brings the retainer to an end partway through a month, nothing is payable for that month."
+            },
+            {
+              "start": 1415,
+              "end": 1477,
+              "text": "This is the case even for episodes that have already gone out."
+            }
+          ],
+          "counterOffer": "If Klipspring brings the retainer to an end partway through a month, Klipspring pays for the episodes finished and for any episodes that have already gone out, worked out at R1,900 per episode."
+        },
+        {
+          "checkId": "renewal-or-exit-fee",
+          "severity": "Medium",
+          "gist": "Auto-renews for 12 months",
+          "claim": "The retainer renews itself for another twelve months each year unless you tell Klipspring by the end of February that it should not.",
+          "notCovered": "This sentence doesn't mention how the notice must be given.",
+          "dependsOn": "This matters more if you might forget the February deadline.",
+          "sources": [
+            {
+              "start": 2869,
+              "end": 3042,
+              "text": "On that date, and on the same date in every later year, it starts again for twelve more months unless one of us has told the other by the end of February that it should not."
+            }
+          ],
+          "counterOffer": "On 31 May 2027, and on the same date in every later year, the retainer starts again for twelve more months if both of us agree to it in writing."
+        },
+        {
+          "checkId": "renewal-or-exit-fee",
+          "severity": "Medium",
+          "gist": "R15,000 fee for leaving early",
+          "claim": "If you leave before the twelve-month period is up, you must give a month's notice and pay Klipspring R15,000.",
+          "notCovered": "This sentence doesn't mention whether the fee is reduced the longer you stay.",
+          "dependsOn": "This matters more if you want or need to leave early.",
+          "sources": [
+            {
+              "start": 3044,
+              "end": 3187,
+              "text": "If Thando wants to go before a twelve-month period is up, she gives a month's notice and pays Klipspring R15,000 towards training a new editor."
+            }
+          ],
+          "counterOffer": "If Thando wants to go, she gives Klipspring 30 days' notice and pays nothing for leaving."
+        },
+        {
+          "checkId": "short-notice-ending",
+          "severity": "Low",
+          "gist": "They can end it any time",
+          "claim": "Klipspring can end the retainer at any time if the shows change or the budget runs short.",
+          "notCovered": "This sentence doesn't mention any notice period before it ends.",
+          "dependsOn": "This matters more if you rely on this retainer for your income.",
+          "sources": [
+            {
+              "start": 3189,
+              "end": 3284,
+              "text": "Klipspring may bring the retainer to an end whenever the shows change or the budget runs short."
+            }
+          ],
+          "counterOffer": "Klipspring may bring the retainer to an end if the shows change or the budget runs short, by giving Thando 30 days' notice and paying for all work done up to the end date."
+        }
+      ],
+      "droppedClaims": "none",
+      "noSeriousRisks": false,
+      "checks": [
+        {
+          "id": "unlimited-liability",
+          "text": "Unlimited liability: no cap on what the freelancer may have to pay"
+        },
+        {
+          "id": "losing-earlier-work",
+          "text": "Losing earlier work: the client takes ownership of things made before this job"
+        },
+        {
+          "id": "late-payment",
+          "text": "Payment later than 30 days after invoice, or only once the client is paid"
+        },
+        {
+          "id": "ownership-before-payment",
+          "text": "Ownership passes to the client before they have paid"
+        },
+        {
+          "id": "non-compete",
+          "text": "Non-compete: limits who else the freelancer may work for"
+        },
+        {
+          "id": "ending-without-pay",
+          "text": "Client can end the job without paying for work already done"
+        },
+        {
+          "id": "short-notice-ending",
+          "text": "Client can end the job at short notice, with payment for work done"
+        },
+        {
+          "id": "client-changes-terms",
+          "text": "Client can change the terms on their own"
+        },
+        {
+          "id": "private-arbitration",
+          "text": "Disputes must go to private arbitration, or no group claims"
+        },
+        {
+          "id": "renewal-or-exit-fee",
+          "text": "Automatic renewal or a fee for leaving"
+        }
+      ],
+      "untuned": false
+    }
+  }
+}
