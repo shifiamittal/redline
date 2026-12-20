@@ -1,0 +1,31 @@
+{
+  "kind": "unanswerable",
+  "number": 1,
+  "question": "Will my name be printed in the manuals?",
+  "agreement": "05-instrument-manual-translator",
+  "startedAt": "2026-12-20T18:14:19.550Z",
+  "seconds": 1.666,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.666,
+      "cost": 0.000143335,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 3149,
+        "outputTokens": 28,
+        "reasoningTokens": 0,
+        "cost": 0.000143335
+      },
+      "reply": "{\"coverage\": \"none\", \"unanswered\": [\"whether your name will be printed in the manuals\"], \"claims\": []}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "not-answered"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "startedAt": "2026-12-20T18:14:06.878Z",
+  "commit": "6f45ecb4743808976931a59c0c7ffcf5e751b6ca",
+  "model": "z-ai/glm-5.3-flash",
+  "fingerprint": "a42159ee8439aff300f997382783b0b57f7a812575d566a5716ba6021d569fac",
+  "settings": {
+    "provider": "fireworks, no fallback",
+    "reasoningEffort": "low",
+    "temperature": 0,
+    "output": "JSON schema, strict",
+    "maxReplyTokens": 16000,
+    "redLines": [
+      "late-payment",
+      "ownership-before-payment",
+      "non-compete",
+      "ending-without-pay",
+      "short-notice-ending",
+      "client-changes-terms",
+      "private-arbitration",
+      "renewal-or-exit-fee"
+    ]
+  },
+  "unfinished": []
+}

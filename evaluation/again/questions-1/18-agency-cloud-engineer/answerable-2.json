@@ -1,0 +1,44 @@
+{
+  "kind": "answerable",
+  "number": 2,
+  "question": "Where can I take the Agency to court?",
+  "agreement": "18-agency-cloud-engineer",
+  "startedAt": "2026-12-20T18:15:00.040Z",
+  "seconds": 1.664,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.661,
+      "cost": 0.00032486,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 5386,
+        "outputTokens": 83,
+        "reasoningTokens": 0,
+        "cost": 0.00032486
+      },
+      "reply": "{\"coverage\": \"all\", \"unanswered\": [], \"claims\": [{\"quotes\": [\"A dispute that is not resolved in that way may be brought by either party in the state or federal courts located in Cook County, Illinois.\"], \"definitions\": [], \"claim\": \"You can bring a dispute that informal resolution has not settled in the state or federal courts located in Cook County, Illinois.\"}]}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "answered",
+      "claims": [
+        {
+          "claim": "You can bring a dispute that informal resolution has not settled in the state or federal courts located in Cook County, Illinois.",
+          "sources": [
+            {
+              "start": 13612,
+              "end": 13750,
+              "text": "A dispute that is not resolved in that way may be brought by either party in the state or federal courts located in Cook County, Illinois."
+            }
+          ]
+        }
+      ],
+      "partial": false
+    }
+  }
+}

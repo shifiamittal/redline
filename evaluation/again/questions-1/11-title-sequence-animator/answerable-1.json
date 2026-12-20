@@ -1,0 +1,44 @@
+{
+  "kind": "answerable",
+  "number": 1,
+  "question": "When do I get paid after I send an invoice?",
+  "agreement": "11-title-sequence-animator",
+  "startedAt": "2026-12-20T18:14:38.783Z",
+  "seconds": 1.506,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.503,
+      "cost": 0.00032656,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 5452,
+        "outputTokens": 70,
+        "reasoningTokens": 0,
+        "cost": 0.00032656
+      },
+      "reply": "{\"coverage\": \"all\", \"unanswered\": [], \"claims\": [{\"quotes\": [\"Each installment shall be due twenty (20) days after the Producer receives the Animator's invoice for the applicable stage.\"], \"definitions\": [], \"claim\": \"The producer pays each installment 20 days after receiving your invoice for that stage.\"}]}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "answered",
+      "claims": [
+        {
+          "claim": "The producer pays each installment 20 days after receiving your invoice for that stage.",
+          "sources": [
+            {
+              "start": 5049,
+              "end": 5172,
+              "text": "Each installment shall be due twenty (20) days after the Producer receives the Animator's invoice for the applicable stage."
+            }
+          ]
+        }
+      ],
+      "partial": false
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "kind": "unanswerable",
+  "number": 3,
+  "question": "Is there a minimum fee for a very small job?",
+  "agreement": "05-instrument-manual-translator",
+  "startedAt": "2026-12-20T18:14:20.658Z",
+  "seconds": 1.121,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.121,
+      "cost": 0.00014286,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 3136,
+        "outputTokens": 30,
+        "reasoningTokens": 0,
+        "cost": 0.00014286
+      },
+      "reply": "{\"coverage\": \"none\", \"unanswered\": [\"whether there is a minimum fee for a very small job\"], \"claims\": []}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "not-answered"
+    }
+  }
+}

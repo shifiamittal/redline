@@ -1,0 +1,31 @@
+{
+  "kind": "unanswerable",
+  "number": 2,
+  "question": "How much notice will you give me before a job's deadline?",
+  "agreement": "05-instrument-manual-translator",
+  "startedAt": "2026-12-20T18:14:19.553Z",
+  "seconds": 1.102,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.102,
+      "cost": 0.00014501,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 3168,
+        "outputTokens": 29,
+        "reasoningTokens": 0,
+        "cost": 0.00014501
+      },
+      "reply": "{\"coverage\": \"none\", \"unanswered\": [\"how much notice you get before a job's deadline\"], \"claims\": []}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "not-answered"
+    }
+  }
+}

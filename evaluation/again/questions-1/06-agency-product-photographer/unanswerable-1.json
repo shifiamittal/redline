@@ -1,0 +1,31 @@
+{
+  "kind": "unanswerable",
+  "number": 1,
+  "question": "Who pays if my camera is damaged during a shoot?",
+  "agreement": "06-agency-product-photographer",
+  "startedAt": "2026-12-20T18:14:22.751Z",
+  "seconds": 1.181,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.181,
+      "cost": 0.000152185,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 3257,
+        "outputTokens": 31,
+        "reasoningTokens": 0,
+        "cost": 0.000152185
+      },
+      "reply": "{\"coverage\": \"none\", \"unanswered\": [\"who pays if the photographer's camera is damaged during a shoot\"], \"claims\": []}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "not-answered"
+    }
+  }
+}

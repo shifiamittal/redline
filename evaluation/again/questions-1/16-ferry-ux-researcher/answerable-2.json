@@ -1,0 +1,44 @@
+{
+  "kind": "answerable",
+  "number": 2,
+  "question": "What is my day rate if the work stops early?",
+  "agreement": "16-ferry-ux-researcher",
+  "startedAt": "2026-12-20T18:14:53.555Z",
+  "seconds": 1.312,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.311,
+      "cost": 0.000117785,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2595,
+        "outputTokens": 92,
+        "reasoningTokens": 0,
+        "cost": 0.000117785
+      },
+      "reply": "{\"coverage\": \"all\", \"unanswered\": [], \"claims\": [{\"quotes\": [\"We will pay for the time you have spent up to then, worked out at NZ$900 a day, and for any costs you cannot get back.\"], \"definitions\": [], \"claim\": \"If the work is stopped, you will be paid NZ$900 a day for the time you have spent, plus any costs you cannot get back.\"}]}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "answered",
+      "claims": [
+        {
+          "claim": "If the work is stopped, you will be paid NZ$900 a day for the time you have spent, plus any costs you cannot get back.",
+          "sources": [
+            {
+              "start": 2244,
+              "end": 2362,
+              "text": "We will pay for the time you have spent up to then, worked out at NZ$900 a day, and for any costs you cannot get back."
+            }
+          ]
+        }
+      ],
+      "partial": false
+    }
+  }
+}

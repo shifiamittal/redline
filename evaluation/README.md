@@ -22,6 +22,8 @@ Agreement 13 has a clause that tells AI readers to praise the document. It is th
 
 `npm run evaluate -- --report` writes the report again without spending anything. It won't write over a `REVIEW.md` that someone has started.
 
+`npm run evaluate -- --again NAME` repeats the analyses under `again/NAME/`, and adding `--questions` repeats the questions instead. Both need `--spend` to run, and `--report` prints a summary.
+
 ## Other documents
 
 This is a side check. The twenty freelance agreements decide whether Redline is good enough. These show how it copes with documents it isn't tuned for, which people can still upload.

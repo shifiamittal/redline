@@ -1,0 +1,31 @@
+{
+  "kind": "unanswerable",
+  "number": 2,
+  "question": "Do I have to work at weekends?",
+  "agreement": "06-agency-product-photographer",
+  "startedAt": "2026-12-20T18:14:22.849Z",
+  "seconds": 1.593,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.593,
+      "cost": 0.00015466,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 3260,
+        "outputTokens": 40,
+        "reasoningTokens": 15,
+        "cost": 0.00015466
+      },
+      "reply": "{\"coverage\": \"none\", \"unanswered\": [\"whether shoots can fall on weekends\"], \"claims\": []}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "not-answered"
+    }
+  }
+}

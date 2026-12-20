@@ -1,0 +1,44 @@
+{
+  "kind": "answerable",
+  "number": 2,
+  "question": "How many rounds of changes are included?",
+  "agreement": "03-oat-company-copywriter",
+  "startedAt": "2026-12-20T18:14:15.679Z",
+  "seconds": 1.734,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.72,
+      "cost": 0.00011466,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2690,
+        "outputTokens": 51,
+        "reasoningTokens": 0,
+        "cost": 0.00011466
+      },
+      "reply": "{\"coverage\": \"all\", \"unanswered\": [], \"claims\": [{\"quotes\": [\"Two rounds of changes are part of the price.\"], \"definitions\": [], \"claim\": \"Two rounds of changes are included in the price.\"}]}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "answered",
+      "claims": [
+        {
+          "claim": "Two rounds of changes are included in the price.",
+          "sources": [
+            {
+              "start": 1254,
+              "end": 1298,
+              "text": "Two rounds of changes are part of the price."
+            }
+          ]
+        }
+      ],
+      "partial": false
+    }
+  }
+}

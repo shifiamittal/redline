@@ -1,0 +1,31 @@
+{
+  "kind": "unanswerable",
+  "number": 3,
+  "question": "Will you pay my train fare if I come to Cork for a meeting?",
+  "agreement": "03-oat-company-copywriter",
+  "startedAt": "2026-12-20T18:14:14.380Z",
+  "seconds": 1.299,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.299,
+      "cost": 0.000109385,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2703,
+        "outputTokens": 26,
+        "reasoningTokens": 0,
+        "cost": 0.000109385
+      },
+      "reply": "{\"coverage\": \"none\", \"unanswered\": [\"whether travel costs for meetings are paid\"], \"claims\": []}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "not-answered"
+    }
+  }
+}

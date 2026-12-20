@@ -1,0 +1,31 @@
+{
+  "kind": "unanswerable",
+  "number": 1,
+  "question": "What file format should the final animation be delivered in?",
+  "agreement": "11-title-sequence-animator",
+  "startedAt": "2026-12-20T18:14:36.834Z",
+  "seconds": 1.47,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.47,
+      "cost": 0.000315585,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 5449,
+        "outputTokens": 27,
+        "reasoningTokens": 0,
+        "cost": 0.000315585
+      },
+      "reply": "{\"coverage\": \"none\", \"unanswered\": [\"the file format for delivering the final animation\"], \"claims\": []}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "not-answered"
+    }
+  }
+}

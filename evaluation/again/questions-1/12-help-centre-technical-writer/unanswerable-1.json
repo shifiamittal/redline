@@ -1,0 +1,31 @@
+{
+  "kind": "unanswerable",
+  "number": 1,
+  "question": "Do I get paid for a day when your systems are down and I can't work?",
+  "agreement": "12-help-centre-technical-writer",
+  "startedAt": "2026-12-20T18:14:39.692Z",
+  "seconds": 1.213,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.213,
+      "cost": 0.000117185,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2787,
+        "outputTokens": 32,
+        "reasoningTokens": 0,
+        "cost": 0.000117185
+      },
+      "reply": "{\"coverage\": \"none\", \"unanswered\": [\"whether you are paid when systems are down and you can't work\"], \"claims\": []}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "not-answered"
+    }
+  }
+}

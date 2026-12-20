@@ -1,0 +1,31 @@
+{
+  "kind": "unanswerable",
+  "number": 2,
+  "question": "Who pays if someone filmed in my video makes a claim?",
+  "agreement": "13-social-video-contributor-terms",
+  "startedAt": "2026-12-20T18:14:43.062Z",
+  "seconds": 1.409,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.409,
+      "cost": 0.00014281,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 3052,
+        "outputTokens": 55,
+        "reasoningTokens": 24,
+        "cost": 0.00014281
+      },
+      "reply": "{\"coverage\": \"none\", \"unanswered\": [\"who pays if a person filmed in the video makes a claim\"], \"claims\": []}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "not-answered"
+    }
+  }
+}

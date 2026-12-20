@@ -1,0 +1,44 @@
+{
+  "kind": "answerable",
+  "number": 1,
+  "question": "Does my pay depend on the grant?",
+  "agreement": "20-forklift-course-designer",
+  "startedAt": "2026-12-20T18:15:07.299Z",
+  "seconds": 1.528,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.525,
+      "cost": 0.00023611,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 4226,
+        "outputTokens": 76,
+        "reasoningTokens": 0,
+        "cost": 0.00023611
+      },
+      "reply": "{\"coverage\": \"all\", \"unanswered\": [], \"claims\": [{\"quotes\": [\"The course is supported by a grant, but the Trust will pay the Designer whether or not it receives the grant.\"], \"definitions\": [], \"claim\": \"Your pay does not depend on the grant: the trust will pay you whether or not it receives the grant.\"}]}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "answered",
+      "claims": [
+        {
+          "claim": "Your pay does not depend on the grant: the trust will pay you whether or not it receives the grant.",
+          "sources": [
+            {
+              "start": 3752,
+              "end": 3861,
+              "text": "The course is supported by a grant, but the Trust will pay the Designer whether or not it receives the grant."
+            }
+          ]
+        }
+      ],
+      "partial": false
+    }
+  }
+}

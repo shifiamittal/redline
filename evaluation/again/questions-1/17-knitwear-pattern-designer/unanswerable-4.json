@@ -1,0 +1,44 @@
+{
+  "kind": "unanswerable",
+  "number": 4,
+  "question": "What do I charge for a new request?",
+  "agreement": "17-knitwear-pattern-designer",
+  "startedAt": "2026-12-20T18:14:54.972Z",
+  "seconds": 1.486,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.485,
+      "cost": 0.000115335,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2619,
+        "outputTokens": 75,
+        "reasoningTokens": 20,
+        "cost": 0.000115335
+      },
+      "reply": "{\"coverage\": \"all\", \"unanswered\": [], \"claims\": [{\"quotes\": [\"New requests are quoted separately.\"], \"definitions\": [], \"claim\": \"New requests are quoted separately, so there is no set price for them in the contract.\"}]}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "answered",
+      "claims": [
+        {
+          "claim": "New requests are quoted separately, so there is no set price for them in the contract.",
+          "sources": [
+            {
+              "start": 1278,
+              "end": 1313,
+              "text": "New requests are quoted separately."
+            }
+          ]
+        }
+      ],
+      "partial": false
+    }
+  }
+}

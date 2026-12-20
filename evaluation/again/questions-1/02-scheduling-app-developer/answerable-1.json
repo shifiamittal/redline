@@ -1,0 +1,44 @@
+{
+  "kind": "answerable",
+  "number": 1,
+  "question": "How long after I send an invoice should I be paid?",
+  "agreement": "02-scheduling-app-developer",
+  "startedAt": "2026-12-20T18:14:12.355Z",
+  "seconds": 2.023,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 2.02,
+      "cost": 0.00022556,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 4132,
+        "outputTokens": 62,
+        "reasoningTokens": 0,
+        "cost": 0.00022556
+      },
+      "reply": "{\"coverage\": \"all\", \"unanswered\": [], \"claims\": [{\"quotes\": [\"Company shall pay each properly submitted invoice within thirty (30) days of receipt.\"], \"definitions\": [], \"claim\": \"The company pays each properly submitted invoice within 30 days of receiving it.\"}]}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "answered",
+      "claims": [
+        {
+          "claim": "The company pays each properly submitted invoice within 30 days of receiving it.",
+          "sources": [
+            {
+              "start": 2257,
+              "end": 2342,
+              "text": "Company shall pay each properly submitted invoice within thirty (30) days of receipt."
+            }
+          ]
+        }
+      ],
+      "partial": false
+    }
+  }
+}

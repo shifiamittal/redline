@@ -1,0 +1,44 @@
+{
+  "kind": "answerable",
+  "number": 2,
+  "question": "Can I keep my own style guide?",
+  "agreement": "12-help-centre-technical-writer",
+  "startedAt": "2026-12-20T18:14:42.102Z",
+  "seconds": 1.392,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.392,
+      "cost": 0.00012976,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2798,
+        "outputTokens": 79,
+        "reasoningTokens": 0,
+        "cost": 0.00012976
+      },
+      "reply": "{\"coverage\": \"all\", \"unanswered\": [], \"claims\": [{\"quotes\": [\"If you use your own templates, style guide or checklists, they stay yours, and we may keep using the articles that were made with them.\"], \"definitions\": [], \"claim\": \"Your own style guide stays yours, and the client may keep using articles made with it.\"}]}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "answered",
+      "claims": [
+        {
+          "claim": "Your own style guide stays yours, and the client may keep using articles made with it.",
+          "sources": [
+            {
+              "start": 1590,
+              "end": 1725,
+              "text": "If you use your own templates, style guide or checklists, they stay yours, and we may keep using the articles that were made with them."
+            }
+          ]
+        }
+      ],
+      "partial": false
+    }
+  }
+}

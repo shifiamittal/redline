@@ -1,0 +1,49 @@
+{
+  "kind": "unanswerable",
+  "number": 3,
+  "question": "Can I get a pay rise when the retainer starts again after a year?",
+  "agreement": "19-podcast-editor-retainer",
+  "startedAt": "2026-12-20T18:15:01.705Z",
+  "seconds": 2.985,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 2.982,
+      "cost": 0.000172235,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2811,
+        "outputTokens": 245,
+        "reasoningTokens": 126,
+        "cost": 0.000172235
+      },
+      "reply": "{\"coverage\": \"all\", \"unanswered\": [], \"claims\": [{\"quotes\": [\"We can change this agreement if we both sign the change.\", \"On that date, and on the same date in every later year, it starts again for twelve more months unless one of us has told the other by the end of February that it should not.\"], \"definitions\": [], \"claim\": \"The retainer amount can only change if you and Klipspring both sign a change to the agreement. The contract does not raise the pay automatically when the retainer starts again.\"}]}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "answered",
+      "claims": [
+        {
+          "claim": "The retainer amount can only change if you and Klipspring both sign a change to the agreement. The contract does not raise the pay automatically when the retainer starts again.",
+          "sources": [
+            {
+              "start": 3303,
+              "end": 3359,
+              "text": "We can change this agreement if we both sign the change."
+            },
+            {
+              "start": 2869,
+              "end": 3042,
+              "text": "On that date, and on the same date in every later year, it starts again for twelve more months unless one of us has told the other by the end of February that it should not."
+            }
+          ]
+        }
+      ],
+      "partial": false
+    }
+  }
+}

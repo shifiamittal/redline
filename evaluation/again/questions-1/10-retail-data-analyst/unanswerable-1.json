@@ -1,0 +1,31 @@
+{
+  "kind": "unanswerable",
+  "number": 1,
+  "question": "Will the Company pay for training courses in its software?",
+  "agreement": "10-retail-data-analyst",
+  "startedAt": "2026-12-20T18:14:33.719Z",
+  "seconds": 1.176,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.176,
+      "cost": 0.000175835,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 3579,
+        "outputTokens": 29,
+        "reasoningTokens": 0,
+        "cost": 0.000175835
+      },
+      "reply": "{\"coverage\": \"none\", \"unanswered\": [\"whether the Company pays for training courses in its software\"], \"claims\": []}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "not-answered"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "kind": "unanswerable",
+  "number": 3,
+  "question": "Do I have to present the report to your board in person?",
+  "agreement": "16-ferry-ux-researcher",
+  "startedAt": "2026-12-20T18:14:52.160Z",
+  "seconds": 1.393,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.393,
+      "cost": 0.00010311,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2606,
+        "outputTokens": 30,
+        "reasoningTokens": 0,
+        "cost": 0.00010311
+      },
+      "reply": "{\"coverage\": \"none\", \"unanswered\": [\"whether you must present the report to the board in person\"], \"claims\": []}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "not-answered"
+    }
+  }
+}

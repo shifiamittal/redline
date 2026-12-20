@@ -1,0 +1,31 @@
+{
+  "kind": "unanswerable",
+  "number": 2,
+  "question": "What happens if bad weather stops filming?",
+  "agreement": "04-mine-safety-video-order",
+  "startedAt": "2026-12-20T18:14:17.415Z",
+  "seconds": 2.137,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 2.137,
+      "cost": 0.00013536,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2996,
+        "outputTokens": 42,
+        "reasoningTokens": 16,
+        "cost": 0.00013536
+      },
+      "reply": "{\"coverage\": \"none\", \"unanswered\": [\"what happens if bad weather stops filming\"], \"claims\": []}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "not-answered"
+    }
+  }
+}

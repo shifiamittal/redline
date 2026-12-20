@@ -1,0 +1,31 @@
+{
+  "kind": "unanswerable",
+  "number": 1,
+  "question": "What happens if I miss a deadline?",
+  "agreement": "03-oat-company-copywriter",
+  "startedAt": "2026-12-20T18:14:13.136Z",
+  "seconds": 1.812,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.812,
+      "cost": 0.000116485,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2681,
+        "outputTokens": 61,
+        "reasoningTokens": 35,
+        "cost": 0.000116485
+      },
+      "reply": "{\"coverage\": \"none\", \"unanswered\": [\"what happens if you miss a deadline\"], \"claims\": []}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "not-answered"
+    }
+  }
+}

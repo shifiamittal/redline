@@ -1,0 +1,31 @@
+{
+  "kind": "unanswerable",
+  "number": 4,
+  "question": "Will I be paid extra if a shoot runs past the normal working day?",
+  "agreement": "06-agency-product-photographer",
+  "startedAt": "2026-12-20T18:14:23.934Z",
+  "seconds": 1.261,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.261,
+      "cost": 0.000152685,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 3267,
+        "outputTokens": 30,
+        "reasoningTokens": 0,
+        "cost": 0.000152685
+      },
+      "reply": "{\"coverage\": \"none\", \"unanswered\": [\"extra pay if a shoot runs past the normal working day\"], \"claims\": []}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "not-answered"
+    }
+  }
+}

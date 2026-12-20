@@ -1,0 +1,44 @@
+{
+  "kind": "answerable",
+  "number": 1,
+  "question": "How much warning will I get before an office visit?",
+  "agreement": "10-retail-data-analyst",
+  "startedAt": "2026-12-20T18:14:35.349Z",
+  "seconds": 1.484,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.483,
+      "cost": 0.00018786,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 3576,
+        "outputTokens": 78,
+        "reasoningTokens": 0,
+        "cost": 0.00018786
+      },
+      "reply": "{\"coverage\": \"all\", \"unanswered\": [], \"claims\": [{\"quotes\": [\"Where a Work Order requires attendance at the Company's office, the Company shall give at least five days' notice of each visit.\"], \"definitions\": [], \"claim\": \"The company must give you at least five days' notice of each office visit that a Work Order requires.\"}]}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "answered",
+      "claims": [
+        {
+          "claim": "The company must give you at least five days' notice of each office visit that a Work Order requires.",
+          "sources": [
+            {
+              "start": 1870,
+              "end": 1998,
+              "text": "Where a Work Order requires attendance at the Company's office, the Company shall give at least five days' notice of each visit."
+            }
+          ]
+        }
+      ],
+      "partial": false
+    }
+  }
+}

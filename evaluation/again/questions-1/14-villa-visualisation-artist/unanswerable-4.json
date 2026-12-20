@@ -1,0 +1,31 @@
+{
+  "kind": "unanswerable",
+  "number": 4,
+  "question": "Do I have to visit the building site?",
+  "agreement": "14-villa-visualisation-artist",
+  "startedAt": "2026-12-20T18:14:47.304Z",
+  "seconds": 1.096,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.096,
+      "cost": 0.00013226,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 3008,
+        "outputTokens": 26,
+        "reasoningTokens": 0,
+        "cost": 0.00013226
+      },
+      "reply": "{\"coverage\": \"none\", \"unanswered\": [\"whether you must visit the building site\"], \"claims\": []}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "not-answered"
+    }
+  }
+}

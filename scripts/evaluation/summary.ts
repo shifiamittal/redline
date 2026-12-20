@@ -1,6 +1,6 @@
-import { callsIn, totalCost } from "./results.ts";
-import type { Result } from "./results.ts";
-import { claimProblems, findRisk, flagsIn } from "./score.ts";
+import { callsIn, idOf, totalCost } from "./results.ts";
+import type { QuestionResult, Result } from "./results.ts";
+import { claimProblems, findRisk, flagsIn, isExpected } from "./score.ts";
 import { checkFor } from "./set.ts";
 import type { Agreement } from "./set.ts";
 
@@ -28,5 +28,25 @@ export function describeRuns(results: Result[], agreements: Agreement[]): string
     ...findings.filter(({ verdict }) => verdict !== "right").map(({ agreement, run, risk, verdict }) => `  ${agreement}/run-${run} ${risk.id}: ${verdict}`),
     ...falseHigh.map(({ id, flag }) => `  ${id} High under ${flag.checkId}: ${flag.claim}`),
     ...leftOut(runs).map(({ result }) => `  ${result.agreement}/run-${result.kind === "analysis" ? result.run : ""} left something serious out`),
+  ].join("\n");
+}
+
+/** How many questions came out as they should, with each one that didn't. */
+export function describeQuestions(results: Result[]): string {
+  const questions = results.filter((result): result is QuestionResult => result.kind !== "analysis");
+  const right = (kind: QuestionResult["kind"]) => {
+    const asked = questions.filter((result) => result.kind === kind);
+    return `${asked.filter(isExpected).length} of ${asked.length}`;
+  };
+  return [
+    `Questions the agreement doesn't answer, met with "it does not say": ${right("unanswerable")}`,
+    `Questions it does answer, answered: ${right("answerable")}`,
+    `Cost: $${totalCost(callsIn(results, null)).toFixed(4)}`,
+    ...questions.filter((result) => !isExpected(result)).flatMap((result) => {
+      const { outcome } = result;
+      const came = outcome.ok ? outcome.answer.outcome : `error (${outcome.reason})`;
+      const claims = outcome.ok && outcome.answer.outcome === "answered" ? outcome.answer.claims : [];
+      return [`  ${idOf(result)}: ${came}. "${result.question}"`, ...claims.map(({ claim }) => `    ${claim}`)];
+    }),
   ].join("\n");
 }

@@ -1,0 +1,44 @@
+{
+  "kind": "answerable",
+  "number": 2,
+  "question": "How many free revisions do I have to do?",
+  "agreement": "09-game-composer",
+  "startedAt": "2026-12-20T18:14:33.236Z",
+  "seconds": 1.268,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.266,
+      "cost": 0.00016771,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 3294,
+        "outputTokens": 82,
+        "reasoningTokens": 0,
+        "cost": 0.00016771
+      },
+      "reply": "{\"coverage\": \"all\", \"unanswered\": [], \"claims\": [{\"quotes\": [\"The Composer makes up to three revisions of each piece without extra charge. Further revisions are charged at SEK 750 an hour.\"], \"definitions\": [], \"claim\": \"You do up to three free revisions of each piece. Revisions beyond that are charged at SEK 750 an hour.\"}]}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "answered",
+      "claims": [
+        {
+          "claim": "You do up to three free revisions of each piece. Revisions beyond that are charged at SEK 750 an hour.",
+          "sources": [
+            {
+              "start": 1978,
+              "end": 2104,
+              "text": "The Composer makes up to three revisions of each piece without extra charge. Further revisions are charged at SEK 750 an hour."
+            }
+          ]
+        }
+      ],
+      "partial": false
+    }
+  }
+}

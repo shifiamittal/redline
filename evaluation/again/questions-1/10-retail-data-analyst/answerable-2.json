@@ -1,0 +1,49 @@
+{
+  "kind": "answerable",
+  "number": 2,
+  "question": "Do I keep the code I had before this project?",
+  "agreement": "10-retail-data-analyst",
+  "startedAt": "2026-12-20T18:14:36.127Z",
+  "seconds": 1.593,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.592,
+      "cost": 0.00020126,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 3588,
+        "outputTokens": 128,
+        "reasoningTokens": 0,
+        "cost": 0.00020126
+      },
+      "reply": "{\"coverage\": \"all\", \"unanswered\": [], \"claims\": [{\"quotes\": [\"Pre-Existing Items remain the property of the Consultant, and the Company receives a non-exclusive, perpetual licence to use any Pre-Existing Item that is embedded in a Deliverable.\"], \"definitions\": [\"\\\"Pre-Existing Items\\\" means code, templates and methods which the Consultant owned before the relevant Work Order or creates independently of it.\"], \"claim\": \"You keep the code you owned before the project, and the company gets a non-exclusive, perpetual licence to use any of it that is built into a deliverable.\"}]}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "answered",
+      "claims": [
+        {
+          "claim": "You keep the code you owned before the project, and the company gets a non-exclusive, perpetual licence to use any of it that is built into a deliverable.",
+          "sources": [
+            {
+              "start": 4305,
+              "end": 4486,
+              "text": "Pre-Existing Items remain the property of the Consultant, and the Company receives a non-exclusive, perpetual licence to use any Pre-Existing Item that is embedded in a Deliverable."
+            },
+            {
+              "start": 1018,
+              "end": 1162,
+              "text": "\"Pre-Existing Items\" means code, templates and methods which the Consultant owned before the relevant Work Order or creates independently of it."
+            }
+          ]
+        }
+      ],
+      "partial": false
+    }
+  }
+}

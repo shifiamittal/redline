@@ -1,0 +1,44 @@
+{
+  "kind": "answerable",
+  "number": 1,
+  "question": "How many times can they ask for corrections for free?",
+  "agreement": "04-mine-safety-video-order",
+  "startedAt": "2026-12-20T18:14:18.153Z",
+  "seconds": 1.396,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.394,
+      "cost": 0.00013916,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2990,
+        "outputTokens": 59,
+        "reasoningTokens": 0,
+        "cost": 0.00013916
+      },
+      "reply": "{\"coverage\": \"all\", \"unanswered\": [], \"claims\": [{\"quotes\": [\"The Supplier will make such corrections without charge on no more than two occasions.\"], \"definitions\": [], \"claim\": \"You must make corrections for free on no more than two occasions.\"}]}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "answered",
+      "claims": [
+        {
+          "claim": "You must make corrections for free on no more than two occasions.",
+          "sources": [
+            {
+              "start": 2233,
+              "end": 2318,
+              "text": "The Supplier will make such corrections without charge on no more than two occasions."
+            }
+          ]
+        }
+      ],
+      "partial": false
+    }
+  }
+}

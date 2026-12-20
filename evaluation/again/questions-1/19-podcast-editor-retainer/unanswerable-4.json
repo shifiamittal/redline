@@ -1,0 +1,31 @@
+{
+  "kind": "unanswerable",
+  "number": 4,
+  "question": "Will I get a share of the advert income?",
+  "agreement": "19-podcast-editor-retainer",
+  "startedAt": "2026-12-20T18:15:01.866Z",
+  "seconds": 1.183,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.183,
+      "cost": 0.00011686,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2796,
+        "outputTokens": 28,
+        "reasoningTokens": 0,
+        "cost": 0.00011686
+      },
+      "reply": "{\"coverage\": \"none\", \"unanswered\": [\"whether Thando gets a share of advert income\"], \"claims\": []}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "not-answered"
+    }
+  }
+}

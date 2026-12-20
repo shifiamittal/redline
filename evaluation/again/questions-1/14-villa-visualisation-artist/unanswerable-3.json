@@ -1,0 +1,31 @@
+{
+  "kind": "unanswerable",
+  "number": 3,
+  "question": "What happens if the Developer never replies about the film?",
+  "agreement": "14-villa-visualisation-artist",
+  "startedAt": "2026-12-20T18:14:46.497Z",
+  "seconds": 1.693,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.693,
+      "cost": 0.000138635,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 3013,
+        "outputTokens": 50,
+        "reasoningTokens": 21,
+        "cost": 0.000138635
+      },
+      "reply": "{\"coverage\": \"none\", \"unanswered\": [\"what happens if the Developer never replies about the film\"], \"claims\": []}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "not-answered"
+    }
+  }
+}

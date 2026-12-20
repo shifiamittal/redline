@@ -1,0 +1,31 @@
+{
+  "kind": "unanswerable",
+  "number": 1,
+  "question": "How long does the Buyer have to approve my script?",
+  "agreement": "04-mine-safety-video-order",
+  "startedAt": "2026-12-20T18:14:16.240Z",
+  "seconds": 1.911,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.911,
+      "cost": 0.000135485,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2981,
+        "outputTokens": 47,
+        "reasoningTokens": 19,
+        "cost": 0.000135485
+      },
+      "reply": "{\"coverage\": \"none\", \"unanswered\": [\"how long the Buyer has to approve the script\"], \"claims\": []}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "not-answered"
+    }
+  }
+}

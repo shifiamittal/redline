@@ -1,0 +1,49 @@
+{
+  "kind": "answerable",
+  "number": 1,
+  "question": "Can I sell an article that you decide not to publish?",
+  "agreement": "03-oat-company-copywriter",
+  "startedAt": "2026-12-20T18:14:15.677Z",
+  "seconds": 1.74,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 1.739,
+      "cost": 0.00013291,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2700,
+        "outputTokens": 121,
+        "reasoningTokens": 0,
+        "cost": 0.00013291
+      },
+      "reply": "{\"coverage\": \"all\", \"unanswered\": [], \"claims\": [{\"quotes\": [\"We plan more than we publish, so if a piece doesn't make the cut we won't owe you anything for it, even when you've finished it and done the changes we asked for.\", \"In that case the piece is yours and you're welcome to sell it to somebody else.\"], \"definitions\": [], \"claim\": \"If the company decides not to publish a piece, you owe nothing is owed to you, the piece stays yours, and you can sell it to somebody else.\"}]}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "answered",
+      "claims": [
+        {
+          "claim": "If the company decides not to publish a piece, you owe nothing is owed to you, the piece stays yours, and you can sell it to somebody else.",
+          "sources": [
+            {
+              "start": 1001,
+              "end": 1163,
+              "text": "We plan more than we publish, so if a piece doesn't make the cut we won't owe you anything for it, even when you've finished it and done the changes we asked for."
+            },
+            {
+              "start": 1164,
+              "end": 1243,
+              "text": "In that case the piece is yours and you're welcome to sell it to somebody else."
+            }
+          ]
+        }
+      ],
+      "partial": false
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "kind": "unanswerable",
+  "number": 4,
+  "question": "Will I be asked to update the course every year?",
+  "agreement": "20-forklift-course-designer",
+  "startedAt": "2026-12-20T18:15:05.711Z",
+  "seconds": 2.179,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 2.178,
+      "cost": 0.000247335,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 4229,
+        "outputTokens": 120,
+        "reasoningTokens": 90,
+        "cost": 0.000247335
+      },
+      "reply": "{\"coverage\": \"none\", \"unanswered\": [\"whether you will be asked to update the course every year\"], \"claims\": []}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "not-answered"
+    }
+  }
+}

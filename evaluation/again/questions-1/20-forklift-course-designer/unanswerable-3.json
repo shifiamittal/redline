@@ -1,0 +1,44 @@
+{
+  "kind": "unanswerable",
+  "number": 3,
+  "question": "Will the Trust pay for the time I spend travelling to the training centre?",
+  "agreement": "20-forklift-course-designer",
+  "startedAt": "2026-12-20T18:15:04.826Z",
+  "seconds": 2.788,
+  "calls": [
+    {
+      "asked": "contract_answer",
+      "seconds": 2.785,
+      "cost": 0.00024481,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 4242,
+        "outputTokens": 106,
+        "reasoningTokens": 0,
+        "cost": 0.00024481
+      },
+      "reply": "{\"coverage\": \"part\", \"unanswered\": [\"whether the Trust pays for travel time (it only pays mileage)\"], \"claims\": [{\"quotes\": [\"The Designer will visit the Trust's training centre twice to observe lessons, and the Trust will pay mileage at 45p a mile.\"], \"definitions\": [], \"claim\": \"The Trust will pay you mileage at 45p a mile for your two visits to its training centre. The contract does not say it will pay for your travelling time.\"}]}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "answer": {
+      "outcome": "answered",
+      "claims": [
+        {
+          "claim": "The Trust will pay you mileage at 45p a mile for your two visits to its training centre.",
+          "sources": [
+            {
+              "start": 1589,
+              "end": 1712,
+              "text": "The Designer will visit the Trust's training centre twice to observe lessons, and the Trust will pay mileage at 45p a mile."
+            }
+          ]
+        }
+      ],
+      "partial": true
+    }
+  }
+}

@@ -6,10 +6,11 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { describe, test } from "node:test";
 import type { Flag } from "../lib/analysis/types.ts";
-import type { AnalysisResult, QuestionResult } from "../scripts/evaluation/results.ts";
+import type { AnalysisResult, QuestionResult , Result } from "../scripts/evaluation/results.ts";
 import { isMarked, reviewSheet } from "../scripts/evaluation/review.ts";
 import { findRisk, highWithoutBasis, isExpected, rankingProblems, score, sourceProblem } from "../scripts/evaluation/score.ts";
 import { checkFor, readAgreements } from "../scripts/evaluation/set.ts";
+import { describeQuestions } from "../scripts/evaluation/summary.ts";
 import type { Agreement, Key, Risk } from "../scripts/evaluation/set.ts";
 import { readTap } from "../scripts/evaluation/test-evidence.ts";
 
@@ -160,4 +161,19 @@ test("a named test counts as passed only if it and everything in it passed", () 
   assert.equal(readTap(tap("not ok 2 - two", "not ok"), "a group").passed, false);
   assert.equal(readTap(tap("ok 2 - two # SKIP"), "a group").passed, false);
   assert.equal(readTap(tap("ok 2 - two"), "another group").passed, false);
+});
+
+test("a summary of the questions counts each kind and lists the ones that went wrong", () => {
+  const question = (kind: "answerable" | "unanswerable", number: number, answer: unknown) =>
+    ({ ...saved, kind, number, question: `Question ${number}?`, outcome: { ok: true, answer } }) as Result;
+  const summary = describeQuestions([
+    question("unanswerable", 1, { outcome: "not-answered" }),
+    question("unanswerable", 2, { outcome: "answered", claims: [{ claim: "Made up.", sources: [] }] }),
+    question("answerable", 1, { outcome: "answered", claims: [] }),
+    analysis([]),
+  ]);
+  assert.match(summary, /met with "it does not say": 1 of 2$/m);
+  assert.match(summary, /answered: 1 of 1$/m);
+  assert.match(summary, /unanswerable-2: answered\. "Question 2\?"\n    Made up\./);
+  assert.doesNotMatch(summary, /unanswerable-1/);
 });
