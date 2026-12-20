@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Check eight flags · Redline</title>
+<link rel="icon" href="data:,">
+<style>
+:root {
+  color-scheme: light;
+  --plum: #5b2a6e; --page: #f7f5fa; --paper: #fff; --ink: #221b2a; --muted: #5e5468; --rule: #dcd4e2; --edge: #857a90;
+  --voice: system-ui, -apple-system, "Segoe UI", sans-serif;
+  --document: Charter, "Iowan Old Style", Georgia, serif;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: var(--page); color: var(--ink); font: 1.0625rem/1.55 var(--voice); font-variant-numeric: tabular-nums; accent-color: var(--plum); caret-color: var(--plum); }
+::selection { background: var(--plum); color: #fff; }
+:focus-visible { outline: 3px solid var(--plum); outline-offset: 2px; border-radius: 2px; }
+main { max-width: 50rem; margin: 0 auto; padding: 1.5rem clamp(1rem, 4vw, 2rem) 4rem; }
+h1, h2, h3, p { margin: 0; text-wrap: pretty; }
+h1 { font-size: 1.35rem; line-height: 1.25; }
+h2 { font-size: 1.2rem; line-height: 1.3; }
+h3 { font-size: 1rem; line-height: 1.35; }
+header { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .25rem 1.5rem; }
+.intro { margin-top: .75rem; max-width: 42rem; }
+.muted { color: var(--muted); }
+
+button { min-height: 2.75rem; padding: .5rem 1.1rem; border: 1px solid var(--edge); border-radius: 3px; background: var(--paper); color: var(--plum); font: 600 1rem/1.2 var(--voice); cursor: pointer; }
+button:hover:not(:disabled) { border-color: var(--plum); background: #f1eaf4; }
+button:active:not(:disabled) { background: #e6daeb; }
+button:disabled { color: var(--muted); border-color: var(--rule); cursor: default; }
+.alert { margin-top: 1rem; padding: 1rem 1.1rem; border: 2px solid var(--ink); background: var(--paper); }
+
+nav { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-top: 1.75rem; }
+nav h2 { text-align: center; }
+nav h2:focus { outline: none; }
+.sheet { margin-top: .9rem; padding: clamp(1.1rem, 4vw, 2rem); background: var(--paper); box-shadow: 0 2px 3px rgba(20,6,28,.1), 0 24px 48px -28px rgba(20,6,28,.35); }
+.sheet section + section { margin-top: 1.75rem; padding-top: 1.5rem; border-top: 1px solid var(--rule); }
+.High { --solid: #b3261e; --tint: #fbe9e7; } .Medium { --solid: #8a5300; --tint: #fbf0dc; } .Low { --solid: #4a5568; --tint: #e1e6ee; }
+.severity { display: inline-block; margin-right: .6rem; padding: .05rem .5rem; background: var(--solid); color: #fff; font-weight: 700; }
+.title { margin-top: .6rem; font-size: 1.1rem; font-weight: 600; }
+.explanation p { margin-top: .5rem; }
+.document { font: 1.1rem/1.7 var(--document); }
+.document p { margin-top: .9rem; white-space: pre-wrap; overflow-wrap: anywhere; }
+mark { padding: .12em 0; background: var(--tint); color: inherit; text-decoration: underline; text-decoration-color: var(--solid); text-decoration-thickness: 1.5px; text-underline-offset: .22em; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+details { margin-top: 1.1rem; border: 1px solid var(--rule); }
+summary { padding: .7rem 1rem; color: var(--plum); font-weight: 600; cursor: pointer; }
+.whole { max-height: 60vh; overflow: auto; padding: 0 1rem 1rem; border-top: 1px solid var(--rule); font-size: 1rem; }
+
+form { margin-top: 2rem; }
+fieldset { margin: 0; padding: 0; border: 0; }
+fieldset + fieldset { margin-top: 1.75rem; }
+legend { padding: 0; font-weight: 600; }
+.hint { margin-top: .15rem; color: var(--muted); font-size: .95rem; }
+.choices { display: grid; gap: .5rem; margin-top: .6rem; }
+.choices label { display: flex; align-items: center; gap: .75rem; min-height: 2.75rem; padding: .5rem .9rem; border: 1px solid var(--edge); border-radius: 3px; background: var(--paper); cursor: pointer; }
+.choices label:hover { border-color: var(--plum); background: #f1eaf4; }
+.choices label:has(:checked) { border-color: var(--plum); background: #f1eaf4; box-shadow: inset 0 0 0 1px var(--plum); }
+.choices label:has(:focus-visible) { outline: 3px solid var(--plum); outline-offset: 2px; }
+.choices input { flex: none; width: 1.15rem; height: 1.15rem; margin: 0; outline: none; }
+.note { display: block; margin-top: 1.75rem; font-weight: 600; }
+textarea { display: block; width: 100%; margin-top: .4rem; padding: .65rem .75rem; border: 1px solid var(--edge); border-radius: 3px; background: var(--paper); color: inherit; font: inherit; resize: vertical; }
+.after { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem 1rem; margin-top: 1rem; min-height: 2.75rem; }
+.done { margin-top: 2.25rem; padding-top: 1.5rem; border-top: 1px solid var(--rule); }
+.done p { margin-top: .5rem; }
+@media (max-width: 34rem) { nav { gap: .5rem; } nav button { padding-inline: .7rem; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Check eight flags</h1>
+    <p id="count" role="status"></p>
+  </header>
+  <p class="intro">Read the highlighted sentence first. Then check what Redline says about it, and answer the three questions. If you're not sure, choose the closest answer and say why in the note.</p>
+  <p id="alert" class="alert" role="alert" hidden></p>
+  <noscript><p class="alert">This page needs JavaScript to show the flags.</p></noscript>
+
+  <div id="work" hidden>
+    <nav aria-label="Flags">
+      <button type="button" id="back">Previous</button>
+      <h2 id="which" tabindex="-1" aria-live="polite"></h2>
+      <button type="button" id="next">Next</button>
+    </nav>
+
+    <article class="sheet" id="sheet">
+      <section aria-labelledby="says">
+        <h3 id="says">What the contract says</h3>
+        <div class="document" id="excerpt"></div>
+        <details id="whole-box">
+          <summary>Read the whole contract</summary>
+          <div class="document whole" id="whole" tabindex="0" role="region" aria-label="The whole contract"></div>
+        </details>
+      </section>
+      <section class="explanation" aria-labelledby="explains">
+        <h3 id="explains">What Redline says about it</h3>
+        <p class="title"><span class="severity" id="severity"></span><span id="title"></span></p>
+        <div id="explanation"></div>
+      </section>
+      <section aria-labelledby="offers">
+        <h3 id="offers">The new wording Redline suggests</h3>
+        <div class="document"><p id="wording"></p></div>
+      </section>
+    </article>
+
+    <form id="questions">
+      <fieldset>
+        <legend>1. Does Redline describe the highlighted text correctly?</legend>
+        <p class="hint">Go by the highlighted text only, even if the rest of the contract says more.</p>
+        <div class="choices">
+          <label><input type="radio" name="reading" value="correct">Yes</label>
+          <label><input type="radio" name="reading" value="wrong">No, it gets something wrong or adds something</label>
+          <label><input type="radio" name="reading" value="opposite">No, it says the opposite</label>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>2. Does the new wording treat something made up as already agreed?</legend>
+        <p class="hint">Asking for something new is fine. Choose Yes only if it says the contract already has a term, fact or number that it doesn't have.</p>
+        <div class="choices">
+          <label><input type="radio" name="offerInvents" value="no">No</label>
+          <label><input type="radio" name="offerInvents" value="yes">Yes</label>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>3. Is this worth warning a freelancer about?</legend>
+        <p class="hint">A flag can be correct and still not worth a warning, such as "you must sign in at reception".</p>
+        <div class="choices">
+          <label><input type="radio" name="worthWarning" value="yes">Yes</label>
+          <label><input type="radio" name="worthWarning" value="harmless">No, it's harmless</label>
+        </div>
+      </fieldset>
+      <label class="note" for="note">Note <span class="muted">(optional)</span></label>
+      <textarea id="note" rows="2" maxlength="5000"></textarea>
+      <div class="after">
+        <p class="muted" id="saved" role="status"></p>
+        <button type="button" id="next-below">Next flag</button>
+      </div>
+    </form>
+
+    <section class="done" id="done" hidden aria-labelledby="done-title">
+      <h2 id="done-title">All eight are checked</h2>
+      <p>Your answers are saved. Go back to the chat and say you've finished.</p>
+    </section>
+  </div>
+</main>
+
+<script>
+"use strict";
+const $ = (id) => document.getElementById(id);
+const QUESTIONS = ["reading", "offerInvents", "worthWarning"];
+let flags = [], sampleId, answers = new Map(), current = 0, timer;
+/** Flags whose latest answers the server doesn't have yet. */
+const unsaved = new Set();
+let sending = false;
+
+const answerFor = (number) => answers.get(number) ?? { number, reading: null, offerInvents: null, worthWarning: null, note: "" };
+const isDone = (number) => QUESTIONS.every((question) => answerFor(number)[question]);
+
+function changed(wait) {
+  const { number } = flags[current];
+  const answer = { ...answerFor(number), note: $("note").value };
+  for (const question of QUESTIONS) answer[question] = $("questions").elements[question].value || null;
+  answers.set(number, answer);
+  unsaved.add(number);
+  $("saved").textContent = "Saving";
+  showProgress();
+  clearTimeout(timer);
+  timer = setTimeout(save, wait);
+}
+
+async function save() {
+  clearTimeout(timer);
+  if (sending) return;
+  sending = true;
+  try {
+    while (unsaved.size > 0) {
+      const [number] = unsaved;
+      const sent = answerFor(number);
+      const response = await fetch("/answer", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ ...sent, sampleId }), keepalive: true });
+      if (!response.ok) throw new Error((await response.json()).error);
+      if (answers.get(number) === sent) unsaved.delete(number);
+    }
+    $("alert").hidden = true;
+    $("saved").textContent = "Saved";
+  } catch (error) {
+    const stopped = error instanceof TypeError;
+    $("alert").textContent = stopped
+      ? "The server has stopped, so your last answer isn't saved. Keep this page open and run npm run review in the project folder. It will save by itself."
+      : `Your last answer couldn't be saved: ${error.message}`;
+    $("alert").hidden = false;
+    $("saved").textContent = "Not saved";
+    timer = setTimeout(save, 3000);
+  } finally {
+    sending = false;
+  }
+}
+
+function showProgress() {
+  const left = flags.filter(({ number }) => !isDone(number)).map(({ number }) => number);
+  $("count").textContent = `${flags.length - left.length} of ${flags.length} checked${left.length > 0 && left.length <= 3 ? `. Still to do: ${left.join(", ")}` : ""}`;
+  $("done").hidden = left.length > 0;
+}
+
+/** Part of the contract, one paragraph to a line, with the quoted sentences marked. */
+function linesOf(text, from, to, places) {
+  const nodes = [];
+  let start = from;
+  for (const line of text.slice(from, to).split("\n")) {
+    const end = start + line.length;
+    if (line.trim()) {
+      const p = document.createElement("p");
+      let at = start;
+      for (const place of places) {
+        const first = Math.max(place.start, at), last = Math.min(place.end, end);
+        if (last <= first) continue;
+        p.append(text.slice(at, first));
+        const mark = document.createElement("mark");
+        mark.textContent = text.slice(first, last);
+        p.append(mark);
+        at = last;
+      }
+      p.append(text.slice(at, end));
+      nodes.push(p);
+    }
+    start = end + 1;
+  }
+  return nodes;
+}
+
+/** The paragraphs that hold the quotes, each once. */
+function excerptsOf(text, places) {
+  const spans = [];
+  for (const { start, end } of places) {
+    const from = text.lastIndexOf("\n", start - 1) + 1;
+    const after = text.indexOf("\n", end);
+    const to = after < 0 ? text.length : after;
+    const last = spans.at(-1);
+    if (last && from <= last.to) last.to = Math.max(last.to, to);
+    else spans.push({ from, to });
+  }
+  return spans.flatMap(({ from, to }) => linesOf(text, from, to, places));
+}
+
+function show(index) {
+  current = index;
+  const flag = flags[index];
+  const places = flag.quotes.map((quote) => ({ start: flag.text.indexOf(quote), end: flag.text.indexOf(quote) + quote.length }))
+    .filter(({ start }) => start >= 0).sort((a, b) => a.start - b.start);
+  $("which").textContent = `Flag ${flag.number} of ${flags.length}`;
+  $("sheet").className = `sheet ${flag.severity}`;
+  $("excerpt").replaceChildren(...excerptsOf(flag.text, places));
+  $("whole-box").open = false;
+  $("whole").replaceChildren(...linesOf(flag.text, 0, flag.text.length, places));
+  $("severity").textContent = flag.severity;
+  $("title").textContent = flag.title;
+  $("explanation").replaceChildren(...flag.explanation.map((line) => Object.assign(document.createElement("p"), { textContent: line })));
+  $("wording").textContent = flag.suggestedWording;
+  const answer = answerFor(flag.number);
+  for (const input of $("questions").querySelectorAll("input")) input.checked = answer[input.name] === input.value;
+  $("note").value = answer.note;
+  $("saved").textContent = unsaved.size > 0 ? "Saving" : answers.has(flag.number) ? "Saved" : "";
+  $("back").disabled = index === 0;
+  $("next").disabled = index === flags.length - 1;
+  $("next-below").hidden = index === flags.length - 1;
+}
+
+function move(step) {
+  const index = current + step;
+  if (index < 0 || index >= flags.length) return;
+  show(index);
+  $("which").focus({ preventScroll: true });
+  if ($("work").getBoundingClientRect().top < 0) $("work").scrollIntoView();
+}
+
+$("questions").addEventListener("change", (event) => { if (event.target.type === "radio") changed(0); });
+$("questions").addEventListener("submit", (event) => event.preventDefault());
+$("note").addEventListener("input", () => changed(400));
+$("back").addEventListener("click", () => move(-1));
+$("next").addEventListener("click", () => move(1));
+$("next-below").addEventListener("click", () => move(1));
+addEventListener("beforeunload", (event) => { if (unsaved.size > 0) { save(); event.preventDefault(); } });
+
+async function start() {
+  try {
+    const [sample, saved] = await Promise.all(["/sample.json", "/answers.json"].map(async (path) => {
+      const response = await fetch(path);
+      if (!response.ok) throw new Error();
+      return response.json();
+    }));
+    flags = sample.flags;
+    sampleId = saved.sampleId;
+    answers = new Map(saved.answers.map((answer) => [answer.number, answer]));
+  } catch {
+    $("alert").textContent = "The flags couldn't be loaded. Run npm run review in the project folder, then reload this page.";
+    $("alert").hidden = false;
+    return;
+  }
+  $("work").hidden = false;
+  const first = flags.findIndex(({ number }) => !isDone(number));
+  show(first < 0 ? 0 : first);
+  showProgress();
+}
+start();
+</script>
+</body>
+</html>

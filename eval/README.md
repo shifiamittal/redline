@@ -56,6 +56,18 @@ npm run label -- set-3
 
 [labels/README.md](labels/README.md) explains the rule and how the flags were picked.
 
+## Checking what Redline says
+
+Three of the brief's targets need a person to read what Redline wrote about a clause, and the hand labels don't cover that. This page shows eight flags and asks three questions about each:
+
+```
+npm run review
+```
+
+The questions are whether Redline describes the sentence correctly, whether its suggested wording treats something made up as already agreed, and whether the flag is worth a warning. Answers are saved in `review/answers.json`.
+
+The eight come from the first run of each freelance agreement in `evaluation/again/full-check-1/`. `review/pick.ts` sorted all 111 flags by a hash and kept the first from each of eight agreements, so nobody's opinion of a flag affected the choice. Eight is a small sample, so report counts and not a pass or a fail against the brief's 90% target.
+
 ## The judge
 
 The judge is a second model that marks flags with the rule in [judge/rubric.md](judge/rubric.md). We compare it with the hand labels to see whether it can be trusted. There is no command for it yet. To run it by hand:

@@ -1,0 +1,78 @@
+{
+  "run": "evaluation/again/full-check-1",
+  "sampleId": "2a1599ad70afcf60",
+  "answers": [
+    {
+      "number": 1,
+      "id": "02-scheduling-app-developer/run-1#9",
+      "reading": "correct",
+      "offerInvents": "no",
+      "worthWarning": "harmless",
+      "note": "",
+      "updatedAt": "2026-12-20T18:40:04.833Z"
+    },
+    {
+      "number": 2,
+      "id": "07-process-review-consultant/run-1#8",
+      "reading": "correct",
+      "offerInvents": "no",
+      "worthWarning": "harmless",
+      "note": "",
+      "updatedAt": "2026-12-20T18:33:36.594Z"
+    },
+    {
+      "number": 3,
+      "id": "08-picture-book-illustrator/run-1#1",
+      "reading": "correct",
+      "offerInvents": "no",
+      "worthWarning": "yes",
+      "note": "",
+      "updatedAt": "2026-12-20T18:35:23.908Z"
+    },
+    {
+      "number": 4,
+      "id": "09-game-composer/run-1#3",
+      "reading": "correct",
+      "offerInvents": "no",
+      "worthWarning": "yes",
+      "note": "",
+      "updatedAt": "2026-12-20T18:35:32.191Z"
+    },
+    {
+      "number": 5,
+      "id": "10-retail-data-analyst/run-1#6",
+      "reading": "correct",
+      "offerInvents": "no",
+      "worthWarning": "yes",
+      "note": "",
+      "updatedAt": "2026-12-20T18:35:43.197Z"
+    },
+    {
+      "number": 6,
+      "id": "11-title-sequence-animator/run-1#5",
+      "reading": "correct",
+      "offerInvents": "no",
+      "worthWarning": "yes",
+      "note": "",
+      "updatedAt": "2026-12-20T18:35:52.807Z"
+    },
+    {
+      "number": 7,
+      "id": "15-voice-over-artist/run-1#3",
+      "reading": "correct",
+      "offerInvents": "no",
+      "worthWarning": "yes",
+      "note": "",
+      "updatedAt": "2026-12-20T18:36:00.795Z"
+    },
+    {
+      "number": 8,
+      "id": "18-agency-cloud-engineer/run-1#14",
+      "reading": "correct",
+      "offerInvents": "no",
+      "worthWarning": "yes",
+      "note": "",
+      "updatedAt": "2026-12-20T18:36:07.024Z"
+    }
+  ]
+}
