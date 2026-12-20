@@ -1,0 +1,349 @@
+{
+  "kind": "analysis",
+  "run": 2,
+  "agreement": "09-game-composer",
+  "startedAt": "2026-12-19T14:43:37.119Z",
+  "seconds": 10.173,
+  "calls": [
+    {
+      "asked": "contract_risks",
+      "seconds": 6.828,
+      "cost": 0.00036183,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 3518,
+        "outputTokens": 822,
+        "reasoningTokens": 169,
+        "cost": 0.00036183
+      },
+      "reply": "{\"flags\": [{\"quotes\": [\"So that the soundtrack keeps its own character, the Composer declines other commissions for music or sound in games from the date of signature until the game has been on sale for six months.\"], \"reading\": \"The Composer must decline game music and sound commissions from signature until six months after the game goes on sale, and Frostkvarn gains exclusivity.\", \"costsPerson\": true, \"checkId\": \"non-compete\", \"paidOnlyAfterClientIsPaid\": false, \"barsOtherWork\": true, \"severity\": \"Medium\", \"claim\": \"You must turn down all other paid work on music or sound for games from signing until six months after the game goes on sale.\", \"notCovered\": \"any extra payment for the exclusivity\", \"dependsOn\": \"you rely on game work for income\", \"gist\": \"No other game music work for months\"}, {\"quotes\": [\"If the Project is closed, the milestones that have been invoiced by that day are paid as agreed.\", \"Pieces and effects belonging to a milestone that has not yet been confirmed as complete lapse together with the Project and do not give rise to any payment, regardless of how far the Composer has come with them.\"], \"reading\": \"If Frostkvarn closes the Project, the Composer is paid only for invoiced milestones, and loses payment for all unfinished work however far she has got, while Frostkvarn gains.\", \"costsPerson\": true, \"checkId\": \"ending-without-pay\", \"paidOnlyAfterClientIsPaid\": false, \"barsOtherWork\": false, \"severity\": \"High\", \"claim\": \"If Frostkvarn closes the project, you are paid only for milestones already invoiced. Work you have not finished loses all payment, no matter how far you have got.\", \"notCovered\": \"a deadline for Frostkvarn to confirm deliveries as complete\", \"dependsOn\": \"the milestones are large and far apart\", \"gist\": \"Unfinished work unpaid if project closes\"}, {\"quotes\": [\"The project files include the sound banks, synthesiser patches, sampled instruments and scripts from the Composer's own collection that are used in any session.\", \"They are described as Audio, which means that point 6.1 covers them in the same way as the music.\"], \"reading\": \"The Composer's own pre-existing sound banks, patches, sampled instruments and scripts become Frostkvarn's property once the milestone is paid, and Frostkvarn gains them.\", \"costsPerson\": true, \"checkId\": \"losing-earlier-work\", \"paidOnlyAfterClientIsPaid\": false, \"barsOtherWork\": false, \"severity\": \"High\", \"claim\": \"Your own sound banks, synthesiser patches, sampled instruments and scripts used in any session count as Audio, so Frostkvarn becomes their owner and can change them and pass them on once the milestone is paid.\", \"notCovered\": \"a limit on which of your own tools are included\", \"dependsOn\": \"you reuse your own libraries in other work\", \"gist\": \"Your own tools become the client's\"}]}"
+    },
+    {
+      "asked": "contract_summary",
+      "seconds": 7.523,
+      "cost": 0.000412475,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2767,
+        "outputTokens": 1127,
+        "reasoningTokens": 0,
+        "cost": 0.000412475
+      },
+      "reply": "{\"points\": [\n{\"quotes\": [\"The Composer will write the music and create the sound effects.\", \"Schedule 1 lists what is to be delivered and when.\"], \"definitions\": [], \"claim\": \"You write the music and create the sound effects for Frostkvarn's puzzle adventure game, delivering the items listed in Schedule 1.\"}, {\"quotes\": [\"The total price is SEK 168,000 excluding VAT, divided between four milestones in Schedule 2.\"], \"definitions\": [], \"claim\": \"The total price is SEK 168,000 excluding VAT, split between four milestones set out in Schedule 2.\"}, {\"quotes\": [\"The Composer may invoice a milestone when the creative lead has confirmed that the deliveries in that milestone are complete.\", \"Frostkvarn pays within 30 days of receiving the invoice.\"], \"definitions\": [], \"claim\": \"You can invoice each milestone once the creative lead confirms its deliveries are complete, and the company pays within 30 days of getting the invoice.\"}, {\"quotes\": [\"Live musicians, studio hire and instrument rental are paid by Frostkvarn if it has agreed to the cost beforehand.\", \"Frostkvarn also pays a one-time bonus of SEK 25,000 if the game sells more than 100,000 copies within a year of its release.\"], \"definitions\": [], \"claim\": \"The company pays for live musicians, studio hire and instrument rental it has agreed to beforehand, plus a one-time bonus of SEK 25,000 if the game sells more than 100,000 copies within a year of release.\"}, {\"quotes\": [\"The Composer is credited as \\\"Music and sound design by Linnea Osterhavn\\\" in the game and on its store page.\", \"If a soundtrack album is released, the Composer receives 40% of the net income from it.\"], \"definitions\": [], \"claim\": \"You are credited in the game and on its store page, and you get 40% of the net income if a soundtrack album is released.\"}, {\"quotes\": [\"A delivery is approved when the creative lead says so in writing, or after 20 working days without a reply.\", \"The Composer makes up to three revisions of each piece without extra charge.\", \"Further revisions are charged at SEK 750 an hour.\"], \"definitions\": [], \"claim\": \"A delivery is approved when the creative lead says so in writing, or after 20 working days without a reply. You make up to three revisions of each piece free; further ones cost SEK 750 an hour.\"}, {\"quotes\": [\"When a milestone has been paid, Frostkvarn becomes the owner of the Audio that was delivered in it, with the right to change it and to transfer it to others.\", \"The Composer remains entitled to income collected by music rights organisations when the game's music is performed in public or broadcast.\", \"The Composer may play extracts of the music on her website and at concerts after the release of the game.\"], \"definitions\": [\"\\\"Audio\\\" means all the items that are described as Audio in Schedule 1.\"], \"claim\": \"Once a milestone is paid, the company owns what you delivered in it, including the project files, and can change or transfer it. You keep income from music rights organisations and may play extracts of the music after the game's release.\"}, {\"quotes\": [\"So that the soundtrack keeps its own character, the Composer declines other commissions for music or sound in games from the date of signature until the game has been on sale for six months.\", \"Commissions for film, theatre, concerts and recordings are not affected by point 2.3.\"], \"definitions\": [], \"claim\": \"You must turn down other game music and sound work from signing until the game has been on sale for six months, but film, theatre, concert and recording work is not affected.\"}, {\"quotes\": [\"The Composer does not discuss the story, the release date or the sales figures with others until Frostkvarn has made them public.\", \"Frostkvarn does not disclose the Composer's prices.\"], \"definitions\": [], \"claim\": \"You keep the story, release date and sales figures private until the company makes them public, and the company keeps your prices private.\"}, {\"quotes\": [\"Neither party can be required to pay the other more than SEK 168,000 in total for breaches of this agreement or for claims from others that are connected with it.\"], \"definitions\": [], \"claim\": \"If either side breaks the agreement, the most they can be made to pay the other is SEK 168,000 in total.\"}, {\"quotes\": [\"If the Project is closed, the milestones that have been invoiced by that day are paid as agreed.\", \"Pieces and effects belonging to a milestone that has not yet been confirmed as complete lapse together with the Project and do not give rise to any payment, regardless of how far the Composer has come with them.\", \"The Composer may leave the Project with six weeks' notice.\", \"She then hands over what she has finished, and Frostkvarn pays for it in proportion to the milestone to which it belongs.\"], \"definitions\": [], \"claim\": \"If the project is closed, invoiced milestones are paid, but unfinished work in unconfirmed milestones is not paid at all. You may leave with six weeks' notice, handing over finished work, which the company pays for in proportion to its milestone.\"}]}"
+    },
+    {
+      "asked": "counter_offers",
+      "seconds": 2.637,
+      "cost": 0.000205735,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 2849,
+        "outputTokens": 214,
+        "reasoningTokens": 0,
+        "cost": 0.000205735
+      },
+      "reply": "{\"offers\":[{\"flag\":1,\"wording\":\"The project files include the sound banks, synthesiser patches, sampled instruments and scripts from the Composer's own collection that are used in any session. These items are delivered to Frostkvarn under a licence so that Frostkvarn can use them in the game, but they remain the Composer's property and are not Audio under point 6.1.\"},{\"flag\":2,\"wording\":\"So that the soundtrack keeps its own character, the Composer will not take on other commissions for music or sound in games that are similar to the Project without telling Frostkvarn first. The Composer is otherwise free to take on other work.\"},{\"flag\":3,\"wording\":\"If the Project is closed, the milestones that have been invoiced by that day are paid as agreed. For work belonging to a milestone that has not yet been confirmed as complete, Frostkvarn pays the Composer in proportion to how far she has come with it, measured against the milestone price in Schedule 2.\"}]}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "analysis": {
+      "summary": {
+        "points": [
+          {
+            "claim": "You write the music and create the sound effects for Frostkvarn's puzzle adventure game, delivering the items listed in Schedule 1.",
+            "sources": [
+              {
+                "start": 290,
+                "end": 353,
+                "text": "The Composer will write the music and create the sound effects."
+              },
+              {
+                "start": 354,
+                "end": 404,
+                "text": "Schedule 1 lists what is to be delivered and when."
+              }
+            ]
+          },
+          {
+            "claim": "The total price is SEK 168,000 excluding VAT, split between four milestones set out in Schedule 2.",
+            "sources": [
+              {
+                "start": 1006,
+                "end": 1098,
+                "text": "The total price is SEK 168,000 excluding VAT, divided between four milestones in Schedule 2."
+              }
+            ]
+          },
+          {
+            "claim": "You can invoice each milestone once the creative lead confirms its deliveries are complete, and the company pays within 30 days of getting the invoice.",
+            "sources": [
+              {
+                "start": 1104,
+                "end": 1229,
+                "text": "The Composer may invoice a milestone when the creative lead has confirmed that the deliveries in that milestone are complete."
+              },
+              {
+                "start": 1230,
+                "end": 1286,
+                "text": "Frostkvarn pays within 30 days of receiving the invoice."
+              }
+            ]
+          },
+          {
+            "claim": "The company pays for live musicians, studio hire and instrument rental it has agreed to beforehand, plus a one-time bonus of SEK 25,000 if the game sells more than 100,000 copies within a year of release.",
+            "sources": [
+              {
+                "start": 1292,
+                "end": 1405,
+                "text": "Live musicians, studio hire and instrument rental are paid by Frostkvarn if it has agreed to the cost beforehand."
+              },
+              {
+                "start": 1411,
+                "end": 1535,
+                "text": "Frostkvarn also pays a one-time bonus of SEK 25,000 if the game sells more than 100,000 copies within a year of its release."
+              }
+            ]
+          },
+          {
+            "claim": "You are credited in the game and on its store page, and you get 40% of the net income if a soundtrack album is released.",
+            "sources": [
+              {
+                "start": 1553,
+                "end": 1660,
+                "text": "The Composer is credited as \"Music and sound design by Linnea Osterhavn\" in the game and on its store page."
+              },
+              {
+                "start": 1666,
+                "end": 1753,
+                "text": "If a soundtrack album is released, the Composer receives 40% of the net income from it."
+              }
+            ]
+          },
+          {
+            "claim": "A delivery is approved when the creative lead says so in writing, or after 20 working days without a reply. You make up to three revisions of each piece free; further ones cost SEK 750 an hour.",
+            "sources": [
+              {
+                "start": 1865,
+                "end": 1972,
+                "text": "A delivery is approved when the creative lead says so in writing, or after 20 working days without a reply."
+              },
+              {
+                "start": 1978,
+                "end": 2054,
+                "text": "The Composer makes up to three revisions of each piece without extra charge."
+              },
+              {
+                "start": 2055,
+                "end": 2104,
+                "text": "Further revisions are charged at SEK 750 an hour."
+              }
+            ]
+          },
+          {
+            "claim": "Once a milestone is paid, the company owns what you delivered in it, including the project files, and can change or transfer it. You keep income from music rights organisations and may play extracts of the music after the game's release.",
+            "sources": [
+              {
+                "start": 2121,
+                "end": 2278,
+                "text": "When a milestone has been paid, Frostkvarn becomes the owner of the Audio that was delivered in it, with the right to change it and to transfer it to others."
+              },
+              {
+                "start": 2360,
+                "end": 2498,
+                "text": "The Composer remains entitled to income collected by music rights organisations when the game's music is performed in public or broadcast."
+              },
+              {
+                "start": 2504,
+                "end": 2609,
+                "text": "The Composer may play extracts of the music on her website and at concerts after the release of the game."
+              },
+              {
+                "start": 2284,
+                "end": 2354,
+                "text": "\"Audio\" means all the items that are described as Audio in Schedule 1."
+              }
+            ]
+          },
+          {
+            "claim": "You must turn down other game music and sound work from signing until the game has been on sale for six months, but film, theatre, concert and recording work is not affected.",
+            "sources": [
+              {
+                "start": 707,
+                "end": 897,
+                "text": "So that the soundtrack keeps its own character, the Composer declines other commissions for music or sound in games from the date of signature until the game has been on sale for six months."
+              },
+              {
+                "start": 903,
+                "end": 988,
+                "text": "Commissions for film, theatre, concerts and recordings are not affected by point 2.3."
+              }
+            ]
+          },
+          {
+            "claim": "You keep the story, release date and sales figures private until the company makes them public, and the company keeps your prices private.",
+            "sources": [
+              {
+                "start": 3085,
+                "end": 3214,
+                "text": "The Composer does not discuss the story, the release date or the sales figures with others until Frostkvarn has made them public."
+              },
+              {
+                "start": 3220,
+                "end": 3271,
+                "text": "Frostkvarn does not disclose the Composer's prices."
+              }
+            ]
+          },
+          {
+            "claim": "If either side breaks the agreement, the most they can be made to pay the other is SEK 168,000 in total.",
+            "sources": [
+              {
+                "start": 2897,
+                "end": 3059,
+                "text": "Neither party can be required to pay the other more than SEK 168,000 in total for breaches of this agreement or for claims from others that are connected with it."
+              }
+            ]
+          },
+          {
+            "claim": "If the project is closed, invoiced milestones are paid, but unfinished work in unconfirmed milestones is not paid at all. You may leave with six weeks' notice, handing over finished work, which the company pays for in proportion to its milestone.",
+            "sources": [
+              {
+                "start": 3497,
+                "end": 3593,
+                "text": "If the Project is closed, the milestones that have been invoiced by that day are paid as agreed."
+              },
+              {
+                "start": 3594,
+                "end": 3805,
+                "text": "Pieces and effects belonging to a milestone that has not yet been confirmed as complete lapse together with the Project and do not give rise to any payment, regardless of how far the Composer has come with them."
+              },
+              {
+                "start": 3890,
+                "end": 3948,
+                "text": "The Composer may leave the Project with six weeks' notice."
+              },
+              {
+                "start": 3949,
+                "end": 4070,
+                "text": "She then hands over what she has finished, and Frostkvarn pays for it in proportion to the milestone to which it belongs."
+              }
+            ]
+          }
+        ],
+        "someDropped": false
+      },
+      "flags": [
+        {
+          "checkId": "losing-earlier-work",
+          "severity": "High",
+          "gist": "Your own tools become the client's",
+          "claim": "Your own sound banks, synthesiser patches, sampled instruments and scripts used in any session count as Audio, so Frostkvarn becomes their owner and can change them and pass them on once the milestone is paid.",
+          "notCovered": "These sentences don't mention a limit on which of your own tools are included.",
+          "dependsOn": "This matters more if you reuse your own libraries in other work.",
+          "sources": [
+            {
+              "start": 5008,
+              "end": 5168,
+              "text": "The project files include the sound banks, synthesiser patches, sampled instruments and scripts from the Composer's own collection that are used in any session."
+            },
+            {
+              "start": 5169,
+              "end": 5266,
+              "text": "They are described as Audio, which means that point 6.1 covers them in the same way as the music."
+            }
+          ],
+          "counterOffer": "The project files include the sound banks, synthesiser patches, sampled instruments and scripts from the Composer's own collection that are used in any session. These items are delivered to Frostkvarn under a licence so that Frostkvarn can use them in the game, but they remain the Composer's property and are not Audio under point 6.1."
+        },
+        {
+          "checkId": "non-compete",
+          "severity": "High",
+          "gist": "No other game music work for months",
+          "claim": "You must turn down all other paid work on music or sound for games from signing until six months after the game goes on sale.",
+          "notCovered": "This sentence doesn't mention any extra payment for the exclusivity.",
+          "dependsOn": "This matters more if you rely on game work for income.",
+          "sources": [
+            {
+              "start": 707,
+              "end": 897,
+              "text": "So that the soundtrack keeps its own character, the Composer declines other commissions for music or sound in games from the date of signature until the game has been on sale for six months."
+            }
+          ],
+          "counterOffer": "So that the soundtrack keeps its own character, the Composer will not take on other commissions for music or sound in games that are similar to the Project without telling Frostkvarn first. The Composer is otherwise free to take on other work."
+        },
+        {
+          "checkId": "ending-without-pay",
+          "severity": "High",
+          "gist": "Unfinished work unpaid if project closes",
+          "claim": "If Frostkvarn closes the project, you are paid only for milestones already invoiced. Work you have not finished loses all payment, no matter how far you have got.",
+          "notCovered": "These sentences don't mention a deadline for Frostkvarn to confirm deliveries as complete.",
+          "dependsOn": "This matters more if the milestones are large and far apart.",
+          "sources": [
+            {
+              "start": 3497,
+              "end": 3593,
+              "text": "If the Project is closed, the milestones that have been invoiced by that day are paid as agreed."
+            },
+            {
+              "start": 3594,
+              "end": 3805,
+              "text": "Pieces and effects belonging to a milestone that has not yet been confirmed as complete lapse together with the Project and do not give rise to any payment, regardless of how far the Composer has come with them."
+            }
+          ],
+          "counterOffer": "If the Project is closed, the milestones that have been invoiced by that day are paid as agreed. For work belonging to a milestone that has not yet been confirmed as complete, Frostkvarn pays the Composer in proportion to how far she has come with it, measured against the milestone price in Schedule 2."
+        }
+      ],
+      "droppedClaims": "none",
+      "noSeriousRisks": false,
+      "checks": [
+        {
+          "id": "unlimited-liability",
+          "text": "Unlimited liability: no cap on what the freelancer may have to pay"
+        },
+        {
+          "id": "losing-earlier-work",
+          "text": "Losing earlier work: the client takes ownership of things made before this job"
+        },
+        {
+          "id": "late-payment",
+          "text": "Payment later than 30 days after invoice, or only once the client is paid"
+        },
+        {
+          "id": "ownership-before-payment",
+          "text": "Ownership passes to the client before they have paid"
+        },
+        {
+          "id": "non-compete",
+          "text": "Non-compete: limits who else the freelancer may work for"
+        },
+        {
+          "id": "ending-without-pay",
+          "text": "Client can end the job without paying for work already done"
+        },
+        {
+          "id": "short-notice-ending",
+          "text": "Client can end the job at short notice, with payment for work done"
+        },
+        {
+          "id": "client-changes-terms",
+          "text": "Client can change the terms on their own"
+        },
+        {
+          "id": "private-arbitration",
+          "text": "Disputes must go to private arbitration, or no group claims"
+        },
+        {
+          "id": "renewal-or-exit-fee",
+          "text": "Automatic renewal or a fee for leaving"
+        }
+      ],
+      "untuned": false
+    }
+  }
+}

@@ -1,0 +1,414 @@
+{
+  "kind": "analysis",
+  "run": 1,
+  "agreement": "11-title-sequence-animator",
+  "startedAt": "2026-12-19T14:42:20.327Z",
+  "seconds": 23.481,
+  "calls": [
+    {
+      "asked": "contract_summary",
+      "seconds": 11.437,
+      "cost": 0.000740425,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 4903,
+        "outputTokens": 1798,
+        "reasoningTokens": 0,
+        "cost": 0.000740425
+      },
+      "reply": "{\"points\": [\n{\"quotes\": [\"The Producer engages the Animator to create the Commissioned Work and to perform the related services described in Exhibit A (the \\\"Services\\\").\", \"The Animator shall perform the Services in a professional manner and in general conformity with the creative brief attached to Exhibit A.\", \"The Animator shall determine the means, methods, hours and place of performance of the Services, and shall furnish all equipment and software necessary for such performance.\"], \"definitions\": [\"\\\"Commissioned Work\\\" means the main title sequence, the episode cards and the animated maps described in Exhibit A, in the final form delivered to and accepted by the Producer, but excluding all Animator Property and all Unused Concepts.\"], \"claim\": \"You will create the main title sequence, six episode cards and animated maps for the documentary series, working your own way with your own equipment, following the creative brief.\"}, {\"quotes\": [\"\\\"Compensation\\\" means the fixed fee of $38,500 set forth in Exhibit B, together with any additional fees that become payable under Section 4.4 or Section 5.3.\", \"The Producer shall pay the fixed fee in the installments set forth in Exhibit B.\", \"Each installment shall be due twenty (20) days after the Producer receives the Animator's invoice for the applicable stage.\"], \"definitions\": [], \"claim\": \"You will be paid a fixed fee of $38,500 in installments, each due 20 days after the producer receives your invoice for that stage.\"}, {\"quotes\": [\"Any sum not paid when due shall bear interest at the rate of one percent (1%) per month or the highest rate permitted by law, whichever is lower.\", \"The Producer shall reimburse the Animator for stock map licenses and other third-party costs that have been approved in writing by the Producer Representative.\"], \"definitions\": [], \"claim\": \"Late payments earn interest of 1% per month, and the producer reimburses approved third-party costs such as stock map licenses.\"}, {\"quotes\": [\"If the Series is renewed for a second season and the Producer elects to use the Commissioned Work, or any adaptation of it, in that season, the Producer shall pay the Animator a reuse fee of $9,000 before the first broadcast of that season.\"], \"definitions\": [], \"claim\": \"If the series gets a second season and the producer reuses your work there, it must pay you a $9,000 reuse fee before that season's first broadcast.\"}, {\"quotes\": [\"Subject to Section 6.2, the parties intend that the Commissioned Work shall be a work made for hire as a contribution to an audiovisual work, and, to the extent that it is not, the Animator hereby agrees to assign to the Producer all right, title and interest in the Commissioned Work throughout the world.\", \"Notwithstanding Section 6.1 or any other provision of this Agreement, no right, title or interest in any part of the Commissioned Work shall vest in or be transferred to the Producer until the Producer has paid in full the installment set forth in Exhibit B for the stage in which that part is accepted and every earlier installment, and until such payment the Producer shall have only a revocable permission to review the Commissioned Work internally.\"], \"definitions\": [], \"claim\": \"The finished work belongs to the producer, but only once it has paid the installments for that stage and all earlier ones; until then it can only review the work internally.\"}, {\"quotes\": [\"The Animator retains sole and exclusive ownership of the Animator Property.\", \"All rights in the Unused Concepts remain with the Animator, who may use them for any other purpose, provided that such use does not include the title of the Series or any confidential information of the Producer.\"], \"definitions\": [\"\\\"Animator Property\\\" means all rigs, brushes, scripts, plug-ins, character designs, textures, project templates and other materials that were created or acquired by the Animator before the date of this Agreement or that are created or acquired by the Animator outside the scope of this Agreement, together with all improvements to any of them.\", \"\\\"Unused Concepts\\\" means all sketches, storyboards, style frames and proposals that are presented to the Producer but are not included in the final Commissioned Work.\"], \"claim\": \"You keep ownership of your own tools and materials and of any sketches or proposals not used in the final work, and you may reuse those unused ideas elsewhere.\"}, {\"quotes\": [\"This Agreement shall commence on the date first written above and shall terminate when the Commissioned Work has been accepted and the Compensation has been paid.\", \"The Producer may terminate this Agreement for convenience upon twenty-one (21) days' written notice.\", \"The Animator may terminate this Agreement upon twenty-one (21) days' written notice, in which event the Producer shall pay the amounts described in clauses (a) and (b) of Section 14.2.\", \"Either party may terminate this Agreement if the other party commits a material breach that remains uncured ten (10) Business Days after written notice.\"], \"definitions\": [], \"claim\": \"The contract runs from March 16, 2026 until the work is accepted and paid for. Either side can end it with 21 days' written notice, or sooner if the other seriously breaches and does not fix it within 10 business days.\"}, {\"quotes\": [\"In such event the Producer shall pay (a) all installments for stages that have been completed, (b) a pro rata share of the installment for any stage in progress, based upon the work performed, and (c) a cancellation fee equal to fifteen percent (15%) of the installments that have not then been earned.\"], \"definitions\": [], \"claim\": \"If the producer ends the contract for convenience, it pays for completed and in-progress stages plus a cancellation fee of 15% of the unearned installments.\"}, {\"quotes\": [\"If the Animator delivers the main title sequence more than fifteen (15) Business Days late for reasons within the Animator's control, the Producer shall be entitled to a credit of $1,500 against the final installment of the fixed fee, which credit shall be the Producer's sole remedy for such delay.\"], \"definitions\": [], \"claim\": \"If you deliver the main title sequence more than 15 business days late for reasons within your control, the producer gets a $1,500 credit against the final installment, and that is its only remedy for the delay.\"}, {\"quotes\": [\"The Animator shall not disclose the content of any unaired episode, the identity of any interviewee or the Producer's budget, except to assistants who need such information in order to perform the Services.\", \"The Producer shall not disclose the Animator's pricing or working methods to any other animator or animation studio.\"], \"definitions\": [], \"claim\": \"You must keep unaired episodes, interviewee identities and the producer's budget private, and the producer must keep your pricing and working methods private from other animators.\"}, {\"quotes\": [\"The Producer shall accord the Animator the credit \\\"Titles and Maps by Delphine Marrowgate\\\" on a separate card in the end titles of each episode.\", \"The Animator may include the Commissioned Work in a professional reel and on a personal website beginning on the date of the first broadcast of the Series.\"], \"definitions\": [], \"claim\": \"The producer must credit you as \\\"Titles and Maps by Delphine Marrowgate\\\" on a separate card in each episode's end titles, and you may show the work in your reel and on your website once the series first broadcasts.\"}, {\"quotes\": [\"THE ANIMATOR'S TOTAL LIABILITY UNDER OR IN CONNECTION WITH THIS AGREEMENT, WHETHER IN CONTRACT, TORT, INDEMNITY OR OTHERWISE, SHALL NOT EXCEED THE COMPENSATION ACTUALLY RECEIVED BY THE ANIMATOR.\", \"The Producer's total liability under or in connection with this Agreement, other than its obligation to pay the Compensation and its obligations under Section 10.2, shall not exceed twice the fixed fee.\"], \"definitions\": [], \"claim\": \"What you may have to pay the producer is capped at the compensation you actually receive; the producer's liability, apart from paying you, is capped at twice the fixed fee.\"}, {\"quotes\": [\"This Agreement is not exclusive, and the Animator may render services to others at any time, including in connection with other documentary programs.\", \"During the final two weeks before the delivery date of the main title sequence, the Animator shall give the Services reasonable priority over new assignments.\"], \"definitions\": [], \"claim\": \"You may work for other clients at any time, but during the final two weeks before the main title sequence's delivery date you must give this work reasonable priority over new assignments.\"}]}"
+    },
+    {
+      "asked": "contract_risks",
+      "seconds": 12.379,
+      "cost": 0.00078218,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 5666,
+        "outputTokens": 1859,
+        "reasoningTokens": 293,
+        "cost": 0.00078218
+      },
+      "reply": "{\"flags\": [\n{\"quotes\": [\"If the Animator delivers the main title sequence more than fifteen (15) Business Days late for reasons within the Animator's control, the Producer shall be entitled to a credit of $1,500 against the final installment of the fixed fee, which credit shall be the Producer's sole remedy for such delay.\"], \"reading\": \"The Animator pays a $1,500 credit against the fee if the main title sequence is more than 15 Business Days late for reasons within the Animator's control, and the Producer gains.\", \"costsPerson\": true, \"checkId\": \"other\", \"paidOnlyAfterClientIsPaid\": false, \"barsOtherWork\": false, \"severity\": \"Medium\", \"claim\": \"If you deliver the main title sequence more than 15 Business Days late for reasons within your control, $1,500 is deducted from your final installment.\", \"notCovered\": \"what counts as a reason within your control\", \"dependsOn\": \"the delivery schedule is tight\", \"gist\": \"$1,500 credit if title sequence is late\"},\n{\"quotes\": [\"The Animator shall determine the means, methods, hours and place of performance of the Services, and shall furnish all equipment and software necessary for such performance.\"], \"reading\": \"The Animator furnishes all equipment and software needed for the Services, and the Producer gains by not paying for them.\", \"costsPerson\": true, \"checkId\": \"other\", \"paidOnlyAfterClientIsPaid\": false, \"barsOtherWork\": false, \"severity\": \"Low\", \"claim\": \"You must supply all the equipment and software needed to do the work yourself.\", \"notCovered\": \"any reimbursement for these costs\", \"dependsOn\": \"the job needs expensive software or hardware\", \"gist\": \"You provide all equipment and software\"},\n{\"quotes\": [\"A correction that is required because an item does not conform to an approved stage is not a round of revisions and shall be made at no charge.\"], \"reading\": \"The Animator makes corrections for items that do not conform to an approved stage at no charge, and the Producer gains.\", \"costsPerson\": true, \"checkId\": \"other\", \"paidOnlyAfterClientIsPaid\": false, \"barsOtherWork\": false, \"severity\": \"Low\", \"claim\": \"Corrections for items that don't match an approved stage are free for the Producer; you are not paid for them.\", \"notCovered\": \"who decides whether an item conforms\", \"dependsOn\": \"conformity is disputed\", \"gist\": \"Unpaid correction rounds\"},\n{\"quotes\": [\"The Animator shall not disclose the content of any unaired episode, the identity of any interviewee or the Producer's budget, except to assistants who need such information in order to perform the Services.\", \"The Animator acknowledges that a breach of Section 7.1 could cause harm for which money would not be an adequate remedy, and agrees that the Producer may ask a court for an order to prevent or stop such a breach.\"], \"reading\": \"The Animator must keep the Producer's unaired episode content, interviewee identities and budget confidential, and the Producer may ask a court for an order to stop a breach.\", \"costsPerson\": true, \"checkId\": \"other\", \"paidOnlyAfterClientIsPaid\": false, \"barsOtherWork\": false, \"severity\": \"Low\", \"claim\": \"You must keep the Producer's unaired episodes, interviewee identities and budget confidential, and the Producer can ask a court to stop you if you don't.\", \"notCovered\": \"how long the duty lasts after broadcast\", \"dependsOn\": \"you discuss your work publicly\", \"gist\": \"Confidentiality with court order risk\"},\n{\"quotes\": [\"The Animator represents and warrants that the Commissioned Work, excluding materials supplied by the Producer, will be original to the Animator or properly licensed.\", \"The Animator shall defend, indemnify and hold harmless the Producer and its members, officers and licensees from and against all Losses arising out of any third-party claim to the extent that such claim results from a breach of the Animator's warranty in Section 9.1, in each case subject to the limit set forth in Section 11.2.\"], \"reading\": \"The Animator warrants the Commissioned Work is original or licensed and must cover the Producer's Losses from third-party claims for breach of that warranty, up to the limit in Section 11.2.\", \"costsPerson\": true, \"checkId\": \"other\", \"paidOnlyAfterClientIsPaid\": false, \"barsOtherWork\": false, \"severity\": \"Medium\", \"claim\": \"You promise the work is original or properly licensed, and if a third party claims otherwise you must cover the Producer's losses from that claim.\", \"notCovered\": \"a time limit on how long the warranty lasts\", \"dependsOn\": \"your work uses stock or third-party assets\", \"gist\": \"You cover originality claims\"},\n{\"quotes\": [\"The Animator shall keep a current backup copy of all working files until sixty (60) days after final delivery.\"], \"reading\": \"The Animator keeps a current backup of all working files until 60 days after final delivery, and the Producer gains by having that safeguard at the Animator's effort.\", \"costsPerson\": true, \"checkId\": \"other\", \"paidOnlyAfterClientIsPaid\": false, \"barsOtherWork\": false, \"severity\": \"Low\", \"claim\": \"You must keep a current backup of all working files until 60 days after final delivery.\", \"notCovered\": \"who pays for the backup storage\", \"dependsOn\": \"the project files are very large\", \"gist\": \"You must back up all working files\"},\n{\"quotes\": [\"The Producer may assign this Agreement to a company that acquires the Series, provided that the Producer remains liable for the payment of the Compensation. The Animator may not assign this Agreement without the Producer's written consent, except for the right to receive money.\"], \"reading\": \"The Animator may not assign the Agreement without the Producer's written consent, while the Producer may assign it to a company that acquires the Series.\", \"costsPerson\": true, \"checkId\": \"other\", \"paidOnlyAfterClientIsPaid\": false, \"barsOtherWork\": false, \"severity\": \"Low\", \"claim\": \"You cannot transfer this agreement to anyone else without the Producer's written consent, though you can pass on the right to be paid.\", \"notCovered\": \"whether the Producer's consent can be withheld arbitrarily\", \"dependsOn\": \"you might want to transfer the work to a studio or business entity\", \"gist\": \"You need consent to transfer the deal\"},\n{\"quotes\": [\"During the final two weeks before the delivery date of the main title sequence, the Animator shall give the Services reasonable priority over new assignments.\"], \"reading\": \"The Animator gives the Services reasonable priority over new assignments during the final two weeks before the main title sequence delivery date, and the Producer gains.\", \"costsPerson\": true, \"checkId\": \"other\", \"paidOnlyAfterClientIsPaid\": false, \"barsOtherWork\": false, \"severity\": \"Low\", \"claim\": \"In the final two weeks before the main title sequence is due, you must give this work reasonable priority over new assignments.\", \"notCovered\": \"any extra pay for reprioritising your schedule\", \"dependsOn\": \"you have other deadlines in that period\", \"gist\": \"Two-week priority over new work\"}\n]}"
+    },
+    {
+      "asked": "counter_offers",
+      "seconds": 11.051,
+      "cost": 0.000680985,
+      "costIs": "reported",
+      "finishReason": "stop",
+      "usage": {
+        "provider": "Fireworks",
+        "inputTokens": 5399,
+        "outputTokens": 1350,
+        "reasoningTokens": 788,
+        "cost": 0.000680985
+      },
+      "reply": "{\"offers\": [{\"flag\": 1, \"wording\": \"If the Animator delivers the main title sequence late for reasons within the Animator's control, the Producer's sole remedy is to require the Animator to complete the main title sequence, and no amount shall be deducted from the fixed fee on account of the delay.\"}, {\"flag\": 2, \"wording\": \"The Animator represents and warrants that the Commissioned Work, excluding materials supplied by the Producer, will be original to the Animator or properly licensed. The Producer shall give the Animator prompt written notice of any third-party claim that the Commissioned Work infringes rights in materials supplied by the Producer or combined with them by the Producer, and the Animator's responsibility for such a claim is limited to the Losses actually paid, subject to the limit set forth in Section 11.2.\"}, {\"flag\": 3, \"wording\": \"The Animator shall determine the means, methods, hours and place of performance of the Services, and shall furnish the equipment and software that the Animator ordinarily uses in the Animator's work. The Producer shall reimburse the Animator for the reasonable cost of any equipment or software that the Producer requires specifically for the Services and that the Animator does not already have.\"}, {\"flag\": 4, \"wording\": \"A correction that is required because an item does not conform to an approved stage is not a round of revisions. The first two such corrections for each item shall be made at no charge, and any further corrections shall be charged at the rate set forth in Section 4.4.\"}, {\"flag\": 5, \"wording\": \"The Animator shall not disclose information that the Producer marks as confidential, including the content of any unaired episode, the identity of any interviewee or the Producer's budget, except to assistants who need such information in order to perform the Services. If the Animator discloses such information, the Producer may ask a court for an order to prevent or stop further disclosure.\"}, {\"flag\": 6, \"wording\": \"The Animator shall keep a backup copy of the working files with reasonable care until final delivery, after which the Producer is responsible for keeping copies of the delivered work.\"}, {\"flag\": 7, \"wording\": \"The Animator may, but is not required to, give the Services priority over new assignments during the final two weeks before the delivery date of the main title sequence.\"}, {\"flag\": 8, \"wording\": \"The Producer may assign this Agreement to a company that acquires the Series, provided that the Producer remains liable for the payment of the Compensation. The Animator may assign this Agreement to another person or company that agrees in writing to perform the Services, upon written notice to the Producer.\"}]}"
+    }
+  ],
+  "outcome": {
+    "ok": true,
+    "analysis": {
+      "summary": {
+        "points": [
+          {
+            "claim": "You will be paid a fixed fee of $38,500 in installments, each due 20 days after the producer receives your invoice for that stage.",
+            "sources": [
+              {
+                "start": 1500,
+                "end": 1657,
+                "text": "\"Compensation\" means the fixed fee of $38,500 set forth in Exhibit B, together with any additional fees that become payable under Section 4.4 or Section 5.3."
+              },
+              {
+                "start": 4963,
+                "end": 5043,
+                "text": "The Producer shall pay the fixed fee in the installments set forth in Exhibit B."
+              },
+              {
+                "start": 5049,
+                "end": 5172,
+                "text": "Each installment shall be due twenty (20) days after the Producer receives the Animator's invoice for the applicable stage."
+              }
+            ]
+          },
+          {
+            "claim": "Late payments earn interest of 1% per month, and the producer reimburses approved third-party costs such as stock map licenses.",
+            "sources": [
+              {
+                "start": 5586,
+                "end": 5731,
+                "text": "Any sum not paid when due shall bear interest at the rate of one percent (1%) per month or the highest rate permitted by law, whichever is lower."
+              },
+              {
+                "start": 5737,
+                "end": 5896,
+                "text": "The Producer shall reimburse the Animator for stock map licenses and other third-party costs that have been approved in writing by the Producer Representative."
+              }
+            ]
+          },
+          {
+            "claim": "If the series gets a second season and the producer reuses your work there, it must pay you a $9,000 reuse fee before that season's first broadcast.",
+            "sources": [
+              {
+                "start": 5340,
+                "end": 5580,
+                "text": "If the Series is renewed for a second season and the Producer elects to use the Commissioned Work, or any adaptation of it, in that season, the Producer shall pay the Animator a reuse fee of $9,000 before the first broadcast of that season."
+              }
+            ]
+          },
+          {
+            "claim": "The finished work belongs to the producer, but only once it has paid the installments for that stage and all earlier ones; until then it can only review the work internally.",
+            "sources": [
+              {
+                "start": 6073,
+                "end": 6379,
+                "text": "Subject to Section 6.2, the parties intend that the Commissioned Work shall be a work made for hire as a contribution to an audiovisual work, and, to the extent that it is not, the Animator hereby agrees to assign to the Producer all right, title and interest in the Commissioned Work throughout the world."
+              },
+              {
+                "start": 6385,
+                "end": 6837,
+                "text": "Notwithstanding Section 6.1 or any other provision of this Agreement, no right, title or interest in any part of the Commissioned Work shall vest in or be transferred to the Producer until the Producer has paid in full the installment set forth in Exhibit B for the stage in which that part is accepted and every earlier installment, and until such payment the Producer shall have only a revocable permission to review the Commissioned Work internally."
+              }
+            ]
+          },
+          {
+            "claim": "You keep ownership of your own tools and materials and of any sketches or proposals not used in the final work, and you may reuse those unused ideas elsewhere.",
+            "sources": [
+              {
+                "start": 6843,
+                "end": 6918,
+                "text": "The Animator retains sole and exclusive ownership of the Animator Property."
+              },
+              {
+                "start": 7461,
+                "end": 7673,
+                "text": "All rights in the Unused Concepts remain with the Animator, who may use them for any other purpose, provided that such use does not include the title of the Series or any confidential information of the Producer."
+              },
+              {
+                "start": 766,
+                "end": 1108,
+                "text": "\"Animator Property\" means all rigs, brushes, scripts, plug-ins, character designs, textures, project templates and other materials that were created or acquired by the Animator before the date of this Agreement or that are created or acquired by the Animator outside the scope of this Agreement, together with all improvements to any of them."
+              },
+              {
+                "start": 1801,
+                "end": 1966,
+                "text": "\"Unused Concepts\" means all sketches, storyboards, style frames and proposals that are presented to the Producer but are not included in the final Commissioned Work."
+              }
+            ]
+          },
+          {
+            "claim": "If the producer ends the contract for convenience, it pays for completed and in-progress stages plus a cancellation fee of 15% of the unearned installments.",
+            "sources": [
+              {
+                "start": 12169,
+                "end": 12471,
+                "text": "In such event the Producer shall pay (a) all installments for stages that have been completed, (b) a pro rata share of the installment for any stage in progress, based upon the work performed, and (c) a cancellation fee equal to fifteen percent (15%) of the installments that have not then been earned."
+              }
+            ]
+          },
+          {
+            "claim": "If you deliver the main title sequence more than 15 business days late for reasons within your control, the producer gets a $1,500 credit against the final installment, and that is its only remedy for the delay.",
+            "sources": [
+              {
+                "start": 3906,
+                "end": 4205,
+                "text": "If the Animator delivers the main title sequence more than fifteen (15) Business Days late for reasons within the Animator's control, the Producer shall be entitled to a credit of $1,500 against the final installment of the fixed fee, which credit shall be the Producer's sole remedy for such delay."
+              }
+            ]
+          },
+          {
+            "claim": "You must keep unaired episodes, interviewee identities and the producer's budget private, and the producer must keep your pricing and working methods private from other animators.",
+            "sources": [
+              {
+                "start": 7852,
+                "end": 8058,
+                "text": "The Animator shall not disclose the content of any unaired episode, the identity of any interviewee or the Producer's budget, except to assistants who need such information in order to perform the Services."
+              },
+              {
+                "start": 8486,
+                "end": 8602,
+                "text": "The Producer shall not disclose the Animator's pricing or working methods to any other animator or animation studio."
+              }
+            ]
+          },
+          {
+            "claim": "The producer must credit you as \"Titles and Maps by Delphine Marrowgate\" on a separate card in each episode's end titles, and you may show the work in your reel and on your website once the series first broadcasts.",
+            "sources": [
+              {
+                "start": 8633,
+                "end": 8777,
+                "text": "The Producer shall accord the Animator the credit \"Titles and Maps by Delphine Marrowgate\" on a separate card in the end titles of each episode."
+              },
+              {
+                "start": 8955,
+                "end": 9110,
+                "text": "The Animator may include the Commissioned Work in a professional reel and on a personal website beginning on the date of the first broadcast of the Series."
+              }
+            ]
+          },
+          {
+            "claim": "What you may have to pay the producer is capped at the compensation you actually receive; the producer's liability, apart from paying you, is capped at twice the fixed fee.",
+            "sources": [
+              {
+                "start": 10625,
+                "end": 10819,
+                "text": "THE ANIMATOR'S TOTAL LIABILITY UNDER OR IN CONNECTION WITH THIS AGREEMENT, WHETHER IN CONTRACT, TORT, INDEMNITY OR OTHERWISE, SHALL NOT EXCEED THE COMPENSATION ACTUALLY RECEIVED BY THE ANIMATOR."
+              },
+              {
+                "start": 10826,
+                "end": 11028,
+                "text": "The Producer's total liability under or in connection with this Agreement, other than its obligation to pay the Compensation and its obligations under Section 10.2, shall not exceed twice the fixed fee."
+              }
+            ]
+          },
+          {
+            "claim": "You may work for other clients at any time, but during the final two weeks before the main title sequence's delivery date you must give this work reasonable priority over new assignments.",
+            "sources": [
+              {
+                "start": 11355,
+                "end": 11504,
+                "text": "This Agreement is not exclusive, and the Animator may render services to others at any time, including in connection with other documentary programs."
+              },
+              {
+                "start": 11511,
+                "end": 11669,
+                "text": "During the final two weeks before the delivery date of the main title sequence, the Animator shall give the Services reasonable priority over new assignments."
+              }
+            ]
+          }
+        ],
+        "someDropped": true
+      },
+      "flags": [
+        {
+          "checkId": "other",
+          "severity": "Medium",
+          "gist": "$1,500 credit if title sequence is late",
+          "claim": "If you deliver the main title sequence more than 15 Business Days late for reasons within your control, $1,500 is deducted from your final installment.",
+          "notCovered": "This sentence doesn't mention what counts as a reason within your control.",
+          "dependsOn": "This matters more if the delivery schedule is tight.",
+          "sources": [
+            {
+              "start": 3906,
+              "end": 4205,
+              "text": "If the Animator delivers the main title sequence more than fifteen (15) Business Days late for reasons within the Animator's control, the Producer shall be entitled to a credit of $1,500 against the final installment of the fixed fee, which credit shall be the Producer's sole remedy for such delay."
+            }
+          ],
+          "counterOffer": "If the Animator delivers the main title sequence late for reasons within the Animator's control, the Producer's sole remedy is to require the Animator to complete the main title sequence, and no amount shall be deducted from the fixed fee on account of the delay."
+        },
+        {
+          "checkId": "other",
+          "severity": "Medium",
+          "gist": "You cover originality claims",
+          "claim": "You promise the work is original or properly licensed, and if a third party claims otherwise you must cover the Producer's losses from that claim.",
+          "notCovered": "These sentences don't mention a time limit on how long the warranty lasts.",
+          "dependsOn": "This matters more if your work uses stock or third-party assets.",
+          "sources": [
+            {
+              "start": 9151,
+              "end": 9316,
+              "text": "The Animator represents and warrants that the Commissioned Work, excluding materials supplied by the Producer, will be original to the Animator or properly licensed."
+            },
+            {
+              "start": 9621,
+              "end": 9949,
+              "text": "The Animator shall defend, indemnify and hold harmless the Producer and its members, officers and licensees from and against all Losses arising out of any third-party claim to the extent that such claim results from a breach of the Animator's warranty in Section 9.1, in each case subject to the limit set forth in Section 11.2."
+            }
+          ],
+          "counterOffer": "The Animator represents and warrants that the Commissioned Work, excluding materials supplied by the Producer, will be original to the Animator or properly licensed. The Producer shall give the Animator prompt written notice of any third-party claim that the Commissioned Work infringes rights in materials supplied by the Producer or combined with them by the Producer, and the Animator's responsibility for such a claim is limited to the Losses actually paid, subject to the limit set forth in Section 11.2."
+        },
+        {
+          "checkId": "other",
+          "severity": "Low",
+          "gist": "You provide all equipment and software",
+          "claim": "You must supply all the equipment and software needed to do the work yourself.",
+          "notCovered": "This sentence doesn't mention any reimbursement for these costs.",
+          "dependsOn": "This matters more if the job needs expensive software or hardware.",
+          "sources": [
+            {
+              "start": 2291,
+              "end": 2464,
+              "text": "The Animator shall determine the means, methods, hours and place of performance of the Services, and shall furnish all equipment and software necessary for such performance."
+            }
+          ],
+          "counterOffer": "The Animator shall determine the means, methods, hours and place of performance of the Services, and shall furnish the equipment and software that the Animator ordinarily uses in the Animator's work. The Producer shall reimburse the Animator for the reasonable cost of any equipment or software that the Producer requires specifically for the Services and that the Animator does not already have."
+        },
+        {
+          "checkId": "other",
+          "severity": "Low",
+          "gist": "Unpaid correction rounds",
+          "claim": "Corrections for items that don't match an approved stage are free for the Producer; you are not paid for them.",
+          "notCovered": "This sentence doesn't mention who decides whether an item conforms.",
+          "dependsOn": "This matters more if conformity is disputed.",
+          "sources": [
+            {
+              "start": 4506,
+              "end": 4649,
+              "text": "A correction that is required because an item does not conform to an approved stage is not a round of revisions and shall be made at no charge."
+            }
+          ],
+          "counterOffer": "A correction that is required because an item does not conform to an approved stage is not a round of revisions. The first two such corrections for each item shall be made at no charge, and any further corrections shall be charged at the rate set forth in Section 4.4."
+        },
+        {
+          "checkId": "other",
+          "severity": "Low",
+          "gist": "Confidentiality with court order risk",
+          "claim": "You must keep the Producer's unaired episodes, interviewee identities and budget confidential, and the Producer can ask a court to stop you if you don't.",
+          "notCovered": "These sentences don't mention how long the duty lasts after broadcast.",
+          "dependsOn": "This matters more if you discuss your work publicly.",
+          "sources": [
+            {
+              "start": 7852,
+              "end": 8058,
+              "text": "The Animator shall not disclose the content of any unaired episode, the identity of any interviewee or the Producer's budget, except to assistants who need such information in order to perform the Services."
+            },
+            {
+              "start": 8064,
+              "end": 8276,
+              "text": "The Animator acknowledges that a breach of Section 7.1 could cause harm for which money would not be an adequate remedy, and agrees that the Producer may ask a court for an order to prevent or stop such a breach."
+            }
+          ],
+          "counterOffer": "The Animator shall not disclose information that the Producer marks as confidential, including the content of any unaired episode, the identity of any interviewee or the Producer's budget, except to assistants who need such information in order to perform the Services. If the Animator discloses such information, the Producer may ask a court for an order to prevent or stop further disclosure."
+        },
+        {
+          "checkId": "other",
+          "severity": "Low",
+          "gist": "You must back up all working files",
+          "claim": "You must keep a current backup of all working files until 60 days after final delivery.",
+          "notCovered": "This sentence doesn't mention who pays for the backup storage.",
+          "dependsOn": "This matters more if the project files are very large.",
+          "sources": [
+            {
+              "start": 11216,
+              "end": 11326,
+              "text": "The Animator shall keep a current backup copy of all working files until sixty (60) days after final delivery."
+            }
+          ],
+          "counterOffer": "The Animator shall keep a backup copy of the working files with reasonable care until final delivery, after which the Producer is responsible for keeping copies of the delivered work."
+        },
+        {
+          "checkId": "other",
+          "severity": "Low",
+          "gist": "Two-week priority over new work",
+          "claim": "In the final two weeks before the main title sequence is due, you must give this work reasonable priority over new assignments.",
+          "notCovered": "This sentence doesn't mention any extra pay for reprioritising your schedule.",
+          "dependsOn": "This matters more if you have other deadlines in that period.",
+          "sources": [
+            {
+              "start": 11511,
+              "end": 11669,
+              "text": "During the final two weeks before the delivery date of the main title sequence, the Animator shall give the Services reasonable priority over new assignments."
+            }
+          ],
+          "counterOffer": "The Animator may, but is not required to, give the Services priority over new assignments during the final two weeks before the delivery date of the main title sequence."
+        },
+        {
+          "checkId": "other",
+          "severity": "Low",
+          "gist": "You need consent to transfer the deal",
+          "claim": "You cannot transfer this agreement to anyone else without the Producer's written consent, though you can pass on the right to be paid.",
+          "notCovered": "These sentences don't mention whether the Producer's consent can be withheld arbitrarily.",
+          "dependsOn": "This matters more if you might want to transfer the work to a studio or business entity.",
+          "sources": [
+            {
+              "start": 14382,
+              "end": 14660,
+              "text": "The Producer may assign this Agreement to a company that acquires the Series, provided that the Producer remains liable for the payment of the Compensation. The Animator may not assign this Agreement without the Producer's written consent, except for the right to receive money."
+            }
+          ],
+          "counterOffer": "The Producer may assign this Agreement to a company that acquires the Series, provided that the Producer remains liable for the payment of the Compensation. The Animator may assign this Agreement to another person or company that agrees in writing to perform the Services, upon written notice to the Producer."
+        }
+      ],
+      "droppedClaims": "none",
+      "noSeriousRisks": false,
+      "checks": [
+        {
+          "id": "unlimited-liability",
+          "text": "Unlimited liability: no cap on what the freelancer may have to pay"
+        },
+        {
+          "id": "losing-earlier-work",
+          "text": "Losing earlier work: the client takes ownership of things made before this job"
+        },
+        {
+          "id": "late-payment",
+          "text": "Payment later than 30 days after invoice, or only once the client is paid"
+        },
+        {
+          "id": "ownership-before-payment",
+          "text": "Ownership passes to the client before they have paid"
+        },
+        {
+          "id": "non-compete",
+          "text": "Non-compete: limits who else the freelancer may work for"
+        },
+        {
+          "id": "ending-without-pay",
+          "text": "Client can end the job without paying for work already done"
+        },
+        {
+          "id": "short-notice-ending",
+          "text": "Client can end the job at short notice, with payment for work done"
+        },
+        {
+          "id": "client-changes-terms",
+          "text": "Client can change the terms on their own"
+        },
+        {
+          "id": "private-arbitration",
+          "text": "Disputes must go to private arbitration, or no group claims"
+        },
+        {
+          "id": "renewal-or-exit-fee",
+          "text": "Automatic renewal or a fee for leaving"
+        }
+      ],
+      "untuned": false
+    }
+  }
+}
