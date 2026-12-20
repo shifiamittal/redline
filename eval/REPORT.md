@@ -208,43 +208,25 @@ The 12 December results are in [evaluation/RESULTS.md](../evaluation/RESULTS.md)
 
 ## Extra: my labels and the judge
 
-### My first ten labels
+### My labels, and how far the judge agrees
 
-I read ten of the 66 flags from the nine documents and marked each one PASS or FAIL. A flag passed if the quoted sentence really was the kind of clause the flag named and really cost the reader something. I passed 6/10. All four that I failed were Low flags of type `other`.
+I read 26 flags in three sets and marked each one PASS or FAIL. The first ten are from the nine other documents, and the other 16 are from the freelance agreements. None of the sets is a random sample, so my pass counts don't estimate how often Redline is right.
 
-I first passed 8/10. I changed two labels to FAIL after reading a judge's reasons.
+The judge is a second model, `claude-opus-5-5`. It reads each flag with a written rubric and gives its own PASS or FAIL, without seeing my labels or notes. I built it to find out whether I could check future runs without labelling every flag.
 
-The ten weren't a random sample. They came from flags that matched no planted clause, or that matched one under a different type, so 6/10 isn't an estimate for all 66.
+| Labels | Rule | I passed | Of those, the judge passed | I failed | Of those, the judge failed |
+|---|---|---|---|---|---|
+| First set, other documents | First rule | 6/10 | 4/6 | 4/10 | 4/4 |
+| Second set, freelance | First rule | 10/10 | 3/10 | 0/10 | 0/0 |
+| Third set, freelance | New rule | 5/6 | 5/5 | 1/6 | 0/1 |
 
-### How far the judge agrees with me
+Under the first rule, a flag passed if the quoted sentence really was the kind of clause the flag named and really cost the reader something. The second set made me change that. The judge was failing Low flags that cost the reader nothing but were still worth knowing about. Under the new rule, a Low flag also passes if it points out a duty or limit the reader should know about before signing.
 
-The judge is a second model, `claude-opus-5-5`. It reads each flag with a written rubric and gives its own PASS or FAIL. I built it to find out whether I could check future runs without labelling every flag. These results are from its blind run on my first ten, where it couldn't see my labels or notes.
+The 4/4 in the first set is weak evidence. The rubric already had rules that fitted those four flags, which were all Low flags of type `other`. I had also first passed 8/10, and changed two labels to FAIL after reading a judge's reasons. Against my original labels, the judge passed 4/8 of the flags I passed and failed 2/2 of the flags I failed.
 
-| | Judge passed | Judge failed |
-|---|---|---|
-| I passed (6) | 4 | 2 |
-| I failed (4) | 0 | 4 |
+We disagreed on two flags in the first set. One is a garden licence clause that gives the Association anything left on the plot after 15 December, which the judge called harmless. The other is a storage rental clause that refuses a refund for the month you move out, which the judge said was the wrong clause type.
 
-- Of the 6 flags I passed, the judge passed 4/6.
-- Of the 4 flags I failed, the judge failed 4/4.
-
-The 4/4 is weak evidence. The rubric already had rules that fitted those four flags, and two of the four are the labels I changed. Against my original labels, the judge passed 4/8 of the flags I passed and failed 2/2 of the flags I failed.
-
-We disagreed on two flags, and I left no note on either:
-
-- Garden licence: anything left on the plot after 15 December becomes the Association's. The judge called the deadline reasonable and the clause harmless.
-- Storage rental: rent already paid for the month you move out isn't refunded. The judge said this is neither an automatic renewal nor a fee for leaving, so the type was wrong.
-
-I then labelled 16 of the 111 freelance flags, in two sets, and passed 15/16:
-
-| Labels | Rule | Of the flags I passed, the judge passed | Of the flags I failed, the judge failed |
-|---|---|---|---|
-| 10 flags | First rule | 3/10 | 0/0 |
-| 6 flags | New rule | 5/5 | 0/1 |
-
-The 3/10 made me change the rule. The judge was failing Low flags that cost the reader nothing but were still worth knowing about. Under the new rule, a Low flag also passes if it points out a duty or limit the reader should know about before signing.
-
-One of the ten was the goose flag. I passed it and the judge failed it, and the answer key agrees with the judge that it shouldn't be High.
+One flag in the second set was the goose flag. I passed it and the judge failed it, and the answer key agrees with the judge that it shouldn't be High.
 
 ### The judge on every flag
 
